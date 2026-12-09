@@ -7,8 +7,8 @@
 
 ## 1. 品牌定位（一句话）
 
-- **中文定位**：**EnWords 是一个面向 2–6 岁儿童及双语家庭的免费 ABC 英语启蒙站——用倾斜的积木与温柔的夜空绘本美学，陪孩子每天点亮一个字母、一个单词、一个小故事。**
-- **English Positioning**: **EnWords is a free ABC early-English learning space for ages 2–6 and bilingual families—turning one letter, one word, and one tiny story into a calm, joyful daily habit.**
+- **中文定位**：**EnWords 是一个面向全球 2–6 岁儿童及家庭的免费 ABC 英语启蒙站——用倾斜的积木与温柔的夜空绘本美学，陪孩子每天点亮一个字母、一个单词、一个小故事。**
+- **English Positioning**: **EnWords is a free ABC early-English learning space for children ages 2–6 and families around the world—turning one letter, one word, and one tiny story into a calm, joyful daily habit.**
 - **品牌调性关键词**：温暖陪伴（Warm）、清透易读（Clear）、童趣克制（Playful yet Calm）、零焦虑无营销（Pressure-Free）。
 
 ---

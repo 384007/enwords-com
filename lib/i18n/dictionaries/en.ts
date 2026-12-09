@@ -31,7 +31,7 @@ export const en: Dictionary = {
   footer: {
     description:
       'EnWords offers free ABC English videos for children aged 2 to 6. Each video teaches one letter, one word and one short story, so families can learn together at home.',
-    regions: 'Serving families in North America, Australia, Taiwan, Hong Kong, Malaysia and Singapore.',
+    regions: 'Serving families around the world.',
     learnTitle: 'Learn',
     siteTitle: 'About the site',
     copyright: '© 2026 EnWords. All rights reserved. Free to use, with no affiliate links.',

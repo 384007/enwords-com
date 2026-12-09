@@ -10,8 +10,8 @@ export const BRAND_IDENTITY = {
   url: 'https://enwords.com',
   ageRange: '2-6',
   positioning: {
-    zh: '面向 2–6 岁儿童及双语家庭的免费 ABC 英语启蒙站——用倾斜的积木与温柔的夜空绘本美学，陪孩子每天点亮一个字母、一个单词、一个小故事。',
-    en: 'A free ABC early-English learning space for ages 2–6 and bilingual families—turning one letter, one word, and one tiny story into a calm, joyful daily habit.',
+    zh: '面向全球 2–6 岁儿童及家庭的免费 ABC 英语启蒙站——用倾斜的积木与温柔的夜空绘本美学，陪孩子每天点亮一个字母、一个单词、一个小故事。',
+    en: 'A free ABC early-English learning space for children ages 2–6 and families around the world—turning one letter, one word, and one tiny story into a calm, joyful daily habit.',
   },
   logo: {
     mark: '/icon.svg',
