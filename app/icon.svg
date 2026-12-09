@@ -1,45 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="EnWords">
   <title>EnWords</title>
   <defs>
-    <linearGradient id="ew-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2C0058" />
-      <stop offset="60%" stop-color="#240049" />
-      <stop offset="100%" stop-color="#1B0038" />
-    </linearGradient>
-    <clipPath id="ew-sq">
-      <rect x="12" y="12" width="488" height="488" rx="116" ry="116" />
-    </clipPath>
-    <linearGradient id="ew-purple" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ew-purple-bevel" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#AE52FF" />
       <stop offset="45%" stop-color="#8A00F6" />
       <stop offset="100%" stop-color="#6800BF" />
     </linearGradient>
-    <linearGradient id="ew-gold" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ew-gold-bevel" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFDE8A" />
       <stop offset="45%" stop-color="#F8C153" />
       <stop offset="100%" stop-color="#DC9822" />
     </linearGradient>
   </defs>
-  <g clip-path="url(#ew-sq)">
-    <rect width="512" height="512" fill="url(#ew-bg)" />
-    <rect x="18" y="18" width="476" height="476" rx="110" ry="110" fill="none" stroke="#8A00F6" stroke-opacity="0.50" stroke-width="14" />
-  </g>
-  <g transform="translate(356 262) rotate(8)">
-    <rect x="-112" y="-112" width="224" height="224" rx="38" fill="url(#ew-gold)" />
-    <rect x="-96" y="-96" width="192" height="192" rx="28" fill="#F8C153" />
-    <g transform="scale(1.018)" fill="#240049">
-      <rect x="-42" y="-56" width="30" height="112" rx="14" />
-      <rect x="-42" y="-56" width="84" height="28" rx="13" />
-      <rect x="-42" y="-13" width="68" height="26" rx="12.5" />
-      <rect x="-42" y="28" width="86" height="28" rx="13" />
+
+  <g transform="translate(256 256) scale(1.08) translate(-256 -256)">
+    <g transform="translate(354 262) rotate(8)">
+      <rect x="-107" y="-97" width="214" height="214" rx="35.3" fill="#100022" fill-opacity="0.32" />
+      <rect x="-107" y="-107" width="214" height="214" rx="35.3" fill="url(#ew-gold-bevel)" />
+      <rect x="-92.5" y="-92.5" width="185" height="185" rx="25.8" fill="#F8C153" />
+      <rect x="-90.5" y="-90.5" width="181" height="74" rx="24" fill="#FFDE8A" fill-opacity="0.28" />
+      <g transform="scale(0.9727) translate(-6 0)" fill="#240049">
+        <rect x="-42" y="-56" width="28" height="112" rx="14" />
+        <rect x="-42" y="-56" width="82" height="26" rx="13" />
+        <rect x="-42" y="-12.5" width="66" height="25" rx="12.5" />
+        <rect x="-42" y="30" width="84" height="26" rx="13" />
+      </g>
     </g>
-  </g>
-  <g transform="translate(156 248) rotate(-9)">
-    <rect x="-112" y="-112" width="224" height="224" rx="38" fill="url(#ew-purple)" />
-    <rect x="-96" y="-96" width="192" height="192" rx="28" fill="#8A00F6" />
-    <g transform="scale(1.018)" fill="none" stroke="#F9F7FD" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-44 52 L0 -54 L44 52" stroke-width="30" />
-      <path d="M-27 17 L27 17" stroke-width="26" />
+
+    <g transform="translate(158 248) rotate(-9)">
+      <rect x="-107" y="-97" width="214" height="214" rx="35.3" fill="#100022" fill-opacity="0.32" />
+      <rect x="-107" y="-107" width="214" height="214" rx="35.3" fill="url(#ew-purple-bevel)" />
+      <rect x="-92.5" y="-92.5" width="185" height="185" rx="25.8" fill="#8A00F6" />
+      <rect x="-90.5" y="-90.5" width="181" height="74" rx="24" fill="#AE52FF" fill-opacity="0.28" />
+      <g transform="scale(0.9727)" fill="none" stroke="#F9F7FD" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-43 52 L0 -54 L43 52" stroke-width="26" />
+        <path d="M-26 17 L26 17" stroke-width="24" />
+      </g>
     </g>
   </g>
 </svg>
