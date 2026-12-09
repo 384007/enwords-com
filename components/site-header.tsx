@@ -29,12 +29,12 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
           className="flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
           <Image
-            src="/icon.svg"
+            src="/icons/icon-96x96.png"
             alt=""
             width={40}
             height={40}
             aria-hidden="true"
-            className="size-10 shrink-0"
+            className="size-10 shrink-0 rounded-lg"
           />
           <span className="flex flex-col leading-tight">
             <span className="text-lg font-bold">
