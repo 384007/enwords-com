@@ -22,7 +22,7 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --font-sans: var(--font-fredoka), var(--font-noto-cjk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-stack-sans);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -33,6 +33,7 @@
 
 /* Palette sampled from fanju.app: primary, gold accent, deep purple background, off-white text. */
 :root {
+  --font-stack-sans: 'Fredoka Variable', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --radius: 1.25rem;
   --background: #240049;
   --foreground: #f9f7fd;
@@ -52,6 +53,14 @@
   --border: #5f279e;
   --input: #5f279e;
   --ring: #f8c153;
+}
+
+:root:lang(zh-Hans) {
+  --font-stack-sans: 'Fredoka Variable', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root:lang(zh-Hant) {
+  --font-stack-sans: 'Fredoka Variable', 'PingFang TC', 'Hiragino Sans CNS', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Source Han Sans TC', ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {

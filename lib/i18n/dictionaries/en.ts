@@ -286,7 +286,7 @@ export const en: Dictionary = {
       updated: 'Last updated: December 9, 2026',
       points: [
         'No sign-up is required. We do not ask for names, phone numbers or any personal information about children.',
-        'We use anonymous visit analytics (Vercel Analytics) to understand which pages are visited. This data is not used to identify individuals.',
+        'We use anonymous, aggregated visit analytics to understand which pages are visited. This data is not used to identify individuals.',
         'We do not sell personal data, and we do not share information that identifies you with third parties.',
         'If a video or resource comes from a third-party platform, the privacy policy of that platform also applies.',
         'To ask about, correct or delete information related to you, or with any privacy question, contact us through the contact page.',

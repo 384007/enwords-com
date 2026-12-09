@@ -55,7 +55,7 @@ export function HeroSection({ locale, dict }: HeroSectionProps) {
 
         <div className="mx-auto w-full max-w-md lg:max-w-none">
           <Image
-            src="/images/hero.png"
+            src="/images/hero.webp"
             alt={hero.imageAlt}
             width={1024}
             height={1024}

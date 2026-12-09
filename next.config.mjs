@@ -1,10 +1,10 @@
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com",
+  "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self' data:",
-  "connect-src 'self' https://vitals.vercel-insights.com",
+  "connect-src 'self'",
   "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
@@ -23,16 +23,28 @@ const securityHeaders = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    formats: ['image/avif', 'image/webp'],
+    unoptimized: true,
   },
   outputFileTracingIncludes: {
     '/**': ['./.v0-cms/**/*.md'],
+  },
+  async redirects() {
+    return [
+      { source: '/', destination: '/en', permanent: true },
+      { source: '/en/preschool', destination: '/en/preschool-english', permanent: true },
+      { source: '/zh/preschool', destination: '/zh/early-english', permanent: true },
+      { source: '/zh-hant/preschool', destination: '/zh-hant/early-english', permanent: true },
+      { source: '/:locale(en|zh|zh-hant)/videos', destination: '/:locale/words', permanent: true },
+    ]
   },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }]
   },
 }
 
-export default nextConfig
+if (process.env.NODE_ENV === 'development') {
+  const { initOpenNextCloudflareForDev } = await import('@opennextjs/cloudflare')
+  initOpenNextCloudflareForDev()
+}
 
-import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());
+export default nextConfig

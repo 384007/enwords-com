@@ -1,6 +1,5 @@
-import { Analytics } from '@vercel/analytics/next'
+import '@fontsource-variable/fredoka'
 import type { Metadata, Viewport } from 'next'
-import { Fredoka, Noto_Sans_SC, Noto_Sans_TC } from 'next/font/google'
 import type { ReactNode } from 'react'
 import '../globals.css'
 import { JsonLd } from '@/components/json-ld'
@@ -11,31 +10,12 @@ import { LOCALE_META, LOCALES } from '@/lib/i18n/config'
 import { siteGraph } from '@/lib/seo/schema'
 import { SITE } from '@/lib/site'
 
-const fredoka = Fredoka({
-  subsets: ['latin'],
-  variable: '--font-fredoka',
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-})
-
-const notoSansSC = Noto_Sans_SC({
-  variable: '--font-noto-cjk',
-  weight: ['400', '500', '700'],
-  preload: false,
-  display: 'swap',
-})
-
-const notoSansTC = Noto_Sans_TC({
-  variable: '--font-noto-cjk',
-  weight: ['400', '500', '700'],
-  preload: false,
-  display: 'swap',
-})
-
 type LocaleLayoutProps = {
   children: ReactNode
   params: Promise<{ locale: string }>
 }
+
+export const dynamicParams = false
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }))
@@ -84,14 +64,9 @@ export const viewport: Viewport = {
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const locale = await resolveLocale(params)
   const dict = getDictionary(locale)
-  const cjkFontClass =
-    locale === 'zh' ? notoSansSC.variable : locale === 'zh-hant' ? notoSansTC.variable : ''
 
   return (
-    <html
-      lang={LOCALE_META[locale].htmlLang}
-      className={`${fredoka.variable} ${cjkFontClass} bg-background`.trim()}
-    >
+    <html lang={LOCALE_META[locale].htmlLang} className="bg-background">
       <body className="flex min-h-screen flex-col font-sans text-foreground antialiased">
         <a
           href="#main"
@@ -105,7 +80,6 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         </main>
         <SiteFooter locale={locale} dict={dict} />
         <JsonLd data={siteGraph(locale, dict.meta.home.description)} />
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )

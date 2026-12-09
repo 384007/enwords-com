@@ -6,6 +6,8 @@ import { LETTERS, letterToSlug } from '@/lib/letters'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { getPublishedVideos, getVideoDate } from '@/lib/videos'
 
+export const dynamic = 'force-static'
+
 type SitemapPage = {
   path: string
   locales: readonly Locale[]

@@ -2,6 +2,8 @@ import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { getVideoCopy, getPublishedVideos, getVideoDate } from '@/lib/videos'
 import { absoluteUrl } from '@/lib/seo/schema'
 
+export const dynamic = 'force-static'
+
 const DIRECT_VIDEO_FILE = /\.(mp4|webm|m3u8|mov)(\?.*)?$/i
 
 function escapeXml(value: string) {

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next'
 import { SITE } from '@/lib/site'
 
+export const dynamic = 'force-static'
+
 const SEARCH_AND_ANSWER_CRAWLERS = [
   'Googlebot',
   'Bingbot',

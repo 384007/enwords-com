@@ -1,3 +1,4 @@
+import '@fontsource-variable/fredoka'
 import Link from 'next/link'
 import './globals.css'
 import { getDictionary } from '@/lib/i18n'

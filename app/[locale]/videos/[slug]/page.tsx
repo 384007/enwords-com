@@ -12,6 +12,8 @@ import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
 import { getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate } from '@/lib/videos'
 
+export const dynamicParams = false
+
 type VideoPageProps = {
   params: Promise<{ locale: string; slug: string }>
 }
