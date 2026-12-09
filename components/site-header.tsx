@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { LanguageSwitcher } from '@/components/language-switcher'
 import { SiteNav, type NavItem } from '@/components/site-nav'
@@ -27,14 +28,19 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
           href={localePath(locale)}
           className="flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
-          <span
+          <Image
+            src="/icon.svg"
+            alt=""
+            width={40}
+            height={40}
             aria-hidden="true"
-            className="grid size-10 place-items-center rounded-xl bg-accent text-xl font-bold text-accent-foreground"
-          >
-            E
-          </span>
+            className="size-10 shrink-0"
+          />
           <span className="flex flex-col leading-tight">
-            <span className="text-lg font-bold">{dict.siteName}</span>
+            <span className="text-lg font-bold">
+              <span className="text-foreground">En</span>
+              <span className="text-accent">Words</span>
+            </span>
             <span className="text-xs text-muted-foreground">{dict.common.tagline}</span>
           </span>
         </Link>

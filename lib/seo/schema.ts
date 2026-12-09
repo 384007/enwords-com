@@ -26,7 +26,7 @@ export function siteGraph(locale: Locale, description: string) {
         '@id': ORGANIZATION_ID,
         name: SITE.name,
         url: SITE.url,
-        logo: absoluteUrl('/apple-icon.png'),
+        logo: absoluteUrl('/icon.png'),
         description,
       },
       {

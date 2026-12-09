@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="EnWords Logo">
+  <title>EnWords</title>
+  <defs>
+    <linearGradient id="ew-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C0058" />
+      <stop offset="60%" stop-color="#240049" />
+      <stop offset="100%" stop-color="#1B0038" />
+    </linearGradient>
+    <radialGradient id="ew-glow" cx="50%" cy="44%" r="60%">
+      <stop offset="0%" stop-color="#8A00F6" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#240049" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="ew-squircle">
+      <rect x="16" y="16" width="480" height="480" rx="112" ry="112" />
+    </clipPath>
+    <linearGradient id="ew-purple-bevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#AE52FF" />
+      <stop offset="45%" stop-color="#8A00F6" />
+      <stop offset="100%" stop-color="#6800BF" />
+    </linearGradient>
+    <linearGradient id="ew-gold-bevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFDE8A" />
+      <stop offset="45%" stop-color="#F8C153" />
+      <stop offset="100%" stop-color="#DC9822" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#ew-squircle)">
+    <rect width="512" height="512" fill="url(#ew-bg)" />
+    <rect width="512" height="512" fill="url(#ew-glow)" />
+    <rect x="21" y="21" width="470" height="470" rx="107" ry="107" fill="none" stroke="#8A00F6" stroke-opacity="0.42" stroke-width="10" />
+  </g>
+
+  <!-- Right Block: Warm Gold E + Tiny Star -->
+  <g transform="translate(354 262) rotate(8)">
+    <rect x="-107" y="-97" width="214" height="214" rx="35.3" fill="#100022" fill-opacity="0.48" />
+    <rect x="-107" y="-107" width="214" height="214" rx="35.3" fill="url(#ew-gold-bevel)" />
+    <rect x="-92.5" y="-92.5" width="185" height="185" rx="25.8" fill="#F8C153" />
+    <rect x="-90.5" y="-90.5" width="181" height="74" rx="24" fill="#FFDE8A" fill-opacity="0.28" />
+    <g transform="scale(0.9727) translate(-8 0)" fill="#240049">
+      <rect x="-42" y="-56" width="28" height="112" rx="14" />
+      <rect x="-42" y="-56" width="82" height="26" rx="13" />
+      <rect x="-42" y="-12.5" width="66" height="25" rx="12.5" />
+      <rect x="-42" y="30" width="84" height="26" rx="13" />
+      <path d="M64 -31 C65.8 -19.2 69.2 -15.8 81 -14 C69.2 -12.2 65.8 -8.8 64 3 C62.2 -8.8 58.8 -12.2 47 -14 C58.8 -15.8 62.2 -19.2 64 -31 Z" fill="#D98E1A" />
+    </g>
+  </g>
+
+  <!-- Left Block: Bright Purple A (in front) -->
+  <g transform="translate(158 248) rotate(-9)">
+    <rect x="-107" y="-97" width="214" height="214" rx="35.3" fill="#100022" fill-opacity="0.48" />
+    <rect x="-107" y="-107" width="214" height="214" rx="35.3" fill="url(#ew-purple-bevel)" />
+    <rect x="-92.5" y="-92.5" width="185" height="185" rx="25.8" fill="#8A00F6" />
+    <rect x="-90.5" y="-90.5" width="181" height="74" rx="24" fill="#AE52FF" fill-opacity="0.28" />
+    <g transform="scale(0.9727)" fill="none" stroke="#F9F7FD" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-43 52 L0 -54 L43 52" stroke-width="26" />
+      <path d="M-26 17 L26 17" stroke-width="24" />
+    </g>
+  </g>
+</svg>

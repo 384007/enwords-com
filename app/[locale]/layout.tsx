@@ -45,8 +45,21 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
       },
     },
     icons: {
-      icon: '/icon.svg',
-      apple: '/apple-icon.png',
+      icon: [
+        { url: '/icon.svg', type: 'image/svg+xml' },
+        { url: '/icons/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+        { url: '/icons/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+        { url: '/icons/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
+        { url: '/icons/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+      ],
+      shortcut: '/favicon.ico',
+      apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+      other: [{ rel: 'mask-icon', url: '/safari-pinned-tab.svg', color: '#8A00F6' }],
+    },
+    manifest: '/manifest.webmanifest',
+    other: {
+      'msapplication-TileColor': '#240049',
+      'msapplication-config': '/browserconfig.xml',
     },
     openGraph: {
       siteName,
