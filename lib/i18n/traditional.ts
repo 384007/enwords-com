@@ -1,0 +1,30 @@
+import * as OpenCC from 'opencc-js'
+
+const simplifiedToTaiwan = OpenCC.Converter({ from: 'cn', to: 'twp' })
+
+const TAIWAN_PHRASE_REPLACEMENTS: readonly [RegExp, string][] = [
+  [/輔音/g, '子音'],
+  [/元音/g, '母音'],
+  [/單詞/g, '單字'],
+  [/視頻/g, '影片'],
+  [/公交車/g, '公車'],
+]
+
+export function toTraditional(text: string) {
+  let result = simplifiedToTaiwan(text)
+  for (const [pattern, replacement] of TAIWAN_PHRASE_REPLACEMENTS) {
+    result = result.replace(pattern, replacement)
+  }
+  return result
+}
+
+export function toTraditionalDeep<T>(value: T): T {
+  if (typeof value === 'string') return toTraditional(value) as T
+  if (Array.isArray(value)) return value.map((item) => toTraditionalDeep(item)) as T
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value).map(([key, item]) => [key, toTraditionalDeep(item)]),
+    ) as T
+  }
+  return value
+}

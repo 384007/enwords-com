@@ -1,0 +1,56 @@
+import Link from 'next/link'
+import { LanguageSwitcher } from '@/components/language-switcher'
+import { SiteNav, type NavItem } from '@/components/site-nav'
+import { earlyEnglishPath, localePath, type Locale } from '@/lib/i18n/config'
+import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
+
+type SiteHeaderProps = {
+  locale: Locale
+  dict: Dictionary
+}
+
+export function SiteHeader({ locale, dict }: SiteHeaderProps) {
+  const navItems: NavItem[] = [
+    { href: localePath(locale), label: dict.nav.home },
+    { href: localePath(locale, '/letters'), label: dict.nav.letters },
+    { href: localePath(locale, '/words'), label: dict.nav.words },
+    { href: localePath(locale, '/stories'), label: dict.nav.stories },
+    { href: localePath(locale, '/parents'), label: dict.nav.parents },
+    { href: earlyEnglishPath(locale), label: dict.nav.preschool },
+    ...(locale === 'en' ? [] : [{ href: localePath('en'), label: dict.nav.english }]),
+  ]
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 pt-3 pb-2 sm:px-8">
+        <Link
+          href={localePath(locale)}
+          className="flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+        >
+          <span
+            aria-hidden="true"
+            className="grid size-10 place-items-center rounded-xl bg-accent text-xl font-bold text-accent-foreground"
+          >
+            E
+          </span>
+          <span className="flex flex-col leading-tight">
+            <span className="text-lg font-bold">{dict.siteName}</span>
+            <span className="text-xs text-muted-foreground">{dict.common.tagline}</span>
+          </span>
+        </Link>
+        <LanguageSwitcher
+          currentLocale={locale}
+          label={dict.common.languageSwitch}
+          names={{
+            zh: dict.languages.simplified,
+            'zh-hant': dict.languages.traditional,
+            en: dict.languages.english,
+          }}
+        />
+      </div>
+      <div className="mx-auto w-full max-w-6xl px-5 pb-3 sm:px-8">
+        <SiteNav items={navItems} label={dict.common.mainNav} />
+      </div>
+    </header>
+  )
+}

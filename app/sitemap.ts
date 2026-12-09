@@ -1,0 +1,70 @@
+import type { MetadataRoute } from 'next'
+import { CHINESE_LOCALES, LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
+import { CONTENT_UPDATED } from '@/lib/content/guides'
+import { PARENT_QUESTION_SLUGS } from '@/lib/content/parent-questions'
+import { LETTERS, letterToSlug } from '@/lib/letters'
+import { absoluteUrl } from '@/lib/seo/schema'
+import { getPublishedVideos, getVideoDate } from '@/lib/videos'
+
+type SitemapPage = {
+  path: string
+  locales: readonly Locale[]
+  /** Real content date. Omitted when unknown, rather than guessed. */
+  lastModified?: string
+}
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const videos = await getPublishedVideos()
+
+  const pages: SitemapPage[] = [
+    { path: '', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/letters', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    ...LETTERS.map((letter) => ({
+      path: `/letters/${letterToSlug(letter)}`,
+      locales: LOCALES,
+      lastModified: CONTENT_UPDATED,
+    })),
+    { path: '/words', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/parents', locales: ['en'], lastModified: CONTENT_UPDATED },
+    ...PARENT_QUESTION_SLUGS.map((slug) => ({
+      path: `/parents/${slug}`,
+      locales: ['en', 'zh-hant'] as const,
+      lastModified: CONTENT_UPDATED,
+    })),
+    { path: '/kids-learn-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/kids-learn-english', locales: ['en'], lastModified: CONTENT_UPDATED },
+    { path: '/early-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/preschool-english', locales: ['en'], lastModified: CONTENT_UPDATED },
+    { path: '/toddler-english', locales: ['en'], lastModified: CONTENT_UPDATED },
+    { path: '/about', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/contact', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/privacy', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/disclosure', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    ...videos.map((video) => ({
+      path: `/videos/${video.slug}`,
+      locales: LOCALES,
+      lastModified: getVideoDate(video),
+    })),
+  ]
+
+  return pages.flatMap((page) => {
+    const hasAlternates = page.locales.length > 1
+    const fallbackLocale = page.locales.includes('en') ? 'en' : page.locales[0]
+    const languages = hasAlternates
+      ? {
+          ...Object.fromEntries(
+            page.locales.map((item) => [LOCALE_META[item].hreflang, absoluteUrl(localePath(item, page.path))]),
+          ),
+          'x-default': absoluteUrl(localePath(fallbackLocale, page.path)),
+        }
+      : undefined
+
+    return page.locales.map((locale) => ({
+      url: absoluteUrl(localePath(locale, page.path)),
+      ...(page.lastModified ? { lastModified: new Date(page.lastModified) } : {}),
+      ...(languages ? { alternates: { languages } } : {}),
+    }))
+  })
+}

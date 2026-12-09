@@ -1,0 +1,77 @@
+import { localePath, type Locale } from '@/lib/i18n/config'
+import { absoluteUrl } from '@/lib/seo/schema'
+
+export const dynamic = 'force-static'
+
+type LinkItem = { label: string; path: string; note: string }
+
+const ENGLISH_LINKS: LinkItem[] = [
+  { label: 'Home', path: '', note: 'Free ABC English videos for children aged 2 to 6.' },
+  { label: 'Letters A–Z', path: '/letters', note: 'Sounds, example words and videos for every letter.' },
+  { label: 'Kids learn English at home', path: '/kids-learn-english', note: 'A guide for ESL and bilingual families.' },
+  { label: 'Toddler English', path: '/toddler-english', note: 'Listening, songs and first words for ages 2 to 3.' },
+  { label: 'Preschool English', path: '/preschool-english', note: 'Phonics, letters and sentences for ages 4 to 6.' },
+  { label: 'Parent guides', path: '/parents', note: 'Answers to common parent questions about learning English.' },
+  { label: 'Word videos', path: '/words', note: 'Word videos with transcripts and word lists.' },
+  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
+]
+
+const SIMPLIFIED_LINKS: LinkItem[] = [
+  { label: '首页', path: '', note: '免费的 ABC 英语启蒙视频，适合 2–6 岁孩子。' },
+  { label: '字母 A–Z 发音与例词', path: '/letters', note: '每个字母的发音、例词和视频。' },
+  { label: '小孩学英语入门指南', path: '/kids-learn-english', note: '小孩学英语、小孩学英文、儿童学英语的入门顺序。' },
+  { label: '早教英语：2–3 岁与 4–6 岁', path: '/early-english', note: '按年龄段说明早教英语的学习重点。' },
+  { label: '家长指南', path: '/parents', note: '家长常问的英语启蒙问题。' },
+  { label: '单词视频', path: '/words', note: '单词视频与中文释义。' },
+  { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
+]
+
+const TRADITIONAL_LINKS: LinkItem[] = [
+  { label: '首頁', path: '', note: '免費的 ABC 英語啟蒙影片，適合 2–6 歲孩子。' },
+  { label: '字母 A–Z 發音與例詞', path: '/letters', note: '每個字母的發音、例詞和影片。' },
+  { label: '小孩學英語入門指南', path: '/kids-learn-english', note: '小孩學英語、小孩學英文、兒童學英語的入門順序。' },
+  { label: '早教英語：2–3 歲與 4–6 歲', path: '/early-english', note: '按年齡段說明早教英語的學習重點。' },
+  { label: '家長指南', path: '/parents', note: '家長常問的英語啟蒙問題。' },
+  { label: '單字影片', path: '/words', note: '單字影片與中文釋義。' },
+  { label: '英文故事', path: '/stories', note: '句子簡單、反覆出現的短篇英文故事。' },
+]
+
+function formatLink(locale: Locale, { label, path, note }: LinkItem) {
+  const url = absoluteUrl(localePath(locale, path))
+  return `- [${label}](${url}): ${note}`
+}
+
+const SECTIONS: { heading: string; locale: Locale; links: LinkItem[] }[] = [
+  { heading: 'English', locale: 'en', links: ENGLISH_LINKS },
+  { heading: '简体中文', locale: 'zh', links: SIMPLIFIED_LINKS },
+  { heading: '繁體中文', locale: 'zh-hant', links: TRADITIONAL_LINKS },
+]
+
+export function GET() {
+  const body = [
+    '# EnWords',
+    '',
+    '> EnWords is a free English early-learning site for children aged 2 to 6 and the families who support them. Each ABC video teaches one letter, one word and one short story. No sign-up is required.',
+    '',
+    'EnWords offers English in three languages: English, Simplified Chinese and Traditional Chinese. Pages in each language link to the matching page in the other language where the content is a translation.',
+    '',
+    ...SECTIONS.flatMap((section) => [
+      `## ${section.heading}`,
+      ...section.links.map((link) => formatLink(section.locale, link)),
+      '',
+    ]),
+    '## Optional',
+    `- [About](${absoluteUrl(localePath('en', '/about'))}): about EnWords and its mission.`,
+    `- [Sitemap](${absoluteUrl('/sitemap.xml')}): all pages in every language.`,
+    `- [Video sitemap](${absoluteUrl('/video-sitemap.xml')}): video pages that have a playable source.`,
+    `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions.`,
+    '',
+  ].join('\n')
+
+  return new Response(body, {
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'public, max-age=3600, s-maxage=86400',
+    },
+  })
+}

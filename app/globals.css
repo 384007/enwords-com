@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-fredoka), var(--font-noto-cjk), ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+/* Palette sampled from fanju.app: primary, gold accent, deep purple background, off-white text. */
+:root {
+  --radius: 1.25rem;
+  --background: #240049;
+  --foreground: #f9f7fd;
+  --card: #360066;
+  --card-foreground: #f9f7fd;
+  --popover: #360066;
+  --popover-foreground: #f9f7fd;
+  --primary: #8a00f6;
+  --primary-foreground: #fcfbff;
+  --secondary: #360066;
+  --secondary-foreground: #f9f7fd;
+  --muted: #360066;
+  --muted-foreground: #bbb2ce;
+  --accent: #f8c153;
+  --accent-foreground: #240049;
+  --destructive: #ff6b81;
+  --border: #5f279e;
+  --input: #5f279e;
+  --ring: #f8c153;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-soft {
+  animation: float-soft 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-soft,
+  * {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}

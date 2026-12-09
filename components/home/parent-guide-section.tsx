@@ -1,0 +1,52 @@
+import { BookOpen, Clock3, Languages, type LucideIcon } from 'lucide-react'
+import Link from 'next/link'
+import { SectionHeading } from '@/components/section-heading'
+import { localePath, type Locale } from '@/lib/i18n/config'
+import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
+
+const GUIDE_ICONS: readonly LucideIcon[] = [BookOpen, Clock3, Languages]
+
+type ParentGuideSectionProps = {
+  locale: Locale
+  dict: Dictionary
+}
+
+export function ParentGuideSection({ locale, dict }: ParentGuideSectionProps) {
+  const { parentGuides } = dict.home
+
+  return (
+    <section aria-labelledby="parent-guide-title" className="border-t border-border">
+      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+        <SectionHeading
+          id="parent-guide-title"
+          eyebrow={parentGuides.eyebrow}
+          title={parentGuides.title}
+          description={parentGuides.description}
+        />
+
+        <ul className="mt-12 grid gap-5 md:grid-cols-3">
+          {parentGuides.cards.map((card, index) => {
+            const Icon = GUIDE_ICONS[index]
+            return (
+              <li key={card.title}>
+                <Link
+                  href={localePath(locale, '/parents')}
+                  className="group flex h-full flex-col gap-5 rounded-3xl border border-border bg-card p-7 transition duration-200 hover:-translate-y-1 hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                >
+                  <span className="grid size-12 place-items-center rounded-2xl bg-primary text-primary-foreground">
+                    <Icon aria-hidden="true" className="size-6" />
+                  </span>
+                  <div className="flex-1">
+                    <h3 className="text-xl font-bold text-balance">{card.title}</h3>
+                    <p className="mt-3 leading-7 text-muted-foreground text-pretty">{card.description}</p>
+                  </div>
+                  <span className="text-sm font-semibold text-accent group-hover:underline">{parentGuides.cta}</span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+      </div>
+    </section>
+  )
+}
