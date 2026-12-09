@@ -155,7 +155,7 @@ export const en: Dictionary = {
         {
           title: 'Growing English in a multilingual home',
           description:
-            'Balancing English with Chinese or other languages in families across North America and Australia.',
+            'Balancing English with Chinese or other languages in families around the world.',
         },
       ],
     },
