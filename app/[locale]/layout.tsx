@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
         { url: '/icons/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
         { url: '/icons/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
         { url: '/icons/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
-        { url: '/icons/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+        { url: '/icons/icon-96x96.png', sizes: '96x96', type: 'image/png' },
       ],
       shortcut: '/favicon.ico',
       apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
@@ -59,12 +59,19 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
     manifest: '/manifest.webmanifest',
     other: {
       'msapplication-TileColor': '#240049',
-      'msapplication-config': '/browserconfig.xml',
     },
     openGraph: {
       siteName,
       locale: LOCALE_META[locale].ogLocale,
       type: 'website',
+      images: [
+        {
+          url: '/images/og-enwords.png',
+          width: 1200,
+          height: 630,
+          alt: 'EnWords — Free ABC English for Kids',
+        },
+      ],
     },
   }
 }
