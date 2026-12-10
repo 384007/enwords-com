@@ -10,7 +10,7 @@ import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate } from '@/lib/videos'
+import { getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -64,7 +64,9 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const { pages, meta, nav, common } = dict
   const { letter, videoUrl, thumbnail } = video.data
   const copy = getVideoCopy(video, locale)
-  const embedUrl = getEmbedUrl(videoUrl)
+  // YouTube Shorts/watch links embed through the privacy-enhanced player;
+  // other allowlisted hosts embed directly.
+  const embedUrl = youtubeEmbedUrl(videoUrl) ?? getEmbedUrl(videoUrl)
   const uploadDate = getVideoDate(video)
   const pagePath = `/videos/${video.slug}`
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }

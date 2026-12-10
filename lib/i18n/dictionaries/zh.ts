@@ -21,6 +21,7 @@ export const zh = {
     home: '首页',
     letters: '字母',
     words: '单词',
+    videos: '视频',
     stories: '故事',
     parents: '家长指南',
     preschool: '早教英语',
@@ -32,9 +33,11 @@ export const zh = {
     regions: '服务地区：全球。',
     learnTitle: '学习内容',
     siteTitle: '关于网站',
+    followTitle: '关注 EnWords',
     copyright: '© 2026 EnWords. 保留所有权利。本站免费，不含联盟链接。',
     learnLetters: '字母视频',
     learnWords: '单词',
+    learnVideos: '全部视频',
     learnStories: '英文故事',
     learnParents: '家长指南',
     learnPreschool: '早教英语',
@@ -60,7 +63,16 @@ export const zh = {
     },
     words: {
       title: '单词',
-      description: '按字母顺序浏览所有英语单词视频，每个单词配有中文释义和短故事，适合 2–6 岁孩子。',
+      description: '按字母顺序浏览单词视频页：每个单词都有公开视频链接，多数配有中文释义和短故事，适合 2–6 岁孩子。',
+    },
+    videos: {
+      title: '视频',
+      description: '全部 ABC 英语视频：每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子。',
+    },
+    word: {
+      title: '{word}（{meaning}）· 字母 {letter}',
+      titleNoMeaning: '{word} · 字母 {letter}',
+      description: '{word} 单词视频：一个字母、一个单词和一个英文小故事，适合 2–6 岁孩子。',
     },
     stories: {
       title: '英文故事',
@@ -194,9 +206,26 @@ export const zh = {
     words: {
       eyebrow: '单词',
       title: '单词视频',
-      description: '所有已上线的单词视频，按字母顺序排列。每个单词都配有中文释义，并连着一个小故事。',
+      description: '按字母顺序浏览单词视频页：每个单词都有公开视频链接，多数配有中文释义和短故事。',
       emptyTitle: '单词视频即将上线',
       emptyMessage: '新的单词视频正在制作中，上线后会按字母顺序出现在这里。',
+    },
+    videos: {
+      eyebrow: '视频',
+      title: '全部视频',
+      description: '每个视频教一个字母、一个单词和一个小故事。点击进入视频页，查看文字稿。',
+      emptyTitle: '视频即将上线',
+      emptyMessage: '新的视频正在制作中，上线后会出现在这里。',
+    },
+    word: {
+      eyebrow: '单词',
+      storyHeading: '故事',
+      videoHeading: '视频',
+      watchHeading: '观看这个视频',
+      cmsVideoLink: '查看完整视频页',
+      noStory: '这个单词已有视频，文字故事尚未整理。先看视频，听一听这个单词的故事。',
+      backToWords: '返回单词列表',
+      backToLetter: '返回字母 {letter}',
     },
     stories: {
       eyebrow: '故事',
@@ -259,9 +288,9 @@ export const zh = {
     contact: {
       eyebrow: '联系',
       title: '联系我们',
-      description: '如果您有内容建议、使用问题或合作想法，欢迎发邮件给我们。',
-      emailLabel: '邮箱',
-      note: '本站不含联盟链接。我们会尽快回复每一封邮件。',
+      description: '如果您有内容建议、使用问题或合作想法，欢迎通过我们的社交账号与我们联系。',
+      socialTitle: '在社交平台上找到我们',
+      note: '本站不含联盟链接。',
     },
     privacy: {
       eyebrow: '隐私',

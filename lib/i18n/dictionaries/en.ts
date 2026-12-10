@@ -23,6 +23,7 @@ export const en: Dictionary = {
     home: 'Home',
     letters: 'Letters',
     words: 'Words',
+    videos: 'Videos',
     stories: 'Stories',
     parents: 'Parents',
     preschool: 'Early English',
@@ -34,9 +35,11 @@ export const en: Dictionary = {
     regions: 'Serving families around the world.',
     learnTitle: 'Learn',
     siteTitle: 'About the site',
+    followTitle: 'Follow EnWords',
     copyright: '© 2026 EnWords. All rights reserved. Free to use, with no affiliate links.',
     learnLetters: 'Letter videos',
     learnWords: 'Words',
+    learnVideos: 'All videos',
     learnStories: 'Stories',
     learnParents: 'Parent guides',
     learnPreschool: 'Early English',
@@ -48,7 +51,7 @@ export const en: Dictionary = {
   meta: {
     keywords: ['kids English', 'ABC letters', 'early English', 'learn English for kids', 'English for toddlers', 'ABC videos'],
     home: {
-      title: 'EnWords | Free ABC English Videos for Kids Ages 2–6',
+      title: 'English for Kids: Free A–Z Alphabet Videos | EnWords',
       description:
         'Free ABC English videos for kids aged 2 to 6. Each video teaches one letter, one word and one short story, with parent guides for learning English at home.',
     },
@@ -64,7 +67,16 @@ export const en: Dictionary = {
     },
     words: {
       title: 'Words',
-      description: 'Browse every English word video in alphabetical order, each with a short story for ages 2 to 6.',
+      description: 'Browse word video pages in alphabetical order. Each word links to its public video; most include a Chinese meaning and a short story, for ages 2 to 6.',
+    },
+    videos: {
+      title: 'Videos',
+      description: 'Every ABC English video: each one teaches one letter, one word and one short story, for ages 2 to 6.',
+    },
+    word: {
+      title: '{word} · Letter {letter}',
+      titleNoMeaning: '{word} · Letter {letter}',
+      description: '{word} word video: one letter, one word and one short English story for kids aged 2 to 6.',
     },
     stories: {
       title: 'English Stories',
@@ -209,9 +221,26 @@ export const en: Dictionary = {
     words: {
       eyebrow: 'Words',
       title: 'Word videos',
-      description: 'Every published word video, in alphabetical order. Each word comes with a short story.',
+      description: 'Browse word video pages in alphabetical order. Each word links to its public video; most include a short story.',
       emptyTitle: 'Word videos coming soon',
       emptyMessage: 'New word videos are in production and will appear here in alphabetical order.',
+    },
+    videos: {
+      eyebrow: 'Videos',
+      title: 'All videos',
+      description: 'Each video teaches one letter, one word and one short story. Open a video page to read the transcript.',
+      emptyTitle: 'Videos coming soon',
+      emptyMessage: 'New videos are in production and will appear here.',
+    },
+    word: {
+      eyebrow: 'Word',
+      storyHeading: 'Story',
+      videoHeading: 'Video',
+      watchHeading: 'Watch this video',
+      cmsVideoLink: 'See the full video page',
+      noStory: 'This word has a video, but the written story is not ready yet. Watch the video to hear the story.',
+      backToWords: 'Back to all words',
+      backToLetter: 'Back to letter {letter}',
     },
     stories: {
       eyebrow: 'Stories',
@@ -276,9 +305,9 @@ export const en: Dictionary = {
     contact: {
       eyebrow: 'Contact',
       title: 'Contact us',
-      description: 'For content suggestions, questions or partnership ideas, please email us.',
-      emailLabel: 'Email',
-      note: 'The site contains no affiliate links. We aim to reply to every email.',
+      description: 'For content suggestions, questions or partnership ideas, reach us through our social profiles.',
+      socialTitle: 'Find us on social media',
+      note: 'The site contains no affiliate links.',
     },
     privacy: {
       eyebrow: 'Privacy',

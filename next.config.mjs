@@ -34,7 +34,15 @@ const nextConfig = {
       { source: '/en/preschool', destination: '/en/preschool-english', permanent: true },
       { source: '/zh/preschool', destination: '/zh/early-english', permanent: true },
       { source: '/zh-hant/preschool', destination: '/zh-hant/early-english', permanent: true },
-      { source: '/:locale(en|zh|zh-hant)/videos', destination: '/:locale/words', permanent: true },
+      // Toddler / preschool guides are English-only; the Chinese early-english
+      // guide is their merged equivalent. Never 404 a locale-mismatched URL.
+      { source: '/zh/toddler-english', destination: '/zh/early-english', permanent: true },
+      { source: '/zh-hant/toddler-english', destination: '/zh-hant/early-english', permanent: true },
+      { source: '/zh/preschool-english', destination: '/zh/early-english', permanent: true },
+      { source: '/zh-hant/preschool-english', destination: '/zh-hant/early-english', permanent: true },
+      // The early-english guide is Chinese-only; English visitors land on the
+      // preschool guide, matching the language switcher's target.
+      { source: '/en/early-english', destination: '/en/preschool-english', permanent: true },
     ]
   },
   async headers() {

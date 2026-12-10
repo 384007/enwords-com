@@ -12,7 +12,8 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Toddler English', path: '/toddler-english', note: 'Listening, songs and first words for ages 2 to 3.' },
   { label: 'Preschool English', path: '/preschool-english', note: 'Phonics, letters and sentences for ages 4 to 6.' },
   { label: 'Parent guides', path: '/parents', note: 'Answers to common parent questions about learning English.' },
-  { label: 'Word videos', path: '/words', note: 'Word videos with transcripts and word lists.' },
+  { label: 'Word videos', path: '/words', note: 'Word video pages with transcripts and word lists.' },
+  { label: 'All videos', path: '/videos', note: 'Every published ABC video, one letter, one word and one story each.' },
   { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
 ]
 
@@ -23,6 +24,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '早教英语：2–3 岁与 4–6 岁', path: '/early-english', note: '按年龄段说明早教英语的学习重点。' },
   { label: '家长指南', path: '/parents', note: '家长常问的英语启蒙问题。' },
   { label: '单词视频', path: '/words', note: '单词视频与中文释义。' },
+  { label: '全部视频', path: '/videos', note: '全部已发布视频：每个视频教一个字母、一个单词和一个小故事。' },
   { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
 ]
 
@@ -33,6 +35,7 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '早教英語：2–3 歲與 4–6 歲', path: '/early-english', note: '按年齡段說明早教英語的學習重點。' },
   { label: '家長指南', path: '/parents', note: '家長常問的英語啟蒙問題。' },
   { label: '單字影片', path: '/words', note: '單字影片與中文釋義。' },
+  { label: '全部影片', path: '/videos', note: '全部已發佈影片：每支影片教一個字母、一個單字和一個小故事。' },
   { label: '英文故事', path: '/stories', note: '句子簡單、反覆出現的短篇英文故事。' },
 ]
 

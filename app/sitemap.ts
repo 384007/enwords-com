@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { CHINESE_LOCALES, LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { CONTENT_UPDATED } from '@/lib/content/guides'
 import { PARENT_QUESTION_SLUGS } from '@/lib/content/parent-questions'
+import { WORD_VIDEO_SLUGS } from '@/lib/content/word-videos'
 import { LETTERS, letterToSlug } from '@/lib/letters'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { getPublishedVideos, getVideoDate } from '@/lib/videos'
@@ -27,6 +28,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: CONTENT_UPDATED,
     })),
     { path: '/words', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    // Word pages: only the 96 words with a real public video link.
+    // No lastModified: no real publication date is known for the queue
+    // videos, and the sitemap must not guess one.
+    ...WORD_VIDEO_SLUGS.map((word) => ({
+      path: `/words/${word}`,
+      locales: LOCALES,
+    })),
+    { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: ['en'], lastModified: CONTENT_UPDATED },
@@ -38,6 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/kids-learn-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/kids-learn-english', locales: ['en'], lastModified: CONTENT_UPDATED },
     { path: '/early-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/preschool', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/preschool-english', locales: ['en'], lastModified: CONTENT_UPDATED },
     { path: '/toddler-english', locales: ['en'], lastModified: CONTENT_UPDATED },
     { path: '/about', locales: LOCALES, lastModified: CONTENT_UPDATED },

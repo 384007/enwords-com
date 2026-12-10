@@ -12,6 +12,8 @@ meaning: "狗"
 storyTitle: "Good Dog"
 summaryEn: "Learn the letter D and the word dog, with run and jump."
 featured: true
+videoUrl: "https://www.youtube.com/shorts/CyrH0I3OW90"
+thumbnail: "https://i.ytimg.com/vi/CyrH0I3OW90/hqdefault.jpg"
 ---
 
 Look at the dog!

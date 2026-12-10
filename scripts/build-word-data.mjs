@@ -1,0 +1,181 @@
+// One-off generator: builds lib/content/word-videos.ts from the real ABC publish
+// ledger (queue.json = word list + captions, posted.json = verified public links).
+// Run: node scripts/build-word-data.mjs [queue.json] [posted.json]
+// Only YouTube / Instagram / TikTok links from posted.json are used. No URL,
+// thumbnail or number is ever invented: YouTube thumbnails are the platform's
+// canonical i.ytimg.com URL for a real video id and are kept only when a HEAD
+// request returns 200. Words without any public video link are listed in
+// WORDS_WITHOUT_VIDEO and get no page yet.
+import { execFileSync } from 'node:child_process'
+import { readFileSync, writeFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import path from 'node:path'
+
+const EM_DASH = ' — '
+
+const queuePath = process.argv[2] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/queue.json'
+const postedPath = process.argv[3] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/posted.json'
+const outPath = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'content', 'word-videos.ts')
+
+const queue = JSON.parse(readFileSync(queuePath, 'utf8'))
+const posted = JSON.parse(readFileSync(postedPath, 'utf8'))
+
+function headOk(url) {
+  // Direct request: the local socat egress proxy is flaky for these hosts
+  // (it returned 000 for URLs that answer 200 directly), so verify without it.
+  try {
+    const code = execFileSync(
+      'curl',
+      ['-s', '-o', '/dev/null', '-w', '%{http_code}', '-I', '--max-time', '15', url],
+      { encoding: 'utf8', timeout: 20000 },
+    ).trim()
+    return code === '200'
+  } catch {
+    return false
+  }
+}
+
+function youtubeIdFromUrl(url) {
+  if (!url) return null
+  try {
+    const u = new URL(url)
+    const host = u.hostname.replace(/^www\./, '')
+    if (host === 'youtube.com' && u.pathname.startsWith('/shorts/')) return u.pathname.split('/')[2] || null
+    if (host === 'youtube.com' && u.pathname === '/watch') return u.searchParams.get('v')
+    if (host === 'youtu.be') return u.pathname.slice(1) || null
+    return null
+  } catch {
+    return null
+  }
+}
+
+/** Parse a queue caption into { meaning, story }. Returns nulls when the caption
+ *  does not follow the "Word (phonetic) — 中文 (pinyin) — English gloss. Story…"
+ *  shape; the raw body is then used as the story. */
+function parseCaption(caption) {
+  const lines = caption.split('\n')
+  const bodyParas = lines.slice(1).join('\n').trim().split(/\n\s*\n/).filter(Boolean)
+  const body = bodyParas.filter((p) => !p.trim().startsWith('#')).join('\n\n').trim()
+  if (!body) return { meaning: null, story: '' }
+
+  const firstDash = body.indexOf(EM_DASH)
+  if (firstDash === -1) return { meaning: null, story: body }
+  const head = body.slice(0, firstDash)
+  if (!/^[\w'’ -]+\s*(\([^)]*\)|\/[^/]+\/)\s*$/.test(head)) return { meaning: null, story: body }
+
+  // Find the next em-dash at parenthesis depth 0; the gloss sits between the two.
+  let depth = 0
+  let secondDash = -1
+  for (let i = firstDash + EM_DASH.length; i < body.length - 2; i += 1) {
+    const ch = body[i]
+    if (ch === '(') depth += 1
+    else if (ch === ')') depth = Math.max(0, depth - 1)
+    else if (depth === 0 && body.startsWith(EM_DASH, i)) {
+      secondDash = i
+      break
+    }
+  }
+  if (secondDash === -1) return { meaning: null, story: body }
+
+  const glossRaw = body.slice(firstDash + EM_DASH.length, secondDash).trim()
+  const meaning = glossRaw.replace(/\s*\([^)]*\)\s*/g, '').trim() || null
+  const story = body.slice(secondDash + EM_DASH.length).trim()
+  return { meaning, story }
+}
+
+const entries = []
+const withoutVideo = []
+let meaningParsed = 0
+let thumbnailsVerified = 0
+let thumbnailsFailed = 0
+
+for (const item of queue) {
+  const word = String(item.word || '').trim().toLowerCase()
+  if (!word || !/^[a-z0-9][a-z0-9-]*$/.test(word)) {
+    console.warn(`skip un-sluggable word: ${JSON.stringify(item.word)}`)
+    continue
+  }
+  const youtubeUrl = posted.youtube?.[word] ?? null
+  const instagramUrl = posted.instagram?.[word] ?? null
+  const tiktokUrl = posted.tiktok?.[word] ?? null
+  if (!youtubeUrl && !instagramUrl && !tiktokUrl) {
+    withoutVideo.push(word)
+    continue
+  }
+  const { meaning, story } = parseCaption(String(item.caption || ''))
+  if (meaning) meaningParsed += 1
+  const youtubeId = youtubeIdFromUrl(youtubeUrl)
+  let thumbnailUrl = null
+  if (youtubeId) {
+    const candidate = `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`
+    if (headOk(candidate)) {
+      thumbnailUrl = candidate
+      thumbnailsVerified += 1
+    } else {
+      thumbnailsFailed += 1
+      console.warn(`thumbnail check failed, omitted: ${word} ${candidate}`)
+    }
+  }
+  entries.push({
+    word,
+    letter: word[0].toUpperCase(),
+    meaning,
+    story,
+    youtubeId,
+    youtubeUrl,
+    instagramUrl,
+    tiktokUrl,
+    thumbnailUrl,
+  })
+}
+
+entries.sort((a, b) => a.word.localeCompare(b.word))
+withoutVideo.sort()
+
+const header = `// GENERATED by scripts/build-word-data.mjs from the ABC publish ledger
+// (queue.json captions + posted.json public links). Do not hand-edit: re-run the
+// generator after the ledger changes. Only real public video URLs from posted.json
+// (YouTube / Instagram / TikTok) are listed here; nothing is invented.
+// Words with no public video link yet: ${withoutVideo.length} (see WORDS_WITHOUT_VIDEO).
+// Generated entries: ${entries.length}. Meanings parsed from captions: ${meaningParsed}.
+// YouTube thumbnails verified (HEAD 200): ${thumbnailsVerified}; failed/omitted: ${thumbnailsFailed}.
+`
+
+const body = `${header}
+export type WordVideoEntry = {
+  word: string
+  letter: string
+  /** Chinese gloss parsed from the published caption, or null when the caption has none. */
+  meaning: string | null
+  /** Story text from the published caption (hashtags stripped). */
+  story: string
+  youtubeId: string | null
+  youtubeUrl: string | null
+  instagramUrl: string | null
+  tiktokUrl: string | null
+  /** Canonical YouTube thumbnail, only when a HEAD request returned 200. */
+  thumbnailUrl: string | null
+}
+
+export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = ${JSON.stringify(entries, null, 2)}
+
+export const WORD_VIDEO_SLUGS = WORD_VIDEO_ENTRIES.map((entry) => entry.word)
+
+/** Queue words with no public YouTube / Instagram / TikTok link yet: no page is built for these. */
+export const WORDS_WITHOUT_VIDEO: string[] = ${JSON.stringify(withoutVideo)}
+
+export function findWordVideo(word: string) {
+  return WORD_VIDEO_ENTRIES.find((entry) => entry.word === word)
+}
+
+export function wordVideosByLetter(letter: string) {
+  return WORD_VIDEO_ENTRIES.filter((entry) => entry.letter === letter)
+}
+`
+
+writeFileSync(outPath, body)
+console.log(`wrote ${outPath}`)
+console.log(`entries with a public video link: ${entries.length}`)
+console.log(`words without any public video link: ${withoutVideo.length}`)
+console.log(`meanings parsed: ${meaningParsed}`)
+console.log(`thumbnails verified: ${thumbnailsVerified}, failed: ${thumbnailsFailed}`)
