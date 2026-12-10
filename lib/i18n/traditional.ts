@@ -8,6 +8,10 @@ const TAIWAN_PHRASE_REPLACEMENTS: readonly [RegExp, string][] = [
   [/單詞/g, '單字'],
   [/視頻/g, '影片'],
   [/公交車/g, '公車'],
+  // opencc's Taiwan phrase table turns 声明 into 宣告, but the site's
+  // disclosure page is 披露声明 (a statement of disclosure), which must stay
+  // 披露聲明. No source text uses 宣告 legitimately, so restore it wholesale.
+  [/宣告/g, '聲明'],
 ]
 
 export function toTraditional(text: string) {

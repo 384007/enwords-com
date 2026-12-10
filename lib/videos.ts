@@ -73,3 +73,35 @@ export function getEmbedUrl(videoUrl: string | undefined) {
     return null
   }
 }
+
+/** Extract a YouTube video id from a Shorts / watch / youtu.be URL, or null. */
+export function youtubeIdFromUrl(videoUrl: string | undefined): string | null {
+  if (!videoUrl) return null
+  try {
+    const url = new URL(videoUrl)
+    const host = url.hostname.replace(/^www\./, '')
+    if (host === 'youtube.com' && url.pathname.startsWith('/shorts/')) {
+      return url.pathname.split('/')[2] || null
+    }
+    if (host === 'youtube.com' && url.pathname === '/watch') {
+      return url.searchParams.get('v')
+    }
+    if (host === 'youtu.be') return url.pathname.slice(1) || null
+    return null
+  } catch {
+    return null
+  }
+}
+
+/** Privacy-enhanced embed URL for a public YouTube video, or null when the URL
+ *  is not a YouTube watch/Shorts link. The id comes from a real posted link. */
+export function youtubeEmbedUrl(videoUrl: string | undefined): string | null {
+  const id = youtubeIdFromUrl(videoUrl)
+  return id ? `https://www.youtube-nocookie.com/embed/${id}` : null
+}
+
+/** Canonical YouTube thumbnail URL for a video id. Only use after a HEAD
+ *  request confirmed it returns 200; never guess ids. */
+export function youtubeThumbnailUrl(videoId: string): string {
+  return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+}

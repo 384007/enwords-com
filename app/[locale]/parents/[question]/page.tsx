@@ -22,9 +22,13 @@ function guideFor(question: ParentQuestion, locale: Locale): GuideContent | null
   return null
 }
 
-export function generateStaticParams({ params }: { params: { locale: string } }) {
-  if (!QUESTION_LOCALES.includes(params.locale as Locale)) return []
-  return PARENT_QUESTION_SLUGS.map((slug) => ({ question: slug }))
+export function generateStaticParams() {
+  // Return the full param set for every locale that has question pages
+  // (en + zh-hant; Simplified Chinese has none). The parent [locale]
+  // values are listed explicitly here so the cross-product is unambiguous.
+  return QUESTION_LOCALES.flatMap((locale) =>
+    PARENT_QUESTION_SLUGS.map((slug) => ({ locale, question: slug })),
+  )
 }
 
 export async function generateMetadata({ params }: ParentQuestionPageProps): Promise<Metadata> {

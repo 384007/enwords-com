@@ -15,6 +15,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
     { href: localePath(locale), label: dict.nav.home },
     { href: localePath(locale, '/letters'), label: dict.nav.letters },
     { href: localePath(locale, '/words'), label: dict.nav.words },
+    { href: localePath(locale, '/videos'), label: dict.nav.videos },
     { href: localePath(locale, '/stories'), label: dict.nav.stories },
     { href: localePath(locale, '/parents'), label: dict.nav.parents },
     { href: earlyEnglishPath(locale), label: dict.nav.preschool },
