@@ -8,7 +8,7 @@ export type CmsVideoData = {
   date?: string
   status: string
   tags?: string[]
-  letter: string
+  letter: 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J' | 'K' | 'L' | 'M' | 'N' | 'O' | 'P' | 'Q' | 'R' | 'S' | 'T' | 'U' | 'V' | 'W' | 'X' | 'Y' | 'Z'
   word: string
   meaning: string
   storyTitle: string
