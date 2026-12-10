@@ -90,7 +90,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
     (group) => group.words.length > 0,
   )
   const faqs = hubFaqs(locale)
-  const pageTitle = locale === 'zh-hant' ? '兒童必學基礎英文單字總表' : dict.meta.words.title
+  const pageTitle = locale === 'zh-hant' ? '兒童必學基礎英文單字總表' : dict.pages.words.title
   const themes = QUALIFYING_THEMES.map((theme) => ({
     theme,
     label: themeLabel(theme, locale),
@@ -103,7 +103,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
         data={pageGraph({
           locale,
           path: PAGE_PATH,
-          name: pageTitle,
+          name: dict.meta.words.title,
           description: dict.meta.words.description,
           crumbs: [
             { name: dict.nav.home, path: localePath(locale) },
