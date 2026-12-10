@@ -31,7 +31,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
 const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '首頁', path: '', note: '免費的 ABC 英語啟蒙影片，適合 2–6 歲孩子。' },
   { label: '字母 A–Z 發音與例詞', path: '/letters', note: '每個字母的發音、例詞和影片。' },
-  { label: '小孩學英語入門指南', path: '/kids-learn-english', note: '小孩學英語、小孩學英文、兒童學英語的入門順序。' },
+  { label: '小孩學英文入門指南', path: '/kids-learn-english', note: '小孩學英文、兒童學英文的入門順序。' },
   { label: '早教英語：2–3 歲與 4–6 歲', path: '/early-english', note: '按年齡段說明早教英語的學習重點。' },
   { label: '家長指南', path: '/parents', note: '家長常問的英語啟蒙問題。' },
   { label: '單字影片', path: '/words', note: '單字影片與中文釋義。' },
