@@ -31,7 +31,8 @@ export async function generateMetadata({ params }: WordsPageProps): Promise<Meta
   return buildPageMetadata({
     locale,
     path: PAGE_PATH,
-    title: meta.words.title,
+    // Approved hub name for zh-hant uses 兒童, not the OpenCC conversion 小孩.
+    title: locale === 'zh-hant' ? '兒童必學基礎英文單字總表' : meta.words.title,
     description: meta.words.description,
   })
 }
@@ -89,6 +90,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
     (group) => group.words.length > 0,
   )
   const faqs = hubFaqs(locale)
+  const pageTitle = locale === 'zh-hant' ? '兒童必學基礎英文單字總表' : dict.meta.words.title
   const themes = QUALIFYING_THEMES.map((theme) => ({
     theme,
     label: themeLabel(theme, locale),
@@ -101,7 +103,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
         data={pageGraph({
           locale,
           path: PAGE_PATH,
-          name: dict.meta.words.title,
+          name: pageTitle,
           description: dict.meta.words.description,
           crumbs: [
             { name: dict.nav.home, path: localePath(locale) },
@@ -123,7 +125,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
           ],
         })}
       />
-      <PageIntro eyebrow={dict.pages.words.eyebrow} title={dict.pages.words.title} description={dict.pages.words.description} />
+      <PageIntro eyebrow={dict.pages.words.eyebrow} title={pageTitle} description={dict.pages.words.description} />
 
       <section aria-labelledby="words-themes-title" className="mt-14">
         <h2 id="words-themes-title" className="text-2xl font-bold">
