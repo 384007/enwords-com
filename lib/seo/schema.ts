@@ -149,7 +149,10 @@ type VideoObjectInput = {
   embedUrl: string
   transcript: string
   thumbnailUrl: string
-  uploadDate: string
+  /** Real publication date only; omitted when unknown, never guessed. */
+  uploadDate?: string
+  /** Appended to the node id so a page can carry several VideoObjects. */
+  idSuffix?: string
 }
 
 export function videoObjectNode({
@@ -161,16 +164,17 @@ export function videoObjectNode({
   transcript,
   thumbnailUrl,
   uploadDate,
+  idSuffix,
 }: VideoObjectInput) {
   return {
     '@type': 'VideoObject',
-    '@id': `${pageUrl(locale, path)}#video`,
+    '@id': `${pageUrl(locale, path)}#video${idSuffix ?? ''}`,
     name,
     description,
     embedUrl,
     transcript,
     thumbnailUrl,
-    uploadDate,
+    ...(uploadDate ? { uploadDate } : {}),
     inLanguage: LOCALE_META[locale].htmlLang,
   }
 }

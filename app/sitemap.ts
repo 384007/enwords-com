@@ -3,6 +3,7 @@ import { CHINESE_LOCALES, LOCALE_META, LOCALES, localePath, type Locale } from '
 import { CONTENT_UPDATED } from '@/lib/content/guides'
 import { PARENT_QUESTION_SLUGS } from '@/lib/content/parent-questions'
 import { WORD_VIDEO_SLUGS } from '@/lib/content/word-videos'
+import { QUALIFYING_THEMES } from '@/lib/content/word-themes'
 import { LETTERS, letterToSlug } from '@/lib/letters'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { getPublishedVideos, getVideoDate } from '@/lib/videos'
@@ -25,9 +26,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...LETTERS.map((letter) => ({
       path: `/letters/${letterToSlug(letter)}`,
       locales: LOCALES,
-      lastModified: CONTENT_UPDATED,
+      lastModified: '2026-12-11',
     })),
-    { path: '/words', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    { path: '/words', locales: LOCALES, lastModified: '2026-12-11' },
     // Word pages: only the 96 words with a real public video link.
     // No lastModified: no real publication date is known for the queue
     // videos, and the sitemap must not guess one.
@@ -35,6 +36,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       path: `/words/${word}`,
       locales: LOCALES,
     })),
+    // Theme word lists (GEO upgrade, Dec 2026): only themes with enough words.
+    ...QUALIFYING_THEMES.map((theme) => ({
+      path: `/words/${theme}`,
+      locales: LOCALES,
+      lastModified: '2026-12-11',
+    })),
+    { path: '/english-words-for-kids', locales: ['en'], lastModified: '2026-12-11' },
+    { path: '/parents/teach-english-words', locales: ['zh'], lastModified: '2026-12-11' },
     { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },

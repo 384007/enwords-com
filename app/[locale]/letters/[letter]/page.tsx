@@ -4,15 +4,24 @@ import { notFound } from 'next/navigation'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { LetterGuideSection } from '@/components/letter-guide'
+import { LetterWordTable } from '@/components/letter-word-table'
 import { VideoCard } from '@/components/video-card'
 import { getLetterGuide } from '@/lib/content/letters'
+import {
+  letterFaqs,
+  letterWordsSummary,
+  wordsForLetter,
+} from '@/lib/content/letter-words'
+import { WORD_VIDEO_ENTRIES } from '@/lib/content/word-videos'
+import { QUALIFYING_THEMES, themeLabel } from '@/lib/content/word-themes'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
+import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, letterToSlug, slugToLetter, type Letter } from '@/lib/letters'
-import { learningResourceNode, pageGraph } from '@/lib/seo/schema'
-import { getVideosByLetter } from '@/lib/videos'
+import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
+import { getVideosByLetter, youtubeEmbedUrl } from '@/lib/videos'
 
 type LetterPageProps = {
   params: Promise<{ locale: string; letter: string }>
@@ -62,6 +71,37 @@ export default async function LetterPage({ params }: LetterPageProps) {
   const lower = letterToSlug(letter)
   const pagePath = `/letters/${lower}`
 
+  // GEO upgrade (Dec 2026): real HTML word table, per-letter FAQs and
+  // VideoObject data for the letter's published YouTube word videos.
+  const wordRows = wordsForLetter(letter)
+  const faqs = letterFaqs(letter, locale)
+  const summary = letterWordsSummary(letter, locale)
+  const letterThemes = QUALIFYING_THEMES.filter((theme) =>
+    wordRows.some((row) => row.theme === theme),
+  )
+  const videoObjects = WORD_VIDEO_ENTRIES.filter(
+    (entry) => entry.letter === letter && entry.youtubeId && entry.thumbnailUrl,
+  ).map((entry) => {
+    const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined) ?? ''
+    const firstParagraph = entry.story.split('\n\n')[0] ?? entry.story
+    const meaning =
+      locale === 'en' || !entry.meaning
+        ? null
+        : locale === 'zh-hant'
+          ? toTraditional(entry.meaning)
+          : entry.meaning
+    return videoObjectNode({
+      locale,
+      path: pagePath,
+      name: meaning ? `${entry.word}（${meaning}）` : entry.word,
+      description: firstParagraph.slice(0, 200),
+      embedUrl,
+      transcript: firstParagraph,
+      thumbnailUrl: entry.thumbnailUrl ?? '',
+      idSuffix: `-${entry.word}`,
+    })
+  })
+
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
       <JsonLd
@@ -75,6 +115,7 @@ export default async function LetterPage({ params }: LetterPageProps) {
             { name: nav.letters, path: localePath(locale, '/letters') },
             { name: letter, path: localePath(locale, pagePath) },
           ],
+          faq: faqs,
           extraNodes: [
             learningResourceNode({
               locale,
@@ -83,6 +124,7 @@ export default async function LetterPage({ params }: LetterPageProps) {
               description: guide.answer,
               learningResourceType: 'Phonics lesson',
             }),
+            ...videoObjects,
           ],
         })}
       />
@@ -115,10 +157,27 @@ export default async function LetterPage({ params }: LetterPageProps) {
           <p className="text-sm font-semibold text-accent">{format(pages.letter.subtitle, { letter, lower })}</p>
           <h1 className="mt-2 text-4xl font-bold text-balance sm:text-5xl">{format(pages.letter.title, { letter })}</h1>
           <p className="mt-4 text-lg leading-8 text-muted-foreground text-pretty">{guide.answer}</p>
+          <p className="mt-4 text-lg leading-8 text-pretty">{summary}</p>
         </div>
       </header>
 
       <LetterGuideSection letter={letter} guide={guide} copy={pages.letterGuide} />
+
+      <LetterWordTable letter={letter} rows={wordRows} locale={locale} copy={pages.letterWords} />
+
+      <section aria-labelledby="letter-faq" className="mt-16">
+        <h2 id="letter-faq" className="text-2xl font-bold">
+          {format(pages.letterWords.faqHeading, { letter })}
+        </h2>
+        <div className="mt-6 space-y-4">
+          {faqs.map((item) => (
+            <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
+              <h3 className="text-lg font-bold text-balance">{item.question}</h3>
+              <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <section aria-labelledby="letter-videos-title" className="mt-16">
         <h2 id="letter-videos-title" className="text-2xl font-bold">
@@ -138,6 +197,44 @@ export default async function LetterPage({ params }: LetterPageProps) {
           )}
         </div>
       </section>
+
+      <nav aria-labelledby="letter-related" className="mt-16 border-t border-border pt-8">
+        <h2 id="letter-related" className="text-xl font-bold">
+          {pages.letterWords.relatedHeading}
+        </h2>
+        <ul className="mt-5 flex flex-wrap gap-3">
+          <li>
+            <Link
+              href={localePath(locale, '/words')}
+              className="inline-block rounded-full border border-border px-5 py-2.5 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              {pages.letterWords.wordsLinkLabel}
+            </Link>
+          </li>
+          {letterThemes.map((theme) => (
+            <li key={theme}>
+              <Link
+                href={localePath(locale, `/words/${theme}`)}
+                className="inline-block rounded-full border border-border px-5 py-2.5 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+              >
+                {themeLabel(theme, locale)}
+              </Link>
+            </li>
+          ))}
+          <li>
+            <Link
+              href={
+                locale === 'zh'
+                  ? localePath(locale, '/parents/teach-english-words')
+                  : localePath(locale, '/parents')
+              }
+              className="inline-block rounded-full border border-border px-5 py-2.5 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              {pages.letterWords.guideLinkLabel}
+            </Link>
+          </li>
+        </ul>
+      </nav>
 
       <nav aria-label={common.letterNav} className="mt-16 grid grid-cols-2 gap-4 border-t border-border pt-8">
         {previousLetter ? (

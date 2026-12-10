@@ -69,6 +69,16 @@ export const en: Dictionary = {
       title: 'Words',
       description: 'Browse word video pages in alphabetical order. Each word links to its public video; most include a Chinese meaning and a short story, for ages 2 to 6.',
     },
+    englishWordsForKids: {
+      title: 'English Words for Kids: First Words with Pictures and Videos',
+      description:
+        'First English words for kids: free A–Z word lists with pronunciation, simple example sentences and short videos for ages 2 to 6.',
+    },
+    teachEnglishWords: {
+      title: 'How to Teach Kids English Words',
+      description:
+        'How to teach kids English words: how many words to start with, which words first, letters or words first, and how to use pictures and videos. A practical guide for parents of ages 2 to 6.',
+    },
     videos: {
       title: 'Videos',
       description: 'Every ABC English video: each one teaches one letter, one word and one short story, for ages 2 to 6.',
@@ -224,6 +234,23 @@ export const en: Dictionary = {
       description: 'Browse word video pages in alphabetical order. Each word links to its public video; most include a short story.',
       emptyTitle: 'Word videos coming soon',
       emptyMessage: 'New word videos are in production and will appear here in alphabetical order.',
+      themesTitle: 'Find words by theme',
+      themesDescription: 'One word list per theme, with pronunciation, meanings, example sentences and videos.',
+      guideLinkLabel: 'How to teach kids English words',
+      lettersLinkLabel: 'Find words by letter',
+    },
+    letterWords: {
+      tableTitle: '{letter} word list',
+      colWord: 'Word',
+      colPhonetic: 'Phonetic',
+      colMeaning: 'Meaning',
+      colExample: 'Example',
+      colVideo: 'Video',
+      videoNone: 'Video coming soon',
+      faqHeading: 'Questions about letter {letter}',
+      relatedHeading: 'Keep learning',
+      wordsLinkLabel: 'Word list',
+      guideLinkLabel: 'How to teach kids English words',
     },
     videos: {
       eyebrow: 'Videos',

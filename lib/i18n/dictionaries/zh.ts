@@ -62,8 +62,19 @@ export const zh = {
       description: '字母 {letter} 的字母名读作 {name}，常见发音是 {sound}，例词有 {examples}。附免费 ABC 英语视频，适合 2–6 岁孩子。',
     },
     words: {
-      title: '单词',
-      description: '按字母顺序浏览单词视频页：每个单词都有公开视频链接，多数配有中文释义和短故事，适合 2–6 岁孩子。',
+      title: '小孩必学基础英文单词总表',
+      description:
+        '小孩学英文单词、儿童英文单词总表：按字母 A–Z 列出几百个基础英文单词，每个词配音标、中文意思、一句简单例句，有公开视频的可以直接观看，适合 2–6 岁孩子。',
+    },
+    englishWordsForKids: {
+      title: 'English Words for Kids',
+      description:
+        '小孩学英文单词：免费 A–Z 单词表，配音标、中文意思、例句和发音短视频，适合 2–6 岁孩子。',
+    },
+    teachEnglishWords: {
+      title: '小孩如何学英文单词',
+      description:
+        '小孩如何学英文单词：从多少词开始、先学哪些、字母还是单词先、怎么用图片视频教、每天几个词、怎么复习，给 2–6 岁家长的实用指南。',
     },
     videos: {
       title: '视频',
@@ -204,11 +215,29 @@ export const zh = {
       next: '字母 {letter} →',
     },
     words: {
-      eyebrow: '单词',
-      title: '单词视频',
-      description: '按字母顺序浏览单词视频页：每个单词都有公开视频链接，多数配有中文释义和短故事。',
+      eyebrow: '单词总表',
+      title: '小孩必学基础英文单词总表',
+      description:
+        '按字母 A–Z 列出几百个基础英文单词：每个词配音标、中文意思、一句简单例句，有公开视频的可以直接观看。先从字母页开始，再按动物、食物、颜色等主题找词。',
       emptyTitle: '单词视频即将上线',
       emptyMessage: '新的单词视频正在制作中，上线后会按字母顺序出现在这里。',
+      themesTitle: '按主题找单词',
+      themesDescription: '每个主题一页单词表，配音标、中文意思、例句和视频。',
+      guideLinkLabel: '小孩如何学英文单词',
+      lettersLinkLabel: '按字母找单词',
+    },
+    letterWords: {
+      tableTitle: '字母 {letter} 单词表',
+      colWord: '单词',
+      colPhonetic: '音标',
+      colMeaning: '中文意思',
+      colExample: '例句',
+      colVideo: '视频',
+      videoNone: '视频制作中',
+      faqHeading: '关于字母 {letter} 的常见问题',
+      relatedHeading: '继续学习',
+      wordsLinkLabel: '单词总表',
+      guideLinkLabel: '小孩如何学英文单词',
     },
     videos: {
       eyebrow: '视频',
