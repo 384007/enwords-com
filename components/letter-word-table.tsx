@@ -4,6 +4,7 @@
 // show "video coming soon" — never an invented link.
 import Link from 'next/link'
 import { hasWordPage, videoLinksForWord, type LetterWordRow } from '@/lib/content/letter-words'
+import { ZH_EXAMPLE, zhForLocale } from '@/lib/content/zh-translations'
 import { findWordVideo } from '@/lib/content/word-videos'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
@@ -43,6 +44,7 @@ export function LetterWordTable({ letter, rows, locale, copy, title }: LetterWor
             {rows.map((row) => {
               const links = videoLinksForWord(row.word)
               const meaning = locale === 'zh-hant' ? toTraditional(row.zh) : row.zh
+              const exampleZh = zhForLocale(ZH_EXAMPLE[row.word], locale)
               return (
                 <tr key={row.word} id={`word-${row.word}`} className="border-t border-border align-top">
                   <td className="px-5 py-4 text-lg font-bold">
@@ -59,7 +61,10 @@ export function LetterWordTable({ letter, rows, locale, copy, title }: LetterWor
                   </td>
                   <td className="px-5 py-4 whitespace-nowrap">{row.ipa}</td>
                   {showMeaning ? <td className="px-5 py-4">{meaning}</td> : null}
-                  <td className="px-5 py-4 text-muted-foreground">{row.example}</td>
+                  <td className="px-5 py-4 text-muted-foreground">
+                    {row.example}
+                    {exampleZh ? <span className="mt-1 block text-foreground">{exampleZh}</span> : null}
+                  </td>
                   <td className="px-5 py-4 whitespace-nowrap">
                     {findWordVideo(row.word)?.b2File ? (
                       <Link

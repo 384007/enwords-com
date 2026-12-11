@@ -5,6 +5,7 @@ import { Content } from 'v0-cms/react'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { findWordVideo } from '@/lib/content/word-videos'
+import { ZH_TRANSCRIPT, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
@@ -78,6 +79,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }
   const description = copy.summary ?? format(meta.video.description, vars)
   const transcript = toPlainTranscript(video.body)
+  const transcriptZh = zhForLocale(ZH_TRANSCRIPT[video.slug], locale)
 
   const extraNodes = [
     learningResourceNode({
@@ -218,6 +220,12 @@ export default async function VideoPage({ params }: VideoPageProps) {
           markdown={video.body}
           className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground"
         />
+        {transcriptZh ? (
+          <Content
+            markdown={transcriptZh}
+            className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground"
+          />
+        ) : null}
       </section>
     </article>
   )

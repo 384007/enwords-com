@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
 import { WORD_VIDEO_SLUGS, findWordVideo } from '@/lib/content/word-videos'
+import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
@@ -69,6 +70,8 @@ export default async function WordPage({ params }: WordPageProps) {
   const pagePath = `/words/${entry.word}`
   const storyParas = story ? story.split(/\n\s*\n/).filter(Boolean) : []
   const firstParagraph = storyParas[0] ?? ''
+  const storyZh = zhForLocale(ZH_STORY[entry.word], locale)
+  const storyZhParas = storyZh ? storyZh.split(/\n\s*\n/).filter(Boolean) : []
   const watchLinks = [
     entry.youtubeUrl ? { label: 'YouTube', url: entry.youtubeUrl } : null,
     entry.instagramUrl ? { label: 'Instagram', url: entry.instagramUrl } : null,
@@ -213,6 +216,14 @@ export default async function WordPage({ params }: WordPageProps) {
             {storyParas.map((para) => (
               <p key={para.slice(0, 32)}>{para}</p>
             ))}
+            {storyZhParas.length > 0 ? (
+              <>
+                <hr className="border-border" />
+                {storyZhParas.map((para, i) => (
+                  <p key={`zh-${i}`}>{para}</p>
+                ))}
+              </>
+            ) : null}
           </div>
         ) : (
           <p className="mt-4 leading-7 text-muted-foreground">{pages.word.noStory}</p>
