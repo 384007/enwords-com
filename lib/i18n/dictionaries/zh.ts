@@ -234,6 +234,7 @@ export const zh = {
       colExample: '例句',
       colVideo: '视频',
       videoNone: '视频制作中',
+      videoWatch: '看视频',
       faqHeading: '关于字母 {letter} 的常见问题',
       relatedHeading: '继续学习',
       wordsLinkLabel: '单词总表',

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
-import { WORD_VIDEO_ENTRIES } from '@/lib/content/word-videos'
+import { WORD_VIDEO_ENTRIES, findWordVideo } from '@/lib/content/word-videos'
 import {
   hasWordPage,
   videoLinksForWord,
@@ -203,7 +203,11 @@ export default async function WordsPage({ params }: WordsPageProps) {
                     const meaning =
                       locale === 'zh-hant' && entry.zh ? toTraditional(entry.zh) : entry.zh
                     const links = videoLinksForWord(entry.word)
-                    const platforms = links.map((link) => link.label)
+                    const videoEntry = findWordVideo(entry.word)
+                    const platforms = [
+                      ...(videoEntry?.b2File ? ['EnWords'] : []),
+                      ...links.map((link) => link.label),
+                    ]
                     const wordPage = hasWordPage(entry.word)
                     return (
                       <li key={entry.word}>

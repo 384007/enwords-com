@@ -3,6 +3,7 @@ import { CMS_VIDEO_ENTRIES, type CmsVideoEntry } from '@/lib/content/cms-videos'
 import type { Locale } from '@/lib/i18n/config'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, type Letter } from '@/lib/letters'
+import { B2_VIDEO_BASE_URL } from '@/lib/site'
 
 const ALLOWED_EMBED_HOSTS = new Set([
   'www.youtube-nocookie.com',
@@ -107,4 +108,19 @@ export function youtubeEmbedUrl(videoUrl: string | undefined): string | null {
  *  request confirmed it returns 200; never guess ids. */
 export function youtubeThumbnailUrl(videoId: string): string {
   return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+}
+
+/** Full public URL for an ABC word video stored in B2 (relative file key
+ *  from lib/content/word-videos.ts, e.g. "videos/apple.mp4"), served
+ *  through the videos.enwords.com Cloudflare front door. */
+export function b2VideoUrl(b2File: string | null | undefined): string | null {
+  if (!b2File) return null
+  return `${B2_VIDEO_BASE_URL}/${b2File}`
+}
+
+/** Full public URL for an ABC word poster (sui2 cover, relative file key
+ *  e.g. "posters/apple.jpg"), same front door as the video. */
+export function b2PosterUrl(b2Poster: string | null | undefined): string | null {
+  if (!b2Poster) return null
+  return `${B2_VIDEO_BASE_URL}/${b2Poster}`
 }

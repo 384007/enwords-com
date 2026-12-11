@@ -247,6 +247,7 @@ export const en: Dictionary = {
       colExample: 'Example',
       colVideo: 'Video',
       videoNone: 'Video coming soon',
+      videoWatch: 'Watch video',
       faqHeading: 'Questions about letter {letter}',
       relatedHeading: 'Keep learning',
       wordsLinkLabel: 'Word list',

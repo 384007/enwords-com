@@ -20,8 +20,8 @@ import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, letterToSlug, slugToLetter, type Letter } from '@/lib/letters'
-import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { getVideosByLetter, youtubeEmbedUrl } from '@/lib/videos'
+import { learningResourceNode, pageGraph, pageUrl, videoObjectNode } from '@/lib/seo/schema'
+import { b2PosterUrl, b2VideoUrl, getVideosByLetter, youtubeEmbedUrl } from '@/lib/videos'
 
 type LetterPageProps = {
   params: Promise<{ locale: string; letter: string }>
@@ -72,7 +72,9 @@ export default async function LetterPage({ params }: LetterPageProps) {
   const pagePath = `/letters/${lower}`
 
   // GEO upgrade (Dec 2026): real HTML word table, per-letter FAQs and
-  // VideoObject data for the letter's published YouTube word videos.
+  // VideoObject data for the letter's word videos. B2 videos are preferred:
+  // contentUrl points at the B2 mp4, thumbnail at the sui2 cover poster;
+  // the YouTube embed is kept as a fallback player when one exists.
   const wordRows = wordsForLetter(letter)
   const faqs = letterFaqs(letter, locale)
   const summary = letterWordsSummary(letter, locale)
@@ -80,9 +82,14 @@ export default async function LetterPage({ params }: LetterPageProps) {
     wordRows.some((row) => row.theme === theme),
   )
   const videoObjects = WORD_VIDEO_ENTRIES.filter(
-    (entry) => entry.letter === letter && entry.youtubeId && entry.thumbnailUrl,
+    (entry) =>
+      entry.letter === letter &&
+      (entry.b2File || (entry.youtubeId && entry.thumbnailUrl)),
   ).map((entry) => {
-    const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined) ?? ''
+    const b2Url = b2VideoUrl(entry.b2File)
+    const posterUrl = b2PosterUrl(entry.b2Poster)
+    const embedUrl =
+      youtubeEmbedUrl(entry.youtubeUrl ?? undefined) ?? pageUrl(locale, `/words/${entry.word}`)
     const firstParagraph = entry.story.split('\n\n')[0] ?? entry.story
     const meaning =
       locale === 'en' || !entry.meaning
@@ -96,8 +103,9 @@ export default async function LetterPage({ params }: LetterPageProps) {
       name: meaning ? `${entry.word}（${meaning}）` : entry.word,
       description: firstParagraph.slice(0, 200),
       embedUrl,
+      ...(b2Url ? { contentUrl: b2Url } : {}),
       transcript: firstParagraph,
-      thumbnailUrl: entry.thumbnailUrl ?? '',
+      thumbnailUrl: posterUrl ?? entry.thumbnailUrl ?? '',
       idSuffix: `-${entry.word}`,
     })
   })

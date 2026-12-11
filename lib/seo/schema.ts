@@ -149,6 +149,8 @@ type VideoObjectInput = {
   embedUrl: string
   transcript: string
   thumbnailUrl: string
+  /** Direct media file URL (B2 mp4), when the video is served as a file. */
+  contentUrl?: string
   /** Real publication date only; omitted when unknown, never guessed. */
   uploadDate?: string
   /** Appended to the node id so a page can carry several VideoObjects. */
@@ -163,6 +165,7 @@ export function videoObjectNode({
   embedUrl,
   transcript,
   thumbnailUrl,
+  contentUrl,
   uploadDate,
   idSuffix,
 }: VideoObjectInput) {
@@ -172,6 +175,7 @@ export function videoObjectNode({
     name,
     description,
     embedUrl,
+    ...(contentUrl ? { contentUrl } : {}),
     transcript,
     thumbnailUrl,
     ...(uploadDate ? { uploadDate } : {}),

@@ -8,8 +8,8 @@ import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
-import { learningResourceNode, pageGraph } from '@/lib/seo/schema'
-import { getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
+import { learningResourceNode, pageGraph, pageUrl, videoObjectNode } from '@/lib/seo/schema'
+import { b2PosterUrl, b2VideoUrl, getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -63,9 +63,12 @@ export default async function WordPage({ params }: WordPageProps) {
   const vars = { word: displayWord, meaning: meaning ?? '', letter: entry.letter }
   const title = meaning ? format(meta.word.title, vars) : format(meta.word.titleNoMeaning, vars)
   const description = format(meta.word.description, vars)
+  const b2Url = b2VideoUrl(entry.b2File)
+  const posterUrl = b2PosterUrl(entry.b2Poster)
   const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined)
   const pagePath = `/words/${entry.word}`
   const storyParas = story ? story.split(/\n\s*\n/).filter(Boolean) : []
+  const firstParagraph = storyParas[0] ?? ''
   const watchLinks = [
     entry.youtubeUrl ? { label: 'YouTube', url: entry.youtubeUrl } : null,
     entry.instagramUrl ? { label: 'Instagram', url: entry.instagramUrl } : null,
@@ -94,6 +97,21 @@ export default async function WordPage({ params }: WordPageProps) {
               description,
               learningResourceType: 'Video',
             }),
+            ...(b2Url && posterUrl
+              ? [
+                  videoObjectNode({
+                    locale,
+                    path: pagePath,
+                    name: locale === 'en' ? displayWord : meaning ? `${displayWord}（${meaning}）` : displayWord,
+                    description,
+                    embedUrl: pageUrl(locale, pagePath),
+                    contentUrl: b2Url,
+                    transcript: firstParagraph,
+                    thumbnailUrl: posterUrl,
+                    idSuffix: `-${entry.word}`,
+                  }),
+                ]
+              : []),
           ],
         })}
       />
@@ -134,7 +152,17 @@ export default async function WordPage({ params }: WordPageProps) {
           {pages.word.videoHeading}
         </h2>
         <div className="mt-4">
-          {embedUrl ? (
+          {b2Url ? (
+            <video
+              src={b2Url}
+              poster={posterUrl ?? undefined}
+              title={format(pages.video.iframeTitle, { word: displayWord })}
+              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
+              controls
+              playsInline
+              preload="metadata"
+            />
+          ) : embedUrl ? (
             <iframe
               src={embedUrl}
               title={format(pages.video.iframeTitle, { word: displayWord })}

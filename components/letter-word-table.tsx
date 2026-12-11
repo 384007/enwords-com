@@ -4,6 +4,7 @@
 // show "video coming soon" — never an invented link.
 import Link from 'next/link'
 import { hasWordPage, videoLinksForWord, type LetterWordRow } from '@/lib/content/letter-words'
+import { findWordVideo } from '@/lib/content/word-videos'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
 import { toTraditional } from '@/lib/i18n/traditional'
@@ -60,7 +61,14 @@ export function LetterWordTable({ letter, rows, locale, copy, title }: LetterWor
                   {showMeaning ? <td className="px-5 py-4">{meaning}</td> : null}
                   <td className="px-5 py-4 text-muted-foreground">{row.example}</td>
                   <td className="px-5 py-4 whitespace-nowrap">
-                    {links.length > 0 ? (
+                    {findWordVideo(row.word)?.b2File ? (
+                      <Link
+                        href={localePath(locale, `/words/${row.word}`)}
+                        className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+                      >
+                        {copy.videoWatch}
+                      </Link>
+                    ) : links.length > 0 ? (
                       <a
                         href={links[0].url}
                         target="_blank"

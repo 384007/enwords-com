@@ -1,5 +1,5 @@
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
-import { getVideoCopy, getPublishedVideos, getVideoDate } from '@/lib/videos'
+import { b2PosterUrl, b2VideoUrl, getVideoCopy, getPublishedVideos, getVideoDate } from '@/lib/videos'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { WORD_VIDEO_ENTRIES } from '@/lib/content/word-videos'
 import { getDictionary } from '@/lib/i18n'
@@ -52,32 +52,40 @@ export async function GET() {
     LOCALES.map((locale) => videoEntry(locale, `/videos/${video.slug}`, video)),
   )
 
-  // Word pages whose video is a real public YouTube video with a verified
-  // thumbnail. Instagram/TikTok-only words have no embeddable player or
-  // thumbnail here, so they are not listed. No publication date is known
-  // for these videos, so it is omitted rather than guessed.
-  const wordEntries = WORD_VIDEO_ENTRIES.filter((entry) => entry.youtubeId && entry.thumbnailUrl).flatMap(
-    (entry) =>
-      LOCALES.map((locale) => {
-        const { meta } = getDictionary(locale)
-        const word = entry.word.charAt(0).toUpperCase() + entry.word.slice(1)
-        const title = `${word} · Letter ${entry.letter}`
-        const description = entry.story
-          ? entry.story.slice(0, 400)
-          : format(meta.word.description, { word, letter: entry.letter })
-        return [
-          '  <url>',
-          `    <loc>${escapeXml(absoluteUrl(localePath(locale, `/words/${entry.word}`)))}</loc>`,
-          '    <video:video>',
-          `      <video:thumbnail_loc>${escapeXml(entry.thumbnailUrl as string)}</video:thumbnail_loc>`,
-          `      <video:title>${escapeXml(title)}</video:title>`,
-          `      <video:description>${escapeXml(description)}</video:description>`,
-          `      <video:player_loc>${escapeXml(entry.youtubeUrl as string)}</video:player_loc>`,
-          '    </video:video>',
-          '  </url>',
-        ].join('\n')
-      }),
-  )
+  // Word pages whose video is a real B2 file with a poster (content_loc),
+  // or a real public YouTube video with a verified thumbnail (player_loc).
+  // B2 entries get both: content_loc is the mp4, player_loc is the word
+  // page that embeds the player. No publication date is known for these
+  // videos, so it is omitted rather than guessed.
+  const wordEntries = WORD_VIDEO_ENTRIES.flatMap((entry) => {
+    const b2Url = b2VideoUrl(entry.b2File)
+    const posterUrl = b2PosterUrl(entry.b2Poster)
+    const hasB2 = Boolean(b2Url && posterUrl)
+    const hasYt = Boolean(entry.youtubeId && entry.thumbnailUrl)
+    if (!hasB2 && !hasYt) return []
+    return LOCALES.map((locale) => {
+      const { meta } = getDictionary(locale)
+      const word = entry.word.charAt(0).toUpperCase() + entry.word.slice(1)
+      const title = `${word} · Letter ${entry.letter}`
+      const description = entry.story
+        ? entry.story.slice(0, 400)
+        : format(meta.word.description, { word, letter: entry.letter })
+      const mediaTag = hasB2
+        ? `      <video:content_loc>${escapeXml(b2Url as string)}</video:content_loc>\n      <video:player_loc>${escapeXml(absoluteUrl(localePath(locale, `/words/${entry.word}`)))}</video:player_loc>`
+        : `      <video:player_loc>${escapeXml(entry.youtubeUrl as string)}</video:player_loc>`
+      return [
+        '  <url>',
+        `    <loc>${escapeXml(absoluteUrl(localePath(locale, `/words/${entry.word}`)))}</loc>`,
+        '    <video:video>',
+        `      <video:thumbnail_loc>${escapeXml((posterUrl ?? entry.thumbnailUrl) as string)}</video:thumbnail_loc>`,
+        `      <video:title>${escapeXml(title)}</video:title>`,
+        `      <video:description>${escapeXml(description)}</video:description>`,
+        mediaTag,
+        '    </video:video>',
+        '  </url>',
+      ].join('\n')
+    })
+  })
 
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
