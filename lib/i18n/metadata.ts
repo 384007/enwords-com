@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { SITE } from '@/lib/site'
 
-const SHARE_IMAGE = { url: '/images/hero.png', width: 1024, height: 1024, alt: SITE.name }
+const SHARE_IMAGE = { url: '/images/og-enwords.png', width: 1200, height: 630, alt: 'EnWords — Free ABC English for Kids' }
 
 type PageMetadataInput = {
   locale: Locale

@@ -164,7 +164,7 @@ function guideContent(): GuideContent {
       {
         heading: '下期故事预告',
         paragraphs: [
-          '下一次探险，小男孩要去海边过夜！退潮之后，沙滩上留下一串小小的、弯弯的脚印，是谁半夜在沙滩上散步？贝壳、海星、螃蟹，今晚的故事里又藏着哪 6 个英文词？',
+          '下一次探险，小男孩要去海边过夜！退潮之后，沙滩上留下一串小小的、弯弯的脚印，是谁半夜在沙滩上散步？今晚的故事里又藏着哪 6 个英文词？',
           '今晚这 6 个词里，你家娃是学狮子抖鬃毛笑得最开心，还是最喜欢当小猪在泥坑里打滚？下期最想听什么主题（海边 / 太空），欢迎留言告诉我们。想看更多 A–Z 字母、每个词 10 秒的免费少儿英文发音短视频，可以直接到 enwords.com 随时给孩子看，免注册、无广告打扰。',
         ],
       },
@@ -203,6 +203,7 @@ function guideContent(): GuideContent {
     related: [
       { path: '/stories/garden-nest-mystery', label: '花园里的鸟巢不见了' },
       { path: '/stories/kitchen-cookie-mystery', label: '凌晨小厨房的饼干失踪案' },
+      { path: '/stories/seaside-overnight-footprints', label: '海边过夜，沙滩上的脚印是谁的？' },
       { path: '/stories', label: '英文故事' },
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '单词总表' },
