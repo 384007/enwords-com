@@ -18,7 +18,7 @@ export type { LetterWordRow, WordTheme } from './types'
 
 const PARTS = [LETTER_WORDS_PART1, LETTER_WORDS_PART2, LETTER_WORDS_PART3, LETTER_WORDS_PART4]
 
-/** All 470 queue words, grouped by letter, rows alphabetical within each letter. */
+/** All queue words, grouped by letter, rows alphabetical within each letter. Do not hard-code a total count here or in public copy; the queue keeps growing. */
 export const WORDS_BY_LETTER: Record<Letter, LetterWordRow[]> = (() => {
   const merged = {} as Record<Letter, LetterWordRow[]>
   for (const part of PARTS) {

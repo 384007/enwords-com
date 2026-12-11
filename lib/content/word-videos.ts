@@ -2,9 +2,9 @@
 // (queue.json captions + posted.json public links). Do not hand-edit: re-run the
 // generator after the ledger changes. Only real public video URLs from posted.json
 // (YouTube / Instagram / TikTok) are listed here; nothing is invented.
-// Words with no public video link yet: 360 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 96. Meanings parsed from captions: 69.
-// YouTube thumbnails verified (HEAD 200): 52; failed/omitted: 0.
+// Words with no public video link yet: 363 (see WORDS_WITHOUT_VIDEO).
+// Generated entries: 107. Meanings parsed from captions: 80.
+// YouTube thumbnails verified (HEAD 200): 61; failed/omitted: 0.
 
 export type WordVideoEntry = {
   word: string
@@ -30,7 +30,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": "DuL844AHU60",
     "youtubeUrl": "https://youtube.com/shorts/DuL844AHU60",
     "instagramUrl": "https://www.instagram.com/reel/Dgg0BMwvFtU/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717900751602814260",
     "thumbnailUrl": "https://i.ytimg.com/vi/DuL844AHU60/hqdefault.jpg"
   },
   {
@@ -100,6 +100,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/z-ZEM9oEhGs/hqdefault.jpg"
   },
   {
+    "word": "ash",
+    "letter": "A",
+    "meaning": "灰烬",
+    "story": "the soft grey powder left after a fire. The campfire has gone out, like a guest who has taken his leave, leaving only a ring of cold ash and a ring of stones. The small boy crouches beside the ring and cups his hand over the ash. The ash is cold — but the ash keeps a secret: one tiny spark has been hiding inside it all along, waiting for someone to blow one soft breath. He blows, gently. The spark wakes, and glows, and the flame comes back, and the sparks rise into the dusk. The boy laughs. The fire has gone, the ash remains — and the smallest thing left inside it turns out to be the fire's beginning.",
+    "youtubeId": "5qKul2gmNOU",
+    "youtubeUrl": "https://www.youtube.com/shorts/5qKul2gmNOU",
+    "instagramUrl": "https://www.instagram.com/p/Dgw7VoavW6L/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717620595608882452",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5qKul2gmNOU/hqdefault.jpg"
+  },
+  {
     "word": "axe",
     "letter": "A",
     "meaning": "斧头",
@@ -153,6 +164,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "instagramUrl": "https://www.instagram.com/reel/DgsolmFPGT7/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717000695592832308",
     "thumbnailUrl": "https://i.ytimg.com/vi/JqMIUO3yXiY/hqdefault.jpg"
+  },
+  {
+    "word": "bog",
+    "letter": "B",
+    "meaning": "波格",
+    "story": "a marshy hollow, a peat bog, rhyming with \"frog\". At golden hour the bog lies quiet among the reeds, like an old place keeping its secrets in the mud. The reeds stand tall like provincials waiting for news; the water is dark and still, with only a few sleepy bubbles clinging to the bottom like children not yet awake. The small boy kneels at the muddy edge and presses his ear to the quiet. Nothing. So he taps the mud once with one finger and calls the bog softly by name. The water stirs — one big bubble rises, wobbles, and pops with a musical blub, flashing gold in the sun. Then another, and another, and the whole bog begins to bubble its song. The boy laughs and lifts both hands like a little conductor, leading the chorus of bubbles. And the quietest places in the world often keep the loudest songs — waiting for someone willing to kneel low and listen.",
+    "youtubeId": "hC6rt_l217U",
+    "youtubeUrl": "https://youtube.com/shorts/hC6rt_l217U",
+    "instagramUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717651407200849172",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hC6rt_l217U/hqdefault.jpg"
   },
   {
     "word": "bop",
@@ -232,6 +254,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/9vYqV1rIqno/hqdefault.jpg"
   },
   {
+    "word": "cot",
+    "letter": "C",
+    "meaning": "小床",
+    "story": "a little bed for a baby, rhyming with 'hot'. Night has fallen, and only moonlight is left in the room. The small boy stands beside the little cot and gives it a gentle push — the cot does not move. He asks it: why won't it rock? Then he sings to it softly, the way you speak to a friend. Suddenly the cot rocks by itself, gently, as if it heard his song. The boy laughs, climbs in, and closes his eyes. He sings softly, the cot rocks softly — the smallest sound of the night is the first one to be heard.",
+    "youtubeId": "0XPVnDc-7ao",
+    "youtubeUrl": "https://youtube.com/shorts/0XPVnDc-7ao",
+    "instagramUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717683156278594822",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0XPVnDc-7ao/hqdefault.jpg"
+  },
+  {
     "word": "cub",
     "letter": "C",
     "meaning": null,
@@ -309,6 +342,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/fBtcC-GWGzk/hqdefault.jpg"
   },
   {
+    "word": "dye",
+    "letter": "D",
+    "meaning": "戴",
+    "story": "to dye cloth, rhyming with 'sky'. In the morning sun the dye yard wakes: the water in the wooden vat is deep blue, like a small piece of night, and a white cloth hangs limp on the line, waiting. The small boy crouches down and dips the cloth in — and lifts it out, still white; the color will not take. He does not scrub or squeeze; he only stirs slowly, and waits. Then the blue moves by itself, climbing the cloth like sunrise climbing a windowsill. The cloth turns blue! The boy hangs it on the line, and the wind lifts it like a little sky over his own small yard. The sun comes up, the whole yard turns gold and blue — and that blue was his for waiting.",
+    "youtubeId": "QE8FFMcjB_s",
+    "youtubeUrl": "https://www.youtube.com/shorts/QE8FFMcjB_s",
+    "instagramUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717713927378849045",
+    "thumbnailUrl": "https://i.ytimg.com/vi/QE8FFMcjB_s/hqdefault.jpg"
+  },
+  {
     "word": "eagle",
     "letter": "E",
     "meaning": "鹰",
@@ -342,6 +386,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null
   },
   {
+    "word": "eft",
+    "letter": "E",
+    "meaning": "艾夫特",
+    "story": "a young newt, a tiny amphibian that lives both on land and in water, rhyming with 'left'. At the edge of the pond in the early morning, the sun still hangs low on the tips of the reeds, and the water shines like a golden mirror. On a dry leaf sits a tiny eft — it has only just grown up, its legs are still short, and the pond is only a few steps away, but the tall grass blocks its eyes and it cannot find the way home. The small boy crouches down and points the way with a gentle finger. Just then, on a stone by the water, a little frog puffs out its throat and croaks a song, like a guide leading the way. The eft follows it, step by step, across the dry leaf and into the water — splash! Gold rings spread across the pond. One short journey is done — and the place where the water shines soft is its paradise.",
+    "youtubeId": "XR5Mlmvu_wM",
+    "youtubeUrl": "https://www.youtube.com/shorts/XR5Mlmvu_wM",
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/XR5Mlmvu_wM/hqdefault.jpg"
+  },
+  {
     "word": "egret",
     "letter": "E",
     "meaning": null,
@@ -373,6 +428,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "instagramUrl": "https://www.instagram.com/reel/Dgtff8lS9PB/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717124526999424276",
     "thumbnailUrl": "https://i.ytimg.com/vi/LJ3WzEkHjog/hqdefault.jpg"
+  },
+  {
+    "word": "fang",
+    "letter": "F",
+    "meaning": "方",
+    "story": "a long, sharp, pointed tooth, rhyming with 'sang'. At the golden hour, the cherry grove glows, and the blossom falls like pink snow, petal by petal, soft as a sigh. In the grove stands a great smooth stone, warmed by the sun. Behind the stone hides a little green snake — it has only two tiny white teeth, sharp as spear-points, bright as two small stars. It thinks sharp things must be frightening, so it hides and will not come out. The boy of the blue shark cap kneels down and sees the two small white teeth. He does not run, and he does not poke. He sits down and smiles first — his biggest smile, wide as the sun — and calls the little teeth to smile too. The sun strikes the tiny fangs, and they light up at once, like spear-points catching the first sun, like two small stars shining on the stone. The sharp thing was never frightening at all — it is the brightest thing in the grove. The little green snake slides out from behind the stone and smiles back, fangs and all. Boy and snake sit side by side on the stone, smiling together, the gold light falling on them both. And so the sharpest thing in the grove learned to smile.",
+    "youtubeId": "JCy6TMMkvT0",
+    "youtubeUrl": "https://youtube.com/shorts/JCy6TMMkvT0",
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/JCy6TMMkvT0/hqdefault.jpg"
   },
   {
     "word": "fawn",
@@ -496,6 +562,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null
   },
   {
+    "word": "hail",
+    "letter": "H",
+    "meaning": "冰雹",
+    "story": "small balls of ice that fall from the sky in a storm, rhyming with 'sail'. The grey sky hangs low over the small garden, the wind stops, and the air turns cool, like the moment just before rain. The small boy stands in the garden, cups his ear with his hand, and listens quietly. Suddenly — pit-pat, pit-pat — bright little ice balls drop from the sky and land on the metal pot, ting-ting-tong, like a small band hiding in the clouds. The boy laughs, picks up a wooden spoon, taps gently, and the hail jumps along. The sun comes back, sunlight spills over the wet grass, and the boy lifts the pot high above his head. A sound that fell from the sky can turn into a song.",
+    "youtubeId": "oi8ZWaS0UME",
+    "youtubeUrl": "https://www.youtube.com/shorts/oi8ZWaS0UME",
+    "instagramUrl": "https://www.instagram.com/p/DgycYf7PZzF/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717837866830810389",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oi8ZWaS0UME/hqdefault.jpg"
+  },
+  {
     "word": "hare",
     "letter": "H",
     "meaning": "野兔",
@@ -562,6 +639,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null
   },
   {
+    "word": "inch",
+    "letter": "I",
+    "meaning": "英寸",
+    "story": "a tiny unit of length, about 2.54 centimeters. In the corner of the garden, a sunflower stands quietly in a clay pot, a head taller than the small boy. A little wooden ruler lies beside the pot, its wood worn smooth. The boy crouches down, looks up at the flower, then down at the ruler. He stands on tiptoe; the ruler only reaches halfway up the stem. He does not walk away. He counts, inch by inch. The sunflower slowly bends down, its face resting lightly against the edge of his blue shark cap, as if listening to the numbers. At twelve, the flower is exactly twelve inches tall. The boy lifts the ruler and smiles. The sunflower stays bent, the sun shines on the garden, and the marks on the ruler shine, one by one.",
+    "youtubeId": "VVWAFlzWJCU",
+    "youtubeUrl": "https://www.youtube.com/shorts/VVWAFlzWJCU",
+    "instagramUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717867628768922900",
+    "thumbnailUrl": "https://i.ytimg.com/vi/VVWAFlzWJCU/hqdefault.jpg"
+  },
+  {
     "word": "inn",
     "letter": "I",
     "meaning": "a small inn, a little house where a tired traveler can rest. On a sunny afternoon a garden path winds to a little wooden inn at its end. A small boy walks down the path, his steps heavy, his eyes almost closed. On the sunny porch stands a low wooden bed",
@@ -592,6 +680,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/p/Dgp2JXdvOfO/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7716599515003784469",
+    "thumbnailUrl": null
+  },
+  {
+    "word": "jab",
+    "letter": "J",
+    "meaning": "扎布",
+    "story": "a quick light poke, rhyming with 'grab'. In the quiet afternoon garden, a little turtle naps on a big green leaf, the sun warming the leaf, the wind in no hurry. The small boy crouches down, holds out one little finger, and gives it one soft poke — jab! The turtle opens one sleepy eye, like a little old man woken before he is ready. Then it giggles — one tiny giggle — and ducks back into its shell, shy as a child who laughed out loud in church. The boy taps the shell: again! The turtle pops out, giggling, and the whole garden giggles with them. The smallest poke in the world woke the biggest giggle in the garden.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717899925257866517",
     "thumbnailUrl": null
   },
   {
@@ -709,11 +808,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "P",
     "meaning": null,
     "story": "",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "3UFrTQ5MV9Q",
+    "youtubeUrl": "https://youtube.com/shorts/3UFrTQ5MV9Q",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/DggnmjGvpet/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7716353832443251989",
-    "thumbnailUrl": null
+    "thumbnailUrl": "https://i.ytimg.com/vi/3UFrTQ5MV9Q/hqdefault.jpg"
   },
   {
     "word": "quad",
@@ -724,6 +823,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/reel/DgsNGUFPd_-/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7716938940724432148",
+    "thumbnailUrl": null
+  },
+  {
+    "word": "quail",
+    "letter": "Q",
+    "meaning": "鹌鹑",
+    "story": "a small brown bird that hides in the tall grass and sings a soft two-note call. On a dewy morning lawn, a little call floats out of the grass: bobwhite, bobwhite. A two-year-old boy stops and listens, one small hand cupped to his ear. He asks: a quail? A warm voice says: quail, call again! The boy crouches down and answers softly: quail, quail! sing! The grass parts. The little brown quail stands up right beside his shoe and sings its call clear and bright: bobwhite! bobwhite! The boy laughs: ha! I hear you! He kneels in the grass, the quail beside him, and the whole sunny garden listens with them. A small voice, sung truly, is heard by the whole garden.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": "https://www.instagram.com/reel/DgwtuKLPTkc/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717589956042050817",
     "thumbnailUrl": null
   },
   {
@@ -745,7 +855,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": "nRfLIjJ5fio",
     "youtubeUrl": "https://youtube.com/shorts/nRfLIjJ5fio",
     "instagramUrl": "https://www.instagram.com/reel/DggwPEdvaFa/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717805556039290132",
     "thumbnailUrl": "https://i.ytimg.com/vi/nRfLIjJ5fio/hqdefault.jpg"
   },
   {
@@ -758,6 +868,17 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/DglxMriPx7B/",
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7715498600960150805",
     "thumbnailUrl": "https://i.ytimg.com/vi/7AgiMoKdmo8/hqdefault.jpg"
+  },
+  {
+    "word": "radio",
+    "letter": "R",
+    "meaning": "收音机",
+    "story": "a little radio, a box that catches songs out of the night air. At night the living room is quiet as an office after hours, and on the windowsill sits a small radio, dark and silent, as if waiting for a file that will never arrive. A two-year-old boy tiptoes to it and whispers: wake up, radio! The radio coughs and gives out a wrong song, like a lost insect crawling in the dark. The boy does not walk away; he turns the little dial, once, then again. Suddenly the radio glows warm, like a small lamp just approved to be lit. It sings softly: la-la, hear me! The song drifts out of the window, across the night sky, to the moon's ear. The moon says nothing; it only brightens a little, as if listening to a very important report. The boy laughs and dances softly in the moonlight. The radio is still the same radio, the moon is still the same moon — only now a little radio sings to the moon, and the moon, which never answers, waits outside the window every night, on time.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": "https://www.instagram.com/reel/DgwgGeDP2Js/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717558427610008838",
+    "thumbnailUrl": null
   },
   {
     "word": "raft",
@@ -778,7 +899,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": "92c4-jjAAMc",
     "youtubeUrl": "https://youtube.com/shorts/92c4-jjAAMc",
     "instagramUrl": "https://www.instagram.com/reel/DggxWkavBOw/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717840744664337684",
     "thumbnailUrl": "https://i.ytimg.com/vi/92c4-jjAAMc/hqdefault.jpg"
   },
   {
@@ -855,7 +976,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": "AlFnijXO7lA",
     "youtubeUrl": "https://youtube.com/shorts/AlFnijXO7lA",
     "instagramUrl": "https://www.instagram.com/reel/DggyVgqv_Qs/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717868842080488710",
     "thumbnailUrl": "https://i.ytimg.com/vi/AlFnijXO7lA/hqdefault.jpg"
   },
   {
@@ -1083,7 +1204,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
 export const WORD_VIDEO_SLUGS = WORD_VIDEO_ENTRIES.map((entry) => entry.word)
 
 /** Queue words with no public YouTube / Instagram / TikTok link yet: no page is built for these. */
-export const WORDS_WITHOUT_VIDEO: string[] = ["abode","addax","ahoy","air","album","alder","aloe","alpaca","ape","apex","apple","arbor","arena","art","ash","aunt","badger","bake","banjo","bat","bed","beet","belt","bison","bog","bone","bongo","boot","box","bulb","bunk","bus","cane","cape","car","chef","chimp","clam","clown","cod","comet","coo","cork","cot","cow","cup","dad","decal","deli","dent","diary","dig","dill","dime","dino","dolphin","donut","drill","duck","dye","ebony","edam","eddy","eel","eft","eland","elbow","elk","elver","enoki","erase","etch","eye","fang","ferry","fig","fist","fizz","fjord","flask","flex","floss","fly","fog","foil","fork","fort","fox","fudge","fuzz","gale","gator","gem","gift","glade","globe","gnat","goat","golf","gong","goose","gorge","gown","gravy","gym","hail","halo","hawk","heap","heel","helm","hen","herd","heron","hoof","hop","huff","hug","hula","hump","iceberg","icicle","icing","igloo","iguana","ilex","imago","inch","inlay","inlet","insect","iota","iris","iron","ivory","ivy","jab","jaguar","jar","jasmine","jaw","jay","jet","jewel","jib","jigsaw","jolt","joy","judge","judo","juggle","juice","junco","kart","kazoo","keg","kick","kid","king","kite","kiwi","koala","koi","lake","lap","lark","lazy","leap","lilac","lion","lip","lob","log","loom","lynx","mat","melon","mix","mole","moon","moose","mow","mud","mug","myna","nacho","nail","nap","navel","nectar","nest","nib","nod","note","oak","oat","octopus","okra","onion","ooze","orca","oryx","ox","pea","pecan","pen","pet","piano","pie","pig","pug","puma","qin","quack","quail","quake","quarry","quartz","queen","quench","queue","quiche","quiet","quilt","quince","quinoa","quiver","quiz","quoit","quokka","quoll","radio","rag","ragu","rainbow","rake","ramp","ranch","rat","ray","red","rhea","rink","roast","rocket","rod","rook","run","salt","saw","sax","scoot","sea","six","skate","sky","sled","sloth","snack","snowman","sock","soy","sun","surf","swan","taco","taffy","tango","tap","taxi","tea","thaw","tie","tin","tire","tofu","top","tornado","toy","tub","tuba","tug","tuna","tux","ube","ufo","ugh","uke","ump","unicycle","uniform","untie","unzip","up","updo","urchin","urn","utensil","vale","valve","van","vanilla","vault","veg","velcro","veld","vent","vest","vet","vetch","vine","violet","viper","wad","wade","wash","wasp","web","wheat","whirl","whisk","wig","win","worm","wren","wrist","xebec","xenops","xigua","xmas","xray","xyst","yacht","yak","yam","yap","yay","yeast","yeti","yip","yodel","yogurt","yolk","yucky","yule","yum","yurt","yuzu","zany","zap","zed","zen","zeppelin","zig","zinc","zip","zither","ziti","zoo","zucchini"]
+export const WORDS_WITHOUT_VIDEO: string[] = ["abode","addax","ahoy","air","album","alder","aloe","alpaca","ape","apex","apple","apricot","arbor","arena","art","aunt","badger","bake","banjo","bat","bed","beet","belt","bison","blush","bone","bongo","boot","box","bulb","bunk","bus","cane","cape","car","chef","chimp","clam","clown","cod","coil","comet","coo","cork","cow","cup","dad","decal","deli","dent","diary","dig","dill","dime","dino","dolphin","donut","drill","drizzle","duck","ebb","ebony","edam","eddy","eel","eland","elbow","elk","elver","enoki","erase","etch","eye","fable","ferry","fig","fist","fizz","fjord","flask","flex","floss","fly","fog","foil","fork","fort","fox","fudge","fuzz","gale","gator","gem","gift","glade","globe","gnat","goat","golf","gong","goose","gorge","gown","gravy","gym","halo","hawk","heap","heel","helm","hen","herd","heron","hoof","hop","huff","hug","hula","hump","iceberg","icicle","icing","igloo","iguana","ilex","imago","inlay","inlet","insect","iota","iris","iron","ivory","ivy","jaguar","jar","jasmine","jaw","jay","jet","jewel","jib","jigsaw","jolt","joy","judge","judo","juggle","juice","junco","kart","kazoo","keg","kick","kid","king","kite","kiwi","koala","koi","lake","lap","lark","lazy","leap","lilac","lion","lip","lob","log","loom","lynx","mat","melon","mix","mole","moon","moose","mow","mud","mug","myna","nacho","nail","nap","navel","nectar","nest","nib","nod","note","oak","oat","octopus","okra","onion","ooze","orca","oryx","ox","pea","pecan","pen","pet","piano","pie","pig","pug","puma","qin","quack","quake","quarry","quartz","queen","quench","queue","quiche","quiet","quilt","quince","quinoa","quiver","quiz","quoit","quokka","quoll","rag","ragu","rainbow","rake","ramp","ranch","rat","ray","red","reef","rhea","rink","roast","rocket","rod","rook","run","salt","saw","sax","scoot","sea","six","skate","sky","sled","sleet","sloth","snack","snowman","sock","soy","sun","surf","swan","taco","taffy","tango","tap","taxi","tea","thaw","tie","tin","tire","tofu","top","tornado","toy","tub","tuba","tug","tuna","tusk","tux","ube","ufo","ugh","uke","ump","unicycle","uniform","untie","unzip","up","updo","urchin","urn","utensil","vale","valve","van","vanilla","vault","veal","veg","velcro","veld","vent","vest","vet","vetch","vine","violet","viper","wad","wade","wash","wasp","web","wheat","whiff","whirl","whisk","wig","win","worm","wren","wrist","xebec","xenon","xenops","xigua","xmas","xray","xyst","yacht","yak","yam","yap","yay","yeast","yeti","yip","yodel","yogurt","yolk","yucca","yucky","yule","yum","yurt","yuzu","zany","zap","zeal","zed","zen","zeppelin","zig","zinc","zip","zither","ziti","zoo","zucchini"]
 
 export function findWordVideo(word: string) {
   return WORD_VIDEO_ENTRIES.find((entry) => entry.word === word)
