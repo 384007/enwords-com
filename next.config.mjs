@@ -3,6 +3,7 @@ const csp = [
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
+  "media-src 'self' https://videos.enwords.com",
   "font-src 'self' data:",
   "connect-src 'self'",
   "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com",
