@@ -204,6 +204,7 @@ function guideContent(): GuideContent {
       { path: '/stories/garden-nest-mystery', label: '花园里的鸟巢不见了' },
       { path: '/stories/kitchen-cookie-mystery', label: '凌晨小厨房的饼干失踪案' },
       { path: '/stories/seaside-overnight-footprints', label: '海边过夜，沙滩上的脚印是谁的？' },
+      { path: '/stories/forest-overnight-shadow', label: '森林里过夜，半夜的影子是谁的？' },
       { path: '/stories', label: '英文故事' },
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '单词总表' },
