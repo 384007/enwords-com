@@ -5,7 +5,7 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 473. Meanings parsed from captions: 243.
+// Generated entries: 473. Meanings parsed from captions: 248.
 // YouTube thumbnails verified (HEAD 200): 63; failed/omitted: 0.
 // B2 videos linked: 473; B2 posters linked: 473.
 
@@ -726,7 +726,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/reel/Dgg3qEov0tY/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7718023207579651380",
     "thumbnailUrl": null,
     "b2File": "videos/cave.mp4",
     "b2Poster": "posters/cave.jpg"
@@ -1384,8 +1384,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "elf",
     "letter": "E",
-    "meaning": null,
-    "story": "",
+    "meaning": "小精灵",
+    "story": "a tiny elf no bigger than a palm. Golden hour settles into a shady corner of the garden, where a red-spotted mushroom shelters soft green moss and tiny white flowers. A small voice calls from the ferns. The boy cups his ear, kneels quietly, and looks behind the mushroom stem. A red pointed cap peeks out—a tiny elf, no bigger than the boy's open palm, too shy to step out because his little silver bell is lost in the grass. Right at the boy's feet, the bell catches a drop of late sunlight. He picks it up and offers his open hand. The elf steps onto his palm, lifts the silver bell high, and rings it—ting, ting! A soft golden ripple of light spreads across the moss, and the boy laughs back.",
     "youtubeId": "F2o-sJTUC5E",
     "youtubeUrl": "https://youtube.com/shorts/F2o-sJTUC5E",
     "instagramUrl": "https://www.instagram.com/reel/Dgd1RezPGz9/",
@@ -3451,8 +3451,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "oak",
     "letter": "O",
-    "meaning": null,
-    "story": "- **Direction Tribute | Carol Reed**: Academy Award for Best Director winner, *Oliver!* (1968) - **Writing Tribute | Mario Puzo**: Academy Award for Best Adapted Screenplay winner, *The Godfather* (1972, shared with Francis Ford Coppola) - **Cinematography Tribute | James Wong Howe**: Academy Award for Best Cinematography winner, *Hud* (1963; also won for *The Rose Tattoo*, 1955) - **Editing Tribute | Marcia Lucas**: Academy Award for Best Film Editing winner, *Star Wars* (1977, shared with Paul Hirsch and Richard Chew) - **Music Tribute | Dave Grusin**: Academy Award for Best Original Score winner, *The Milagro Beanfield War* (1988) - **Copywriting Tribute | Pearl S. Buck**: Nobel Prize in Literature laureate (1938)",
+    "meaning": "橡树",
+    "story": "a big old oak tree with acorns. On a bright, sunny meadow stands one huge old oak tree, with a single big acorn shining high on a low branch above the grass. Too small to reach it, the two-year-old boy keeps his feet firmly on the grass—never climbing, never pulling a branch—and asks the oak out loud while holding both open hands out below. The old oak answers with one gentle tremble of its wide green crown, dropping the big acorn straight down into his palms, and he lifts it up high toward the branch with a bright laugh.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -3620,8 +3620,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pen",
     "letter": "P",
-    "meaning": null,
-    "story": "Source conversation: https://gemini.google.com/app/90e40f6258cc6b02 (\"Pen Copy\", b384002, temporary chat OFF, Neon). Verified by my own read-only check of the live conversation: conversation saved, named \"Pen Copy\", temp chat OFF, model Neon. **Thinking level showed LOW at both of my check points (first open and after reading the reply) — the copy was written at Low thinking, not High. The task set High before sending, but the selector showed Low after the reply and stayed Low. Disclosed honestly; the text itself passes every content check below, so it is saved as final (same as the Wet/Zap/Oar copies, which were also delivered with the thinking-Low caveat).**",
+    "meaning": "钢笔",
+    "story": "a pen for drawing and writing. In a sunlit room, a boy draws a yellow bird on the windowpane with a blue fountain pen. When the bird awakens and flies into the open sky, he quietly draws a nest to call it home, and a small golden sun to outlast the dusk. Sometimes, ink does not merely depict the world; it holds a place for what we love to return to.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -3685,8 +3685,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pop",
     "letter": "P",
-    "meaning": null,
-    "story": "",
+    "meaning": "砰的一声爆开",
+    "story": "the little sound a kernel makes when it turns into popcorn. On a sunny morning, a little boy stands on a step stool in the kitchen, peering at a red pot on the stove. Inside, golden kernels are waiting — shut under the lid, quiet as can be. The boy leans close and calls, \"Pop! Pop, hurry up!\" The pot answers first — not with a pop, but with a rattle. \"Rattle, rattle!\" shakes the lid. He calls again, \"Pop, jump high!\" — and POP! The popcorn bursts out and rains down outside, in the sunny garden, into a big red bowl on the grass. The boy reaches up into the falling popcorn, catches a fluffy white piece, tosses it up and catches it in his mouth. Yummy! Ha! Waiting is part of the pop — the best things burst out when you have waited for them, and they land somewhere bigger than the pot.",
     "youtubeId": "3UFrTQ5MV9Q",
     "youtubeUrl": "https://youtube.com/shorts/3UFrTQ5MV9Q",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/DggnmjGvpet/",
@@ -4101,8 +4101,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ram",
     "letter": "R",
-    "meaning": null,
-    "story": "",
+    "meaning": "公羊",
+    "story": "the big friendly ram in the sunny pasture. On a bright morning, a little boy walks slowly across the green grass to say hello. The ram grazes with his back turned, his big curled horns catching the sun. The boy does not chase or shout — he holds out a handful of fresh grass and waits. The ram turns around. \"Baa, baa!\" he says, and walks over to nuzzle the boy's hand. The boy pets his woolly coat, soft as a cloud, and hugs his neck. A gentle hello can turn a stranger into a best friend.",
     "youtubeId": "92c4-jjAAMc",
     "youtubeUrl": "https://youtube.com/shorts/92c4-jjAAMc",
     "instagramUrl": "https://www.instagram.com/reel/DggxWkavBOw/",
@@ -4560,8 +4560,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "the soybean, the little bean that grows into food. In the sunny garden, morning light falls through the wooden trellis onto one soft brown soil bed. The small boy squats at the bed and opens his palm — one small bean, round and pale. He presses it down into the soil, pats it, and pours water over it with the green can. Nothing in the soil. Then, after a while, a tiny green sprout pushes gently out of the earth. The boy points one finger at it, his eyes wide. But that is not the end — the vine climbs the trellis, and suddenly the trellis is full of pods, green and fat, like little lanterns. The boy picks one pod and holds it high against the blue sky. One bean says nothing. It only grows. Remember it: one bean grows a whole garden. Soy sounds like \"saw-EE\" — the beans inside the pod are soy.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
+    "instagramUrl": "https://www.instagram.com/reel/DgzuIYHPeeU/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7718022126267010325",
     "thumbnailUrl": null,
     "b2File": "videos/soy.mp4",
     "b2Poster": "posters/soy.jpg"
