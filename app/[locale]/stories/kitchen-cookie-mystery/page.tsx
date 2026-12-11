@@ -201,6 +201,7 @@ function guideContent(): GuideContent {
     relatedHeading: '继续阅读',
     related: [
       { path: '/stories/garden-nest-mystery', label: '花园里的鸟巢不见了' },
+      { path: '/stories/zoo-overnight-roar', label: '动物园过夜，半夜里的吼叫是谁？' },
       { path: '/stories', label: '英文故事' },
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '单词总表' },

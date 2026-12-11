@@ -33,6 +33,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '小孩如何学英文单词', path: '/parents/teach-english-words', note: '从多少词开始、先学哪些、每天几个词、要不要背，给家长的实用指南。' },
   { label: '花园里的鸟巢不见了：睡前推理故事学 6 个英文词', path: '/stories/garden-nest-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 nest、note、web、fox、acorn、bag。' },
   { label: '凌晨小厨房的饼干失踪案：睡前推理故事学 6 个英文词', path: '/stories/kitchen-cookie-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 jar、cup、apron、dip、eat、judge。' },
+  { label: '动物园过夜，半夜里的吼叫是谁？睡前推理故事学 6 个英文词', path: '/stories/zoo-overnight-roar', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 lion、goat、duck、pig、deer、zoo。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词总表：按字母和主题列出几百个基础英文单词，配音标、中文意思和例句。' },
   { label: '动物英文单词', path: '/words/animals', note: '动物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '食物英文单词', path: '/words/food', note: '食物英文单词表，配音标、中文意思、例句和视频。' },
