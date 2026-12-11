@@ -4,13 +4,14 @@ import { notFound } from 'next/navigation'
 import { Content } from 'v0-cms/react'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
+import { findWordVideo } from '@/lib/content/word-videos'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
+import { b2PosterUrl, b2VideoUrl, getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -65,8 +66,13 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const { letter, videoUrl, thumbnail } = video.data
   const copy = getVideoCopy(video, locale)
   // YouTube Shorts/watch links embed through the privacy-enhanced player;
-  // other allowlisted hosts embed directly.
+  // other allowlisted hosts embed directly. When there is no embeddable
+  // platform link, fall back to the B2 video for this word (same file the
+  // word page plays) instead of showing "coming soon".
   const embedUrl = youtubeEmbedUrl(videoUrl) ?? getEmbedUrl(videoUrl)
+  const wordVideo = findWordVideo(video.data.word)
+  const b2Url = b2VideoUrl(wordVideo?.b2File)
+  const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
   const uploadDate = getVideoDate(video)
   const pagePath = `/videos/${video.slug}`
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }
@@ -186,6 +192,16 @@ export default async function VideoPage({ params }: VideoPageProps) {
               allowFullScreen
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
+            />
+          ) : b2Url ? (
+            <video
+              src={b2Url}
+              poster={b2Poster ?? undefined}
+              title={format(pages.video.iframeTitle, { word: copy.word })}
+              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
+              controls
+              playsInline
+              preload="metadata"
             />
           ) : (
             <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
