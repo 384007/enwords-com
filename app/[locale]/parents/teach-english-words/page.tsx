@@ -106,6 +106,7 @@ function guideContent(): GuideContent {
     relatedHeading: '继续阅读',
     related: [
       { path: '/stories/garden-nest-mystery', label: '睡前推理故事：花园里的鸟巢不见了' },
+      { path: '/stories/kitchen-cookie-mystery', label: '睡前推理故事：凌晨小厨房的饼干失踪案' },
       { path: '/words', label: '单词总表' },
       { path: '/letters', label: '字母 A–Z' },
       { path: '/kids-learn-english', label: '小孩学英语入门指南' },
