@@ -44,6 +44,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     { path: '/english-words-for-kids', locales: ['en'], lastModified: '2026-12-11' },
     { path: '/parents/teach-english-words', locales: ['zh'], lastModified: '2026-12-11' },
+    { path: '/stories/garden-nest-mystery', locales: ['zh'], lastModified: '2026-12-11' },
     { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
