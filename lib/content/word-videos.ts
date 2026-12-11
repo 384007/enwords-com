@@ -5,9 +5,9 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 470. Meanings parsed from captions: 240.
-// YouTube thumbnails verified (HEAD 200): 62; failed/omitted: 0.
-// B2 videos linked: 470; B2 posters linked: 470.
+// Generated entries: 473. Meanings parsed from captions: 243.
+// YouTube thumbnails verified (HEAD 200): 63; failed/omitted: 0.
+// B2 videos linked: 473; B2 posters linked: 473.
 
 export type WordVideoEntry = {
   word: string
@@ -388,7 +388,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/reel/Dgg1dqqv2pK/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717962937452858644",
     "thumbnailUrl": null,
     "b2File": "videos/bait.mp4",
     "b2Poster": "posters/bait.jpg"
@@ -414,7 +414,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dgg2WEivUq8/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717973494595620116",
     "thumbnailUrl": null,
     "b2File": "videos/ball.mp4",
     "b2Poster": "posters/ball.jpg"
@@ -661,7 +661,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dgg3QzxvGOS/",
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717991941459315989",
     "thumbnailUrl": null,
     "b2File": "videos/can.mp4",
     "b2Poster": "posters/can.jpg"
@@ -1109,6 +1109,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/dish.jpg"
   },
   {
+    "word": "dog",
+    "letter": "D",
+    "meaning": "狗",
+    "story": "a dog, a pet that barks and wags its tail. Look at the dog! The dog can run and jump. Woof, woof! Good dog! Let's play with the dog.",
+    "youtubeId": "CyrH0I3OW90",
+    "youtubeUrl": "https://www.youtube.com/shorts/CyrH0I3OW90",
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/CyrH0I3OW90/hqdefault.jpg",
+    "b2File": "videos/dog.mp4",
+    "b2Poster": "posters/dog.jpg"
+  },
+  {
     "word": "dolphin",
     "letter": "D",
     "meaning": "多尔芬",
@@ -1315,6 +1328,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/XR5Mlmvu_wM/hqdefault.jpg",
     "b2File": "videos/eft.mp4",
     "b2Poster": "posters/eft.jpg"
+  },
+  {
+    "word": "egg",
+    "letter": "E",
+    "meaning": "蛋",
+    "story": "an egg, a white shell with something inside. I see an egg. Crack, crack, crack! A little chick comes out. Hello, little chick!",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/egg.mp4",
+    "b2Poster": "posters/egg.jpg"
   },
   {
     "word": "egret",
@@ -1549,6 +1575,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/F_E1VP4Y6Bk/hqdefault.jpg",
     "b2File": "videos/fir.mp4",
     "b2Poster": "posters/fir.jpg"
+  },
+  {
+    "word": "fish",
+    "letter": "F",
+    "meaning": "鱼",
+    "story": "a fish, an animal that swims in the water. I see a fish in the pond. The fish swims up and down. Splash, splash, fish! Hello, fish!",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/fish.mp4",
+    "b2Poster": "posters/fish.jpg"
   },
   {
     "word": "fist",
@@ -4690,8 +4729,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "a necktie, long and red, like the one Daddy wears. In the sunny morning, I sing the morning — I sing the light on the curtains, the mirror on the wall, the wooden hook, and the long red tie. The tie hangs there, red and long, like a little river in the morning. The boy stands beneath it, on tiptoe, both hands reaching up: Tie, tie! The tie twirls, and twirls again — it loops around itself and ties a knot, a small neat bow. The boy stands before the mirror, chest out, the red tie tied just right. The little boy in the mirror — how proud, how happy! The smallest knot in the world holds the whole morning.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DgzgJGvPZNv/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717991409692888341",
     "thumbnailUrl": null,
     "b2File": "videos/tie.mp4",
     "b2Poster": "posters/tie.jpg"
@@ -5002,8 +5041,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "to loosen a knot, to let go of what was tied tight. On the front porch in the morning, sunlight slips through the wooden railing, one bar at a time, and lands on the lowest step. The little boy sits there, one white sneaker stretched out in front of him, its lace tied in a big tight knot with a small grumpy face. He pulls. It will not move. He pulls again — the knot only pulls tighter, and grumbles back: no untie! So the boy stops. One soft fingertip touches the knot. One little wiggle loosens one loop. The knot blinks — and lets go. The lace springs loose like a ribbon, the shoe slips off to one side, and bare toes wiggle in the warm sun. Remember it: a knot does not open when you pull harder — it opens when you touch it gently. Untie sounds like \"a tie\".",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DgzYXkePJST/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717973031670271252",
     "thumbnailUrl": null,
     "b2File": "videos/untie.mp4",
     "b2Poster": "posters/untie.jpg"
@@ -5106,8 +5145,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "a green valley, rhyming with 'veil'. In the quiet morning valley, the mist has not yet lifted and dew clings to the grass. The small boy stands on the knoll, cups his hands, and calls out softly — Vale, vale, hello! His voice flies away, over the grass, over the stream, into the green corridor between the two hills. And then the valley gives it back: Hello — hello — once, and once again, as if someone were hiding behind the hills, learning his words. The boy laughs: the valley remembers his voice, and returns it gently. He sings, and the valley sings with him, one voice folding into the next, farther and farther, brighter and brighter. One voice returns another, one voice folds into another — the valley keeps his voice and gives it back, like a poem that never ends.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
+    "instagramUrl": "https://www.instagram.com/reel/DgzTfWRvs-2/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7717962280800963846",
     "thumbnailUrl": null,
     "b2File": "videos/vale.mp4",
     "b2Poster": "posters/vale.jpg"

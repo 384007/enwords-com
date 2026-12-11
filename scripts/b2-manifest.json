@@ -2350,6 +2350,21 @@
    "bytes": 227819,
    "file": "posters/zucchini.jpg",
    "sha1": "a30262be3bd3744974f587d176b90f3d06bb80c8"
+  },
+  "dog": {
+   "bytes": 147062,
+   "file": "posters/dog.jpg",
+   "sha1": "697ee2157ec4c58afc1f5c86f8ca2098db0e38cc"
+  },
+  "egg": {
+   "bytes": 207729,
+   "file": "posters/egg.jpg",
+   "sha1": "3e01d7be406410cd3e79a8ba896ca91815c1f8a6"
+  },
+  "fish": {
+   "bytes": 209505,
+   "file": "posters/fish.jpg",
+   "sha1": "b5caebf981c15c29305b50e0006a023d244dabdb"
   }
  },
  "totals": {
@@ -5179,6 +5194,21 @@
    "file": "videos/zucchini.mp4",
    "sha1": "4b3c3c73c2d217a17bb207fe1060f97555cd48ac",
    "source": "queue-path"
+  },
+  "dog": {
+   "bytes": 9093423,
+   "file": "videos/dog.mp4",
+   "sha1": "ab75139d2f14770fee053336cc552f8b0b428a81"
+  },
+  "egg": {
+   "bytes": 8815565,
+   "file": "videos/egg.mp4",
+   "sha1": "c15948318f5711ddeffe1eafb8f655e653d725c6"
+  },
+  "fish": {
+   "bytes": 9051112,
+   "file": "videos/fish.mp4",
+   "sha1": "e5962d1892a7698f8618e32795c0ba267e43c877"
   }
  },
  "wordsNotInQueue": [
