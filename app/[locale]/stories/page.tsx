@@ -39,6 +39,11 @@ const ZH_BEDTIME_STORIES = [
     words: 'tent、sea、surf、seal、octopus、dolphin',
   },
   {
+    slug: 'rooftop-starlight-mystery',
+    title: '屋顶上看星星，拖着尾巴的光是谁？',
+    words: 'kite、sky、rainbow、comet、rocket、sun',
+  },
+  {
     slug: 'forest-overnight-shadow',
     title: '森林里过夜，半夜的影子是谁的？',
     words: 'oak、log、badger、bat、moon、cave',

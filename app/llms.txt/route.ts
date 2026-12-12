@@ -54,6 +54,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '动物园过夜，半夜里的吼叫是谁？睡前推理故事学 6 个英文词', path: '/stories/zoo-overnight-roar', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 lion、goat、duck、pig、deer、zoo。' },
   { label: '海边过夜，沙滩上的脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/seaside-overnight-footprints', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 tent、sea、surf、seal、octopus、dolphin。' },
   { label: '森林里过夜，半夜的影子是谁的？睡前推理故事学 6 个英文词', path: '/stories/forest-overnight-shadow', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 oak、log、badger、bat、moon、cave。' },
+  { label: '屋顶上看星星，拖着尾巴的光是谁？睡前推理故事学 6 个英文词', path: '/stories/rooftop-starlight-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 kite、sky、rainbow、comet、rocket、sun。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词总表：按字母和主题列出几百个基础英文单词，配音标、中文意思和例句。' },
   { label: '动物英文单词', path: '/words/animals', note: '动物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '食物英文单词', path: '/words/food', note: '食物英文单词表，配音标、中文意思、例句和视频。' },
