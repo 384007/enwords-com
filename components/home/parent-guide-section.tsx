@@ -6,6 +6,10 @@ import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
 
 const GUIDE_ICONS: readonly LucideIcon[] = [BookOpen, Clock3, Languages]
 
+// Each card links to the specific guide it describes (same order as
+// dict.home.parentGuides.cards), not the generic /parents index.
+const GUIDE_HREFS = ['/kids-learn-english', '/kids-english-learning-methods', '/children-english-enlightenment'] as const
+
 type ParentGuideSectionProps = {
   locale: Locale
   dict: Dictionary
@@ -30,7 +34,7 @@ export function ParentGuideSection({ locale, dict }: ParentGuideSectionProps) {
             return (
               <li key={card.title}>
                 <Link
-                  href={localePath(locale, '/parents')}
+                  href={localePath(locale, GUIDE_HREFS[index] ?? '/parents')}
                   className="group flex h-full flex-col gap-5 rounded-3xl border border-border bg-card p-7 transition duration-200 hover:-translate-y-1 hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   <span className="grid size-12 place-items-center rounded-2xl bg-primary text-primary-foreground">
