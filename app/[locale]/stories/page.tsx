@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
@@ -14,6 +15,35 @@ type StoriesPageProps = {
 }
 
 const PAGE_PATH = '/stories'
+
+/** Simplified-Chinese-only bedtime mystery stories, each teaching 6 English words. */
+const ZH_BEDTIME_STORIES = [
+  {
+    slug: 'garden-nest-mystery',
+    title: '花园里的鸟巢不见了',
+    words: 'nest、note、web、fox、acorn、bag',
+  },
+  {
+    slug: 'kitchen-cookie-mystery',
+    title: '凌晨小厨房的饼干失踪案',
+    words: 'jar、cup、apron、dip、eat、judge',
+  },
+  {
+    slug: 'zoo-overnight-roar',
+    title: '动物园过夜，半夜里的吼叫是谁？',
+    words: 'lion、goat、duck、pig、deer、zoo',
+  },
+  {
+    slug: 'seaside-overnight-footprints',
+    title: '海边过夜，沙滩上的脚印是谁的？',
+    words: 'tent、sea、surf、seal、octopus、dolphin',
+  },
+  {
+    slug: 'forest-overnight-shadow',
+    title: '森林里过夜，半夜的影子是谁的？',
+    words: 'oak、log、badger、bat、moon、cave',
+  },
+]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
   const locale = await resolveLocale(params)
@@ -51,6 +81,29 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
         title={dict.pages.stories.title}
         description={dict.pages.stories.description}
       />
+
+      {locale === 'zh' && (
+        <section className="mt-14">
+          <h2 className="text-2xl font-semibold">睡前推理故事：小孩学英语，每篇记住 6 个英文词</h2>
+          <p className="mt-3 max-w-3xl leading-relaxed">
+            给 3–6 岁孩子的亲子共读推理故事，家长照着念 12–15 分钟，孩子一边破案一边记住 6
+            个英文词。故事为虚构文本，由人工智能辅助生成、经人工整理后发布。
+          </p>
+          <ul className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {ZH_BEDTIME_STORIES.map((story) => (
+              <li key={story.slug}>
+                <Link
+                  href={localePath(locale, `/stories/${story.slug}`)}
+                  className="block rounded-2xl border p-5 transition hover:shadow-md"
+                >
+                  <span className="font-semibold">{story.title}</span>
+                  <span className="mt-2 block text-sm opacity-80">学 6 个词：{story.words}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <div className="mt-14">
         {videos.length > 0 ? (
