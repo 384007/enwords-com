@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
-import { WordTapGame } from '@/components/word-tap-game'
+import { PlayAdventureGame } from '@/components/play-adventure-game'
 import {
   PLAY_WORD_SLUGS,
   findPlayWord,
-  gameOptionsFor,
+  gamePoolFor,
   nextPlayWord,
   playWordsForLetter,
   type PlayWord,
@@ -15,7 +15,7 @@ import { findWordVideo } from '@/lib/content/word-videos'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
-import { toTraditional } from '@/lib/i18n/traditional'
+import { toTraditional, toTraditionalDeep } from '@/lib/i18n/traditional'
 import { pageGraph } from '@/lib/seo/schema'
 
 export const dynamicParams = false
@@ -30,12 +30,12 @@ export function generateStaticParams() {
 
 const COPY = {
   en: {
-    title: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Free Listen & Tap Game for Kids Ages 2–6`,
+    title: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – 9 Free Word Adventure Games for Kids Ages 2–6`,
     description: (w: PlayWord) =>
-      `The word "${w.slug}" (${w.ipa}) means ${w.zh} in Chinese. Play the free listen-and-tap game for ages 2–6: hear "${w.slug}", tap the matching picture, and learn it in the sentence "${w.exampleEn}"`,
-    h1: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Listen & Tap Game for Ages 2–6`,
+      `The word "${w.slug}" (${w.ipa}) means ${w.zh} in Chinese. Play 9 free word adventure games for ages 2–6: meet the word, listen and find, spell it, memory match, sort it, rescue the crab, and beat the Sentence Boss with "${w.exampleEn}"`,
+    h1: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Word Adventure Games for Ages 2–6`,
     definition: (w: PlayWord) =>
-      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Tap Listen below, then tap the picture that matches "${w.slug}".`,
+      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Play all nine adventure games below — meet the word, listen and find, look and choose, spell it, memory match, sort it, rescue time, word puzzle, and the Sentence Boss — and collect the "${w.slug}" word card.`,
     listen: 'Listen: "{word}"',
     hint: 'Tap Listen, then tap the picture for "{word}".',
     wrong: 'Almost! Tap the picture for "{word}".',
@@ -44,6 +44,42 @@ const COPY = {
     next: 'Next: {word}',
     stars: 'Stars',
     ages: 'Ages 2–6 · Tap to play',
+    game: {
+      stars: 'Stars',
+      ages: 'Ages 2–6 · 9 games',
+      modes: {
+        meet: 'Meet',
+        listen: 'Listen & Find',
+        pick: 'Look & Choose',
+        spell: 'Spell It',
+        memory: 'Memory',
+        sort: 'Sort It',
+        rescue: 'Rescue!',
+        puzzle: 'Puzzle',
+        boss: 'Sentence Boss',
+      },
+      meetHint: 'Meet the new word! Tap the card to hear it.',
+      meetDone: 'Got it!',
+      listen: 'Listen: "{word}"',
+      listenHint: 'Tap Listen, then tap the picture for "{word}".',
+      pickHint: 'Which word is this picture?',
+      spellHint: 'Tap the letters to spell "{word}".',
+      memoryHint: 'Find the pairs!',
+      sortHint: 'Drag each picture into its letter basket — or tap a picture, then tap a basket.',
+      rescueHint: 'Quick! Help the little crab!',
+      rescued: 'Rescued!',
+      puzzleHint: 'What does Sui need?',
+      bossHint: 'Beat the Grumpy Cloud! Tap the words in order.',
+      bossDown: 'The cloud is happy again!',
+      great: '🎉 Great job!',
+      tryAgain: 'Almost! Try again!',
+      nextMode: 'Next game',
+      playAgain: 'Play Again',
+      nextWord: 'Next: {word}',
+      cardCollected: 'You collected the "{word}" card!',
+      fullAdventure: 'Full Word Adventure map',
+      tapBasket: 'Now tap the right basket!',
+    },
     factsTitle: (w: PlayWord) => `About the word "${w.slug}"`,
     pronunciation: 'Pronunciation (IPA)',
     phonics: 'Phonics chunks',
@@ -53,13 +89,13 @@ const COPY = {
     exampleTitle: 'Example sentence',
     howTitle: (w: PlayWord) => `How to play and teach "${w.slug}"`,
     howSteps: (w: PlayWord) =>
-      `1. Tap the Listen button so your child hears "${w.slug}" spoken slowly and clearly. 2. Ask your child to tap the matching picture card — big buttons, no dragging, no reading needed. 3. Celebrate the star, then say the example sentence together: "${w.exampleEn}"`,
+      `Start with Meet the Word so your child hears "${w.slug}" spoken slowly, then play through the nine adventure games: listen and find the picture, look and choose the word, spell it with letter tiles, flip memory pairs, sort pictures into letter baskets, rescue the crab against the clock, solve the word puzzle, and beat the Grumpy Cloud Sentence Boss by building "${w.exampleEn}" Big buttons, tap-to-hear audio, and a star for every game — finish all nine to collect the "${w.slug}" card.`,
     rhymes: (w: PlayWord) => `Rhyming words to try next: ${w.rhymes.join(', ')}.`,
     faqTitle: (w: PlayWord) => `Parent FAQ: teaching "${w.slug}" to ages 2–6`,
     faqs: (w: PlayWord) => [
       {
         question: `How do you teach the word "${w.slug}" to a 2–6 year old?`,
-        answer: `Play the pronunciation ${w.ipa}, show a clear picture, and repeat a short sentence such as "${w.exampleEn}" during daily routines. The listen-and-tap game above pairs the sound with the picture so toddlers connect the word to its meaning (${w.zh}) without needing to read.`,
+        answer: `Play the pronunciation ${w.ipa}, show a clear picture, and repeat a short sentence such as "${w.exampleEn}" during daily routines. The nine adventure games above pair the sound, picture, spelling and sentence so toddlers connect "${w.slug}" to its meaning (${w.zh}) step by step, without needing to read first.`,
       },
       {
         question: `How is "${w.slug}" pronounced?`,
@@ -68,7 +104,7 @@ const COPY = {
       {
         question: `Is the "${w.slug}" game on EnWords free and safe for young children?`,
         answer:
-          'Yes. It runs in the browser with no sign-up, no ads and no behavioural tracking; stars and progress are saved only on your own device. The game is AI-assisted content, labelled as such, and checked by a person.',
+          'Yes. All nine games run in the browser with no sign-up, no ads and no behavioural tracking; stars, progress and collected cards are saved only on your own device. The game is AI-assisted content, labelled as such, and checked by a person.',
       },
     ],
     keepTitle: 'Keep learning on EnWords',
@@ -82,12 +118,12 @@ const COPY = {
       'This game page is AI-assisted content, labelled as AI-generated where platforms provide that label, and checked by a person. No ads, no sign-up, no tracking; progress stays on your device.',
   },
   zh: {
-    title: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁免费听音点选小游戏`,
+    title: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁免费单词大冒险 9 种玩法`,
     description: (w: PlayWord) =>
-      `英文单词 ${w.slug} 读作 ${w.ipa}，中文意思是「${w.zh}」。免费听音点选小游戏，适合 2–6 岁：听一听 ${w.slug}，点对图片，再学例句「${w.exampleEn}」`,
-    h1: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁听音点选小游戏`,
+      `英文单词 ${w.slug} 读作 ${w.ipa}，中文意思是「${w.zh}」。免费单词大冒险，适合 2–6 岁：认识新词、听音找物、看图选词、拼一拼、记忆翻牌、分类拖拽、限时救援、用词解谜、造句 Boss，最后集齐 ${w.slug} 单词卡。`,
+    h1: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁单词大冒险`,
     definition: (w: PlayWord) =>
-      `${w.slug} 是英文单词，读作 ${w.ipa}，中文意思是「${w.zh}」。小孩子学这个词最好的办法是听它用在短句里：「${w.exampleEn}」${w.exampleZh ? `（${w.exampleZh}）` : ''}点下面的「听一听」，再点出和 ${w.slug} 对应的图片。`,
+      `${w.slug} 是英文单词，读作 ${w.ipa}，中文意思是「${w.zh}」。小孩子学这个词最好的办法是听它用在短句里：「${w.exampleEn}」${w.exampleZh ? `（${w.exampleZh}）` : ''}玩下面的 9 种大冒险玩法：认识新词、听音找物、看图选词、拼一拼、记忆翻牌、分类拖拽、限时救援、用词解谜、造句 Boss，集齐 ${w.slug} 单词卡。`,
     listen: '听一听：{word}',
     hint: '先点「听一听」，再点出 {word} 的图片。',
     wrong: '差一点！点出 {word} 的图片。',
@@ -96,6 +132,42 @@ const COPY = {
     next: '下一个：{word}',
     stars: '星星',
     ages: '2–6 岁 · 点一点就能玩',
+    game: {
+      stars: '星星',
+      ages: '2–6 岁 · 9 种玩法',
+      modes: {
+        meet: '认识新词',
+        listen: '听音找物',
+        pick: '看图选词',
+        spell: '拼一拼',
+        memory: '记忆翻牌',
+        sort: '分类拖拽',
+        rescue: '限时救援',
+        puzzle: '用词解谜',
+        boss: '造句Boss',
+      },
+      meetHint: '认识新词！点一点卡片听发音。',
+      meetDone: '学会啦',
+      listen: '听一听：{word}',
+      listenHint: '先点「听一听」，再点出 {word} 的图片。',
+      pickHint: '这张图片是哪个单词？',
+      spellHint: '点一点字母，拼出 {word}。',
+      memoryHint: '找出一对对！',
+      sortHint: '把图片拖进对应字母的篮子——也可以先点图片，再点篮子。',
+      rescueHint: '快！救救小螃蟹！',
+      rescued: '救出来啦！',
+      puzzleHint: '瑞瑞需要什么？',
+      bossHint: '打败生气云！按顺序点单词造句。',
+      bossDown: '云朵又开心啦！',
+      great: '🎉 太棒了！',
+      tryAgain: '差一点！再试一次！',
+      nextMode: '下一关',
+      playAgain: '再玩一次',
+      nextWord: '下一个：{word}',
+      cardCollected: '集到 {word} 单词卡啦！',
+      fullAdventure: '完整单词大冒险地图',
+      tapBasket: '再点对的篮子！',
+    },
     factsTitle: (w: PlayWord) => `关于单词 ${w.slug}`,
     pronunciation: '发音（音标）',
     phonics: '自然拼读拆分',
@@ -105,13 +177,13 @@ const COPY = {
     exampleTitle: '例句',
     howTitle: (w: PlayWord) => `怎么玩、怎么教 ${w.slug}`,
     howSteps: (w: PlayWord) =>
-      `1. 点「听一听」，让孩子慢慢听清 ${w.slug} 的发音。2. 让孩子点出对应的图片卡——按钮很大，不用拖拽，不用识字。3. 拿到星星后一起读例句：「${w.exampleEn}」`,
+      `先玩「认识新词」，让孩子慢慢听清 ${w.slug} 的发音，再依次玩听音找物、看图选词、拼一拼、记忆翻牌、分类拖拽、限时救援、用词解谜，最后在造句 Boss 里拼出例句「${w.exampleEn}」打败生气云。按钮很大，点一点就发声，每过一关得一颗星，9 关全过集齐 ${w.slug} 单词卡。`,
     rhymes: (w: PlayWord) => `接着可以练押韵词：${w.rhymes.join('、')}。`,
     faqTitle: (w: PlayWord) => `家长常见问题：怎么教 2–6 岁孩子 ${w.slug}`,
     faqs: (w: PlayWord) => [
       {
         question: `怎么教 2–6 岁孩子学单词 ${w.slug}？`,
-        answer: `先播放发音 ${w.ipa}，给孩子看清楚的图片，再在日常生活中重复短句「${w.exampleEn}」。上面的听音点选游戏把声音和图片配在一起，孩子不用识字就能把 ${w.slug} 和意思「${w.zh}」连起来。`,
+        answer: `先播放发音 ${w.ipa}，给孩子看清楚的图片，再在日常生活中重复短句「${w.exampleEn}」。上面的 9 种大冒险玩法把声音、图片、拼写和句子一步步配在一起，孩子不用先识字就能把 ${w.slug} 和意思「${w.zh}」连起来。`,
       },
       {
         question: `${w.slug} 怎么读？`,
@@ -120,7 +192,7 @@ const COPY = {
       {
         question: `EnWords 的 ${w.slug} 小游戏免费吗？对小孩子安全吗？`,
         answer:
-          '免费。直接在浏览器里玩，不用注册、没有广告、没有行为追踪；星星和进度只存在你自己的设备上。游戏为 AI 辅助生成内容，已按规则标注，并经人工核对。',
+          '免费。9 种玩法直接在浏览器里玩，不用注册、没有广告、没有行为追踪；星星、进度和集到的单词卡只存在你自己的设备上。游戏为 AI 辅助生成内容，已按规则标注，并经人工核对。',
       },
     ],
     keepTitle: '在 EnWords 继续学',
@@ -171,7 +243,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
   const zh = localizedZh(word, locale)
   const displayWord: PlayWord = { ...word, zh }
   const next = nextPlayWord(word.slug)
-  const options = gameOptionsFor(word)
+  const pool = gamePoolFor(word)
   const sameLetter = playWordsForLetter(word.letter).filter((item) => item.slug !== word.slug).slice(0, 8)
   const video = findWordVideo(word.slug)
   const watchLinks = [
@@ -229,31 +301,28 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
       </header>
 
       <div className="mt-8">
-        <WordTapGame
-          targetSlug={word.slug}
-          targetWord={word.word}
-          targetZh={zh}
-          exampleEn={word.exampleEn}
-          options={options.map((option) => ({
-            slug: option.slug,
-            word: option.word,
-            emoji: option.emoji,
-            image: option.image,
-            letter: option.letter,
+        <PlayAdventureGame
+          target={{
+            slug: word.slug,
+            word: word.word,
+            zh,
+            emoji: word.emoji,
+            image: word.image,
+            letter: word.letter,
+            exampleEn: word.exampleEn,
+          }}
+          pool={pool.map((item) => ({
+            slug: item.slug,
+            word: item.word,
+            zh: locale === 'zh-hant' ? item.zht : item.zh,
+            emoji: item.emoji,
+            image: item.image,
+            letter: item.letter,
+            exampleEn: item.exampleEn,
           }))}
-          nextSlug={next.slug}
           nextWord={next.word}
           nextHref={localePath(locale, `/play/${next.slug}`)}
-          labels={{
-            listen: t(copy.listen),
-            hint: t(copy.hint),
-            wrong: t(copy.wrong),
-            solved: t(copy.solved),
-            playAgain: t(copy.playAgain),
-            next: t(copy.next),
-            stars: t(copy.stars),
-            ages: t(copy.ages),
-          }}
+          labels={locale === 'zh-hant' ? toTraditionalDeep(copy.game) : copy.game}
         />
       </div>
 

@@ -152,3 +152,31 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
     .sort((a, b) => a.key - b.key)
     .map((entry) => entry.word)
 }
+
+/**
+ * Word pool for the full adventure game modes (memory, sorting, rescue):
+ * the target first, then its listen-and-tap options, then deterministic
+ * neighbours — picture-cued words (emoji or cartoon image) preferred so
+ * cards are recognisable. Stable across rebuilds.
+ */
+export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
+  const picked: PlayWord[] = [target]
+  const seen = new Set([target.slug])
+  const tryAdd = (candidate: PlayWord | undefined) => {
+    if (candidate && !seen.has(candidate.slug) && picked.length < count) {
+      picked.push(candidate)
+      seen.add(candidate.slug)
+    }
+  }
+  for (const option of gameOptionsFor(target)) tryAdd(option)
+  for (const slug of target.distractors) tryAdd(bySlug.get(slug))
+  const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
+  const pictured = PLAY_WORDS.filter((word) => word.emoji || word.image)
+  for (let i = 1; picked.length < count && i <= pictured.length; i += 1) {
+    tryAdd(pictured[(start + i * 13) % pictured.length])
+  }
+  for (let i = 1; picked.length < count && i <= PLAY_WORDS.length; i += 1) {
+    tryAdd(PLAY_WORDS[(start + i * 7) % PLAY_WORDS.length])
+  }
+  return picked
+}
