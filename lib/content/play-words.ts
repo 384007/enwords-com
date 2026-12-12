@@ -7,6 +7,8 @@
 // one row in either source + redeploy; pages and sitemap regenerate.
 import gameWords from './game-words.json'
 import wordImages from './word-images.json'
+import wordPinyin from './word-pinyin.json'
+import wordHomophones from './word-homophones.json'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
 import type { Letter } from '@/lib/letters'
 
@@ -18,6 +20,12 @@ export type PlayWord = {
   ipa: string
   zh: string
   zht: string
+  /** Tone-marked pinyin of zh, e.g. 'píng guǒ' (Learn Chinese mode). */
+  pinyin: string
+  /** Pinyin without tones/spaces, e.g. 'pingguo' (spell tiles). */
+  pinyinPlain: string
+  /** Pinyin initial letter, e.g. 'P' (sorting baskets). */
+  pinyinInitial: string
   /** Picture cue for the tap cards; null falls back to a letter tile. */
   emoji: string | null
   /** Cartoon word-card image (game style); preferred over emoji. */
@@ -29,6 +37,12 @@ export type PlayWord = {
   rhymes: string[]
   mnemonicZh: string | null
   mnemonicZht: string | null
+  /** Chinese homophone of the English word, e.g. '米克斯' for mix. */
+  zhHomo: string
+  /** English homophone of the Chinese word, e.g. 'hoon-huh' for 混合. */
+  enHomo: string
+  /** English homophone memory sentence for Learn Chinese mode. */
+  enMnemonic: string
   /** Preferred wrong-answer slugs from the game bank (may be empty). */
   distractors: string[]
   /** True when the word also has a /words/<word> video page. */
@@ -41,6 +55,15 @@ type GameWordRow = (typeof gameWords)[number]
 const capitalize = (slug: string) => slug.charAt(0).toUpperCase() + slug.slice(1)
 const letterOf = (slug: string) => slug.replace(/[^a-z]/g, '').charAt(0).toUpperCase() as Letter
 
+
+type PinyinRow = { pinyin: string; plain: string; initial: string }
+type HomophoneRow = { zhHomo: string; zhMnemonic: string; enHomo: string; enMnemonic: string }
+const homophoneFor = (slug: string): HomophoneRow =>
+  (wordHomophones as Record<string, HomophoneRow>)[slug] ??
+  { zhHomo: '', zhMnemonic: '', enHomo: '', enMnemonic: '' }
+const pinyinFor = (slug: string): PinyinRow =>
+  (wordPinyin as Record<string, PinyinRow>)[slug] ?? { pinyin: '', plain: slug, initial: letterOf(slug) }
+
 const bySlug = new Map<string, PlayWord>()
 
 for (const row of gameWords as GameWordRow[]) {
@@ -51,6 +74,9 @@ for (const row of gameWords as GameWordRow[]) {
     ipa: row.ipa,
     zh: row.zh,
     zht: row.zht,
+    pinyin: pinyinFor(row.slug).pinyin,
+    pinyinPlain: pinyinFor(row.slug).plain,
+    pinyinInitial: pinyinFor(row.slug).initial,
     emoji: row.emoji || null,
     image: (wordImages as Record<string, string>)[row.slug] ?? null,
     exampleEn: row.exampleEn,
@@ -58,7 +84,10 @@ for (const row of gameWords as GameWordRow[]) {
     exampleZht: row.exampleZht || null,
     phonics: row.phonics || null,
     rhymes: row.rhymes,
-    mnemonicZh: row.mnemonicZh || null,
+    mnemonicZh: homophoneFor(row.slug).zhMnemonic || row.mnemonicZh || null,
+    zhHomo: homophoneFor(row.slug).zhHomo,
+    enHomo: homophoneFor(row.slug).enHomo,
+    enMnemonic: homophoneFor(row.slug).enMnemonic,
     mnemonicZht: row.mnemonicZht || null,
     distractors: row.distractors,
     hasVideoPage: hasWordPage(row.slug),
@@ -83,6 +112,9 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         ipa: row.ipa,
         zh: row.zh,
         zht: row.zh,
+        pinyin: pinyinFor(row.word).pinyin,
+        pinyinPlain: pinyinFor(row.word).plain,
+        pinyinInitial: pinyinFor(row.word).initial,
         emoji: null,
         image: (wordImages as Record<string, string>)[row.word] ?? null,
         exampleEn: row.example,
@@ -90,8 +122,11 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         exampleZht: null,
         phonics: null,
         rhymes: [],
-        mnemonicZh: null,
+        mnemonicZh: homophoneFor(row.word).zhMnemonic || null,
         mnemonicZht: null,
+        zhHomo: homophoneFor(row.word).zhHomo,
+        enHomo: homophoneFor(row.word).enHomo,
+        enMnemonic: homophoneFor(row.word).enMnemonic,
         distractors: [],
         hasVideoPage: hasWordPage(row.word),
         source: 'site',

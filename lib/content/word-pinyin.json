@@ -1,0 +1,3617 @@
+{
+ "abode": {
+  "initial": "Z",
+  "pinyin": "zhù suǒ",
+  "plain": "zhusuo"
+ },
+ "acai": {
+  "initial": "B",
+  "pinyin": "bā xī méi",
+  "plain": "baximei"
+ },
+ "acorn": {
+  "initial": "X",
+  "pinyin": "xiàng guǒ",
+  "plain": "xiangguo"
+ },
+ "addax": {
+  "initial": "W",
+  "pinyin": "wān jiǎo líng yáng",
+  "plain": "wanjiaolingyang"
+ },
+ "ahem": {
+  "initial": "A",
+  "pinyin": "a hēng",
+  "plain": "aheng"
+ },
+ "ahoy": {
+  "initial": "W",
+  "pinyin": "wèi",
+  "plain": "wei"
+ },
+ "air": {
+  "initial": "K",
+  "pinyin": "kōng qì",
+  "plain": "kongqi"
+ },
+ "ait": {
+  "initial": "X",
+  "pinyin": "xiǎo dǎo",
+  "plain": "xiaodao"
+ },
+ "alarm": {
+  "initial": "N",
+  "pinyin": "nào zhōng",
+  "plain": "naozhong"
+ },
+ "album": {
+  "initial": "X",
+  "pinyin": "xiàng cè",
+  "plain": "xiangce"
+ },
+ "alder": {
+  "initial": "Q",
+  "pinyin": "qī mù",
+  "plain": "qimu"
+ },
+ "aloe": {
+  "initial": "L",
+  "pinyin": "lú huì",
+  "plain": "luhui"
+ },
+ "alpaca": {
+  "initial": "Y",
+  "pinyin": "yáng tuó",
+  "plain": "yangtuo"
+ },
+ "anchor": {
+  "initial": "M",
+  "pinyin": "máo",
+  "plain": "mao"
+ },
+ "angry": {
+  "initial": "S",
+  "pinyin": "shēng qì",
+  "plain": "shengqi"
+ },
+ "ant": {
+  "initial": "M",
+  "pinyin": "mǎ yǐ",
+  "plain": "mayi"
+ },
+ "ape": {
+  "initial": "Y",
+  "pinyin": "yuán",
+  "plain": "yuan"
+ },
+ "apex": {
+  "initial": "D",
+  "pinyin": "dǐng diǎn",
+  "plain": "dingdian"
+ },
+ "apple": {
+  "initial": "P",
+  "pinyin": "píng guǒ",
+  "plain": "pingguo"
+ },
+ "apricot": {
+  "initial": "X",
+  "pinyin": "xìng",
+  "plain": "xing"
+ },
+ "apron": {
+  "initial": "W",
+  "pinyin": "wéi qún",
+  "plain": "weiqun"
+ },
+ "arbor": {
+  "initial": "P",
+  "pinyin": "péng jià",
+  "plain": "pengjia"
+ },
+ "arena": {
+  "initial": "J",
+  "pinyin": "jìng jì chǎng",
+  "plain": "jingjichang"
+ },
+ "arm": {
+  "initial": "S",
+  "pinyin": "shǒu bì",
+  "plain": "shoubi"
+ },
+ "art": {
+  "initial": "Y",
+  "pinyin": "yì shù",
+  "plain": "yishu"
+ },
+ "ash": {
+  "initial": "H",
+  "pinyin": "huī jìn",
+  "plain": "huijin"
+ },
+ "aunt": {
+  "initial": "A",
+  "pinyin": "ā yí",
+  "plain": "ayi"
+ },
+ "axe": {
+  "initial": "F",
+  "pinyin": "fǔ tóu",
+  "plain": "futou"
+ },
+ "baby": {
+  "initial": "B",
+  "pinyin": "bǎo bǎo",
+  "plain": "baobao"
+ },
+ "badger": {
+  "initial": "H",
+  "pinyin": "huān",
+  "plain": "huan"
+ },
+ "bag": {
+  "initial": "S",
+  "pinyin": "shū bāo",
+  "plain": "shubao"
+ },
+ "bait": {
+  "initial": "Y",
+  "pinyin": "yú ěr",
+  "plain": "yuer"
+ },
+ "bake": {
+  "initial": "K",
+  "pinyin": "kǎo",
+  "plain": "kao"
+ },
+ "ball": {
+  "initial": "Q",
+  "pinyin": "qiú",
+  "plain": "qiu"
+ },
+ "balloon": {
+  "initial": "Q",
+  "pinyin": "qì qiú",
+  "plain": "qiqiu"
+ },
+ "banana": {
+  "initial": "X",
+  "pinyin": "xiāng jiāo",
+  "plain": "xiangjiao"
+ },
+ "banjo": {
+  "initial": "B",
+  "pinyin": "bān zhuó qín",
+  "plain": "banzhuoqin"
+ },
+ "bat": {
+  "initial": "B",
+  "pinyin": "biān fú",
+  "plain": "bianfu"
+ },
+ "bath": {
+  "initial": "X",
+  "pinyin": "xǐ zǎo",
+  "plain": "xizao"
+ },
+ "beach": {
+  "initial": "S",
+  "pinyin": "shā tān",
+  "plain": "shatan"
+ },
+ "bear": {
+  "initial": "X",
+  "pinyin": "xióng",
+  "plain": "xiong"
+ },
+ "bed": {
+  "initial": "C",
+  "pinyin": "chuáng",
+  "plain": "chuang"
+ },
+ "bee": {
+  "initial": "M",
+  "pinyin": "mì fēng",
+  "plain": "mifeng"
+ },
+ "beet": {
+  "initial": "T",
+  "pinyin": "tián cài",
+  "plain": "tiancai"
+ },
+ "bell": {
+  "initial": "L",
+  "pinyin": "líng dāng",
+  "plain": "lingdang"
+ },
+ "belt": {
+  "initial": "Y",
+  "pinyin": "yāo dài",
+  "plain": "yaodai"
+ },
+ "bike": {
+  "initial": "Z",
+  "pinyin": "zì xíng chē",
+  "plain": "zixingche"
+ },
+ "bin": {
+  "initial": "L",
+  "pinyin": "lā jī tǒng",
+  "plain": "lajitong"
+ },
+ "bird": {
+  "initial": "X",
+  "pinyin": "xiǎo niǎo",
+  "plain": "xiaoniao"
+ },
+ "bison": {
+  "initial": "Y",
+  "pinyin": "yě niú",
+  "plain": "yeniu"
+ },
+ "black": {
+  "initial": "H",
+  "pinyin": "hēi sè",
+  "plain": "heise"
+ },
+ "block": {
+  "initial": "J",
+  "pinyin": "jī mù",
+  "plain": "jimu"
+ },
+ "blue": {
+  "initial": "L",
+  "pinyin": "lán sè",
+  "plain": "lanse"
+ },
+ "blush": {
+  "initial": "L",
+  "pinyin": "liǎn hóng",
+  "plain": "lianhong"
+ },
+ "boat": {
+  "initial": "X",
+  "pinyin": "xiǎo chuán",
+  "plain": "xiaochuan"
+ },
+ "bog": {
+  "initial": "Z",
+  "pinyin": "zhǎo zé",
+  "plain": "zhaoze"
+ },
+ "bone": {
+  "initial": "G",
+  "pinyin": "gǔ tou",
+  "plain": "gutou"
+ },
+ "bongo": {
+  "initial": "B",
+  "pinyin": "bāng gē gǔ",
+  "plain": "banggegu"
+ },
+ "book": {
+  "initial": "S",
+  "pinyin": "shū",
+  "plain": "shu"
+ },
+ "boot": {
+  "initial": "X",
+  "pinyin": "xuē zi",
+  "plain": "xuezi"
+ },
+ "bop": {
+  "initial": "Q",
+  "pinyin": "qīng dǎ",
+  "plain": "qingda"
+ },
+ "bowl": {
+  "initial": "W",
+  "pinyin": "wǎn",
+  "plain": "wan"
+ },
+ "box": {
+  "initial": "H",
+  "pinyin": "hé zi",
+  "plain": "hezi"
+ },
+ "bread": {
+  "initial": "M",
+  "pinyin": "miàn bāo",
+  "plain": "mianbao"
+ },
+ "broccoli": {
+  "initial": "X",
+  "pinyin": "xī lán huā",
+  "plain": "xilanhua"
+ },
+ "brother": {
+  "initial": "G",
+  "pinyin": "gē gē",
+  "plain": "gege"
+ },
+ "brown": {
+  "initial": "Z",
+  "pinyin": "zōng sè",
+  "plain": "zongse"
+ },
+ "brush": {
+  "initial": "H",
+  "pinyin": "huà bǐ",
+  "plain": "huabi"
+ },
+ "bubble": {
+  "initial": "P",
+  "pinyin": "pào pào",
+  "plain": "paopao"
+ },
+ "bulb": {
+  "initial": "D",
+  "pinyin": "dēng pào",
+  "plain": "dengpao"
+ },
+ "bunk": {
+  "initial": "S",
+  "pinyin": "shuāng céng chuáng",
+  "plain": "shuangcengchuang"
+ },
+ "burger": {
+  "initial": "H",
+  "pinyin": "hàn bǎo",
+  "plain": "hanbao"
+ },
+ "bus": {
+  "initial": "G",
+  "pinyin": "gōng jiāo chē",
+  "plain": "gongjiaoche"
+ },
+ "butter": {
+  "initial": "H",
+  "pinyin": "huáng yóu",
+  "plain": "huangyou"
+ },
+ "butterfly": {
+  "initial": "H",
+  "pinyin": "hú dié",
+  "plain": "hudie"
+ },
+ "buy": {
+  "initial": "M",
+  "pinyin": "mǎi",
+  "plain": "mai"
+ },
+ "bye": {
+  "initial": "Z",
+  "pinyin": "zài jiàn",
+  "plain": "zaijian"
+ },
+ "cactus": {
+  "initial": "X",
+  "pinyin": "xiān rén zhǎng",
+  "plain": "xianrenzhang"
+ },
+ "cake": {
+  "initial": "D",
+  "pinyin": "dàn gāo",
+  "plain": "dangao"
+ },
+ "camel": {
+  "initial": "L",
+  "pinyin": "luò tuó",
+  "plain": "luotuo"
+ },
+ "can": {
+  "initial": "T",
+  "pinyin": "tiě guàn",
+  "plain": "tieguan"
+ },
+ "candy": {
+  "initial": "T",
+  "pinyin": "táng guǒ",
+  "plain": "tangguo"
+ },
+ "cane": {
+  "initial": "G",
+  "pinyin": "guǎi zhàng",
+  "plain": "guaizhang"
+ },
+ "cap": {
+  "initial": "Y",
+  "pinyin": "yā shé mào",
+  "plain": "yashemao"
+ },
+ "cape": {
+  "initial": "D",
+  "pinyin": "dǒu péng",
+  "plain": "doupeng"
+ },
+ "car": {
+  "initial": "X",
+  "pinyin": "xiǎo qì chē",
+  "plain": "xiaoqiche"
+ },
+ "carrot": {
+  "initial": "H",
+  "pinyin": "hú luó bo",
+  "plain": "huluobo"
+ },
+ "cat": {
+  "initial": "X",
+  "pinyin": "xiǎo māo",
+  "plain": "xiaomao"
+ },
+ "cave": {
+  "initial": "S",
+  "pinyin": "shān dòng",
+  "plain": "shandong"
+ },
+ "caw": {
+  "initial": "G",
+  "pinyin": "guā guā jiào",
+  "plain": "guaguajiao"
+ },
+ "chair": {
+  "initial": "Y",
+  "pinyin": "yǐ zi",
+  "plain": "yizi"
+ },
+ "cheese": {
+  "initial": "N",
+  "pinyin": "nǎi lào",
+  "plain": "nailao"
+ },
+ "chef": {
+  "initial": "C",
+  "pinyin": "chú shī",
+  "plain": "chushi"
+ },
+ "cherry": {
+  "initial": "Y",
+  "pinyin": "yīng táo",
+  "plain": "yingtao"
+ },
+ "chicken": {
+  "initial": "J",
+  "pinyin": "jī",
+  "plain": "ji"
+ },
+ "chimp": {
+  "initial": "H",
+  "pinyin": "hēi xīng xīng",
+  "plain": "heixingxing"
+ },
+ "chocolate": {
+  "initial": "Q",
+  "pinyin": "qiǎo kè lì",
+  "plain": "qiaokeli"
+ },
+ "circle": {
+  "initial": "Y",
+  "pinyin": "yuán xíng",
+  "plain": "yuanxing"
+ },
+ "clam": {
+  "initial": "G",
+  "pinyin": "gé lí",
+  "plain": "geli"
+ },
+ "clap": {
+  "initial": "P",
+  "pinyin": "pāi shǒu",
+  "plain": "paishou"
+ },
+ "climb": {
+  "initial": "P",
+  "pinyin": "pá",
+  "plain": "pa"
+ },
+ "clock": {
+  "initial": "S",
+  "pinyin": "shí zhōng",
+  "plain": "shizhong"
+ },
+ "cloud": {
+  "initial": "Y",
+  "pinyin": "yún",
+  "plain": "yun"
+ },
+ "clown": {
+  "initial": "X",
+  "pinyin": "xiǎo chǒu",
+  "plain": "xiaochou"
+ },
+ "cob": {
+  "initial": "Y",
+  "pinyin": "yù mǐ bàng",
+  "plain": "yumibang"
+ },
+ "coconut": {
+  "initial": "Y",
+  "pinyin": "yē zi",
+  "plain": "yezi"
+ },
+ "cod": {
+  "initial": "X",
+  "pinyin": "xuě yú",
+  "plain": "xueyu"
+ },
+ "coil": {
+  "initial": "X",
+  "pinyin": "xiàn quān",
+  "plain": "xianquan"
+ },
+ "cold": {
+  "initial": "L",
+  "pinyin": "lěng",
+  "plain": "leng"
+ },
+ "comet": {
+  "initial": "H",
+  "pinyin": "huì xīng",
+  "plain": "huixing"
+ },
+ "computer": {
+  "initial": "D",
+  "pinyin": "diàn nǎo",
+  "plain": "diannao"
+ },
+ "coo": {
+  "initial": "G",
+  "pinyin": "gū gū jiào",
+  "plain": "gugujiao"
+ },
+ "cookie": {
+  "initial": "B",
+  "pinyin": "bǐng gān",
+  "plain": "binggan"
+ },
+ "cork": {
+  "initial": "R",
+  "pinyin": "ruǎn mù sāi",
+  "plain": "ruanmusai"
+ },
+ "corn": {
+  "initial": "Y",
+  "pinyin": "yù mǐ",
+  "plain": "yumi"
+ },
+ "cot": {
+  "initial": "X",
+  "pinyin": "xiǎo chuáng",
+  "plain": "xiaochuang"
+ },
+ "count": {
+  "initial": "S",
+  "pinyin": "shǔ shù",
+  "plain": "shushu"
+ },
+ "cow": {
+  "initial": "N",
+  "pinyin": "nǎi niú",
+  "plain": "nainiu"
+ },
+ "crab": {
+  "initial": "P",
+  "pinyin": "páng xiè",
+  "plain": "pangxie"
+ },
+ "crayon": {
+  "initial": "L",
+  "pinyin": "là bǐ",
+  "plain": "labi"
+ },
+ "crocodile": {
+  "initial": "E",
+  "pinyin": "è yú",
+  "plain": "eyu"
+ },
+ "crown": {
+  "initial": "H",
+  "pinyin": "huáng guān",
+  "plain": "huangguan"
+ },
+ "cub": {
+  "initial": "Y",
+  "pinyin": "yòu zǎi",
+  "plain": "youzai"
+ },
+ "cup": {
+  "initial": "B",
+  "pinyin": "bēi zi",
+  "plain": "beizi"
+ },
+ "dad": {
+  "initial": "B",
+  "pinyin": "bà bà",
+  "plain": "baba"
+ },
+ "dam": {
+  "initial": "S",
+  "pinyin": "shuǐ bà",
+  "plain": "shuiba"
+ },
+ "dance": {
+  "initial": "T",
+  "pinyin": "tiào wǔ",
+  "plain": "tiaowu"
+ },
+ "day": {
+  "initial": "B",
+  "pinyin": "bái tiān",
+  "plain": "baitian"
+ },
+ "decal": {
+  "initial": "T",
+  "pinyin": "tiē zhǐ",
+  "plain": "tiezhi"
+ },
+ "deer": {
+  "initial": "X",
+  "pinyin": "xiǎo lù",
+  "plain": "xiaolu"
+ },
+ "deli": {
+  "initial": "S",
+  "pinyin": "shú shí diàn",
+  "plain": "shushidian"
+ },
+ "dent": {
+  "initial": "A",
+  "pinyin": "āo hén",
+  "plain": "aohen"
+ },
+ "desert": {
+  "initial": "S",
+  "pinyin": "shā mò",
+  "plain": "shamo"
+ },
+ "diary": {
+  "initial": "R",
+  "pinyin": "rì jì",
+  "plain": "riji"
+ },
+ "dice": {
+  "initial": "T",
+  "pinyin": "tóu zi",
+  "plain": "touzi"
+ },
+ "dig": {
+  "initial": "W",
+  "pinyin": "wā",
+  "plain": "wa"
+ },
+ "dill": {
+  "initial": "S",
+  "pinyin": "shí luó",
+  "plain": "shiluo"
+ },
+ "dime": {
+  "initial": "Y",
+  "pinyin": "yī jiǎo",
+  "plain": "yijiao"
+ },
+ "dino": {
+  "initial": "K",
+  "pinyin": "kǒng lóng",
+  "plain": "konglong"
+ },
+ "dinosaur": {
+  "initial": "K",
+  "pinyin": "kǒng lóng",
+  "plain": "konglong"
+ },
+ "dip": {
+  "initial": "Z",
+  "pinyin": "zhàn",
+  "plain": "zhan"
+ },
+ "dish": {
+  "initial": "P",
+  "pinyin": "pán zi",
+  "plain": "panzi"
+ },
+ "dog": {
+  "initial": "X",
+  "pinyin": "xiǎo gǒu",
+  "plain": "xiaogou"
+ },
+ "doll": {
+  "initial": "W",
+  "pinyin": "wá wá",
+  "plain": "wawa"
+ },
+ "dolphin": {
+  "initial": "H",
+  "pinyin": "hǎi tún",
+  "plain": "haitun"
+ },
+ "donut": {
+  "initial": "T",
+  "pinyin": "tián tián quān",
+  "plain": "tiantianquan"
+ },
+ "door": {
+  "initial": "M",
+  "pinyin": "mén",
+  "plain": "men"
+ },
+ "draw": {
+  "initial": "H",
+  "pinyin": "huà",
+  "plain": "hua"
+ },
+ "dress": {
+  "initial": "Q",
+  "pinyin": "qún zi",
+  "plain": "qunzi"
+ },
+ "drill": {
+  "initial": "D",
+  "pinyin": "diàn zuàn",
+  "plain": "dianzuan"
+ },
+ "drizzle": {
+  "initial": "M",
+  "pinyin": "máo máo yǔ",
+  "plain": "maomaoyu"
+ },
+ "drum": {
+  "initial": "G",
+  "pinyin": "gǔ",
+  "plain": "gu"
+ },
+ "duck": {
+  "initial": "Y",
+  "pinyin": "yā zi",
+  "plain": "yazi"
+ },
+ "dumpling": {
+  "initial": "J",
+  "pinyin": "jiǎo zi",
+  "plain": "jiaozi"
+ },
+ "dune": {
+  "initial": "S",
+  "pinyin": "shā qiū",
+  "plain": "shaqiu"
+ },
+ "dye": {
+  "initial": "R",
+  "pinyin": "rǎn",
+  "plain": "ran"
+ },
+ "eagle": {
+  "initial": "Y",
+  "pinyin": "yīng",
+  "plain": "ying"
+ },
+ "ear": {
+  "initial": "E",
+  "pinyin": "ěr duǒ",
+  "plain": "erduo"
+ },
+ "earth": {
+  "initial": "D",
+  "pinyin": "dì qiú",
+  "plain": "diqiu"
+ },
+ "eat": {
+  "initial": "C",
+  "pinyin": "chī",
+  "plain": "chi"
+ },
+ "ebb": {
+  "initial": "T",
+  "pinyin": "tuì cháo",
+  "plain": "tuichao"
+ },
+ "ebony": {
+  "initial": "W",
+  "pinyin": "wū mù",
+  "plain": "wumu"
+ },
+ "edam": {
+  "initial": "H",
+  "pinyin": "hé lán yuán nǎi lào",
+  "plain": "helanyuannailao"
+ },
+ "eddy": {
+  "initial": "X",
+  "pinyin": "xuán wō",
+  "plain": "xuanwo"
+ },
+ "eek": {
+  "initial": "Y",
+  "pinyin": "ya",
+  "plain": "ya"
+ },
+ "eel": {
+  "initial": "M",
+  "pinyin": "mán yú",
+  "plain": "manyu"
+ },
+ "eft": {
+  "initial": "R",
+  "pinyin": "róng yuán",
+  "plain": "rongyuan"
+ },
+ "egg": {
+  "initial": "J",
+  "pinyin": "jī dàn",
+  "plain": "jidan"
+ },
+ "egret": {
+  "initial": "B",
+  "pinyin": "bái lù",
+  "plain": "bailu"
+ },
+ "eight": {
+  "initial": "B",
+  "pinyin": "bā",
+  "plain": "ba"
+ },
+ "eland": {
+  "initial": "D",
+  "pinyin": "dà líng yáng",
+  "plain": "dalingyang"
+ },
+ "elbow": {
+  "initial": "G",
+  "pinyin": "gē bó zhǒu",
+  "plain": "gebozhou"
+ },
+ "elephant": {
+  "initial": "D",
+  "pinyin": "dà xiàng",
+  "plain": "daxiang"
+ },
+ "elf": {
+  "initial": "J",
+  "pinyin": "jīng líng",
+  "plain": "jingling"
+ },
+ "elk": {
+  "initial": "M",
+  "pinyin": "mí lù",
+  "plain": "milu"
+ },
+ "elm": {
+  "initial": "Y",
+  "pinyin": "yú shù",
+  "plain": "yushu"
+ },
+ "elver": {
+  "initial": "Y",
+  "pinyin": "yòu mán",
+  "plain": "youman"
+ },
+ "enoki": {
+  "initial": "J",
+  "pinyin": "jīn zhēn gū",
+  "plain": "jinzhengu"
+ },
+ "envelope": {
+  "initial": "X",
+  "pinyin": "xìn fēng",
+  "plain": "xinfeng"
+ },
+ "erase": {
+  "initial": "C",
+  "pinyin": "cā diào",
+  "plain": "cadiao"
+ },
+ "etch": {
+  "initial": "K",
+  "pinyin": "kè",
+  "plain": "ke"
+ },
+ "eye": {
+  "initial": "Y",
+  "pinyin": "yǎn jīng",
+  "plain": "yanjing"
+ },
+ "fable": {
+  "initial": "Y",
+  "pinyin": "yù yán",
+  "plain": "yuyan"
+ },
+ "face": {
+  "initial": "L",
+  "pinyin": "liǎn",
+  "plain": "lian"
+ },
+ "family": {
+  "initial": "J",
+  "pinyin": "jiā rén",
+  "plain": "jiaren"
+ },
+ "fang": {
+  "initial": "L",
+  "pinyin": "liáo yá",
+  "plain": "liaoya"
+ },
+ "fawn": {
+  "initial": "X",
+  "pinyin": "xiǎo lù",
+  "plain": "xiaolu"
+ },
+ "feather": {
+  "initial": "Y",
+  "pinyin": "yǔ máo",
+  "plain": "yumao"
+ },
+ "fern": {
+  "initial": "J",
+  "pinyin": "jué",
+  "plain": "jue"
+ },
+ "ferry": {
+  "initial": "D",
+  "pinyin": "dù chuán",
+  "plain": "duchuan"
+ },
+ "fig": {
+  "initial": "W",
+  "pinyin": "wú huā guǒ",
+  "plain": "wuhuaguo"
+ },
+ "fir": {
+  "initial": "L",
+  "pinyin": "lěng shān",
+  "plain": "lengshan"
+ },
+ "fire": {
+  "initial": "H",
+  "pinyin": "huǒ",
+  "plain": "huo"
+ },
+ "fish": {
+  "initial": "Y",
+  "pinyin": "yú",
+  "plain": "yu"
+ },
+ "fist": {
+  "initial": "Q",
+  "pinyin": "quán tou",
+  "plain": "quantou"
+ },
+ "five": {
+  "initial": "W",
+  "pinyin": "wǔ",
+  "plain": "wu"
+ },
+ "fix": {
+  "initial": "X",
+  "pinyin": "xiū lǐ",
+  "plain": "xiuli"
+ },
+ "fizz": {
+  "initial": "S",
+  "pinyin": "sī sī shēng",
+  "plain": "sisisheng"
+ },
+ "fjord": {
+  "initial": "X",
+  "pinyin": "xiá wān",
+  "plain": "xiawan"
+ },
+ "flag": {
+  "initial": "Q",
+  "pinyin": "qí zi",
+  "plain": "qizi"
+ },
+ "flan": {
+  "initial": "J",
+  "pinyin": "jiāo táng bù dīng",
+  "plain": "jiaotangbuding"
+ },
+ "flask": {
+  "initial": "S",
+  "pinyin": "shuǐ hú",
+  "plain": "shuihu"
+ },
+ "flex": {
+  "initial": "W",
+  "pinyin": "wān qū",
+  "plain": "wanqu"
+ },
+ "floss": {
+  "initial": "Y",
+  "pinyin": "yá xiàn",
+  "plain": "yaxian"
+ },
+ "flower": {
+  "initial": "H",
+  "pinyin": "huā",
+  "plain": "hua"
+ },
+ "fly": {
+  "initial": "F",
+  "pinyin": "fēi",
+  "plain": "fei"
+ },
+ "fog": {
+  "initial": "W",
+  "pinyin": "wù",
+  "plain": "wu"
+ },
+ "foil": {
+  "initial": "X",
+  "pinyin": "xī zhǐ",
+  "plain": "xizhi"
+ },
+ "foot": {
+  "initial": "J",
+  "pinyin": "jiǎo",
+  "plain": "jiao"
+ },
+ "forest": {
+  "initial": "S",
+  "pinyin": "sēn lín",
+  "plain": "senlin"
+ },
+ "fork": {
+  "initial": "C",
+  "pinyin": "chā zi",
+  "plain": "chazi"
+ },
+ "fort": {
+  "initial": "B",
+  "pinyin": "bǎo lěi",
+  "plain": "baolei"
+ },
+ "four": {
+  "initial": "S",
+  "pinyin": "sì",
+  "plain": "si"
+ },
+ "fox": {
+  "initial": "H",
+  "pinyin": "hú lí",
+  "plain": "huli"
+ },
+ "friend": {
+  "initial": "P",
+  "pinyin": "péng yǒu",
+  "plain": "pengyou"
+ },
+ "fries": {
+  "initial": "S",
+  "pinyin": "shǔ tiáo",
+  "plain": "shutiao"
+ },
+ "frog": {
+  "initial": "Q",
+  "pinyin": "qīng wā",
+  "plain": "qingwa"
+ },
+ "fudge": {
+  "initial": "R",
+  "pinyin": "ruǎn táng",
+  "plain": "ruantang"
+ },
+ "fun": {
+  "initial": "L",
+  "pinyin": "lè qù",
+  "plain": "lequ"
+ },
+ "fuzz": {
+  "initial": "R",
+  "pinyin": "róng máo",
+  "plain": "rongmao"
+ },
+ "gale": {
+  "initial": "D",
+  "pinyin": "dà fēng",
+  "plain": "dafeng"
+ },
+ "game": {
+  "initial": "Y",
+  "pinyin": "yóu xì",
+  "plain": "youxi"
+ },
+ "gap": {
+  "initial": "Q",
+  "pinyin": "quē kǒu",
+  "plain": "quekou"
+ },
+ "gator": {
+  "initial": "D",
+  "pinyin": "duǎn wěn è",
+  "plain": "duanwene"
+ },
+ "gear": {
+  "initial": "C",
+  "pinyin": "chǐ lún",
+  "plain": "chilun"
+ },
+ "gecko": {
+  "initial": "B",
+  "pinyin": "bì hǔ",
+  "plain": "bihu"
+ },
+ "gem": {
+  "initial": "B",
+  "pinyin": "bǎo shí",
+  "plain": "baoshi"
+ },
+ "gift": {
+  "initial": "L",
+  "pinyin": "lǐ wù",
+  "plain": "liwu"
+ },
+ "giraffe": {
+  "initial": "C",
+  "pinyin": "cháng jǐng lù",
+  "plain": "changjinglu"
+ },
+ "glade": {
+  "initial": "L",
+  "pinyin": "lín jiān kòng dì",
+  "plain": "linjiankongdi"
+ },
+ "glasses": {
+  "initial": "Y",
+  "pinyin": "yǎn jìng",
+  "plain": "yanjing"
+ },
+ "globe": {
+  "initial": "D",
+  "pinyin": "dì qiú yí",
+  "plain": "diqiuyi"
+ },
+ "glue": {
+  "initial": "J",
+  "pinyin": "jiāo shuǐ",
+  "plain": "jiaoshui"
+ },
+ "gnat": {
+  "initial": "W",
+  "pinyin": "wén ruì",
+  "plain": "wenrui"
+ },
+ "goat": {
+  "initial": "S",
+  "pinyin": "shān yáng",
+  "plain": "shanyang"
+ },
+ "golf": {
+  "initial": "G",
+  "pinyin": "gāo ěr fū",
+  "plain": "gaoerfu"
+ },
+ "gong": {
+  "initial": "L",
+  "pinyin": "luó",
+  "plain": "luo"
+ },
+ "goose": {
+  "initial": "E",
+  "pinyin": "é",
+  "plain": "e"
+ },
+ "gorge": {
+  "initial": "X",
+  "pinyin": "xiá gǔ",
+  "plain": "xiagu"
+ },
+ "gourd": {
+  "initial": "H",
+  "pinyin": "hú lú",
+  "plain": "hulu"
+ },
+ "gown": {
+  "initial": "C",
+  "pinyin": "cháng qún",
+  "plain": "changqun"
+ },
+ "grandma": {
+  "initial": "N",
+  "pinyin": "nǎi nǎi",
+  "plain": "nainai"
+ },
+ "grandpa": {
+  "initial": "Y",
+  "pinyin": "yé yé",
+  "plain": "yeye"
+ },
+ "grape": {
+  "initial": "P",
+  "pinyin": "pú táo",
+  "plain": "putao"
+ },
+ "grass": {
+  "initial": "C",
+  "pinyin": "cǎo",
+  "plain": "cao"
+ },
+ "gravy": {
+  "initial": "R",
+  "pinyin": "ròu zhī",
+  "plain": "rouzhi"
+ },
+ "green": {
+  "initial": "L",
+  "pinyin": "lǜ sè",
+  "plain": "lvse"
+ },
+ "guitar": {
+  "initial": "J",
+  "pinyin": "jí tā",
+  "plain": "jita"
+ },
+ "gym": {
+  "initial": "J",
+  "pinyin": "jiàn shēn fáng",
+  "plain": "jianshenfang"
+ },
+ "hail": {
+  "initial": "B",
+  "pinyin": "bīng báo",
+  "plain": "bingbao"
+ },
+ "hair": {
+  "initial": "T",
+  "pinyin": "tóu fà",
+  "plain": "toufa"
+ },
+ "halo": {
+  "initial": "G",
+  "pinyin": "guāng huán",
+  "plain": "guanghuan"
+ },
+ "hamster": {
+  "initial": "C",
+  "pinyin": "cāng shǔ",
+  "plain": "cangshu"
+ },
+ "hand": {
+  "initial": "S",
+  "pinyin": "shǒu",
+  "plain": "shou"
+ },
+ "happy": {
+  "initial": "K",
+  "pinyin": "kāi xīn",
+  "plain": "kaixin"
+ },
+ "hare": {
+  "initial": "Y",
+  "pinyin": "yě tù",
+  "plain": "yetu"
+ },
+ "harp": {
+  "initial": "S",
+  "pinyin": "shù qín",
+  "plain": "shuqin"
+ },
+ "hat": {
+  "initial": "M",
+  "pinyin": "mào zi",
+  "plain": "maozi"
+ },
+ "hawk": {
+  "initial": "Y",
+  "pinyin": "yīng",
+  "plain": "ying"
+ },
+ "hay": {
+  "initial": "G",
+  "pinyin": "gān cǎo",
+  "plain": "gancao"
+ },
+ "heap": {
+  "initial": "Y",
+  "pinyin": "yī duī",
+  "plain": "yidui"
+ },
+ "heart": {
+  "initial": "A",
+  "pinyin": "ài xīn",
+  "plain": "aixin"
+ },
+ "heel": {
+  "initial": "J",
+  "pinyin": "jiǎo hòu gēn",
+  "plain": "jiaohougen"
+ },
+ "hello": {
+  "initial": "N",
+  "pinyin": "nǐ hǎo",
+  "plain": "nihao"
+ },
+ "helm": {
+  "initial": "D",
+  "pinyin": "duò",
+  "plain": "duo"
+ },
+ "hen": {
+  "initial": "M",
+  "pinyin": "mǔ jī",
+  "plain": "muji"
+ },
+ "herb": {
+  "initial": "X",
+  "pinyin": "xiāng cǎo",
+  "plain": "xiangcao"
+ },
+ "herd": {
+  "initial": "S",
+  "pinyin": "shòu qún",
+  "plain": "shouqun"
+ },
+ "heron": {
+  "initial": "C",
+  "pinyin": "cāng lù",
+  "plain": "canglu"
+ },
+ "hike": {
+  "initial": "Y",
+  "pinyin": "yuǎn zú",
+  "plain": "yuanzu"
+ },
+ "hippo": {
+  "initial": "H",
+  "pinyin": "hé mǎ",
+  "plain": "hema"
+ },
+ "honey": {
+  "initial": "F",
+  "pinyin": "fēng mì",
+  "plain": "fengmi"
+ },
+ "hoof": {
+  "initial": "T",
+  "pinyin": "tí zi",
+  "plain": "tizi"
+ },
+ "hop": {
+  "initial": "T",
+  "pinyin": "tiào",
+  "plain": "tiao"
+ },
+ "horse": {
+  "initial": "M",
+  "pinyin": "mǎ",
+  "plain": "ma"
+ },
+ "hot": {
+  "initial": "R",
+  "pinyin": "rè",
+  "plain": "re"
+ },
+ "house": {
+  "initial": "F",
+  "pinyin": "fáng zi",
+  "plain": "fangzi"
+ },
+ "huff": {
+  "initial": "C",
+  "pinyin": "chuī qì",
+  "plain": "chuiqi"
+ },
+ "hug": {
+  "initial": "Y",
+  "pinyin": "yōng bào",
+  "plain": "yongbao"
+ },
+ "hula": {
+  "initial": "H",
+  "pinyin": "hū lā wǔ",
+  "plain": "hulawu"
+ },
+ "hump": {
+  "initial": "T",
+  "pinyin": "tuó fēng",
+  "plain": "tuofeng"
+ },
+ "hut": {
+  "initial": "X",
+  "pinyin": "xiǎo wū",
+  "plain": "xiaowu"
+ },
+ "ibis": {
+  "initial": "Z",
+  "pinyin": "zhū lù",
+  "plain": "zhulu"
+ },
+ "ice": {
+  "initial": "B",
+  "pinyin": "bīng",
+  "plain": "bing"
+ },
+ "iceberg": {
+  "initial": "B",
+  "pinyin": "bīng shān",
+  "plain": "bingshan"
+ },
+ "icicle": {
+  "initial": "B",
+  "pinyin": "bīng zhù",
+  "plain": "bingzhu"
+ },
+ "icing": {
+  "initial": "T",
+  "pinyin": "táng shuāng",
+  "plain": "tangshuang"
+ },
+ "igloo": {
+  "initial": "B",
+  "pinyin": "bīng wū",
+  "plain": "bingwu"
+ },
+ "iguana": {
+  "initial": "L",
+  "pinyin": "liè xī",
+  "plain": "liexi"
+ },
+ "ilex": {
+  "initial": "D",
+  "pinyin": "dōng qīng",
+  "plain": "dongqing"
+ },
+ "imago": {
+  "initial": "C",
+  "pinyin": "chéng chóng",
+  "plain": "chengchong"
+ },
+ "inch": {
+  "initial": "Y",
+  "pinyin": "yīng cùn",
+  "plain": "yingcun"
+ },
+ "inlay": {
+  "initial": "X",
+  "pinyin": "xiāng qiàn",
+  "plain": "xiangqian"
+ },
+ "inlet": {
+  "initial": "X",
+  "pinyin": "xiǎo hǎi wān",
+  "plain": "xiaohaiwan"
+ },
+ "inn": {
+  "initial": "X",
+  "pinyin": "xiǎo lǚ guǎn",
+  "plain": "xiaolvguan"
+ },
+ "insect": {
+  "initial": "K",
+  "pinyin": "kūn chóng",
+  "plain": "kunchong"
+ },
+ "iota": {
+  "initial": "Y",
+  "pinyin": "yì diǎn diǎn",
+  "plain": "yidiandian"
+ },
+ "iris": {
+  "initial": "Y",
+  "pinyin": "yuān wěi huā",
+  "plain": "yuanweihua"
+ },
+ "iron": {
+  "initial": "Y",
+  "pinyin": "yùn dǒu",
+  "plain": "yundou"
+ },
+ "island": {
+  "initial": "X",
+  "pinyin": "xiǎo dǎo",
+  "plain": "xiaodao"
+ },
+ "isle": {
+  "initial": "X",
+  "pinyin": "xiǎo dǎo",
+  "plain": "xiaodao"
+ },
+ "itch": {
+  "initial": "F",
+  "pinyin": "fā yǎng",
+  "plain": "fayang"
+ },
+ "ivory": {
+  "initial": "X",
+  "pinyin": "xiàng yá",
+  "plain": "xiangya"
+ },
+ "ivy": {
+  "initial": "C",
+  "pinyin": "cháng chūn téng",
+  "plain": "changchunteng"
+ },
+ "jab": {
+  "initial": "C",
+  "pinyin": "chuō",
+  "plain": "chuo"
+ },
+ "jaguar": {
+  "initial": "M",
+  "pinyin": "měi zhōu bào",
+  "plain": "meizhoubao"
+ },
+ "jar": {
+  "initial": "G",
+  "pinyin": "guàn zi",
+  "plain": "guanzi"
+ },
+ "jasmine": {
+  "initial": "M",
+  "pinyin": "mò lì",
+  "plain": "moli"
+ },
+ "jaw": {
+  "initial": "X",
+  "pinyin": "xià bā",
+  "plain": "xiaba"
+ },
+ "jay": {
+  "initial": "S",
+  "pinyin": "sōng yā",
+  "plain": "songya"
+ },
+ "jazz": {
+  "initial": "J",
+  "pinyin": "jué shì yuè",
+  "plain": "jueshiyue"
+ },
+ "jelly": {
+  "initial": "G",
+  "pinyin": "guǒ dòng",
+  "plain": "guodong"
+ },
+ "jet": {
+  "initial": "P",
+  "pinyin": "pēn qì jī",
+  "plain": "penqiji"
+ },
+ "jewel": {
+  "initial": "B",
+  "pinyin": "bǎo shí",
+  "plain": "baoshi"
+ },
+ "jib": {
+  "initial": "Q",
+  "pinyin": "qián fān",
+  "plain": "qianfan"
+ },
+ "jigsaw": {
+  "initial": "P",
+  "pinyin": "pīn tú",
+  "plain": "pintu"
+ },
+ "jive": {
+  "initial": "Y",
+  "pinyin": "yáo bǎi wǔ",
+  "plain": "yaobaiwu"
+ },
+ "jog": {
+  "initial": "M",
+  "pinyin": "màn pǎo",
+  "plain": "manpao"
+ },
+ "jolt": {
+  "initial": "M",
+  "pinyin": "měng dì yī zhèn",
+  "plain": "mengdiyizhen"
+ },
+ "joy": {
+  "initial": "K",
+  "pinyin": "kuài lè",
+  "plain": "kuaile"
+ },
+ "judge": {
+  "initial": "F",
+  "pinyin": "fǎ guān",
+  "plain": "faguan"
+ },
+ "judo": {
+  "initial": "R",
+  "pinyin": "róu dào",
+  "plain": "roudao"
+ },
+ "juggle": {
+  "initial": "Z",
+  "pinyin": "zá shuǎ",
+  "plain": "zashua"
+ },
+ "juice": {
+  "initial": "G",
+  "pinyin": "guǒ zhī",
+  "plain": "guozhi"
+ },
+ "jump": {
+  "initial": "T",
+  "pinyin": "tiào",
+  "plain": "tiao"
+ },
+ "junco": {
+  "initial": "D",
+  "pinyin": "dēng xīn cǎo què",
+  "plain": "dengxincaoque"
+ },
+ "kangaroo": {
+  "initial": "D",
+  "pinyin": "dài shǔ",
+  "plain": "daishu"
+ },
+ "kart": {
+  "initial": "K",
+  "pinyin": "kǎ dīng chē",
+  "plain": "kadingche"
+ },
+ "kazoo": {
+  "initial": "K",
+  "pinyin": "kǎ zǔ dí",
+  "plain": "kazudi"
+ },
+ "keg": {
+  "initial": "X",
+  "pinyin": "xiǎo tǒng",
+  "plain": "xiaotong"
+ },
+ "key": {
+  "initial": "Y",
+  "pinyin": "yào shi",
+  "plain": "yaoshi"
+ },
+ "kick": {
+  "initial": "T",
+  "pinyin": "tī",
+  "plain": "ti"
+ },
+ "kid": {
+  "initial": "H",
+  "pinyin": "hái zi",
+  "plain": "haizi"
+ },
+ "king": {
+  "initial": "G",
+  "pinyin": "guó wáng",
+  "plain": "guowang"
+ },
+ "kiss": {
+  "initial": "Q",
+  "pinyin": "qīn qīn",
+  "plain": "qinqin"
+ },
+ "kit": {
+  "initial": "T",
+  "pinyin": "tào zhuāng",
+  "plain": "taozhuang"
+ },
+ "kite": {
+  "initial": "F",
+  "pinyin": "fēng zhēng",
+  "plain": "fengzheng"
+ },
+ "kiwi": {
+  "initial": "M",
+  "pinyin": "mí hóu táo",
+  "plain": "mihoutao"
+ },
+ "koala": {
+  "initial": "K",
+  "pinyin": "kǎo lā",
+  "plain": "kaola"
+ },
+ "koi": {
+  "initial": "J",
+  "pinyin": "jǐn lǐ",
+  "plain": "jinli"
+ },
+ "ladybug": {
+  "initial": "P",
+  "pinyin": "piáo chóng",
+  "plain": "piaochong"
+ },
+ "lake": {
+  "initial": "H",
+  "pinyin": "hú",
+  "plain": "hu"
+ },
+ "lap": {
+  "initial": "D",
+  "pinyin": "dà tuǐ",
+  "plain": "datui"
+ },
+ "lark": {
+  "initial": "Y",
+  "pinyin": "yún què",
+  "plain": "yunque"
+ },
+ "lazy": {
+  "initial": "L",
+  "pinyin": "lǎn duò",
+  "plain": "landuo"
+ },
+ "leaf": {
+  "initial": "Y",
+  "pinyin": "yè zi",
+  "plain": "yezi"
+ },
+ "leap": {
+  "initial": "T",
+  "pinyin": "tiào yuè",
+  "plain": "tiaoyue"
+ },
+ "leg": {
+  "initial": "T",
+  "pinyin": "tuǐ",
+  "plain": "tui"
+ },
+ "lemon": {
+  "initial": "N",
+  "pinyin": "níng méng",
+  "plain": "ningmeng"
+ },
+ "letter": {
+  "initial": "Z",
+  "pinyin": "zì mǔ",
+  "plain": "zimu"
+ },
+ "lid": {
+  "initial": "G",
+  "pinyin": "gài zi",
+  "plain": "gaizi"
+ },
+ "lilac": {
+  "initial": "D",
+  "pinyin": "dīng xiāng huā",
+  "plain": "dingxianghua"
+ },
+ "lion": {
+  "initial": "S",
+  "pinyin": "shī zi",
+  "plain": "shizi"
+ },
+ "lip": {
+  "initial": "Z",
+  "pinyin": "zuǐ chún",
+  "plain": "zuichun"
+ },
+ "listen": {
+  "initial": "T",
+  "pinyin": "tīng",
+  "plain": "ting"
+ },
+ "lob": {
+  "initial": "Q",
+  "pinyin": "qīng pāo",
+  "plain": "qingpao"
+ },
+ "lock": {
+  "initial": "S",
+  "pinyin": "suǒ",
+  "plain": "suo"
+ },
+ "log": {
+  "initial": "M",
+  "pinyin": "mù tou",
+  "plain": "mutou"
+ },
+ "lollipop": {
+  "initial": "B",
+  "pinyin": "bàng bàng táng",
+  "plain": "bangbangtang"
+ },
+ "look": {
+  "initial": "K",
+  "pinyin": "kàn",
+  "plain": "kan"
+ },
+ "loom": {
+  "initial": "Z",
+  "pinyin": "zhī bù jī",
+  "plain": "zhibuji"
+ },
+ "love": {
+  "initial": "A",
+  "pinyin": "ài",
+  "plain": "ai"
+ },
+ "lunch": {
+  "initial": "W",
+  "pinyin": "wǔ fàn",
+  "plain": "wufan"
+ },
+ "lynx": {
+  "initial": "S",
+  "pinyin": "shē lì",
+  "plain": "sheli"
+ },
+ "magnet": {
+  "initial": "C",
+  "pinyin": "cí tiě",
+  "plain": "citie"
+ },
+ "mango": {
+  "initial": "M",
+  "pinyin": "máng guǒ",
+  "plain": "mangguo"
+ },
+ "map": {
+  "initial": "D",
+  "pinyin": "dì tú",
+  "plain": "ditu"
+ },
+ "maple": {
+  "initial": "F",
+  "pinyin": "fēng yè",
+  "plain": "fengye"
+ },
+ "mat": {
+  "initial": "D",
+  "pinyin": "diàn zi",
+  "plain": "dianzi"
+ },
+ "meat": {
+  "initial": "R",
+  "pinyin": "ròu",
+  "plain": "rou"
+ },
+ "medal": {
+  "initial": "J",
+  "pinyin": "jiǎng pái",
+  "plain": "jiangpai"
+ },
+ "melon": {
+  "initial": "T",
+  "pinyin": "tián guā",
+  "plain": "tiangua"
+ },
+ "milk": {
+  "initial": "N",
+  "pinyin": "niú nǎi",
+  "plain": "niunai"
+ },
+ "mirror": {
+  "initial": "J",
+  "pinyin": "jìng zi",
+  "plain": "jingzi"
+ },
+ "mix": {
+  "initial": "H",
+  "pinyin": "hùn hé",
+  "plain": "hunhe"
+ },
+ "mole": {
+  "initial": "Y",
+  "pinyin": "yǎn shǔ",
+  "plain": "yanshu"
+ },
+ "mom": {
+  "initial": "M",
+  "pinyin": "mā mā",
+  "plain": "mama"
+ },
+ "monkey": {
+  "initial": "H",
+  "pinyin": "hóu zi",
+  "plain": "houzi"
+ },
+ "moon": {
+  "initial": "Y",
+  "pinyin": "yuè liàng",
+  "plain": "yueliang"
+ },
+ "moose": {
+  "initial": "T",
+  "pinyin": "tuó lù",
+  "plain": "tuolu"
+ },
+ "mop": {
+  "initial": "T",
+  "pinyin": "tuō bǎ",
+  "plain": "tuoba"
+ },
+ "mountain": {
+  "initial": "G",
+  "pinyin": "gāo shān",
+  "plain": "gaoshan"
+ },
+ "mouse": {
+  "initial": "L",
+  "pinyin": "lǎo shǔ",
+  "plain": "laoshu"
+ },
+ "mouth": {
+  "initial": "Z",
+  "pinyin": "zuǐ bā",
+  "plain": "zuiba"
+ },
+ "mow": {
+  "initial": "G",
+  "pinyin": "gē cǎo",
+  "plain": "gecao"
+ },
+ "mud": {
+  "initial": "N",
+  "pinyin": "ní",
+  "plain": "ni"
+ },
+ "mug": {
+  "initial": "M",
+  "pinyin": "mǎ kè bēi",
+  "plain": "makebei"
+ },
+ "mushroom": {
+  "initial": "M",
+  "pinyin": "mó gū",
+  "plain": "mogu"
+ },
+ "music": {
+  "initial": "Y",
+  "pinyin": "yīn yuè",
+  "plain": "yinyue"
+ },
+ "myna": {
+  "initial": "B",
+  "pinyin": "bā gē",
+  "plain": "bage"
+ },
+ "nacho": {
+  "initial": "Y",
+  "pinyin": "yù mǐ piàn",
+  "plain": "yumipian"
+ },
+ "nail": {
+  "initial": "Z",
+  "pinyin": "zhǐ jiǎ",
+  "plain": "zhijia"
+ },
+ "nap": {
+  "initial": "X",
+  "pinyin": "xiǎo shuì",
+  "plain": "xiaoshui"
+ },
+ "navel": {
+  "initial": "D",
+  "pinyin": "dù qí",
+  "plain": "duqi"
+ },
+ "nectar": {
+  "initial": "H",
+  "pinyin": "huā mì",
+  "plain": "huami"
+ },
+ "nest": {
+  "initial": "N",
+  "pinyin": "niǎo cháo",
+  "plain": "niaochao"
+ },
+ "net": {
+  "initial": "W",
+  "pinyin": "wǎng",
+  "plain": "wang"
+ },
+ "nib": {
+  "initial": "B",
+  "pinyin": "bǐ jiān",
+  "plain": "bijian"
+ },
+ "night": {
+  "initial": "Y",
+  "pinyin": "yè wǎn",
+  "plain": "yewan"
+ },
+ "nine": {
+  "initial": "J",
+  "pinyin": "jiǔ",
+  "plain": "jiu"
+ },
+ "no": {
+  "initial": "B",
+  "pinyin": "bù",
+  "plain": "bu"
+ },
+ "nod": {
+  "initial": "D",
+  "pinyin": "diǎn tóu",
+  "plain": "diantou"
+ },
+ "noodles": {
+  "initial": "M",
+  "pinyin": "miàn tiáo",
+  "plain": "miantiao"
+ },
+ "nose": {
+  "initial": "B",
+  "pinyin": "bí zi",
+  "plain": "bizi"
+ },
+ "note": {
+  "initial": "Z",
+  "pinyin": "zhǐ tiáo",
+  "plain": "zhitiao"
+ },
+ "oak": {
+  "initial": "X",
+  "pinyin": "xiàng shù",
+  "plain": "xiangshu"
+ },
+ "oat": {
+  "initial": "Y",
+  "pinyin": "yàn mài",
+  "plain": "yanmai"
+ },
+ "octopus": {
+  "initial": "Z",
+  "pinyin": "zhāng yú",
+  "plain": "zhangyu"
+ },
+ "oil": {
+  "initial": "Y",
+  "pinyin": "yóu",
+  "plain": "you"
+ },
+ "okra": {
+  "initial": "Q",
+  "pinyin": "qiū kuí",
+  "plain": "qiukui"
+ },
+ "one": {
+  "initial": "Y",
+  "pinyin": "yī",
+  "plain": "yi"
+ },
+ "onion": {
+  "initial": "Y",
+  "pinyin": "yáng cōng",
+  "plain": "yangcong"
+ },
+ "onyx": {
+  "initial": "H",
+  "pinyin": "hēi mǎ nǎo",
+  "plain": "heimanao"
+ },
+ "ooze": {
+  "initial": "S",
+  "pinyin": "shèn chū",
+  "plain": "shenchu"
+ },
+ "orange": {
+  "initial": "C",
+  "pinyin": "chéng sè",
+  "plain": "chengse"
+ },
+ "orca": {
+  "initial": "H",
+  "pinyin": "hǔ jīng",
+  "plain": "hujing"
+ },
+ "oryx": {
+  "initial": "J",
+  "pinyin": "jiàn líng",
+  "plain": "jianling"
+ },
+ "owl": {
+  "initial": "M",
+  "pinyin": "māo tóu yīng",
+  "plain": "maotouying"
+ },
+ "ox": {
+  "initial": "G",
+  "pinyin": "gōng niú",
+  "plain": "gongniu"
+ },
+ "paint": {
+  "initial": "Y",
+  "pinyin": "yán liào",
+  "plain": "yanliao"
+ },
+ "palm": {
+  "initial": "Z",
+  "pinyin": "zōng lǘ shù",
+  "plain": "zonglvshu"
+ },
+ "pancake": {
+  "initial": "J",
+  "pinyin": "jiān bǐng",
+  "plain": "jianbing"
+ },
+ "panda": {
+  "initial": "X",
+  "pinyin": "xióng māo",
+  "plain": "xiongmao"
+ },
+ "paper": {
+  "initial": "Z",
+  "pinyin": "zhǐ",
+  "plain": "zhi"
+ },
+ "parrot": {
+  "initial": "Y",
+  "pinyin": "yīng wǔ",
+  "plain": "yingwu"
+ },
+ "pea": {
+  "initial": "W",
+  "pinyin": "wān dòu",
+  "plain": "wandou"
+ },
+ "peach": {
+  "initial": "T",
+  "pinyin": "táo zi",
+  "plain": "taozi"
+ },
+ "peacock": {
+  "initial": "K",
+  "pinyin": "kǒng què",
+  "plain": "kongque"
+ },
+ "pear": {
+  "initial": "L",
+  "pinyin": "lí",
+  "plain": "li"
+ },
+ "pecan": {
+  "initial": "S",
+  "pinyin": "shān hé táo",
+  "plain": "shanhetao"
+ },
+ "pen": {
+  "initial": "B",
+  "pinyin": "bǐ",
+  "plain": "bi"
+ },
+ "pencil": {
+  "initial": "Q",
+  "pinyin": "qiān bǐ",
+  "plain": "qianbi"
+ },
+ "penguin": {
+  "initial": "Q",
+  "pinyin": "qǐ é",
+  "plain": "qie"
+ },
+ "pepper": {
+  "initial": "T",
+  "pinyin": "tián jiāo",
+  "plain": "tianjiao"
+ },
+ "pet": {
+  "initial": "C",
+  "pinyin": "chǒng wù",
+  "plain": "chongwu"
+ },
+ "phone": {
+  "initial": "D",
+  "pinyin": "diàn huà",
+  "plain": "dianhua"
+ },
+ "piano": {
+  "initial": "G",
+  "pinyin": "gāng qín",
+  "plain": "gangqin"
+ },
+ "picnic": {
+  "initial": "Y",
+  "pinyin": "yě cān",
+  "plain": "yecan"
+ },
+ "pie": {
+  "initial": "P",
+  "pinyin": "pài",
+  "plain": "pai"
+ },
+ "pig": {
+  "initial": "X",
+  "pinyin": "xiǎo zhū",
+  "plain": "xiaozhu"
+ },
+ "pineapple": {
+  "initial": "B",
+  "pinyin": "bō luó",
+  "plain": "boluo"
+ },
+ "pink": {
+  "initial": "F",
+  "pinyin": "fěn sè",
+  "plain": "fense"
+ },
+ "pizza": {
+  "initial": "P",
+  "pinyin": "pī sà",
+  "plain": "pisa"
+ },
+ "plane": {
+  "initial": "F",
+  "pinyin": "fēi jī",
+  "plain": "feiji"
+ },
+ "planet": {
+  "initial": "X",
+  "pinyin": "xīng qiú",
+  "plain": "xingqiu"
+ },
+ "play": {
+  "initial": "W",
+  "pinyin": "wán",
+  "plain": "wan"
+ },
+ "please": {
+  "initial": "Q",
+  "pinyin": "qǐng",
+  "plain": "qing"
+ },
+ "pop": {
+  "initial": "B",
+  "pinyin": "bào kāi",
+  "plain": "baokai"
+ },
+ "popcorn": {
+  "initial": "B",
+  "pinyin": "bào mǐ huā",
+  "plain": "baomihua"
+ },
+ "potato": {
+  "initial": "T",
+  "pinyin": "tǔ dòu",
+  "plain": "tudou"
+ },
+ "pug": {
+  "initial": "H",
+  "pinyin": "hǎ bā gǒu",
+  "plain": "habagou"
+ },
+ "puma": {
+  "initial": "M",
+  "pinyin": "měi zhōu shī",
+  "plain": "meizhoushi"
+ },
+ "purple": {
+  "initial": "Z",
+  "pinyin": "zǐ sè",
+  "plain": "zise"
+ },
+ "puzzle": {
+  "initial": "P",
+  "pinyin": "pīn tú",
+  "plain": "pintu"
+ },
+ "qin": {
+  "initial": "G",
+  "pinyin": "gǔ qín",
+  "plain": "guqin"
+ },
+ "quack": {
+  "initial": "G",
+  "pinyin": "gā gā jiào",
+  "plain": "gagajiao"
+ },
+ "quad": {
+  "initial": "S",
+  "pinyin": "sì lún chē",
+  "plain": "silunche"
+ },
+ "quail": {
+  "initial": "A",
+  "pinyin": "ān chún",
+  "plain": "anchun"
+ },
+ "quake": {
+  "initial": "D",
+  "pinyin": "dì zhèn",
+  "plain": "dizhen"
+ },
+ "quarry": {
+  "initial": "C",
+  "pinyin": "cǎi shí chǎng",
+  "plain": "caishichang"
+ },
+ "quartz": {
+  "initial": "S",
+  "pinyin": "shí yīng",
+  "plain": "shiying"
+ },
+ "quay": {
+  "initial": "M",
+  "pinyin": "mǎ tóu",
+  "plain": "matou"
+ },
+ "queen": {
+  "initial": "N",
+  "pinyin": "nǚ wáng",
+  "plain": "nvwang"
+ },
+ "quench": {
+  "initial": "J",
+  "pinyin": "jiě kě",
+  "plain": "jieke"
+ },
+ "queue": {
+  "initial": "P",
+  "pinyin": "pái duì",
+  "plain": "paidui"
+ },
+ "quiche": {
+  "initial": "F",
+  "pinyin": "fǎ shì dàn pài",
+  "plain": "fashidanpai"
+ },
+ "quick": {
+  "initial": "K",
+  "pinyin": "kuài de",
+  "plain": "kuaide"
+ },
+ "quiet": {
+  "initial": "A",
+  "pinyin": "ān jìng de",
+  "plain": "anjingde"
+ },
+ "quilt": {
+  "initial": "B",
+  "pinyin": "bèi zi",
+  "plain": "beizi"
+ },
+ "quince": {
+  "initial": "W",
+  "pinyin": "wēn po",
+  "plain": "wenpo"
+ },
+ "quinoa": {
+  "initial": "L",
+  "pinyin": "lí mài",
+  "plain": "limai"
+ },
+ "quit": {
+  "initial": "T",
+  "pinyin": "tíng zhǐ",
+  "plain": "tingzhi"
+ },
+ "quiver": {
+  "initial": "C",
+  "pinyin": "chàn dǒu",
+  "plain": "chandou"
+ },
+ "quiz": {
+  "initial": "C",
+  "pinyin": "cè yàn",
+  "plain": "ceyan"
+ },
+ "quoit": {
+  "initial": "T",
+  "pinyin": "tào huán",
+  "plain": "taohuan"
+ },
+ "quokka": {
+  "initial": "D",
+  "pinyin": "duǎn wěi ǎi dài shǔ",
+  "plain": "duanweiaidaishu"
+ },
+ "quoll": {
+  "initial": "D",
+  "pinyin": "dài yòu",
+  "plain": "daiyou"
+ },
+ "rabbit": {
+  "initial": "T",
+  "pinyin": "tù zi",
+  "plain": "tuzi"
+ },
+ "radio": {
+  "initial": "S",
+  "pinyin": "shōu yīn jī",
+  "plain": "shouyinji"
+ },
+ "raft": {
+  "initial": "M",
+  "pinyin": "mù fá",
+  "plain": "mufa"
+ },
+ "rag": {
+  "initial": "M",
+  "pinyin": "mā bù",
+  "plain": "mabu"
+ },
+ "ragu": {
+  "initial": "R",
+  "pinyin": "ròu jiàng",
+  "plain": "roujiang"
+ },
+ "rain": {
+  "initial": "Y",
+  "pinyin": "yǔ",
+  "plain": "yu"
+ },
+ "rainbow": {
+  "initial": "C",
+  "pinyin": "cǎi hóng",
+  "plain": "caihong"
+ },
+ "rake": {
+  "initial": "P",
+  "pinyin": "pá zi",
+  "plain": "pazi"
+ },
+ "ram": {
+  "initial": "G",
+  "pinyin": "gōng yáng",
+  "plain": "gongyang"
+ },
+ "ramp": {
+  "initial": "P",
+  "pinyin": "pō dào",
+  "plain": "podao"
+ },
+ "ranch": {
+  "initial": "M",
+  "pinyin": "mù chǎng",
+  "plain": "muchang"
+ },
+ "rap": {
+  "initial": "S",
+  "pinyin": "shuō chàng",
+  "plain": "shuochang"
+ },
+ "rat": {
+  "initial": "L",
+  "pinyin": "lǎo shǔ",
+  "plain": "laoshu"
+ },
+ "ray": {
+  "initial": "G",
+  "pinyin": "guāng xiàn",
+  "plain": "guangxian"
+ },
+ "read": {
+  "initial": "D",
+  "pinyin": "dú",
+  "plain": "du"
+ },
+ "red": {
+  "initial": "H",
+  "pinyin": "hóng sè",
+  "plain": "hongse"
+ },
+ "reef": {
+  "initial": "S",
+  "pinyin": "shān hú jiāo",
+  "plain": "shanhujiao"
+ },
+ "rhea": {
+  "initial": "M",
+  "pinyin": "měi zhōu tuó",
+  "plain": "meizhoutuo"
+ },
+ "rice": {
+  "initial": "M",
+  "pinyin": "mǐ fàn",
+  "plain": "mifan"
+ },
+ "rink": {
+  "initial": "L",
+  "pinyin": "liū bīng chǎng",
+  "plain": "liubingchang"
+ },
+ "rip": {
+  "initial": "S",
+  "pinyin": "sī",
+  "plain": "si"
+ },
+ "river": {
+  "initial": "X",
+  "pinyin": "xiǎo hé",
+  "plain": "xiaohe"
+ },
+ "roast": {
+  "initial": "K",
+  "pinyin": "kǎo",
+  "plain": "kao"
+ },
+ "robot": {
+  "initial": "J",
+  "pinyin": "jī qì rén",
+  "plain": "jiqiren"
+ },
+ "rock": {
+  "initial": "S",
+  "pinyin": "shí tou",
+  "plain": "shitou"
+ },
+ "rocket": {
+  "initial": "H",
+  "pinyin": "huǒ jiàn",
+  "plain": "huojian"
+ },
+ "rod": {
+  "initial": "D",
+  "pinyin": "diào gān",
+  "plain": "diaogan"
+ },
+ "rook": {
+  "initial": "B",
+  "pinyin": "bái zuǐ yā",
+  "plain": "baizuiya"
+ },
+ "rose": {
+  "initial": "M",
+  "pinyin": "méi guī",
+  "plain": "meigui"
+ },
+ "ruler": {
+  "initial": "C",
+  "pinyin": "chǐ zi",
+  "plain": "chizi"
+ },
+ "run": {
+  "initial": "P",
+  "pinyin": "pǎo",
+  "plain": "pao"
+ },
+ "sad": {
+  "initial": "N",
+  "pinyin": "nán guò",
+  "plain": "nanguo"
+ },
+ "salad": {
+  "initial": "S",
+  "pinyin": "shā lā",
+  "plain": "shala"
+ },
+ "salt": {
+  "initial": "Y",
+  "pinyin": "yán",
+  "plain": "yan"
+ },
+ "sandwich": {
+  "initial": "S",
+  "pinyin": "sān míng zhì",
+  "plain": "sanmingzhi"
+ },
+ "saw": {
+  "initial": "J",
+  "pinyin": "jù zi",
+  "plain": "juzi"
+ },
+ "sax": {
+  "initial": "S",
+  "pinyin": "sà kè sī",
+  "plain": "sakesi"
+ },
+ "school": {
+  "initial": "X",
+  "pinyin": "xué xiào",
+  "plain": "xuexiao"
+ },
+ "scissors": {
+  "initial": "J",
+  "pinyin": "jiǎn dāo",
+  "plain": "jiandao"
+ },
+ "scoot": {
+  "initial": "H",
+  "pinyin": "huá xíng",
+  "plain": "huaxing"
+ },
+ "sea": {
+  "initial": "D",
+  "pinyin": "dà hǎi",
+  "plain": "dahai"
+ },
+ "seal": {
+  "initial": "H",
+  "pinyin": "hǎi bào",
+  "plain": "haibao"
+ },
+ "seek": {
+  "initial": "X",
+  "pinyin": "xún zhǎo",
+  "plain": "xunzhao"
+ },
+ "seven": {
+  "initial": "Q",
+  "pinyin": "qī",
+  "plain": "qi"
+ },
+ "sew": {
+  "initial": "F",
+  "pinyin": "fèng",
+  "plain": "feng"
+ },
+ "shark": {
+  "initial": "S",
+  "pinyin": "shā yú",
+  "plain": "shayu"
+ },
+ "sheep": {
+  "initial": "M",
+  "pinyin": "mián yáng",
+  "plain": "mianyang"
+ },
+ "shell": {
+  "initial": "B",
+  "pinyin": "bèi ké",
+  "plain": "beike"
+ },
+ "ship": {
+  "initial": "L",
+  "pinyin": "lún chuán",
+  "plain": "lunchuan"
+ },
+ "shirt": {
+  "initial": "C",
+  "pinyin": "chèn shān",
+  "plain": "chenshan"
+ },
+ "shoe": {
+  "initial": "X",
+  "pinyin": "xié zi",
+  "plain": "xiezi"
+ },
+ "shrub": {
+  "initial": "G",
+  "pinyin": "guàn mù cóng",
+  "plain": "guanmucong"
+ },
+ "sing": {
+  "initial": "C",
+  "pinyin": "chàng gē",
+  "plain": "changge"
+ },
+ "sip": {
+  "initial": "X",
+  "pinyin": "xiǎo kǒu hē",
+  "plain": "xiaokouhe"
+ },
+ "sister": {
+  "initial": "J",
+  "pinyin": "jiě jiě",
+  "plain": "jiejie"
+ },
+ "six": {
+  "initial": "L",
+  "pinyin": "liù",
+  "plain": "liu"
+ },
+ "skate": {
+  "initial": "L",
+  "pinyin": "liū bīng",
+  "plain": "liubing"
+ },
+ "sky": {
+  "initial": "T",
+  "pinyin": "tiān kōng",
+  "plain": "tiankong"
+ },
+ "sled": {
+  "initial": "X",
+  "pinyin": "xuě qiāo",
+  "plain": "xueqiao"
+ },
+ "sleep": {
+  "initial": "S",
+  "pinyin": "shuì jiào",
+  "plain": "shuijiao"
+ },
+ "sleepy": {
+  "initial": "K",
+  "pinyin": "kùn le",
+  "plain": "kunle"
+ },
+ "sleet": {
+  "initial": "Y",
+  "pinyin": "yǔ jiā xuě",
+  "plain": "yujiaxue"
+ },
+ "sloth": {
+  "initial": "S",
+  "pinyin": "shù lǎn",
+  "plain": "shulan"
+ },
+ "snack": {
+  "initial": "L",
+  "pinyin": "líng shí",
+  "plain": "lingshi"
+ },
+ "snail": {
+  "initial": "W",
+  "pinyin": "wō niú",
+  "plain": "woniu"
+ },
+ "snake": {
+  "initial": "S",
+  "pinyin": "shé",
+  "plain": "she"
+ },
+ "snow": {
+  "initial": "X",
+  "pinyin": "xuě",
+  "plain": "xue"
+ },
+ "snowman": {
+  "initial": "X",
+  "pinyin": "xuě rén",
+  "plain": "xueren"
+ },
+ "sock": {
+  "initial": "W",
+  "pinyin": "wà zi",
+  "plain": "wazi"
+ },
+ "sofa": {
+  "initial": "S",
+  "pinyin": "shā fā",
+  "plain": "shafa"
+ },
+ "sorry": {
+  "initial": "D",
+  "pinyin": "duì bù qǐ",
+  "plain": "duibuqi"
+ },
+ "soup": {
+  "initial": "T",
+  "pinyin": "tāng",
+  "plain": "tang"
+ },
+ "soy": {
+  "initial": "D",
+  "pinyin": "dà dòu",
+  "plain": "dadou"
+ },
+ "spider": {
+  "initial": "Z",
+  "pinyin": "zhī zhū",
+  "plain": "zhizhu"
+ },
+ "splash": {
+  "initial": "S",
+  "pinyin": "shuǐ huā",
+  "plain": "shuihua"
+ },
+ "spoon": {
+  "initial": "S",
+  "pinyin": "sháo zi",
+  "plain": "shaozi"
+ },
+ "square": {
+  "initial": "Z",
+  "pinyin": "zhèng fāng xíng",
+  "plain": "zhengfangxing"
+ },
+ "squirrel": {
+  "initial": "S",
+  "pinyin": "sōng shǔ",
+  "plain": "songshu"
+ },
+ "star": {
+  "initial": "X",
+  "pinyin": "xīng xīng",
+  "plain": "xingxing"
+ },
+ "storm": {
+  "initial": "B",
+  "pinyin": "bào fēng yǔ",
+  "plain": "baofengyu"
+ },
+ "strawberry": {
+  "initial": "C",
+  "pinyin": "cǎo méi",
+  "plain": "caomei"
+ },
+ "sun": {
+  "initial": "T",
+  "pinyin": "tài yáng",
+  "plain": "taiyang"
+ },
+ "sunflower": {
+  "initial": "X",
+  "pinyin": "xiàng rì kuí",
+  "plain": "xiangrikui"
+ },
+ "sunset": {
+  "initial": "R",
+  "pinyin": "rì luò",
+  "plain": "riluo"
+ },
+ "surf": {
+  "initial": "C",
+  "pinyin": "chōng làng",
+  "plain": "chonglang"
+ },
+ "swan": {
+  "initial": "T",
+  "pinyin": "tiān é",
+  "plain": "tiane"
+ },
+ "swim": {
+  "initial": "Y",
+  "pinyin": "yóu yǒng",
+  "plain": "youyong"
+ },
+ "taco": {
+  "initial": "M",
+  "pinyin": "mò xī gē juǎn bǐng",
+  "plain": "moxigejuanbing"
+ },
+ "taffy": {
+  "initial": "R",
+  "pinyin": "ruǎn táng",
+  "plain": "ruantang"
+ },
+ "tag": {
+  "initial": "Z",
+  "pinyin": "zhuō rén yóu xì",
+  "plain": "zhuorenyouxi"
+ },
+ "tango": {
+  "initial": "T",
+  "pinyin": "tàn gē",
+  "plain": "tange"
+ },
+ "tap": {
+  "initial": "S",
+  "pinyin": "shuǐ lóng tóu",
+  "plain": "shuilongtou"
+ },
+ "taxi": {
+  "initial": "C",
+  "pinyin": "chū zū chē",
+  "plain": "chuzuche"
+ },
+ "tea": {
+  "initial": "C",
+  "pinyin": "chá",
+  "plain": "cha"
+ },
+ "teacher": {
+  "initial": "L",
+  "pinyin": "lǎo shī",
+  "plain": "laoshi"
+ },
+ "teddy": {
+  "initial": "T",
+  "pinyin": "tài dí xióng",
+  "plain": "taidixiong"
+ },
+ "ten": {
+  "initial": "S",
+  "pinyin": "shí",
+  "plain": "shi"
+ },
+ "tent": {
+  "initial": "Z",
+  "pinyin": "zhàng péng",
+  "plain": "zhangpeng"
+ },
+ "thaw": {
+  "initial": "R",
+  "pinyin": "róng huà",
+  "plain": "ronghua"
+ },
+ "think": {
+  "initial": "X",
+  "pinyin": "xiǎng",
+  "plain": "xiang"
+ },
+ "three": {
+  "initial": "S",
+  "pinyin": "sān",
+  "plain": "san"
+ },
+ "tie": {
+  "initial": "L",
+  "pinyin": "lǐng dài",
+  "plain": "lingdai"
+ },
+ "tiger": {
+  "initial": "L",
+  "pinyin": "lǎo hǔ",
+  "plain": "laohu"
+ },
+ "tin": {
+  "initial": "G",
+  "pinyin": "guàn tou",
+  "plain": "guantou"
+ },
+ "tire": {
+  "initial": "L",
+  "pinyin": "lún tāi",
+  "plain": "luntai"
+ },
+ "toad": {
+  "initial": "C",
+  "pinyin": "chán chú",
+  "plain": "chanchu"
+ },
+ "toe": {
+  "initial": "J",
+  "pinyin": "jiǎo zhǐ",
+  "plain": "jiaozhi"
+ },
+ "tofu": {
+  "initial": "D",
+  "pinyin": "dòu fǔ",
+  "plain": "doufu"
+ },
+ "tomato": {
+  "initial": "F",
+  "pinyin": "fān qié",
+  "plain": "fanqie"
+ },
+ "tooth": {
+  "initial": "Y",
+  "pinyin": "yá chǐ",
+  "plain": "yachi"
+ },
+ "top": {
+  "initial": "T",
+  "pinyin": "tuó luó",
+  "plain": "tuoluo"
+ },
+ "tornado": {
+  "initial": "L",
+  "pinyin": "lóng juǎn fēng",
+  "plain": "longjuanfeng"
+ },
+ "toy": {
+  "initial": "W",
+  "pinyin": "wán jù",
+  "plain": "wanju"
+ },
+ "train": {
+  "initial": "H",
+  "pinyin": "huǒ chē",
+  "plain": "huoche"
+ },
+ "tree": {
+  "initial": "S",
+  "pinyin": "shù",
+  "plain": "shu"
+ },
+ "triangle": {
+  "initial": "S",
+  "pinyin": "sān jiǎo xíng",
+  "plain": "sanjiaoxing"
+ },
+ "trophy": {
+  "initial": "J",
+  "pinyin": "jiǎng bēi",
+  "plain": "jiangbei"
+ },
+ "truck": {
+  "initial": "K",
+  "pinyin": "kǎ chē",
+  "plain": "kache"
+ },
+ "trumpet": {
+  "initial": "X",
+  "pinyin": "xiǎo hào",
+  "plain": "xiaohao"
+ },
+ "tub": {
+  "initial": "Y",
+  "pinyin": "yù gāng",
+  "plain": "yugang"
+ },
+ "tuba": {
+  "initial": "D",
+  "pinyin": "dà hào",
+  "plain": "dahao"
+ },
+ "tug": {
+  "initial": "T",
+  "pinyin": "tuō chuán",
+  "plain": "tuochuan"
+ },
+ "tulip": {
+  "initial": "Y",
+  "pinyin": "yù jīn xiāng",
+  "plain": "yujinxiang"
+ },
+ "tuna": {
+  "initial": "J",
+  "pinyin": "jīn qiāng yú",
+  "plain": "jinqiangyu"
+ },
+ "turtle": {
+  "initial": "W",
+  "pinyin": "wū guī",
+  "plain": "wugui"
+ },
+ "tusk": {
+  "initial": "L",
+  "pinyin": "liáo yá",
+  "plain": "liaoya"
+ },
+ "tux": {
+  "initial": "Y",
+  "pinyin": "yàn wěi fú",
+  "plain": "yanweifu"
+ },
+ "two": {
+  "initial": "E",
+  "pinyin": "èr",
+  "plain": "er"
+ },
+ "ube": {
+  "initial": "Z",
+  "pinyin": "zǐ shǔ",
+  "plain": "zishu"
+ },
+ "udon": {
+  "initial": "W",
+  "pinyin": "wū dōng miàn",
+  "plain": "wudongmian"
+ },
+ "ufo": {
+  "initial": "F",
+  "pinyin": "fēi dié",
+  "plain": "feidie"
+ },
+ "ugh": {
+  "initial": "E",
+  "pinyin": "è",
+  "plain": "e"
+ },
+ "uke": {
+  "initial": "Y",
+  "pinyin": "yóu kè lǐ lǐ",
+  "plain": "youkelili"
+ },
+ "umbrella": {
+  "initial": "Y",
+  "pinyin": "yǔ sǎn",
+  "plain": "yusan"
+ },
+ "ump": {
+  "initial": "C",
+  "pinyin": "cái pàn",
+  "plain": "caipan"
+ },
+ "uncle": {
+  "initial": "S",
+  "pinyin": "shū shū",
+  "plain": "shushu"
+ },
+ "unicorn": {
+  "initial": "D",
+  "pinyin": "dú jiǎo shòu",
+  "plain": "dujiaoshou"
+ },
+ "unicycle": {
+  "initial": "D",
+  "pinyin": "dú lún chē",
+  "plain": "dulunche"
+ },
+ "uniform": {
+  "initial": "Z",
+  "pinyin": "zhì fú",
+  "plain": "zhifu"
+ },
+ "untie": {
+  "initial": "J",
+  "pinyin": "jiě kāi",
+  "plain": "jiekai"
+ },
+ "unzip": {
+  "initial": "L",
+  "pinyin": "lā kāi lā liàn",
+  "plain": "lakailalian"
+ },
+ "up": {
+  "initial": "X",
+  "pinyin": "xiàng shàng",
+  "plain": "xiangshang"
+ },
+ "updo": {
+  "initial": "P",
+  "pinyin": "pán fā",
+  "plain": "panfa"
+ },
+ "urchin": {
+  "initial": "H",
+  "pinyin": "hǎi dǎn",
+  "plain": "haidan"
+ },
+ "urial": {
+  "initial": "P",
+  "pinyin": "pán yáng",
+  "plain": "panyang"
+ },
+ "urn": {
+  "initial": "W",
+  "pinyin": "wèng",
+  "plain": "weng"
+ },
+ "utensil": {
+  "initial": "C",
+  "pinyin": "cān jù",
+  "plain": "canju"
+ },
+ "vale": {
+  "initial": "S",
+  "pinyin": "shān gǔ",
+  "plain": "shangu"
+ },
+ "valve": {
+  "initial": "F",
+  "pinyin": "fá mén",
+  "plain": "famen"
+ },
+ "van": {
+  "initial": "H",
+  "pinyin": "huò chē",
+  "plain": "huoche"
+ },
+ "vane": {
+  "initial": "F",
+  "pinyin": "fēng xiàng biāo",
+  "plain": "fengxiangbiao"
+ },
+ "vanilla": {
+  "initial": "X",
+  "pinyin": "xiāng cǎo",
+  "plain": "xiangcao"
+ },
+ "vault": {
+  "initial": "B",
+  "pinyin": "bǎo xiǎn kù",
+  "plain": "baoxianku"
+ },
+ "veal": {
+  "initial": "X",
+  "pinyin": "xiǎo niú ròu",
+  "plain": "xiaoniurou"
+ },
+ "veg": {
+  "initial": "S",
+  "pinyin": "shū cài",
+  "plain": "shucai"
+ },
+ "velcro": {
+  "initial": "M",
+  "pinyin": "mó shù tiē",
+  "plain": "moshutie"
+ },
+ "veld": {
+  "initial": "N",
+  "pinyin": "nán fēi cǎo yuán",
+  "plain": "nanfeicaoyuan"
+ },
+ "vent": {
+  "initial": "T",
+  "pinyin": "tōng fēng kǒu",
+  "plain": "tongfengkou"
+ },
+ "vest": {
+  "initial": "B",
+  "pinyin": "bèi xīn",
+  "plain": "beixin"
+ },
+ "vet": {
+  "initial": "S",
+  "pinyin": "shòu yī",
+  "plain": "shouyi"
+ },
+ "vetch": {
+  "initial": "Y",
+  "pinyin": "yě wān dòu",
+  "plain": "yewandou"
+ },
+ "villa": {
+  "initial": "B",
+  "pinyin": "bié shù",
+  "plain": "bieshu"
+ },
+ "vine": {
+  "initial": "T",
+  "pinyin": "téng wàn",
+  "plain": "tengwan"
+ },
+ "viola": {
+  "initial": "Z",
+  "pinyin": "zhōng tí qín",
+  "plain": "zhongtiqin"
+ },
+ "violet": {
+  "initial": "Z",
+  "pinyin": "zǐ luó lán",
+  "plain": "ziluolan"
+ },
+ "violin": {
+  "initial": "X",
+  "pinyin": "xiǎo tí qín",
+  "plain": "xiaotiqin"
+ },
+ "viper": {
+  "initial": "K",
+  "pinyin": "kuí shé",
+  "plain": "kuishe"
+ },
+ "volcano": {
+  "initial": "H",
+  "pinyin": "huǒ shān",
+  "plain": "huoshan"
+ },
+ "wad": {
+  "initial": "Y",
+  "pinyin": "yī tuán",
+  "plain": "yituan"
+ },
+ "wade": {
+  "initial": "T",
+  "pinyin": "tāng shuǐ",
+  "plain": "tangshui"
+ },
+ "wagon": {
+  "initial": "X",
+  "pinyin": "xiǎo tuī chē",
+  "plain": "xiaotuiche"
+ },
+ "walk": {
+  "initial": "Z",
+  "pinyin": "zǒu lù",
+  "plain": "zoulu"
+ },
+ "wash": {
+  "initial": "X",
+  "pinyin": "xǐ",
+  "plain": "xi"
+ },
+ "wasp": {
+  "initial": "H",
+  "pinyin": "huáng fēng",
+  "plain": "huangfeng"
+ },
+ "watch": {
+  "initial": "S",
+  "pinyin": "shǒu biǎo",
+  "plain": "shoubiao"
+ },
+ "water": {
+  "initial": "S",
+  "pinyin": "shuǐ",
+  "plain": "shui"
+ },
+ "watermelon": {
+  "initial": "X",
+  "pinyin": "xī guā",
+  "plain": "xigua"
+ },
+ "web": {
+  "initial": "Z",
+  "pinyin": "zhī zhū wǎng",
+  "plain": "zhizhuwang"
+ },
+ "whale": {
+  "initial": "J",
+  "pinyin": "jīng yú",
+  "plain": "jingyu"
+ },
+ "wheat": {
+  "initial": "X",
+  "pinyin": "xiǎo mài",
+  "plain": "xiaomai"
+ },
+ "whiff": {
+  "initial": "Q",
+  "pinyin": "qì wèi",
+  "plain": "qiwei"
+ },
+ "whirl": {
+  "initial": "X",
+  "pinyin": "xuán zhuǎn",
+  "plain": "xuanzhuan"
+ },
+ "whisk": {
+  "initial": "D",
+  "pinyin": "dǎ dàn qì",
+  "plain": "dadanqi"
+ },
+ "white": {
+  "initial": "B",
+  "pinyin": "bái sè",
+  "plain": "baise"
+ },
+ "wig": {
+  "initial": "J",
+  "pinyin": "jiǎ fā",
+  "plain": "jiafa"
+ },
+ "win": {
+  "initial": "Y",
+  "pinyin": "yíng",
+  "plain": "ying"
+ },
+ "wind": {
+  "initial": "F",
+  "pinyin": "fēng",
+  "plain": "feng"
+ },
+ "window": {
+  "initial": "C",
+  "pinyin": "chuāng hù",
+  "plain": "chuanghu"
+ },
+ "wok": {
+  "initial": "C",
+  "pinyin": "chǎo guō",
+  "plain": "chaoguo"
+ },
+ "wolf": {
+  "initial": "L",
+  "pinyin": "láng",
+  "plain": "lang"
+ },
+ "wood": {
+  "initial": "M",
+  "pinyin": "mù tou",
+  "plain": "mutou"
+ },
+ "worm": {
+  "initial": "Q",
+  "pinyin": "qiū yǐn",
+  "plain": "qiuyin"
+ },
+ "wren": {
+  "initial": "J",
+  "pinyin": "jiāo liáo",
+  "plain": "jiaoliao"
+ },
+ "wrist": {
+  "initial": "S",
+  "pinyin": "shǒu wàn",
+  "plain": "shouwan"
+ },
+ "write": {
+  "initial": "X",
+  "pinyin": "xiě",
+  "plain": "xie"
+ },
+ "x-ray": {
+  "initial": "G",
+  "pinyin": "guāng",
+  "plain": "guang"
+ },
+ "xebec": {
+  "initial": "S",
+  "pinyin": "sān wéi fān chuán",
+  "plain": "sanweifanchuan"
+ },
+ "xenon": {
+  "initial": "X",
+  "pinyin": "xiān qì",
+  "plain": "xianqi"
+ },
+ "xenops": {
+  "initial": "Y",
+  "pinyin": "yì gōu zuǐ què",
+  "plain": "yigouzuique"
+ },
+ "xerus": {
+  "initial": "D",
+  "pinyin": "dì sōng shǔ",
+  "plain": "disongshu"
+ },
+ "xigua": {
+  "initial": "X",
+  "pinyin": "xī guā",
+  "plain": "xigua"
+ },
+ "xmas": {
+  "initial": "S",
+  "pinyin": "shèng dàn jié",
+  "plain": "shengdanjie"
+ },
+ "xolo": {
+  "initial": "M",
+  "pinyin": "mò xī gē wú máo quǎn",
+  "plain": "moxigewumaoquan"
+ },
+ "xray": {
+  "initial": "G",
+  "pinyin": "guāng",
+  "plain": "guang"
+ },
+ "xyst": {
+  "initial": "Z",
+  "pinyin": "zhù láng",
+  "plain": "zhulang"
+ },
+ "yacht": {
+  "initial": "Y",
+  "pinyin": "yóu tǐng",
+  "plain": "youting"
+ },
+ "yak": {
+  "initial": "M",
+  "pinyin": "máo niú",
+  "plain": "maoniu"
+ },
+ "yam": {
+  "initial": "S",
+  "pinyin": "shān yào",
+  "plain": "shanyao"
+ },
+ "yap": {
+  "initial": "W",
+  "pinyin": "wāng wāng jiào",
+  "plain": "wangwangjiao"
+ },
+ "yay": {
+  "initial": "W",
+  "pinyin": "wàn suì",
+  "plain": "wansui"
+ },
+ "yeast": {
+  "initial": "J",
+  "pinyin": "jiào mǔ",
+  "plain": "jiaomu"
+ },
+ "yell": {
+  "initial": "D",
+  "pinyin": "dà hǎn",
+  "plain": "dahan"
+ },
+ "yellow": {
+  "initial": "H",
+  "pinyin": "huáng sè",
+  "plain": "huangse"
+ },
+ "yes": {
+  "initial": "S",
+  "pinyin": "shì de",
+  "plain": "shide"
+ },
+ "yeti": {
+  "initial": "X",
+  "pinyin": "xuě rén",
+  "plain": "xueren"
+ },
+ "yip": {
+  "initial": "J",
+  "pinyin": "jiān fèi",
+  "plain": "jianfei"
+ },
+ "yo-yo": {
+  "initial": "L",
+  "pinyin": "liū liū qiú",
+  "plain": "liuliuqiu"
+ },
+ "yodel": {
+  "initial": "Y",
+  "pinyin": "yuē dé ěr chàng fǎ",
+  "plain": "yuedeerchangfa"
+ },
+ "yoga": {
+  "initial": "Y",
+  "pinyin": "yú jiā",
+  "plain": "yujia"
+ },
+ "yogurt": {
+  "initial": "S",
+  "pinyin": "suān nǎi",
+  "plain": "suannai"
+ },
+ "yolk": {
+  "initial": "D",
+  "pinyin": "dàn huáng",
+  "plain": "danhuang"
+ },
+ "yucca": {
+  "initial": "S",
+  "pinyin": "sī lán",
+  "plain": "silan"
+ },
+ "yucky": {
+  "initial": "E",
+  "pinyin": "ě xīn de",
+  "plain": "exinde"
+ },
+ "yule": {
+  "initial": "S",
+  "pinyin": "shèng dàn jié",
+  "plain": "shengdanjie"
+ },
+ "yum": {
+  "initial": "H",
+  "pinyin": "hǎo chī",
+  "plain": "haochi"
+ },
+ "yummy": {
+  "initial": "H",
+  "pinyin": "hǎo chī",
+  "plain": "haochi"
+ },
+ "yurt": {
+  "initial": "M",
+  "pinyin": "měng gǔ bāo",
+  "plain": "menggubao"
+ },
+ "yuzu": {
+  "initial": "Y",
+  "pinyin": "yòu zi",
+  "plain": "youzi"
+ },
+ "zany": {
+  "initial": "H",
+  "pinyin": "huá jī de",
+  "plain": "huajide"
+ },
+ "zap": {
+  "initial": "D",
+  "pinyin": "diàn jī",
+  "plain": "dianji"
+ },
+ "zeal": {
+  "initial": "R",
+  "pinyin": "rè chén",
+  "plain": "rechen"
+ },
+ "zebra": {
+  "initial": "B",
+  "pinyin": "bān mǎ",
+  "plain": "banma"
+ },
+ "zed": {
+  "initial": "Z",
+  "pinyin": "zì mǔ",
+  "plain": "zimu"
+ },
+ "zen": {
+  "initial": "C",
+  "pinyin": "chán",
+  "plain": "chan"
+ },
+ "zeppelin": {
+  "initial": "F",
+  "pinyin": "fēi tǐng",
+  "plain": "feiting"
+ },
+ "zero": {
+  "initial": "L",
+  "pinyin": "líng",
+  "plain": "ling"
+ },
+ "zest": {
+  "initial": "N",
+  "pinyin": "níng méng pí",
+  "plain": "ningmengpi"
+ },
+ "zig": {
+  "initial": "Z",
+  "pinyin": "zhī zì xíng",
+  "plain": "zhizixing"
+ },
+ "zinc": {
+  "initial": "X",
+  "pinyin": "xīn",
+  "plain": "xin"
+ },
+ "zing": {
+  "initial": "H",
+  "pinyin": "huó lì",
+  "plain": "huoli"
+ },
+ "zip": {
+  "initial": "L",
+  "pinyin": "lā liàn",
+  "plain": "lalian"
+ },
+ "zither": {
+  "initial": "Q",
+  "pinyin": "qí tè qín",
+  "plain": "qiteqin"
+ },
+ "ziti": {
+  "initial": "Y",
+  "pinyin": "yì dà lì xì miàn",
+  "plain": "yidaliximian"
+ },
+ "zone": {
+  "initial": "Q",
+  "pinyin": "qū yù",
+  "plain": "quyu"
+ },
+ "zoo": {
+  "initial": "D",
+  "pinyin": "dòng wù yuán",
+  "plain": "dongwuyuan"
+ },
+ "zucchini": {
+  "initial": "X",
+  "pinyin": "xī hú lú",
+  "plain": "xihulu"
+ }
+}

@@ -18,6 +18,58 @@ export type GameWord = {
   image: string | null
   letter: string
   exampleEn: string
+  /** Learn Chinese mode data (en locale only). */
+  pinyin?: string
+  pinyinPlain?: string
+  pinyinInitial?: string
+  exampleZh?: string | null
+  zhHomo?: string
+  zhMnemonic?: string | null
+  enHomo?: string
+  enMnemonic?: string
+}
+
+export type Direction = 'en' | 'zh'
+
+/** A word viewed in one learning direction: in 'zh' direction the
+ * Chinese word becomes the target and English the meaning gloss. */
+type ViewWord = GameWord & {
+  spellText: string
+  blankText: string
+  sentence: string[]
+  pinyinLabel: string | null
+  homoLabel: string | null
+  homoMnemonic: string | null
+}
+
+function toView(word: GameWord, direction: Direction): ViewWord {
+  if (direction === 'en') {
+    const sentence = word.exampleEn.replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean)
+    return {
+      ...word,
+      spellText: word.slug.replace(/[^a-z]/g, ''),
+      blankText: word.slug,
+      sentence: sentence.length >= 3 && sentence.length <= 8 ? sentence : ['I', 'see', 'a', word.word.toLowerCase()],
+      pinyinLabel: null,
+      homoLabel: word.zhHomo || null,
+      homoMnemonic: word.zhMnemonic || null,
+    }
+  }
+  const example = word.exampleZh || `这是${word.zh}。`
+  const chars = [...example.replace(/[。！？.!?，,、\s]/g, '')]
+  return {
+    ...word,
+    word: word.zh,
+    zh: word.word,
+    exampleEn: example,
+    letter: word.pinyinInitial || '?',
+    spellText: word.pinyinPlain || word.slug,
+    blankText: word.zh,
+    sentence: chars.length >= 3 && chars.length <= 11 ? chars : [...`这是${word.zh}`],
+    pinyinLabel: word.pinyin || null,
+    homoLabel: word.enHomo || null,
+    homoMnemonic: word.enMnemonic || null,
+  }
 }
 
 export type AdventureLabels = {
@@ -71,6 +123,7 @@ const MODES: { id: ModeId; icon: string }[] = [
 ]
 
 const STORAGE_KEY = 'enwords_play_progress_v2'
+const STORAGE_KEY_ZH = 'enwords_play_progress_zh_v1'
 const LEGACY_KEY = 'enwords_play_progress_v1'
 
 type Progress = {
@@ -82,9 +135,9 @@ type Progress = {
 
 const EMPTY: Progress = { stars: 0, completed: [], cards: [], modes: {} }
 
-function readProgress(): Progress {
+function readProgress(key: string = STORAGE_KEY): Progress {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY)
+    const raw = window.localStorage.getItem(key)
     if (raw) {
       const p = JSON.parse(raw) as Partial<Progress>
       return {
@@ -109,9 +162,9 @@ function readProgress(): Progress {
   return EMPTY
 }
 
-function writeProgress(progress: Progress) {
+function writeProgress(progress: Progress, key: string = STORAGE_KEY) {
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(progress))
+    window.localStorage.setItem(key, JSON.stringify(progress))
   } catch {
     // Private mode etc.: progress simply does not persist.
   }
@@ -201,9 +254,17 @@ type Props = {
   nextWord: string
   nextHref: string
   labels: AdventureLabels
+  /** En locale: offer the Learn Chinese direction with reversed modes. */
+  allowChinese?: boolean
+  labelsZh?: AdventureLabels
 }
 
-export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: Props) {
+export function WordAdventureGame({ target, pool: rawPool, nextWord, nextHref, labels: labelsEn, allowChinese = false, labelsZh }: Props) {
+  const [direction, setDirection] = useState<Direction>('en')
+  const labels = direction === 'zh' && labelsZh ? labelsZh : labelsEn
+  const targetView = useMemo(() => toView(target, direction), [target, direction])
+  const pool = useMemo(() => rawPool.map((w) => toView(w, direction)), [rawPool, direction])
+  const storageKey = direction === 'zh' ? STORAGE_KEY_ZH : STORAGE_KEY
   const [mode, setMode] = useState<ModeId>('meet')
   const [stars, setStars] = useState(0)
   const [doneModes, setDoneModes] = useState<ModeId[]>([])
@@ -217,13 +278,13 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
   }, [])
 
   useEffect(() => {
-    const progress = readProgress()
+    const progress = readProgress(storageKey)
     setStars(progress.stars)
     setDoneModes(progress.modes[target.slug] ?? [])
     setHasCard(progress.cards.includes(target.slug))
     setMode('meet')
     setCelebrating(false)
-  }, [target.slug])
+  }, [target.slug, storageKey])
 
   useEffect(
     () => () => {
@@ -238,18 +299,18 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
     try {
       window.speechSynthesis.cancel()
       const utterance = new SpeechSynthesisUtterance(text)
-      utterance.lang = 'en-US'
+      utterance.lang = direction === 'zh' ? 'zh-CN' : 'en-US'
       utterance.rate = 0.85
       utterance.pitch = 1.05
       window.speechSynthesis.speak(utterance)
     } catch {
       // TTS unavailable: words are still shown on screen.
     }
-  }, [])
+  }, [direction])
 
   const fill = useCallback(
-    (text: string) => text.replaceAll('{word}', target.word).replaceAll('{zh}', target.zh),
-    [target],
+    (text: string) => text.replaceAll('{word}', targetView.word).replaceAll('{zh}', targetView.zh),
+    [targetView],
   )
 
   const completeMode = useCallback(
@@ -257,7 +318,7 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
       playTone('win')
       if (praise) speak(praise)
       setCelebrating(true)
-      const progress = readProgress()
+      const progress = readProgress(storageKey)
       const already = (progress.modes[target.slug] ?? []).includes(done)
       const modesForWord = already
         ? progress.modes[target.slug]
@@ -274,12 +335,12 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
             : progress.cards,
         modes: { ...progress.modes, [target.slug]: modesForWord },
       }
-      writeProgress(updated)
+      writeProgress(updated, storageKey)
       setStars(updated.stars)
       setDoneModes(modesForWord)
       setHasCard(updated.cards.includes(target.slug))
     },
-    [speak, target.slug],
+    [speak, target.slug, storageKey],
   )
 
   const switchMode = (next: ModeId) => {
@@ -291,10 +352,34 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
   const nextModeId = MODES[(MODES.findIndex((m) => m.id === mode) + 1) % MODES.length].id
   const allDone = MODES.every((m) => doneModes.includes(m.id))
 
-  const shared = { target, pool, labels, speak, fill, later, round }
+  const shared = { target: targetView, pool, labels, speak, fill, later, round, direction }
 
   return (
     <section aria-label={fill(labels.meetHint)} className="rounded-3xl border border-border bg-card p-5 sm:p-8">
+      {allowChinese ? (
+        <div className="mb-5 grid grid-cols-2 gap-3" role="group" aria-label="Learn English or Learn Chinese">
+          <button
+            type="button"
+            aria-pressed={direction === 'en'}
+            onClick={() => setDirection('en')}
+            className={`min-h-16 touch-manipulation rounded-3xl border-4 px-3 py-3 text-lg font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-xl ${
+              direction === 'en' ? 'scale-105 border-accent bg-background' : 'border-transparent bg-background hover:border-primary'
+            }`}
+          >
+            🇬🇧 Learn English
+          </button>
+          <button
+            type="button"
+            aria-pressed={direction === 'zh'}
+            onClick={() => setDirection('zh')}
+            className={`min-h-16 touch-manipulation rounded-3xl border-4 px-3 py-3 text-lg font-bold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-xl ${
+              direction === 'zh' ? 'scale-105 border-accent bg-background' : 'border-transparent bg-background hover:border-primary'
+            }`}
+          >
+            🇨🇳 Learn Chinese 学中文
+          </button>
+        </div>
+      ) : null}
       <div className="flex items-center justify-between gap-4">
         <span className="rounded-full bg-background px-4 py-1.5 text-lg font-bold" aria-label={`${labels.stars}: ${stars}`}>
           ⭐ {stars}
@@ -370,15 +455,15 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
         </div>
       ) : (
         <div key={`${mode}-${round}`} className="mt-2">
-          {mode === 'meet' && <MeetMode {...shared} onDone={() => completeMode('meet', `${target.word}. ${target.exampleEn}`)} />}
-          {mode === 'listen' && <ListenMode {...shared} onDone={() => completeMode('listen', `Great job! ${target.word}.`)} />}
-          {mode === 'pick' && <PickMode {...shared} onDone={() => completeMode('pick', `Great job! ${target.word}.`)} />}
-          {mode === 'spell' && <SpellMode {...shared} onDone={() => completeMode('spell', `${target.word}! Great spelling!`)} />}
-          {mode === 'memory' && <MemoryMode {...shared} onDone={() => completeMode('memory', 'Great job! You found the pairs!')} />}
-          {mode === 'sort' && <SortMode {...shared} onDone={() => completeMode('sort', 'Great job! All sorted!')} />}
-          {mode === 'rescue' && <RescueMode {...shared} onDone={() => completeMode('rescue', 'Yay! Rescued!')} />}
-          {mode === 'puzzle' && <PuzzleMode {...shared} onDone={() => completeMode('puzzle', `Great job! ${target.word}.`)} />}
-          {mode === 'boss' && <BossMode {...shared} onDone={() => completeMode('boss', target.exampleEn)} />}
+          {mode === 'meet' && <MeetMode {...shared} onDone={() => completeMode('meet', `${targetView.word}。${targetView.exampleEn}`)} />}
+          {mode === 'listen' && <ListenMode {...shared} onDone={() => completeMode('listen', direction === 'zh' ? `太棒了！${targetView.word}。` : `Great job! ${targetView.word}.`)} />}
+          {mode === 'pick' && <PickMode {...shared} onDone={() => completeMode('pick', direction === 'zh' ? `太棒了！${targetView.word}。` : `Great job! ${targetView.word}.`)} />}
+          {mode === 'spell' && <SpellMode {...shared} onDone={() => completeMode('spell', direction === 'zh' ? `${targetView.word}！太棒了！` : `${targetView.word}! Great spelling!`)} />}
+          {mode === 'memory' && <MemoryMode {...shared} onDone={() => completeMode('memory', direction === 'zh' ? '太棒了！都找到了！' : 'Great job! You found the pairs!')} />}
+          {mode === 'sort' && <SortMode {...shared} onDone={() => completeMode('sort', direction === 'zh' ? '太棒了！分好啦！' : 'Great job! All sorted!')} />}
+          {mode === 'rescue' && <RescueMode {...shared} onDone={() => completeMode('rescue', direction === 'zh' ? '救出来啦！' : 'Yay! Rescued!')} />}
+          {mode === 'puzzle' && <PuzzleMode {...shared} onDone={() => completeMode('puzzle', direction === 'zh' ? `太棒了！${targetView.word}。` : `Great job! ${targetView.word}.`)} />}
+          {mode === 'boss' && <BossMode {...shared} onDone={() => completeMode('boss', targetView.exampleEn)} />}
         </div>
       )}
 
@@ -395,8 +480,9 @@ export function WordAdventureGame({ target, pool, nextWord, nextHref, labels }: 
 }
 
 type ModeProps = {
-  target: GameWord
-  pool: GameWord[]
+  target: ViewWord
+  pool: ViewWord[]
+  direction: Direction
   labels: AdventureLabels
   speak: (text: string) => void
   fill: (text: string) => string
@@ -442,7 +528,18 @@ function MeetMode({ target, labels, speak, fill, onDone }: ModeProps) {
       >
         <Picture word={target} />
         <span className="text-4xl font-bold">{target.word}</span>
+        {target.pinyinLabel ? (
+          <span className="text-2xl font-semibold text-accent">{target.pinyinLabel}</span>
+        ) : null}
         <span className="text-xl font-semibold text-muted-foreground">{target.zh}</span>
+        {target.homoLabel ? (
+          <span className="rounded-full bg-accent px-4 py-1.5 text-lg font-bold text-accent-foreground">
+            🗣️ {target.homoLabel}
+          </span>
+        ) : null}
+        {target.homoMnemonic ? (
+          <span className="text-base font-semibold leading-6">{target.homoMnemonic}</span>
+        ) : null}
       </button>
       <p className="mx-auto mt-4 max-w-md text-lg">{target.exampleEn}</p>
       <div className="mt-5 flex flex-wrap justify-center gap-3">
@@ -467,9 +564,9 @@ function ChoiceCards({
   solvedSlug,
   showWords = true,
 }: {
-  options: GameWord[]
+  options: ViewWord[]
   targetSlug: string
-  onPick: (word: GameWord) => void
+  onPick: (word: ViewWord) => void
   wrongSlug: string | null
   solvedSlug: string | null
   showWords?: boolean
@@ -499,7 +596,7 @@ function ChoiceCards({
   )
 }
 
-function ListenMode({ target, pool, labels, speak, fill, later, round, onDone }: ModeProps) {
+function ListenMode({ target, pool, labels, speak, fill, later, round, direction, onDone }: ModeProps) {
   const options = useMemo(
     () => seededShuffle(pool.slice(0, 3), `${target.slug}-listen-${round}`),
     [pool, target.slug, round],
@@ -517,6 +614,7 @@ function ListenMode({ target, pool, labels, speak, fill, later, round, onDone }:
         targetSlug={target.slug}
         wrongSlug={wrong}
         solvedSlug={solved}
+        showWords={direction === 'en'}
         onPick={(option) => {
           if (solved) return
           if (option.slug === target.slug) {
@@ -525,7 +623,7 @@ function ListenMode({ target, pool, labels, speak, fill, later, round, onDone }:
           } else {
             setWrong(option.slug)
             playTone('oops')
-            speak(`Try again! Find ${target.word}.`)
+            speak(direction === 'zh' ? `再试一次！找${target.word}。` : `Try again! Find ${target.word}.`)
           }
         }}
       />
@@ -581,14 +679,14 @@ function PickMode({ target, pool, labels, speak, fill, later, round, onDone }: M
 }
 
 function SpellMode({ target, labels, speak, fill, later, round, onDone }: ModeProps) {
-  const letters = useMemo(() => target.slug.replace(/[^a-z]/g, '').split(''), [target.slug])
+  const letters = useMemo(() => target.spellText.split(''), [target.spellText])
   const tiles = useMemo(
     () =>
       seededShuffle(
         letters.map((letter, index) => ({ id: index, letter })),
-        `${target.slug}-spell-${round}`,
+        `${target.slug}-spell-${target.spellText}-${round}`,
       ),
-    [letters, target.slug, round],
+    [letters, target.slug, target.spellText, round],
   )
   const [placed, setPlaced] = useState<number[]>([])
   const [wrongId, setWrongId] = useState<number | null>(null)
@@ -655,7 +753,7 @@ function SpellMode({ target, labels, speak, fill, later, round, onDone }: ModePr
   )
 }
 
-function MemoryMode({ target, pool, labels, speak, fill, later, round, onDone }: ModeProps) {
+function MemoryMode({ target, pool, labels, speak, fill, later, round, direction, onDone }: ModeProps) {
   const cards = useMemo(() => {
     const words = pool.slice(0, 3)
     return seededShuffle(
@@ -713,10 +811,17 @@ function MemoryMode({ target, pool, labels, speak, fill, later, round, onDone }:
               }`}
             >
               {faceUp ? (
-                <>
-                  <Picture word={card.word} size="sm" />
-                  <span className="font-bold">{card.word.word}</span>
-                </>
+                direction === 'zh' && card.key.endsWith('-b') ? (
+                  <>
+                    <span className="text-3xl font-bold">{card.word.word}</span>
+                    <span className="text-sm font-semibold text-accent">{card.word.pinyinLabel}</span>
+                  </>
+                ) : (
+                  <>
+                    <Picture word={card.word} size="sm" />
+                    <span className="font-bold">{card.word.word}</span>
+                  </>
+                )
               ) : (
                 <span aria-hidden="true" className="text-5xl">
                   ⭐
@@ -733,7 +838,7 @@ function MemoryMode({ target, pool, labels, speak, fill, later, round, onDone }:
 function SortMode({ target, pool, labels, speak, fill, later, round, onDone }: ModeProps) {
   // Four cards across (up to) three letter baskets; target always included.
   const cards = useMemo(() => {
-    const picked: GameWord[] = [target]
+    const picked: ViewWord[] = [target]
     for (const word of pool.slice(1)) {
       if (picked.length >= 4) break
       if (new Set(picked.map((w) => w.letter)).size < 3 || picked.some((w) => w.letter === word.letter)) {
@@ -862,7 +967,7 @@ function SortMode({ target, pool, labels, speak, fill, later, round, onDone }: M
   )
 }
 
-function RescueMode({ target, pool, labels, speak, fill, later, round, onDone }: ModeProps) {
+function RescueMode({ target, pool, labels, speak, fill, later, round, direction, onDone }: ModeProps) {
   const rounds = useMemo(() => pool.slice(0, 3), [pool])
   const [step, setStep] = useState(0)
   const [wrong, setWrong] = useState<string | null>(null)
@@ -925,6 +1030,7 @@ function RescueMode({ target, pool, labels, speak, fill, later, round, onDone }:
             targetSlug={current.slug}
             wrongSlug={wrong}
             solvedSlug={null}
+            showWords={direction === 'en'}
             onPick={(option) => {
               if (option.slug === current.slug) {
                 playTone('pop')
@@ -954,7 +1060,7 @@ function PuzzleMode({ target, pool, labels, speak, fill, later, round, onDone }:
   const [wrong, setWrong] = useState<string | null>(null)
   const [solved, setSolved] = useState<string | null>(null)
   const blanked = useMemo(() => {
-    const pattern = new RegExp(target.slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i')
+    const pattern = new RegExp(target.blankText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i')
     return pattern.test(target.exampleEn) ? target.exampleEn.replace(pattern, '_____') : null
   }, [target])
 
@@ -966,6 +1072,9 @@ function PuzzleMode({ target, pool, labels, speak, fill, later, round, onDone }:
           🧒💭
         </p>
         <p className="mt-3 text-2xl font-bold">{target.zh}</p>
+        {target.homoLabel ? (
+          <p className="mt-2 font-semibold text-accent">🗣️ {target.homoLabel}</p>
+        ) : null}
         {blanked ? <p className="mt-2 text-lg text-muted-foreground">{blanked}</p> : null}
       </div>
       <ChoiceCards
@@ -990,11 +1099,8 @@ function PuzzleMode({ target, pool, labels, speak, fill, later, round, onDone }:
   )
 }
 
-function BossMode({ target, labels, speak, fill, later, round, onDone }: ModeProps) {
-  const sentence = useMemo(() => {
-    const words = target.exampleEn.replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean)
-    return words.length >= 3 && words.length <= 8 ? words : ['I', 'see', 'a', target.word.toLowerCase()]
-  }, [target])
+function BossMode({ target, labels, speak, fill, later, round, direction, onDone }: ModeProps) {
+  const sentence = target.sentence
   const chips = useMemo(
     () =>
       seededShuffle(
@@ -1027,7 +1133,7 @@ function BossMode({ target, labels, speak, fill, later, round, onDone }: ModePro
             </span>
           ))
         )}
-        {done ? <span className="text-2xl font-bold">.</span> : null}
+        {done ? <span className="text-2xl font-bold">{direction === 'zh' ? '。' : '.'}</span> : null}
       </div>
       <div className="mt-6 flex flex-wrap justify-center gap-2" role="group">
         {chips.map((chip) => {
@@ -1065,7 +1171,7 @@ function BossMode({ target, labels, speak, fill, later, round, onDone }: ModePro
         })}
       </div>
       <div className="mt-5">
-        <SpeakButton label={fill(labels.listen)} onClick={() => speak(sentence.join(' '))} />
+        <SpeakButton label={fill(labels.listen)} onClick={() => speak(direction === 'zh' ? sentence.join('') : sentence.join(' '))} />
       </div>
     </div>
   )

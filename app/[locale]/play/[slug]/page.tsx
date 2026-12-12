@@ -35,7 +35,7 @@ const COPY = {
       `The word "${w.slug}" (${w.ipa}) means ${w.zh} in Chinese. Play 9 free word adventure games for ages 2–6: meet the word, listen and find, spell it, memory match, sort it, rescue the crab, and beat the Sentence Boss with "${w.exampleEn}"`,
     h1: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Word Adventure Games for Ages 2–6`,
     definition: (w: PlayWord) =>
-      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Play all nine adventure games below — meet the word, listen and find, look and choose, spell it, memory match, sort it, rescue time, word puzzle, and the Sentence Boss — and collect the "${w.slug}" word card.`,
+      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} (${w.pinyin}) in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Play all nine adventure games below — meet the word, listen and find, look and choose, spell it, memory match, sort it, rescue time, word puzzle, and the Sentence Boss — and collect the "${w.slug}" word card. Tap "Learn Chinese 学中文" to flip every game around and learn the Chinese word ${w.zh} (${w.pinyin}) instead: hear Chinese, choose the characters, spell the pinyin, and build a Chinese sentence.`,
     listen: 'Listen: "{word}"',
     hint: 'Tap Listen, then tap the picture for "{word}".',
     wrong: 'Almost! Tap the picture for "{word}".',
@@ -77,6 +77,42 @@ const COPY = {
       playAgain: 'Play Again',
       nextWord: 'Next: {word}',
       cardCollected: 'You collected the "{word}" card!',
+      fullAdventure: 'Full Word Adventure map',
+      tapBasket: 'Now tap the right basket!',
+    },
+    gameZh: {
+      stars: 'Stars',
+      ages: 'Ages 2–6 · 9 Chinese games',
+      modes: {
+        meet: 'Meet 汉字',
+        listen: 'Listen & Find',
+        pick: 'Look & Choose',
+        spell: 'Spell Pinyin',
+        memory: 'Memory',
+        sort: 'Sort It',
+        rescue: 'Rescue!',
+        puzzle: 'Puzzle',
+        boss: 'Sentence Boss',
+      },
+      meetHint: 'Meet the Chinese word! Tap the card to hear it.',
+      meetDone: 'Got it!',
+      listen: 'Listen: "{word}"',
+      listenHint: 'Tap Listen, then tap the picture you hear in Chinese.',
+      pickHint: 'Which Chinese word is this picture?',
+      spellHint: 'Tap the letters to spell the pinyin of {word}.',
+      memoryHint: 'Match the picture with its Chinese word!',
+      sortHint: 'Drag each Chinese card into its pinyin-letter basket — or tap a card, then tap a basket.',
+      rescueHint: 'Quick! Help the little crab! Listen in Chinese!',
+      rescued: 'Rescued!',
+      puzzleHint: 'What does Sui need? Pick the picture.',
+      bossHint: 'Beat the Grumpy Cloud! Tap the characters in order.',
+      bossDown: 'The cloud is happy again!',
+      great: '🎉 Great job!',
+      tryAgain: 'Almost! Try again!',
+      nextMode: 'Next game',
+      playAgain: 'Play Again',
+      nextWord: 'Next: {word}',
+      cardCollected: 'You collected the "{word}" Chinese card!',
       fullAdventure: 'Full Word Adventure map',
       tapBasket: 'Now tap the right basket!',
     },
@@ -305,24 +341,42 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           target={{
             slug: word.slug,
             word: word.word,
-            zh,
+            zh: locale === 'en' ? word.zh : zh,
             emoji: word.emoji,
             image: word.image,
             letter: word.letter,
             exampleEn: word.exampleEn,
+            pinyin: word.pinyin,
+            pinyinPlain: word.pinyinPlain,
+            pinyinInitial: word.pinyinInitial,
+            exampleZh: word.exampleZh,
+            zhHomo: locale === 'zh-hant' ? toTraditional(word.zhHomo) : word.zhHomo,
+            zhMnemonic: locale === 'zh-hant' ? toTraditional(word.mnemonicZh ?? '') : word.mnemonicZh,
+            enHomo: word.enHomo,
+            enMnemonic: word.enMnemonic,
           }}
           pool={pool.map((item) => ({
             slug: item.slug,
             word: item.word,
-            zh: locale === 'zh-hant' ? item.zht : item.zh,
+            zh: locale === 'en' ? item.zh : locale === 'zh-hant' ? item.zht : item.zh,
             emoji: item.emoji,
             image: item.image,
             letter: item.letter,
             exampleEn: item.exampleEn,
+            pinyin: item.pinyin,
+            pinyinPlain: item.pinyinPlain,
+            pinyinInitial: item.pinyinInitial,
+            exampleZh: item.exampleZh,
+            zhHomo: locale === 'zh-hant' ? toTraditional(item.zhHomo) : item.zhHomo,
+            zhMnemonic: locale === 'zh-hant' ? toTraditional(item.mnemonicZh ?? '') : item.mnemonicZh,
+            enHomo: item.enHomo,
+            enMnemonic: item.enMnemonic,
           }))}
           nextWord={next.word}
           nextHref={localePath(locale, `/play/${next.slug}`)}
           labels={locale === 'zh-hant' ? toTraditionalDeep(copy.game) : copy.game}
+          allowChinese={locale === 'en'}
+          labelsZh={locale === 'en' ? COPY.en.gameZh : undefined}
         />
       </div>
 
@@ -335,6 +389,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
             [copy.pronunciation, word.ipa],
             ...(word.phonics ? [[copy.phonics, word.phonics] as const] : []),
             [copy.meaning, zh],
+            ...(locale === 'en' ? [['Pinyin', word.pinyin] as const] : []),
             [copy.age, copy.ageValue],
           ].map(([label, value]) => (
             <div key={label} className="rounded-3xl border border-border bg-card p-5">

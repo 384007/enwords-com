@@ -1,0 +1,4340 @@
+{
+ "abode": {
+  "enHomo": "joo-swoh",
+  "enMnemonic": "Joo-swoh, joo-swoh, this cozy little home is my abode!",
+  "zhHomo": "额波德",
+  "zhMnemonic": "额波德，额头波浪下是我的住所。"
+ },
+ "acai": {
+  "enHomo": "bah-shee-may",
+  "enMnemonic": "Bah-shee-may berries are purple and round — say it for acai!",
+  "zhHomo": "阿萨伊",
+  "zhMnemonic": "阿萨伊，紫紫的巴西莓真好吃。"
+ },
+ "acorn": {
+  "enHomo": "shyahng-gwoh",
+  "enMnemonic": "Shyahng-gwoh drops from the oak tree — a squirrel grabs the acorn!",
+  "zhHomo": "诶康",
+  "zhMnemonic": "诶康诶康，松鼠吃橡果。"
+ },
+ "addax": {
+  "enHomo": "wahn-jyow-ling-yahng",
+  "enMnemonic": "Wahn-jyow-ling-yahng has twisty horns — that is the addax antelope!",
+  "zhHomo": "艾达克斯",
+  "zhMnemonic": "艾达克斯，弯角羚羊头上弯弯角。"
+ },
+ "ahem": {
+  "enHomo": "ah-hung",
+  "enMnemonic": "Ah-hung! Clear your throat and say ahem.",
+  "zhHomo": "啊哼姆",
+  "zhMnemonic": "啊哼姆，清清嗓子啊哼一声。"
+ },
+ "ahoy": {
+  "enHomo": "way",
+  "enMnemonic": "Way! Wave from the boat and shout ahoy, hey!",
+  "zhHomo": "额霍伊",
+  "zhMnemonic": "额霍伊，水手喂喂喊朋友。"
+ },
+ "air": {
+  "enHomo": "kong-chee",
+  "enMnemonic": "Kong-chee is all around us — breathe in the fresh air!",
+  "zhHomo": "埃尔",
+  "zhMnemonic": "埃尔埃尔，呼吸新鲜空气。"
+ },
+ "ait": {
+  "enHomo": "shyow-dow",
+  "enMnemonic": "Shyow-dow sits in the river — a tiny island, an ait!",
+  "zhHomo": "诶特",
+  "zhMnemonic": "诶特诶特，河里有个小岛。"
+ },
+ "alarm": {
+  "enHomo": "now-jong",
+  "enMnemonic": "Now-jong rings ding-ding-ding — wake up, alarm clock!",
+  "zhHomo": "额拉姆",
+  "zhMnemonic": "额拉姆，闹钟拉我起床啦。"
+ },
+ "album": {
+  "enHomo": "shyahng-tsuh",
+  "enMnemonic": "Shyahng-tsuh, flip the pages — photos live in this album!",
+  "zhHomo": "艾尔伯姆",
+  "zhMnemonic": "艾尔伯姆，相册里照片笑哈哈。"
+ },
+ "alder": {
+  "enHomo": "chee-moo",
+  "enMnemonic": "Chee-moo grows by the stream — that tall tree is an alder.",
+  "zhHomo": "奥尔德",
+  "zhMnemonic": "奥尔德，河边桤木长高高。"
+ },
+ "aloe": {
+  "enHomo": "loo-hway",
+  "enMnemonic": "Loo-hway leaves are thick and green — hello, aloe plant!",
+  "zhHomo": "艾洛",
+  "zhMnemonic": "艾洛艾洛，芦荟叶子胖胖的。"
+ },
+ "alpaca": {
+  "enHomo": "yahng-twoh",
+  "enMnemonic": "Yahng-twoh is fluffy and soft — hug the alpaca!",
+  "zhHomo": "阿尔帕卡",
+  "zhMnemonic": "阿尔帕卡，羊驼毛毛软绵绵。"
+ },
+ "anchor": {
+  "enHomo": "mow",
+  "enMnemonic": "Mow goes splash into the sea — the anchor holds the boat!",
+  "zhHomo": "安克",
+  "zhMnemonic": "安克安克，船锚放下去。"
+ },
+ "angry": {
+  "enHomo": "shung-chee",
+  "enMnemonic": "Shung-chee face is puffy and red — he feels angry.",
+  "zhHomo": "安格瑞",
+  "zhMnemonic": "安格瑞，生气鼓鼓脸。"
+ },
+ "ant": {
+  "enHomo": "mah-yee",
+  "enMnemonic": "Mah-yee marches in a line — the little ant carries a crumb.",
+  "zhHomo": "安特",
+  "zhMnemonic": "安特安特，蚂蚁搬家。"
+ },
+ "ape": {
+  "enHomo": "ywen",
+  "enMnemonic": "Ywen swings through the trees — look at the ape!",
+  "zhHomo": "诶普",
+  "zhMnemonic": "诶普诶普，猿猴荡秋千。"
+ },
+ "apex": {
+  "enHomo": "ding-dyen",
+  "enMnemonic": "Ding-dyen is the very top — touch the apex of the mountain!",
+  "zhHomo": "诶佩克斯",
+  "zhMnemonic": "诶佩克斯，爬到山顶最高点。"
+ },
+ "apple": {
+  "enHomo": "ping-gwoh",
+  "enMnemonic": "Ping-gwoh is red and crunchy — bite the apple!",
+  "zhHomo": "阿婆",
+  "zhMnemonic": "阿婆爱吃大苹果。"
+ },
+ "apricot": {
+  "enHomo": "shing",
+  "enMnemonic": "Shing is small, round and golden — taste the apricot!",
+  "zhHomo": "诶普瑞卡特",
+  "zhMnemonic": "诶普瑞卡特，黄黄的杏子甜又软。"
+ },
+ "apron": {
+  "enHomo": "way-choon",
+  "enMnemonic": "Way-choon ties around your waist — wear an apron to cook!",
+  "zhHomo": "诶普润",
+  "zhMnemonic": "诶普润，系上围裙做饭啦。"
+ },
+ "arbor": {
+  "enHomo": "pung-jyah",
+  "enMnemonic": "Pung-jyah is covered with flowers — sit under the arbor.",
+  "zhHomo": "阿尔伯",
+  "zhMnemonic": "阿尔伯，棚架下花儿爬满墙。"
+ },
+ "arena": {
+  "enHomo": "jing-jee-chahng",
+  "enMnemonic": "Jing-jee-chahng is big and round — cheer in the arena!",
+  "zhHomo": "额瑞纳",
+  "zhMnemonic": "额瑞纳，竞技场里大家加油。"
+ },
+ "arm": {
+  "enHomo": "show-bee",
+  "enMnemonic": "Show-bee, lift it high — wave your arm!",
+  "zhHomo": "阿姆",
+  "zhMnemonic": "阿姆阿姆，举起手臂。"
+ },
+ "art": {
+  "enHomo": "yee-shoo",
+  "enMnemonic": "Yee-shoo is colors and shapes — painting is art!",
+  "zhHomo": "阿特",
+  "zhMnemonic": "阿特阿特，画画是艺术。"
+ },
+ "ash": {
+  "enHomo": "hway-jin",
+  "enMnemonic": "Hway-jin is soft and gray — ash after the fire.",
+  "zhHomo": "艾什",
+  "zhMnemonic": "艾什艾什，火灭了剩下灰烬。"
+ },
+ "aunt": {
+  "enHomo": "ah-yee",
+  "enMnemonic": "Ah-yee gives big hugs — she is my aunt!",
+  "zhHomo": "安特",
+  "zhMnemonic": "安特安特，阿姨抱抱我。"
+ },
+ "axe": {
+  "enHomo": "foo-toh",
+  "enMnemonic": "Foo-toh chops the log — swing the axe, chop chop!",
+  "zhHomo": "艾克斯",
+  "zhMnemonic": "艾克斯，斧头砍木头咔咔。"
+ },
+ "baby": {
+  "enHomo": "bow-bow",
+  "enMnemonic": "Bow-bow giggles and coos — what a cute baby!",
+  "zhHomo": "贝比",
+  "zhMnemonic": "贝比贝比，宝宝笑了。"
+ },
+ "badger": {
+  "enHomo": "hwahn",
+  "enMnemonic": "Hwahn peeks from its burrow — the badger has stripes!",
+  "zhHomo": "拜杰尔",
+  "zhMnemonic": "拜杰尔，獾在洞口探头看。"
+ },
+ "bag": {
+  "enHomo": "shoo-bow",
+  "enMnemonic": "Shoo-bow on my back — my school bag is ready!",
+  "zhHomo": "拜格",
+  "zhMnemonic": "背格背格，背书包。"
+ },
+ "bait": {
+  "enHomo": "yoo-er",
+  "enMnemonic": "Yoo-er wiggles on the hook — bait for the fish!",
+  "zhHomo": "贝特",
+  "zhMnemonic": "贝特贝特，鱼饵挂钩上等小鱼。"
+ },
+ "bake": {
+  "enHomo": "kow",
+  "enMnemonic": "Kow in the hot oven — bake a yummy cake!",
+  "zhHomo": "贝克",
+  "zhMnemonic": "贝克贝克，烤面包香喷喷。"
+ },
+ "ball": {
+  "enHomo": "chyoh",
+  "enMnemonic": "Chyoh bounces and rolls — kick the ball!",
+  "zhHomo": "波尔",
+  "zhMnemonic": "波波球，踢一踢。"
+ },
+ "balloon": {
+  "enHomo": "chee-chyoh",
+  "enMnemonic": "Chee-chyoh floats up, up, up — hold your balloon tight!",
+  "zhHomo": "巴路恩",
+  "zhMnemonic": "巴路恩，气球飞上天。"
+ },
+ "banana": {
+  "enHomo": "shyahng-jyow",
+  "enMnemonic": "Shyahng-jyow is yellow and sweet — peel the banana!",
+  "zhHomo": "巴纳纳",
+  "zhMnemonic": "猴子不拿拿，香蕉自己剥。"
+ },
+ "banjo": {
+  "enHomo": "bahn-jwoh-chin",
+  "enMnemonic": "Bahn-jwoh-chin goes plink-plink — strum the banjo!",
+  "zhHomo": "班卓",
+  "zhMnemonic": "班卓班卓，班卓琴叮叮响。"
+ },
+ "bat": {
+  "enHomo": "byen-foo",
+  "enMnemonic": "Byen-foo flies at night — flap, flap, little bat!",
+  "zhHomo": "拜特",
+  "zhMnemonic": "拜特拜特，蝙蝠夜里飞。"
+ },
+ "bath": {
+  "enHomo": "shee-zow",
+  "enMnemonic": "Shee-zow with bubbles — splish splash in the bath!",
+  "zhHomo": "巴斯",
+  "zhMnemonic": "巴斯巴斯，洗个澡。"
+ },
+ "beach": {
+  "enHomo": "shah-tahn",
+  "enMnemonic": "Shah-tahn is warm and sandy — play at the beach!",
+  "zhHomo": "必吃",
+  "zhMnemonic": "沙滩必吃冰淇淋。"
+ },
+ "bear": {
+  "enHomo": "shyong",
+  "enMnemonic": "Shyong is big and furry — the bear loves honey!",
+  "zhHomo": "贝尔",
+  "zhMnemonic": "贝尔贝尔，大熊抱抱。"
+ },
+ "bed": {
+  "enHomo": "chwahng",
+  "enMnemonic": "Chwahng is soft and cozy — time for bed, good night!",
+  "zhHomo": "贝德",
+  "zhMnemonic": "白的床单软软的。"
+ },
+ "bee": {
+  "enHomo": "mee-fung",
+  "enMnemonic": "Mee-fung buzzes flower to flower — busy little bee!",
+  "zhHomo": "比",
+  "zhMnemonic": "比比谁快，蜜蜂嗡嗡。"
+ },
+ "beet": {
+  "enHomo": "tyen-tsy",
+  "enMnemonic": "Tyen-tsy hides in the soil — the beet is deep red!",
+  "zhHomo": "比特",
+  "zhMnemonic": "比特比特，甜菜红红藏土里。"
+ },
+ "bell": {
+  "enHomo": "ling-dahng",
+  "enMnemonic": "Ling-dahng goes ding-a-ling — ring the little bell!",
+  "zhHomo": "贝欧",
+  "zhMnemonic": "白欧白欧，铃铛叮当。"
+ },
+ "belt": {
+  "enHomo": "yow-dy",
+  "enMnemonic": "Yow-dy goes around your waist — buckle your belt!",
+  "zhHomo": "贝尔特",
+  "zhMnemonic": "贝尔特，腰带系紧裤子。"
+ },
+ "bike": {
+  "enHomo": "dzuh-shing-chuh",
+  "enMnemonic": "Dzuh-shing-chuh has two wheels — pedal your bike!",
+  "zhHomo": "拜克",
+  "zhMnemonic": "拜克拜克，骑单车。"
+ },
+ "bin": {
+  "enHomo": "lah-jee-tong",
+  "enMnemonic": "Lah-jee-tong, toss it in — trash goes in the bin!",
+  "zhHomo": "宾",
+  "zhMnemonic": "宾宾宾，垃圾扔进垃圾桶。"
+ },
+ "bird": {
+  "enHomo": "shyow-nyow",
+  "enMnemonic": "Shyow-nyow sings in the tree — tweet tweet, little bird!",
+  "zhHomo": "波德",
+  "zhMnemonic": "波德波德，小鸟唱歌。"
+ },
+ "bison": {
+  "enHomo": "yeh-nyoh",
+  "enMnemonic": "Yeh-nyoh is huge and shaggy — the bison roams the plain.",
+  "zhHomo": "拜森",
+  "zhMnemonic": "拜森拜森，野牛低头吃草。"
+ },
+ "black": {
+  "enHomo": "hay-suh",
+  "enMnemonic": "Hay-suh is dark like night — black cat, black hat!",
+  "zhHomo": "布莱克",
+  "zhMnemonic": "布莱克穿黑衣服。"
+ },
+ "block": {
+  "enHomo": "jee-moo",
+  "enMnemonic": "Jee-moo stacks up high — build a tower with blocks!",
+  "zhHomo": "布拉克",
+  "zhMnemonic": "不拉克，搭积木高高。"
+ },
+ "blue": {
+  "enHomo": "lahn-suh",
+  "enMnemonic": "Lahn-suh like the sky and sea — blue, blue, blue!",
+  "zhHomo": "布鲁",
+  "zhMnemonic": "布鲁布鲁，蓝蓝的大海。"
+ },
+ "blush": {
+  "enHomo": "lyen-hong",
+  "enMnemonic": "Lyen-hong cheeks turn pink — you blush when shy!",
+  "zhHomo": "布拉什",
+  "zhMnemonic": "布拉什，脸红红像苹果。"
+ },
+ "boat": {
+  "enHomo": "shyow-chwahn",
+  "enMnemonic": "Shyow-chwahn rocks on the waves — row your little boat!",
+  "zhHomo": "波特",
+  "zhMnemonic": "波特坐小船，摇呀摇。"
+ },
+ "bog": {
+  "enHomo": "jow-zuh",
+  "enMnemonic": "Jow-zuh is wet and squishy — careful in the bog!",
+  "zhHomo": "巴格",
+  "zhMnemonic": "巴格巴格，沼泽软软别踩进去。"
+ },
+ "bone": {
+  "enHomo": "goo-toh",
+  "enMnemonic": "Goo-toh for the puppy — crunch, crunch, bone!",
+  "zhHomo": "波恩",
+  "zhMnemonic": "波恩波恩，小狗啃骨头。"
+ },
+ "bongo": {
+  "enHomo": "bahng-guh-goo",
+  "enMnemonic": "Bahng-guh-goo goes boom-boom — tap the bongo drum!",
+  "zhHomo": "邦戈",
+  "zhMnemonic": "邦戈邦戈，邦戈鼓咚咚敲。"
+ },
+ "book": {
+  "enHomo": "shoo",
+  "enMnemonic": "Shoo, open it wide — read a story book!",
+  "zhHomo": "布克",
+  "zhMnemonic": "布克布克，翻开书。"
+ },
+ "boot": {
+  "enHomo": "shweh-dzuh",
+  "enMnemonic": "Shweh-dzuh splash in puddles — stomp in your boots!",
+  "zhHomo": "布特",
+  "zhMnemonic": "布特布特，穿靴子踩水坑。"
+ },
+ "bop": {
+  "enHomo": "ching-dah",
+  "enMnemonic": "Ching-dah, a gentle tap — bop the drum softly!",
+  "zhHomo": "巴普",
+  "zhMnemonic": "巴普巴普，轻轻打一下鼓。"
+ },
+ "bowl": {
+  "enHomo": "wahn",
+  "enMnemonic": "Wahn full of rice — hold your bowl with two hands!",
+  "zhHomo": "波欧",
+  "zhMnemonic": "播一播，碗里装米饭。"
+ },
+ "box": {
+  "enHomo": "huh-dzuh",
+  "enMnemonic": "Huh-dzuh, peek inside — what is in the box?",
+  "zhHomo": "巴克斯",
+  "zhMnemonic": "巴克斯，盒子里藏着礼物。"
+ },
+ "bread": {
+  "enHomo": "myen-bow",
+  "enMnemonic": "Myen-bow is warm and soft — bread for breakfast!",
+  "zhHomo": "布瑞德",
+  "zhMnemonic": "不瑞德，早餐吃面包。"
+ },
+ "broccoli": {
+  "enHomo": "shee-lahn-hwah",
+  "enMnemonic": "Shee-lahn-hwah looks like a tree — eat your broccoli!",
+  "zhHomo": "不拉可利",
+  "zhMnemonic": "不拉可利，西兰花像小树。"
+ },
+ "brother": {
+  "enHomo": "guh-guh",
+  "enMnemonic": "Guh-guh holds my hand — my big brother!",
+  "zhHomo": "不拉热",
+  "zhMnemonic": "不拉热，哥哥牵我手。"
+ },
+ "brown": {
+  "enHomo": "dzong-suh",
+  "enMnemonic": "Dzong-suh like chocolate and bears — brown, brown!",
+  "zhHomo": "布朗",
+  "zhMnemonic": "布朗小熊是棕色的。"
+ },
+ "brush": {
+  "enHomo": "hwah-bee",
+  "enMnemonic": "Hwah-bee dips in paint — brush, brush, make a rainbow!",
+  "zhHomo": "不拉什",
+  "zhMnemonic": "不拉什，画笔刷刷。"
+ },
+ "bubble": {
+  "enHomo": "pow-pow",
+  "enMnemonic": "Pow-pow floats and pops — blow a shiny bubble!",
+  "zhHomo": "巴波",
+  "zhMnemonic": "巴波巴波，吹泡泡。"
+ },
+ "bulb": {
+  "enHomo": "dung-pow",
+  "enMnemonic": "Dung-pow glows bright — turn on the light bulb!",
+  "zhHomo": "巴尔布",
+  "zhMnemonic": "巴尔布，灯泡亮亮照房间。"
+ },
+ "bunk": {
+  "enHomo": "shwahng-tsung-chwahng",
+  "enMnemonic": "Shwahng-tsung-chwahng, up and down — climb to the top bunk!",
+  "zhHomo": "邦克",
+  "zhMnemonic": "邦克邦克，双层床上下睡。"
+ },
+ "burger": {
+  "enHomo": "hahn-bow",
+  "enMnemonic": "Hahn-bow is stacked up tall — yum, a burger!",
+  "zhHomo": "伯格",
+  "zhMnemonic": "拨个汉堡给我吃。"
+ },
+ "bus": {
+  "enHomo": "gong-jyow-chuh",
+  "enMnemonic": "Gong-jyow-chuh goes beep beep — hop on the bus!",
+  "zhHomo": "巴士",
+  "zhMnemonic": "巴士巴士，坐公交车。"
+ },
+ "butter": {
+  "enHomo": "hwahng-yoh",
+  "enMnemonic": "Hwahng-yoh melts on toast — smooth, golden butter!",
+  "zhHomo": "巴特",
+  "zhMnemonic": "巴特抹黄油，香又滑。"
+ },
+ "butterfly": {
+  "enHomo": "hoo-dyeh",
+  "enMnemonic": "Hoo-dyeh flutters by — a butterfly with pretty wings!",
+  "zhHomo": "巴特弗莱",
+  "zhMnemonic": "巴特弗莱，蝴蝶飞飞。"
+ },
+ "buy": {
+  "enHomo": "my",
+  "enMnemonic": "My, my, I want that — buy a new toy!",
+  "zhHomo": "拜",
+  "zhMnemonic": "拜拜拜，买个新玩具。"
+ },
+ "bye": {
+  "enHomo": "dzy-jyen",
+  "enMnemonic": "Dzy-jyen, wave your hand — bye-bye, see you soon!",
+  "zhHomo": "拜拜",
+  "zhMnemonic": "拜拜拜拜，再见啦！"
+ },
+ "cactus": {
+  "enHomo": "shyen-ren-jahng",
+  "enMnemonic": "Shyen-ren-jahng is prickly — do not touch the cactus!",
+  "zhHomo": "开克特斯",
+  "zhMnemonic": "开克特斯，仙人掌刺刺。"
+ },
+ "cake": {
+  "enHomo": "dahn-gow",
+  "enMnemonic": "Dahn-gow with candles — blow them out, birthday cake!",
+  "zhHomo": "凯克",
+  "zhMnemonic": "凯克吃蛋糕，甜甜甜。"
+ },
+ "camel": {
+  "enHomo": "lwoh-twoh",
+  "enMnemonic": "Lwoh-twoh crosses the desert — the camel has humps!",
+  "zhHomo": "开默尔",
+  "zhMnemonic": "开猫开猫，骆驼走沙漠。"
+ },
+ "can": {
+  "enHomo": "tyeh-gwahn",
+  "enMnemonic": "Tyeh-gwahn goes clink-clank — a shiny tin can!",
+  "zhHomo": "坎",
+  "zhMnemonic": "坎坎坎，铁罐叮叮当。"
+ },
+ "candy": {
+  "enHomo": "tahng-gwoh",
+  "enMnemonic": "Tahng-gwoh is sweet and colorful — one piece of candy!",
+  "zhHomo": "坎迪",
+  "zhMnemonic": "坎迪坎迪，糖果甜甜。"
+ },
+ "cane": {
+  "enHomo": "gwy-jahng",
+  "enMnemonic": "Gwy-jahng taps the ground — Grandpa walks with a cane.",
+  "zhHomo": "凯恩",
+  "zhMnemonic": "凯恩凯恩，爷爷拄拐杖走。"
+ },
+ "cap": {
+  "enHomo": "yah-shuh-mow",
+  "enMnemonic": "Yah-shuh-mow on my head — a cap with a brim like a duck bill!",
+  "zhHomo": "凯普",
+  "zhMnemonic": "凯普凯普，戴帽子。"
+ },
+ "cape": {
+  "enHomo": "doh-pung",
+  "enMnemonic": "Doh-pung flies behind me — a superhero cape!",
+  "zhHomo": "凯普",
+  "zhMnemonic": "凯普凯普，斗篷飞起来当超人。"
+ },
+ "car": {
+  "enHomo": "shyow-chee-chuh",
+  "enMnemonic": "Shyow-chee-chuh goes vroom vroom — drive the little car!",
+  "zhHomo": "卡尔",
+  "zhMnemonic": "卡卡车，嘀嘀嘀。"
+ },
+ "carrot": {
+  "enHomo": "hoo-lwoh-bwoh",
+  "enMnemonic": "Hoo-lwoh-bwoh is orange and crunchy — bunny loves carrots!",
+  "zhHomo": "开瑞特",
+  "zhMnemonic": "开瑞特，兔子爱萝卜。"
+ },
+ "cat": {
+  "enHomo": "shyow-mow",
+  "enMnemonic": "Shyow-mow says meow meow — pet the little cat!",
+  "zhHomo": "开特",
+  "zhMnemonic": "开特开特，小猫喵喵。"
+ },
+ "cave": {
+  "enHomo": "shahn-dong",
+  "enMnemonic": "Shahn-dong is dark and cool — explore the cave!",
+  "zhHomo": "凯夫",
+  "zhMnemonic": "凯夫凯夫，山洞黑黑探险去。"
+ },
+ "caw": {
+  "enHomo": "gwah-gwah-jyow",
+  "enMnemonic": "Gwah-gwah-jyow, the crow calls — caw, caw, caw!",
+  "zhHomo": "考",
+  "zhMnemonic": "考考考，乌鸦呱呱叫。"
+ },
+ "chair": {
+  "enHomo": "yee-dzuh",
+  "enMnemonic": "Yee-dzuh, sit down please — pull up a chair!",
+  "zhHomo": "切尔",
+  "zhMnemonic": "切尔切尔，坐椅子。"
+ },
+ "cheese": {
+  "enHomo": "ny-low",
+  "enMnemonic": "Ny-low is yellow and melty — say cheese for the photo!",
+  "zhHomo": "起司",
+  "zhMnemonic": "起司起司，拍照笑一笑！"
+ },
+ "chef": {
+  "enHomo": "choo-shuh",
+  "enMnemonic": "Choo-shuh wears a tall hat — the chef cooks yummy food!",
+  "zhHomo": "谢夫",
+  "zhMnemonic": "谢夫谢夫，厨师帽子高高的。"
+ },
+ "cherry": {
+  "enHomo": "ying-tow",
+  "enMnemonic": "Ying-tow is red and round — pop a cherry in your mouth!",
+  "zhHomo": "切瑞",
+  "zhMnemonic": "切瑞切瑞，樱桃红红。"
+ },
+ "chicken": {
+  "enHomo": "jee",
+  "enMnemonic": "Jee goes cluck cluck — the chicken pecks at rice!",
+  "zhHomo": "奇肯",
+  "zhMnemonic": "吃啃吃啃，小鸡啄米。"
+ },
+ "chimp": {
+  "enHomo": "hay-shing-shing",
+  "enMnemonic": "Hay-shing-shing swings and grins — the clever chimp!",
+  "zhHomo": "钦普",
+  "zhMnemonic": "钦普钦普，黑猩猩拍胸脯。"
+ },
+ "chocolate": {
+  "enHomo": "chyow-kuh-lee",
+  "enMnemonic": "Chyow-kuh-lee sounds like chocolate — sweet and brown!",
+  "zhHomo": "恰克勒特",
+  "zhMnemonic": "巧克力巧克力，英文也像它！"
+ },
+ "circle": {
+  "enHomo": "ywen-shing",
+  "enMnemonic": "Ywen-shing goes round and round — draw a big circle!",
+  "zhHomo": "色扣",
+  "zhMnemonic": "色扣色扣，画个大圆圈。"
+ },
+ "clam": {
+  "enHomo": "guh-lee",
+  "enMnemonic": "Guh-lee opens and closes — the clam hides in the sand.",
+  "zhHomo": "克莱姆",
+  "zhMnemonic": "克莱姆，蛤蜊壳子开合开合。"
+ },
+ "clap": {
+  "enHomo": "py-show",
+  "enMnemonic": "Py-show, hands together — clap, clap, clap!",
+  "zhHomo": "克莱普",
+  "zhMnemonic": "克莱普，拍拍手。"
+ },
+ "climb": {
+  "enHomo": "pah",
+  "enMnemonic": "Pah, pah, up we go — climb the tall mountain!",
+  "zhHomo": "克莱姆",
+  "zhMnemonic": "克莱姆，爬上山。"
+ },
+ "clock": {
+  "enHomo": "shuh-jong",
+  "enMnemonic": "Shuh-jong goes tick-tock — look at the clock!",
+  "zhHomo": "克拉克",
+  "zhMnemonic": "克拉克，时钟滴答。"
+ },
+ "cloud": {
+  "enHomo": "yoon",
+  "enMnemonic": "Yoon drifts across the sky — a fluffy white cloud!",
+  "zhHomo": "克劳德",
+  "zhMnemonic": "克劳德，云朵飘飘。"
+ },
+ "clown": {
+  "enHomo": "shyow-choh",
+  "enMnemonic": "Shyow-choh has a red nose — the clown makes us laugh!",
+  "zhHomo": "克劳恩",
+  "zhMnemonic": "克劳恩，小丑鼻子红红逗人笑。"
+ },
+ "cob": {
+  "enHomo": "yoo-mee-bahng",
+  "enMnemonic": "Yoo-mee-bahng is full of kernels — nibble the corn cob!",
+  "zhHomo": "卡布",
+  "zhMnemonic": "卡布卡布，玉米棒一排排粒。"
+ },
+ "coconut": {
+  "enHomo": "yeh-dzuh",
+  "enMnemonic": "Yeh-dzuh is hard and round — crack open the coconut!",
+  "zhHomo": "扣扣纳特",
+  "zhMnemonic": "扣扣纳特，椰子硬邦邦。"
+ },
+ "cod": {
+  "enHomo": "shweh-yoo",
+  "enMnemonic": "Shweh-yoo swims in cold seas — that fish is a cod.",
+  "zhHomo": "卡德",
+  "zhMnemonic": "卡德卡德，鳕鱼游在冷海里。"
+ },
+ "coil": {
+  "enHomo": "shyen-chwen",
+  "enMnemonic": "Shyen-chwen loops round and round — a coil of wire!",
+  "zhHomo": "考伊尔",
+  "zhMnemonic": "考伊尔，线圈一圈圈绕起来。"
+ },
+ "cold": {
+  "enHomo": "lung",
+  "enMnemonic": "Lung, brrr, teeth chatter — it is so cold!",
+  "zhHomo": "口德",
+  "zhMnemonic": "口德口德，冷得发抖。"
+ },
+ "comet": {
+  "enHomo": "hway-shing",
+  "enMnemonic": "Hway-shing streaks with a tail — wish on the comet!",
+  "zhHomo": "卡密特",
+  "zhMnemonic": "卡密特，彗星飞过。"
+ },
+ "computer": {
+  "enHomo": "dyen-now",
+  "enMnemonic": "Dyen-now goes clickety-click — type on the computer!",
+  "zhHomo": "康皮优特",
+  "zhMnemonic": "康皮优特，电脑嘀嘀。"
+ },
+ "coo": {
+  "enHomo": "goo-goo-jyow",
+  "enMnemonic": "Goo-goo-jyow, the pigeon calls — coo, coo, coo!",
+  "zhHomo": "咕",
+  "zhMnemonic": "咕咕咕，鸽子咕咕叫。"
+ },
+ "cookie": {
+  "enHomo": "bing-gahn",
+  "enMnemonic": "Bing-gahn is crisp and sweet — crunch a cookie!",
+  "zhHomo": "酷奇",
+  "zhMnemonic": "酷奇酷奇，饼干好酷！"
+ },
+ "cork": {
+  "enHomo": "rwahn-moo-sy",
+  "enMnemonic": "Rwahn-moo-sy pops out — pop goes the cork!",
+  "zhHomo": "考克",
+  "zhMnemonic": "考克考克，软木塞啵一声拔出来。"
+ },
+ "corn": {
+  "enHomo": "yoo-mee",
+  "enMnemonic": "Yoo-mee is golden and sweet — corn on the cob, yum!",
+  "zhHomo": "科恩",
+  "zhMnemonic": "孔孔玉米粒，黄澄澄。"
+ },
+ "cot": {
+  "enHomo": "shyow-chwahng",
+  "enMnemonic": "Shyow-chwahng for a nap — curl up on the cot.",
+  "zhHomo": "卡特",
+  "zhMnemonic": "卡特卡特，小床上睡午觉。"
+ },
+ "count": {
+  "enHomo": "shoo-shoo",
+  "enMnemonic": "Shoo-shoo, one two three — count with me!",
+  "zhHomo": "抗特",
+  "zhMnemonic": "抗特抗特，数一数。"
+ },
+ "cow": {
+  "enHomo": "ny-nyoh",
+  "enMnemonic": "Ny-nyoh says moo moo — the cow gives milk!",
+  "zhHomo": "考",
+  "zhMnemonic": "考考你，奶牛怎么叫？哞！"
+ },
+ "crab": {
+  "enHomo": "pahng-shyeh",
+  "enMnemonic": "Pahng-shyeh walks sideways — click, click, little crab!",
+  "zhHomo": "克拉布",
+  "zhMnemonic": "克拉布，螃蟹横着走。"
+ },
+ "crayon": {
+  "enHomo": "lah-bee",
+  "enMnemonic": "Lah-bee colors the rainbow — pick a crayon!",
+  "zhHomo": "克瑞昂",
+  "zhMnemonic": "克瑞昂，蜡笔画彩虹。"
+ },
+ "crocodile": {
+  "enHomo": "uh-yoo",
+  "enMnemonic": "Uh-yoo snaps its big jaws — watch out, crocodile!",
+  "zhHomo": "卡可代尔",
+  "zhMnemonic": "卡可代尔，鳄鱼咔嚓咬。"
+ },
+ "crown": {
+  "enHomo": "hwahng-gwahn",
+  "enMnemonic": "Hwahng-gwahn! The king wears a shiny hwahng-gwahn crown!",
+  "zhHomo": "克劳恩",
+  "zhMnemonic": "克劳恩，皇冠闪闪。"
+ },
+ "cub": {
+  "enHomo": "yoh-dzai",
+  "enMnemonic": "Yoh-dzai! The tiny yoh-dzai cub snuggles its mom.",
+  "zhHomo": "卡布",
+  "zhMnemonic": "卡布卡布，小幼崽抱着妈妈。"
+ },
+ "cup": {
+  "enHomo": "bay-dzuh",
+  "enMnemonic": "Bay-dzuh! Fill my bay-dzuh cup with milk.",
+  "zhHomo": "卡普",
+  "zhMnemonic": "卡普卡普，杯子装牛奶。"
+ },
+ "dad": {
+  "enHomo": "bah-bah",
+  "enMnemonic": "Bah-bah! Bah-bah dad gives the best hugs.",
+  "zhHomo": "爹得",
+  "zhMnemonic": "爹得爹得，爸爸最棒。"
+ },
+ "dam": {
+  "enHomo": "shway-bah",
+  "enMnemonic": "Shway-bah! The shway-bah dam holds back the river.",
+  "zhHomo": "丹姆",
+  "zhMnemonic": "丹姆丹姆，水坝拦住大河。"
+ },
+ "dance": {
+  "enHomo": "tyow-woo",
+  "enMnemonic": "Tyow-woo! Tyow-woo, let's dance and spin!",
+  "zhHomo": "当斯",
+  "zhMnemonic": "当斯当斯，跳起舞来。"
+ },
+ "day": {
+  "enHomo": "bye-tyen",
+  "enMnemonic": "Bye-tyen! Bye-tyen daytime is bright and sunny.",
+  "zhHomo": "呆",
+  "zhMnemonic": "呆呆晒太阳，白天真好。"
+ },
+ "decal": {
+  "enHomo": "tyeh-juh",
+  "enMnemonic": "Tyeh-juh! Stick the tyeh-juh decal on my bag.",
+  "zhHomo": "迪靠",
+  "zhMnemonic": "迪靠迪靠，贴纸贴在书包上。"
+ },
+ "deer": {
+  "enHomo": "shyow-loo",
+  "enMnemonic": "Shyow-loo! The shyow-loo little deer tiptoes by.",
+  "zhHomo": "弟儿",
+  "zhMnemonic": "弟儿弟儿，小鹿害羞。"
+ },
+ "deli": {
+  "enHomo": "shoo-shuh-dyen",
+  "enMnemonic": "Shoo-shuh-dyen! The shoo-shuh-dyen deli smells yummy.",
+  "zhHomo": "得利",
+  "zhMnemonic": "得利得利，熟食店里香喷喷。"
+ },
+ "dent": {
+  "enHomo": "ow-hun",
+  "enMnemonic": "Ow-hun! Oh no, an ow-hun dent in the car!",
+  "zhHomo": "登特",
+  "zhMnemonic": "登特登特，小车有个凹痕。"
+ },
+ "desert": {
+  "enHomo": "shah-moh",
+  "enMnemonic": "Shah-moh! The shah-moh desert is hot and sandy.",
+  "zhHomo": "带热特",
+  "zhMnemonic": "带热特，沙漠好热。"
+ },
+ "diary": {
+  "enHomo": "ruh-jee",
+  "enMnemonic": "Ruh-jee! I write my day in my ruh-jee diary.",
+  "zhHomo": "戴儿瑞",
+  "zhMnemonic": "戴儿瑞戴儿瑞，把今天写进日记。"
+ },
+ "dice": {
+  "enHomo": "toh-dzuh",
+  "enMnemonic": "Toh-dzuh! Roll the toh-dzuh dice — six!",
+  "zhHomo": "戴斯",
+  "zhMnemonic": "戴斯戴斯，骰子滚出六点。"
+ },
+ "dig": {
+  "enHomo": "wah",
+  "enMnemonic": "Wah! Wah, dig a hole and plant a seed.",
+  "zhHomo": "迪格",
+  "zhMnemonic": "迪格迪格，挖个小坑种花。"
+ },
+ "dill": {
+  "enHomo": "shuh-lwoh",
+  "enMnemonic": "Shuh-lwoh! Shuh-lwoh dill smells fresh and green.",
+  "zhHomo": "迪尔",
+  "zhMnemonic": "迪尔迪尔，莳萝叶子细细的。"
+ },
+ "dime": {
+  "enHomo": "ee-jyow",
+  "enMnemonic": "Ee-jyow! One shiny ee-jyow dime for my piggy bank.",
+  "zhHomo": "戴姆",
+  "zhMnemonic": "戴姆戴姆，一角硬币亮亮的。"
+ },
+ "dino": {
+  "enHomo": "kong-long",
+  "enMnemonic": "Kong-long! Kong-long the dino stomps, stomp, stomp!",
+  "zhHomo": "迪诺",
+  "zhMnemonic": "迪诺迪诺，恐龙宝宝来啦。"
+ },
+ "dinosaur": {
+  "enHomo": "kong-long",
+  "enMnemonic": "Kong-long! The huge kong-long dinosaur roars — roar!",
+  "zhHomo": "呆呢收",
+  "zhMnemonic": "呆呢收，恐龙咚咚走。"
+ },
+ "dip": {
+  "enHomo": "jahn",
+  "enMnemonic": "Jahn! Jahn, dip your fry in ketchup.",
+  "zhHomo": "迪普",
+  "zhMnemonic": "迪普迪普，薯条蘸番茄酱。"
+ },
+ "dish": {
+  "enHomo": "pahn-dzuh",
+  "enMnemonic": "Pahn-dzuh! Put strawberries on the pahn-dzuh dish.",
+  "zhHomo": "迪什",
+  "zhMnemonic": "迪什迪什，盘子装满草莓。"
+ },
+ "dog": {
+  "enHomo": "shyow-goh",
+  "enMnemonic": "Shyow-goh! Shyow-goh, the little dog says woof!",
+  "zhHomo": "多格",
+  "zhMnemonic": "多格多格，小狗汪汪。"
+ },
+ "doll": {
+  "enHomo": "wah-wah",
+  "enMnemonic": "Wah-wah! Hug the wah-wah doll, so soft.",
+  "zhHomo": "多欧",
+  "zhMnemonic": "多欧多欧，娃娃可爱。"
+ },
+ "dolphin": {
+  "enHomo": "hi-toon",
+  "enMnemonic": "Hi-toon! The hi-toon dolphin jumps — splash!",
+  "zhHomo": "刀芬",
+  "zhMnemonic": "刀芬刀芬，海豚跳跳。"
+ },
+ "donut": {
+  "enHomo": "tyen-tyen-chwen",
+  "enMnemonic": "Tyen-tyen-chwen! A tyen-tyen-chwen donut with a hole in the middle!",
+  "zhHomo": "都那特",
+  "zhMnemonic": "都那特，甜甜圈有个洞。"
+ },
+ "door": {
+  "enHomo": "mun",
+  "enMnemonic": "Mun! Knock, knock on the mun door!",
+  "zhHomo": "多",
+  "zhMnemonic": "多多敲敲门。"
+ },
+ "draw": {
+  "enHomo": "hwah",
+  "enMnemonic": "Hwah! Hwah, draw a big red sun.",
+  "zhHomo": "拽",
+  "zhMnemonic": "拽着笔画画。"
+ },
+ "dress": {
+  "enHomo": "choon-dzuh",
+  "enMnemonic": "Choon-dzuh! Twirl in your choon-dzuh dress!",
+  "zhHomo": "拽斯",
+  "zhMnemonic": "拽斯拽斯，裙子转转。"
+ },
+ "drill": {
+  "enHomo": "dyen-dzwahn",
+  "enMnemonic": "Dyen-dzwahn! The dyen-dzwahn drill goes whirr!",
+  "zhHomo": "拽尔",
+  "zhMnemonic": "拽尔拽尔，电钻嗡嗡转。"
+ },
+ "drizzle": {
+  "enHomo": "mow-mow-yoo",
+  "enMnemonic": "Mow-mow-yoo! Soft mow-mow-yoo drizzle tickles my nose.",
+  "zhHomo": "拽兹欧",
+  "zhMnemonic": "拽兹欧拽兹欧，毛毛雨轻轻飘。"
+ },
+ "drum": {
+  "enHomo": "goo",
+  "enMnemonic": "Goo! Bang the goo drum — boom, boom!",
+  "zhHomo": "抓姆",
+  "zhMnemonic": "抓姆抓姆，咚咚敲鼓。"
+ },
+ "duck": {
+  "enHomo": "yah-dzuh",
+  "enMnemonic": "Yah-dzuh! Yah-dzuh duck says quack, quack!",
+  "zhHomo": "大克",
+  "zhMnemonic": "大克大克，鸭子嘎嘎。"
+ },
+ "dumpling": {
+  "enHomo": "jyow-dzuh",
+  "enMnemonic": "Jyow-dzuh! Grandma folds jyow-dzuh dumplings, yum!",
+  "zhHomo": "当普林",
+  "zhMnemonic": "当普林，奶奶包饺子。"
+ },
+ "dune": {
+  "enHomo": "shah-chyoh",
+  "enMnemonic": "Shah-chyoh! Climb the sandy shah-chyoh dune.",
+  "zhHomo": "度恩",
+  "zhMnemonic": "度恩度恩，沙丘像小山坡。"
+ },
+ "dye": {
+  "enHomo": "rahn",
+  "enMnemonic": "Rahn! Rahn, dye the cloth bright red.",
+  "zhHomo": "戴",
+  "zhMnemonic": "戴戴，布染成红色啦。"
+ },
+ "eagle": {
+  "enHomo": "eeng",
+  "enMnemonic": "Eeng! The eeng eagle soars high in the sky.",
+  "zhHomo": "伊够",
+  "zhMnemonic": "伊够伊够，老鹰飞得高高的。"
+ },
+ "ear": {
+  "enHomo": "ur-dwoh",
+  "enMnemonic": "Ur-dwoh! Wiggle your ur-dwoh ear and listen.",
+  "zhHomo": "一耳",
+  "zhMnemonic": "一耳一耳，耳朵听听。"
+ },
+ "earth": {
+  "enHomo": "dee-chyoh",
+  "enMnemonic": "Dee-chyoh! Our dee-chyoh Earth is round and blue.",
+  "zhHomo": "额斯",
+  "zhMnemonic": "额斯额斯，地球圆圆。"
+ },
+ "eat": {
+  "enHomo": "chuh",
+  "enMnemonic": "Chuh! Chuh, eat your yummy lunch.",
+  "zhHomo": "伊特",
+  "zhMnemonic": "伊特伊特，吃一口香香的饭。"
+ },
+ "ebb": {
+  "enHomo": "tway-chow",
+  "enMnemonic": "Tway-chow! Tway-chow, the tide goes out and leaves shells.",
+  "zhHomo": "诶布",
+  "zhMnemonic": "诶布诶布，海水退潮露沙滩。"
+ },
+ "ebony": {
+  "enHomo": "woo-moo",
+  "enMnemonic": "Woo-moo! Woo-moo ebony wood is dark and shiny.",
+  "zhHomo": "诶博尼",
+  "zhMnemonic": "诶博尼诶博尼，乌木黑黑亮亮。"
+ },
+ "edam": {
+  "enHomo": "huh-lahn-ywen-ny-low",
+  "enMnemonic": "Huh-lahn-ywen-ny-low! A round cheese ball from Holland!",
+  "zhHomo": "伊德姆",
+  "zhMnemonic": "伊德姆伊德姆，圆圆的奶酪滚过来。"
+ },
+ "eddy": {
+  "enHomo": "shwen-woh",
+  "enMnemonic": "Shwen-woh! The shwen-woh eddy spins round and round.",
+  "zhHomo": "诶迪",
+  "zhMnemonic": "诶迪诶迪，漩涡转圈圈。"
+ },
+ "eek": {
+  "enHomo": "yah",
+  "enMnemonic": "Yah! Yah — eek, a tiny bug!",
+  "zhHomo": "伊克",
+  "zhMnemonic": "伊克伊克，呀，小虫子！"
+ },
+ "eel": {
+  "enHomo": "mahn-yoo",
+  "enMnemonic": "Mahn-yoo! The slippery mahn-yoo eel wiggles away.",
+  "zhHomo": "伊尔",
+  "zhMnemonic": "伊尔伊尔，鳗鱼滑溜溜游走。"
+ },
+ "eft": {
+  "enHomo": "rong-ywen",
+  "enMnemonic": "Rong-ywen! The little rong-ywen eft crawls by the pond.",
+  "zhHomo": "诶夫特",
+  "zhMnemonic": "诶夫特诶夫特，蝾螈在水边爬。"
+ },
+ "egg": {
+  "enHomo": "jee-dahn",
+  "enMnemonic": "Jee-dahn! Crack the jee-dahn egg — a chick pops out!",
+  "zhHomo": "爱格",
+  "zhMnemonic": "爱格爱格，鸡蛋圆圆。"
+ },
+ "egret": {
+  "enHomo": "bye-loo",
+  "enMnemonic": "Bye-loo! The white bye-loo egret stands in the water.",
+  "zhHomo": "诶格特",
+  "zhMnemonic": "诶格特诶格特，白鹭站在水里。"
+ },
+ "eight": {
+  "enHomo": "bah",
+  "enMnemonic": "Bah! Bah — eight octopus legs wiggle!",
+  "zhHomo": "诶特",
+  "zhMnemonic": "诶特诶特，章鱼八只脚。"
+ },
+ "eland": {
+  "enHomo": "dah-leeng-yahng",
+  "enMnemonic": "Dah-leeng-yahng! The big dah-leeng-yahng eland runs fast.",
+  "zhHomo": "伊兰德",
+  "zhMnemonic": "伊兰德伊兰德，大羚羊跑得快。"
+ },
+ "elbow": {
+  "enHomo": "guh-bwoh-joh",
+  "enMnemonic": "Guh-bwoh-joh! Bend your guh-bwoh-joh elbow, bend, bend!",
+  "zhHomo": "诶尔博",
+  "zhMnemonic": "诶尔博诶尔博，弯弯胳膊肘。"
+ },
+ "elephant": {
+  "enHomo": "dah-shyahng",
+  "enMnemonic": "Dah-shyahng! The dah-shyahng elephant has a long, long trunk.",
+  "zhHomo": "爱乐番特",
+  "zhMnemonic": "爱乐番特，大象鼻子长。"
+ },
+ "elf": {
+  "enHomo": "jeeng-leeng",
+  "enMnemonic": "Jeeng-leeng! The jeeng-leeng elf has pointy ears.",
+  "zhHomo": "诶尔夫",
+  "zhMnemonic": "诶尔夫诶尔夫，小精灵耳朵尖尖。"
+ },
+ "elk": {
+  "enHomo": "mee-loo",
+  "enMnemonic": "Mee-loo! The mee-loo elk has huge antlers.",
+  "zhHomo": "诶尔克",
+  "zhMnemonic": "诶尔克诶尔克，麋鹿角大大的。"
+ },
+ "elm": {
+  "enHomo": "yoo-shoo",
+  "enMnemonic": "Yoo-shoo! Sit in the shade of the yoo-shoo elm.",
+  "zhHomo": "诶尔姆",
+  "zhMnemonic": "诶尔姆诶尔姆，榆树下好乘凉。"
+ },
+ "elver": {
+  "enHomo": "yoh-mahn",
+  "enMnemonic": "Yoh-mahn! The baby yoh-mahn eel is thin and wiggly.",
+  "zhHomo": "诶尔沃",
+  "zhMnemonic": "诶尔沃诶尔沃，幼鳗细细长长的。"
+ },
+ "enoki": {
+  "enHomo": "jeen-jun-goo",
+  "enMnemonic": "Jeen-jun-goo! Jeen-jun-goo mushrooms grow in a bunch.",
+  "zhHomo": "额诺基",
+  "zhMnemonic": "额诺基额诺基，金针菇一束束。"
+ },
+ "envelope": {
+  "enHomo": "sheen-fung",
+  "enMnemonic": "Sheen-fung! Put the letter in the sheen-fung envelope.",
+  "zhHomo": "安沃楼普",
+  "zhMnemonic": "安沃楼普，信封装好信。"
+ },
+ "erase": {
+  "enHomo": "tsah-dyow",
+  "enMnemonic": "Tsah-dyow! Tsah-dyow, erase the wrong word — gone!",
+  "zhHomo": "伊瑞斯",
+  "zhMnemonic": "伊瑞斯伊瑞斯，擦掉写错的字。"
+ },
+ "etch": {
+  "enHomo": "kuh",
+  "enMnemonic": "Kuh! Kuh, etch a little flower on the stone.",
+  "zhHomo": "诶吃",
+  "zhMnemonic": "诶吃诶吃，在石头上刻小花。"
+ },
+ "eye": {
+  "enHomo": "yen-jeeng",
+  "enMnemonic": "Yen-jeeng! Blink your yen-jeeng eyes — blink, blink!",
+  "zhHomo": "爱",
+  "zhMnemonic": "我爱我的大眼睛。"
+ },
+ "fable": {
+  "enHomo": "yoo-yen",
+  "enMnemonic": "Yoo-yen! A yoo-yen fable teaches us something wise.",
+  "zhHomo": "费伯",
+  "zhMnemonic": "费伯费伯，寓言故事有道理。"
+ },
+ "face": {
+  "enHomo": "lyen",
+  "enMnemonic": "Lyen! Wash your lyen face, splash, splash.",
+  "zhHomo": "费斯",
+  "zhMnemonic": "费斯费斯，洗洗脸。"
+ },
+ "family": {
+  "enHomo": "jyah-run",
+  "enMnemonic": "Jyah-run! My jyah-run family eats together.",
+  "zhHomo": "饭米粒",
+  "zhMnemonic": "饭米粒，一家人一起吃饭。"
+ },
+ "fang": {
+  "enHomo": "lyow-yah",
+  "enMnemonic": "Lyow-yah! The tiger shows its sharp lyow-yah fangs.",
+  "zhHomo": "仿",
+  "zhMnemonic": "仿仿，老虎的獠牙尖尖的。"
+ },
+ "fawn": {
+  "enHomo": "shyow-loo",
+  "enMnemonic": "Shyow-loo! The shyow-loo fawn has white spots.",
+  "zhHomo": "方恩",
+  "zhMnemonic": "方恩方恩，小鹿身上有斑点。"
+ },
+ "feather": {
+  "enHomo": "yoo-mow",
+  "enMnemonic": "Yoo-mow! A soft yoo-mow feather floats down.",
+  "zhHomo": "飞热",
+  "zhMnemonic": "飞热飞热，羽毛飘飘。"
+ },
+ "fern": {
+  "enHomo": "jweh",
+  "enMnemonic": "Jweh! The jweh fern leaves look like tiny feathers.",
+  "zhHomo": "佛恩",
+  "zhMnemonic": "佛恩佛恩，蕨叶像小羽毛。"
+ },
+ "ferry": {
+  "enHomo": "doo-chwahn",
+  "enMnemonic": "Doo-chwahn! The doo-chwahn ferry carries us across the river.",
+  "zhHomo": "费瑞",
+  "zhMnemonic": "费瑞费瑞，渡船带我们过河。"
+ },
+ "fig": {
+  "enHomo": "woo-hwah-gwoh",
+  "enMnemonic": "Woo-hwah-gwoh! The woo-hwah-gwoh fig is sweet and soft.",
+  "zhHomo": "菲格",
+  "zhMnemonic": "菲格菲格，无花果甜甜的。"
+ },
+ "fir": {
+  "enHomo": "lung-shahn",
+  "enMnemonic": "Lung-shahn! The lung-shahn fir stays green in winter.",
+  "zhHomo": "佛儿",
+  "zhMnemonic": "佛儿佛儿，冷杉冬天也绿绿的。"
+ },
+ "fire": {
+  "enHomo": "hwoh",
+  "enMnemonic": "Hwoh! The hwoh fire is warm and crackly.",
+  "zhHomo": "发尔",
+  "zhMnemonic": "发尔发尔，火暖暖。"
+ },
+ "fish": {
+  "enHomo": "yoo",
+  "enMnemonic": "Yoo! The yoo fish swims, swish, swish.",
+  "zhHomo": "非师",
+  "zhMnemonic": "非师非师，小鱼游游。"
+ },
+ "fist": {
+  "enHomo": "chwen-toh",
+  "enMnemonic": "Chwen-toh! Make a chwen-toh fist, squeeze tight.",
+  "zhHomo": "菲斯特",
+  "zhMnemonic": "菲斯特菲斯特，握紧小拳头。"
+ },
+ "five": {
+  "enHomo": "woo",
+  "enMnemonic": "Woo! Woo — hold up five fingers!",
+  "zhHomo": "怀夫",
+  "zhMnemonic": "怀夫伸出五根手指。"
+ },
+ "fix": {
+  "enHomo": "shyoh-lee",
+  "enMnemonic": "Shyoh-lee! Shyoh-lee, fix the little car — vroom!",
+  "zhHomo": "菲克斯",
+  "zhMnemonic": "菲克斯菲克斯，修好小汽车。"
+ },
+ "fizz": {
+  "enHomo": "suh-suh-shung",
+  "enMnemonic": "Suh-suh-shung! Suh-suh-shung, the soda fizzes and pops.",
+  "zhHomo": "菲兹",
+  "zhMnemonic": "菲兹菲兹，汽水冒泡嘶嘶响。"
+ },
+ "fjord": {
+  "enHomo": "shyah-wahn",
+  "enMnemonic": "Shyah-wahn! Sail into the blue shyah-wahn fjord.",
+  "zhHomo": "菲约德",
+  "zhMnemonic": "菲约德菲约德，峡湾水蓝蓝的。"
+ },
+ "flag": {
+  "enHomo": "chee-dzuh",
+  "enMnemonic": "Chee-dzuh! Wave the chee-dzuh flag up high.",
+  "zhHomo": "芙莱格",
+  "zhMnemonic": "芙莱格挥挥旗子。"
+ },
+ "flan": {
+  "enHomo": "jyow-tahng-boo-deeng",
+  "enMnemonic": "Jyow-tahng-boo-deeng! Wobble, wobble, sweet flan pudding!",
+  "zhHomo": "芙兰",
+  "zhMnemonic": "芙兰芙兰，焦糖布丁滑滑的。"
+ },
+ "flask": {
+  "enHomo": "shway-hoo",
+  "enMnemonic": "Shway-hoo! Fill the shway-hoo flask with water.",
+  "zhHomo": "芙拉斯克",
+  "zhMnemonic": "芙拉斯克芙拉斯克，水壶装满水。"
+ },
+ "flex": {
+  "enHomo": "wahn-choo",
+  "enMnemonic": "Wahn-choo! Wahn-choo, bend your arm and flex.",
+  "zhHomo": "芙莱克斯",
+  "zhMnemonic": "芙莱克斯芙莱克斯，手臂弯一弯。"
+ },
+ "floss": {
+  "enHomo": "yah-shyen",
+  "enMnemonic": "Yah-shyen! Yah-shyen floss cleans between my teeth.",
+  "zhHomo": "芙罗斯",
+  "zhMnemonic": "芙罗斯芙罗斯，牙线清洁小牙齿。"
+ },
+ "flower": {
+  "enHomo": "hwah",
+  "enMnemonic": "Hwah! The hwah flower opens in the sun.",
+  "zhHomo": "夫拉沃",
+  "zhMnemonic": "夫拉沃，花儿开。"
+ },
+ "fly": {
+  "enHomo": "fay",
+  "enMnemonic": "Fay! Fay, fly like a little bird.",
+  "zhHomo": "福来",
+  "zhMnemonic": "福来福来，小鸟飞来。"
+ },
+ "fog": {
+  "enHomo": "woo",
+  "enMnemonic": "Woo! Woo, fog is all around — where did the road go?",
+  "zhHomo": "发格",
+  "zhMnemonic": "发格发格，大雾茫茫。"
+ },
+ "foil": {
+  "enHomo": "shee-juh",
+  "enMnemonic": "Shee-juh! Wrap it in shiny shee-juh foil.",
+  "zhHomo": "佛伊欧",
+  "zhMnemonic": "佛伊欧佛伊欧，锡纸亮闪闪。"
+ },
+ "foot": {
+  "enHomo": "jyow",
+  "enMnemonic": "Jyow! Stomp your jyow foot — stomp, stomp!",
+  "zhHomo": "福特",
+  "zhMnemonic": "福特福特，跺跺小脚。"
+ },
+ "forest": {
+  "enHomo": "sun-leen",
+  "enMnemonic": "Sun-leen! Tall trees grow in the sun-leen forest.",
+  "zhHomo": "佛瑞斯特",
+  "zhMnemonic": "佛瑞斯特，森林大大。"
+ },
+ "fork": {
+  "enHomo": "chah-dzuh",
+  "enMnemonic": "Chah-dzuh! Twirl noodles on the chah-dzuh fork.",
+  "zhHomo": "佛克",
+  "zhMnemonic": "佛克佛克，叉子叉起面条。"
+ },
+ "fort": {
+  "enHomo": "bow-lay",
+  "enMnemonic": "Bow-lay! The bow-lay fort has tall, strong walls.",
+  "zhHomo": "佛特",
+  "zhMnemonic": "佛特佛特，堡垒墙高高的。"
+ },
+ "four": {
+  "enHomo": "suh",
+  "enMnemonic": "Suh! Suh — four lucky signs on the door.",
+  "zhHomo": "福",
+  "zhMnemonic": "四个福字贴门上。"
+ },
+ "fox": {
+  "enHomo": "hoo-lee",
+  "enMnemonic": "Hoo-lee! The clever hoo-lee fox sneaks by.",
+  "zhHomo": "发克斯",
+  "zhMnemonic": "发克斯，狐狸很聪明。"
+ },
+ "friend": {
+  "enHomo": "pung-yoh",
+  "enMnemonic": "Pung-yoh! Hold hands with your pung-yoh friend.",
+  "zhHomo": "弗兰德",
+  "zhMnemonic": "弗兰德，好朋友手拉手。"
+ },
+ "fries": {
+  "enHomo": "shoo-tyow",
+  "enMnemonic": "Shoo-tyow! Crispy shoo-tyow fries, crunch, crunch.",
+  "zhHomo": "福来斯",
+  "zhMnemonic": "福来斯，薯条脆脆。"
+ },
+ "frog": {
+  "enHomo": "cheeng-wah",
+  "enMnemonic": "Cheeng-wah! The cheeng-wah frog hops — ribbit!",
+  "zhHomo": "夫绕格",
+  "zhMnemonic": "夫绕格，青蛙呱呱跳。"
+ },
+ "fudge": {
+  "enHomo": "rwahn-tahng",
+  "enMnemonic": "Rwahn-tahng! Soft, sweet rwahn-tahng fudge melts in my mouth.",
+  "zhHomo": "法吉",
+  "zhMnemonic": "法吉法吉，软糖软软甜甜。"
+ },
+ "fun": {
+  "enHomo": "luh-choo",
+  "enMnemonic": "Luh-choo! Playing together is luh-choo fun!",
+  "zhHomo": "范恩",
+  "zhMnemonic": "范恩范恩，玩游戏真有乐趣。"
+ },
+ "fuzz": {
+  "enHomo": "rong-mow",
+  "enMnemonic": "Rong-mow! A peach wears soft rong-mow fuzz.",
+  "zhHomo": "法兹",
+  "zhMnemonic": "法兹法兹，桃子上有绒毛。"
+ },
+ "gale": {
+  "enHomo": "dah-fung",
+  "enMnemonic": "Dah-fung! Dah-fung, a big gale bends the trees.",
+  "zhHomo": "给尔",
+  "zhMnemonic": "给尔给尔，大风吹弯小树。"
+ },
+ "game": {
+  "enHomo": "yoh-shee",
+  "enMnemonic": "Yoh-shee! Let's play a yoh-shee game together.",
+  "zhHomo": "给姆",
+  "zhMnemonic": "给姆一起玩游戏。"
+ },
+ "gap": {
+  "enHomo": "chweh-koh",
+  "enMnemonic": "Chweh-koh! There's a little chweh-koh gap in my teeth.",
+  "zhHomo": "盖普",
+  "zhMnemonic": "盖普盖普，牙齿有个小缺口。"
+ },
+ "gator": {
+  "enHomo": "dwahn-wun-uh",
+  "enMnemonic": "Dwahn-wun-uh! The dwahn-wun-uh gator opens its big mouth.",
+  "zhHomo": "给特儿",
+  "zhMnemonic": "给特儿给特儿，短吻鳄张大嘴。"
+ },
+ "gear": {
+  "enHomo": "chuh-loon",
+  "enMnemonic": "Chuh-loon! The chuh-loon gears turn round and round.",
+  "zhHomo": "吉尔",
+  "zhMnemonic": "吉尔吉尔，齿轮转呀转。"
+ },
+ "gecko": {
+  "enHomo": "bee-hoo",
+  "enMnemonic": "Bee-hoo! The bee-hoo gecko sticks to the wall.",
+  "zhHomo": "给可",
+  "zhMnemonic": "给可给可，壁虎趴在墙上。"
+ },
+ "gem": {
+  "enHomo": "bow-shuh",
+  "enMnemonic": "Bow-shuh! The bow-shuh gem sparkles in the light.",
+  "zhHomo": "杰姆",
+  "zhMnemonic": "杰姆杰姆，宝石亮晶晶。"
+ },
+ "gift": {
+  "enHomo": "lee-woo",
+  "enMnemonic": "Lee-woo! A lee-woo gift just for you.",
+  "zhHomo": "给夫特",
+  "zhMnemonic": "给夫特，给你一个礼物。"
+ },
+ "giraffe": {
+  "enHomo": "chahng-jeeng-loo",
+  "enMnemonic": "Chahng-jeeng-loo! The chahng-jeeng-loo giraffe is tall, tall, tall.",
+  "zhHomo": "主瑞夫",
+  "zhMnemonic": "主瑞夫，长颈鹿高高。"
+ },
+ "glade": {
+  "enHomo": "leen-jyen-kong-dee",
+  "enMnemonic": "Leen-jyen-kong-dee! Sunlight fills the forest glade.",
+  "zhHomo": "格莱德",
+  "zhMnemonic": "格莱德格莱德，林间空地有阳光。"
+ },
+ "glasses": {
+  "enHomo": "yen-jeeng",
+  "enMnemonic": "Yen-jeeng! Put on yen-jeeng glasses and see clearly.",
+  "zhHomo": "格拉斯",
+  "zhMnemonic": "格拉斯，戴眼镜看清楚。"
+ },
+ "globe": {
+  "enHomo": "dee-chyoh-ee",
+  "enMnemonic": "Dee-chyoh-ee! Spin the dee-chyoh-ee globe and find home.",
+  "zhHomo": "格楼布",
+  "zhMnemonic": "格楼布格楼布，转转地球仪。"
+ },
+ "glue": {
+  "enHomo": "jyow-shway",
+  "enMnemonic": "Jyow-shway! Jyow-shway glue sticks my paper plane.",
+  "zhHomo": "格鲁",
+  "zhMnemonic": "格鲁格鲁，胶水粘好纸飞机。"
+ },
+ "gnat": {
+  "enHomo": "wun-rway",
+  "enMnemonic": "Wun-rway! A tiny wun-rway gnat buzzes by.",
+  "zhHomo": "纳特",
+  "zhMnemonic": "纳特纳特，小蚊蚋飞来飞去。"
+ },
+ "goat": {
+  "enHomo": "shahn-yahng",
+  "enMnemonic": "Shahn-yahng! The shahn-yahng goat climbs the hill.",
+  "zhHomo": "狗特",
+  "zhMnemonic": "狗特狗特，山羊爬山。"
+ },
+ "golf": {
+  "enHomo": "gow-ur-foo",
+  "enMnemonic": "Gow-ur-foo! Hit the gow-ur-foo golf ball into the hole.",
+  "zhHomo": "高尔夫",
+  "zhMnemonic": "高尔夫高尔夫，小球滚进洞里。"
+ },
+ "gong": {
+  "enHomo": "lwoh",
+  "enMnemonic": "Lwoh! Bang the lwoh gong — clang!",
+  "zhHomo": "贡",
+  "zhMnemonic": "贡贡，敲锣咣咣响。"
+ },
+ "goose": {
+  "enHomo": "uh",
+  "enMnemonic": "Uh! Uh, the goose honks with its long neck.",
+  "zhHomo": "古斯",
+  "zhMnemonic": "古斯古斯，鹅伸长脖子叫。"
+ },
+ "gorge": {
+  "enHomo": "shyah-goo",
+  "enMnemonic": "Shyah-goo! The shyah-goo gorge is deep, deep, deep.",
+  "zhHomo": "哥吉",
+  "zhMnemonic": "哥吉哥吉，峡谷深深的。"
+ },
+ "gourd": {
+  "enHomo": "hoo-loo",
+  "enMnemonic": "Hoo-loo! The hoo-loo gourd has a round belly.",
+  "zhHomo": "哥德",
+  "zhMnemonic": "哥德哥德，葫芦圆圆肚子大。"
+ },
+ "gown": {
+  "enHomo": "chahng-choon",
+  "enMnemonic": "Chahng-choon! Her chahng-choon gown sweeps the floor.",
+  "zhHomo": "高恩",
+  "zhMnemonic": "高恩高恩，长裙拖到脚边。"
+ },
+ "grandma": {
+  "enHomo": "ny-ny",
+  "enMnemonic": "Ny-ny! Ny-ny grandma tells the best stories.",
+  "zhHomo": "格兰妈",
+  "zhMnemonic": "格兰妈，奶奶讲故事。"
+ },
+ "grandpa": {
+  "enHomo": "yeh-yeh",
+  "enMnemonic": "Yeh-yeh! Wave to Grandpa and say yeh-yeh — 爷爷!",
+  "zhHomo": "格兰爸",
+  "zhMnemonic": "格兰爸，爷爷浇花。"
+ },
+ "grape": {
+  "enHomo": "poo-tow",
+  "enMnemonic": "Poo-tow! Purple grapes hang in a bunch — 葡萄!",
+  "zhHomo": "格瑞普",
+  "zhMnemonic": "格瑞普，一串紫葡萄。"
+ },
+ "grass": {
+  "enHomo": "tsow",
+  "enMnemonic": "Tsow! Green grass tickles your toes — 草!",
+  "zhHomo": "格瑞斯",
+  "zhMnemonic": "格瑞斯，小草绿绿。"
+ },
+ "gravy": {
+  "enHomo": "row-juh",
+  "enMnemonic": "Row-juh! Pour the yummy gravy on top — 肉汁!",
+  "zhHomo": "格瑞维",
+  "zhMnemonic": "格瑞维，肉汁浇在土豆上，香喷喷！"
+ },
+ "green": {
+  "enHomo": "lyoo-suh",
+  "enMnemonic": "Lyoo-suh! The leaves are green, green — 绿色!",
+  "zhHomo": "格林",
+  "zhMnemonic": "格林格林，绿绿的森林。"
+ },
+ "guitar": {
+  "enHomo": "jee-tah",
+  "enMnemonic": "Jee-tah! Strum the guitar, jee-tah — 吉他!",
+  "zhHomo": "吉他",
+  "zhMnemonic": "吉他给他弹一弹。"
+ },
+ "gym": {
+  "enHomo": "jyen-shun-fahng",
+  "enMnemonic": "Jyen-shun-fahng! Run and jump at the gym — 健身房!",
+  "zhHomo": "吉姆",
+  "zhMnemonic": "吉姆吉姆，去健身房跑跑跳跳！"
+ },
+ "hail": {
+  "enHomo": "bing-bow",
+  "enMnemonic": "Bing-bow! Ice balls fall from the sky — hail, 冰雹!",
+  "zhHomo": "黑欧",
+  "zhMnemonic": "黑欧黑欧，冰雹哒哒打在屋顶上！"
+ },
+ "hair": {
+  "enHomo": "tow-fah",
+  "enMnemonic": "Tow-fah! Brush your hair, tow-fah — 头发!",
+  "zhHomo": "黑尔",
+  "zhMnemonic": "黑尔黑尔，头发黑黑。"
+ },
+ "halo": {
+  "enHomo": "gwahng-hwahn",
+  "enMnemonic": "Gwahng-hwahn! A shiny ring floats up high — halo, 光环!",
+  "zhHomo": "黑欧喽",
+  "zhMnemonic": "黑欧喽，头顶有个亮亮的光环！"
+ },
+ "hamster": {
+  "enHomo": "tsahng-shoo",
+  "enMnemonic": "Tsahng-shoo! The hamster runs on its wheel — 仓鼠!",
+  "zhHomo": "汉姆斯特",
+  "zhMnemonic": "汉姆斯特，仓鼠跑轮子。"
+ },
+ "hand": {
+  "enHomo": "show",
+  "enMnemonic": "Show! Show me your hand — 手!",
+  "zhHomo": "汉德",
+  "zhMnemonic": "汉德汉德，拍拍小手。"
+ },
+ "happy": {
+  "enHomo": "kye-sheen",
+  "enMnemonic": "Kye-sheen! Smile big, you're happy — 开心!",
+  "zhHomo": "嗨皮",
+  "zhMnemonic": "嗨皮嗨皮，开心跳舞！"
+ },
+ "hare": {
+  "enHomo": "yeh-too",
+  "enMnemonic": "Yeh-too! The hare hops through the field — 野兔!",
+  "zhHomo": "黑尔",
+  "zhMnemonic": "黑尔黑尔，野兔耳朵长长，蹦蹦跳！"
+ },
+ "harp": {
+  "enHomo": "shoo-cheen",
+  "enMnemonic": "Shoo-cheen! Pluck the harp strings, ding-dong — 竖琴!",
+  "zhHomo": "哈普",
+  "zhMnemonic": "哈普哈普，竖琴叮咚响！"
+ },
+ "hat": {
+  "enHomo": "mow-dzuh",
+  "enMnemonic": "Mow-dzuh! Put the hat on your head — 帽子!",
+  "zhHomo": "嘿特",
+  "zhMnemonic": "嘿特嘿特，戴上小帽子。"
+ },
+ "hawk": {
+  "enHomo": "ying",
+  "enMnemonic": "Ying! The hawk spreads its big wings — 鹰!",
+  "zhHomo": "霍克",
+  "zhMnemonic": "霍克霍克，老鹰张开大翅膀！"
+ },
+ "hay": {
+  "enHomo": "gahn-tsow",
+  "enMnemonic": "Gahn-tsow! The horse munches dry hay — 干草!",
+  "zhHomo": "黑",
+  "zhMnemonic": "黑黑黑，干草堆得高高的！"
+ },
+ "heap": {
+  "enHomo": "ee-dway",
+  "enMnemonic": "Ee-dway! Blocks in a big heap — 一堆!",
+  "zhHomo": "希普",
+  "zhMnemonic": "希普希普，积木堆成一大堆！"
+ },
+ "heart": {
+  "enHomo": "eye-sheen",
+  "enMnemonic": "Eye-sheen! I love you with my heart — 爱心!",
+  "zhHomo": "哈特",
+  "zhMnemonic": "哈特哈特，爱心送给你。"
+ },
+ "heel": {
+  "enHomo": "jyow-hoh-gun",
+  "enMnemonic": "Jyow-hoh-gun! Tap your heel on the floor — 脚后跟!",
+  "zhHomo": "希欧",
+  "zhMnemonic": "希欧希欧，脚后跟踩踩地！"
+ },
+ "hello": {
+  "enHomo": "nee-how",
+  "enMnemonic": "Nee-how! Wave and say hello — 你好!",
+  "zhHomo": "哈喽",
+  "zhMnemonic": "哈喽哈喽，见面说你好！"
+ },
+ "helm": {
+  "enHomo": "dwoh",
+  "enMnemonic": "Dwoh! Hold the helm and turn the boat — 舵!",
+  "zhHomo": "黑欧姆",
+  "zhMnemonic": "黑欧姆，握住舵，船儿转弯啦！"
+ },
+ "hen": {
+  "enHomo": "moo-jee",
+  "enMnemonic": "Moo-jee! The hen clucks, cluck-cluck — 母鸡!",
+  "zhHomo": "亨",
+  "zhMnemonic": "亨亨亨，母鸡咯咯叫！"
+ },
+ "herb": {
+  "enHomo": "shyahng-tsow",
+  "enMnemonic": "Shyahng-tsow! Smell the sweet herb — 香草!",
+  "zhHomo": "喝布",
+  "zhMnemonic": "喝布喝布，香草香香。"
+ },
+ "herd": {
+  "enHomo": "show-chyoon",
+  "enMnemonic": "Show-chyoon! The herd walks together — 兽群!",
+  "zhHomo": "赫德",
+  "zhMnemonic": "赫德赫德，一群羊儿一起走！"
+ },
+ "heron": {
+  "enHomo": "tsahng-loo",
+  "enMnemonic": "Tsahng-loo! The heron stands by the water — 苍鹭!",
+  "zhHomo": "黑润",
+  "zhMnemonic": "黑润黑润，苍鹭站在水边等小鱼！"
+ },
+ "hike": {
+  "enHomo": "ywen-dzoo",
+  "enMnemonic": "Ywen-dzoo! Pack a bag and hike far — 远足!",
+  "zhHomo": "海克",
+  "zhMnemonic": "海克海克，背上小包去远足！"
+ },
+ "hippo": {
+  "enHomo": "huh-mah",
+  "enMnemonic": "Huh-mah! The hippo splashes in the river — 河马!",
+  "zhHomo": "嘻波",
+  "zhMnemonic": "嘻波嘻波，河马玩水。"
+ },
+ "honey": {
+  "enHomo": "fung-mee",
+  "enMnemonic": "Fung-mee! Bees make sweet honey — 蜂蜜!",
+  "zhHomo": "哈尼",
+  "zhMnemonic": "哈尼哈尼，蜂蜜甜甜。"
+ },
+ "hoof": {
+  "enHomo": "tee-dzuh",
+  "enMnemonic": "Tee-dzuh! Clip-clop go the horse's hooves — 蹄子!",
+  "zhHomo": "胡夫",
+  "zhMnemonic": "胡夫胡夫，马蹄哒哒响！"
+ },
+ "hop": {
+  "enHomo": "tyow",
+  "enMnemonic": "Tyow! Hop, hop like a bunny — 跳!",
+  "zhHomo": "哈普",
+  "zhMnemonic": "哈普哈普，小兔子跳跳跳！"
+ },
+ "horse": {
+  "enHomo": "mah",
+  "enMnemonic": "Mah! The horse gallops fast — 马!",
+  "zhHomo": "好斯",
+  "zhMnemonic": "好斯好斯，马儿跑得快。"
+ },
+ "hot": {
+  "enHomo": "ruh",
+  "enMnemonic": "Ruh! Ouch, it's hot, hot — 热!",
+  "zhHomo": "好特",
+  "zhMnemonic": "好特好特，好热好热！"
+ },
+ "house": {
+  "enHomo": "fahng-dzuh",
+  "enMnemonic": "Fahng-dzuh! This is my house — 房子!",
+  "zhHomo": "豪斯",
+  "zhMnemonic": "豪斯豪斯，我的小房子。"
+ },
+ "huff": {
+  "enHomo": "chway-chee",
+  "enMnemonic": "Chway-chee! Huff and puff, blow the candle — 吹气!",
+  "zhHomo": "哈夫",
+  "zhMnemonic": "哈夫哈夫，吹口气，蜡烛灭啦！"
+ },
+ "hug": {
+  "enHomo": "yong-bow",
+  "enMnemonic": "Yong-bow! A big hug for you — 拥抱!",
+  "zhHomo": "哈格",
+  "zhMnemonic": "哈格哈格，抱抱你。"
+ },
+ "hula": {
+  "enHomo": "hoo-lah-woo",
+  "enMnemonic": "Hoo-lah-woo! Wiggle and dance the hula — 呼啦舞!",
+  "zhHomo": "胡啦",
+  "zhMnemonic": "胡啦胡啦，扭扭腰跳呼啦舞！"
+ },
+ "hump": {
+  "enHomo": "twoh-fung",
+  "enMnemonic": "Twoh-fung! The camel has a big hump — 驼峰!",
+  "zhHomo": "亨普",
+  "zhMnemonic": "亨普亨普，骆驼背上有驼峰！"
+ },
+ "hut": {
+  "enHomo": "shyow-woo",
+  "enMnemonic": "Shyow-woo! A tiny hut in the woods — 小屋!",
+  "zhHomo": "哈特",
+  "zhMnemonic": "哈特哈特，森林里的小屋真温暖！"
+ },
+ "ibis": {
+  "enHomo": "joo-loo",
+  "enMnemonic": "Joo-loo! The ibis has pretty pink wings — 朱鹭!",
+  "zhHomo": "爱贝斯",
+  "zhMnemonic": "爱贝斯，朱鹭翅膀粉粉的！"
+ },
+ "ice": {
+  "enHomo": "bing",
+  "enMnemonic": "Bing! Ice is cold, bing-bing — 冰!",
+  "zhHomo": "爱斯",
+  "zhMnemonic": "爱斯爱斯，冰冰凉凉。"
+ },
+ "iceberg": {
+  "enHomo": "bing-shahn",
+  "enMnemonic": "Bing-shahn! A giant iceberg floats by — 冰山!",
+  "zhHomo": "爱斯伯格",
+  "zhMnemonic": "爱斯伯格，大冰山漂在海上！"
+ },
+ "icicle": {
+  "enHomo": "bing-joo",
+  "enMnemonic": "Bing-joo! Pointy icicles hang down — 冰柱!",
+  "zhHomo": "爱斯克欧",
+  "zhMnemonic": "爱斯克欧，屋檐挂着尖尖的冰柱！"
+ },
+ "icing": {
+  "enHomo": "tahng-shwahng",
+  "enMnemonic": "Tahng-shwahng! Sweet icing on the cake — 糖霜!",
+  "zhHomo": "爱辛",
+  "zhMnemonic": "爱辛爱辛，蛋糕上的糖霜甜甜的！"
+ },
+ "igloo": {
+  "enHomo": "bing-woo",
+  "enMnemonic": "Bing-woo! Sleep snug in the igloo — 冰屋!",
+  "zhHomo": "伊格鲁",
+  "zhMnemonic": "伊格鲁，冰屋里暖暖的！"
+ },
+ "iguana": {
+  "enHomo": "lyeh-shee",
+  "enMnemonic": "Lyeh-shee! The iguana suns on a branch — 鬣蜥!",
+  "zhHomo": "爱瓜纳",
+  "zhMnemonic": "爱瓜纳，鬣蜥趴在树枝上晒太阳！"
+ },
+ "ilex": {
+  "enHomo": "dong-cheeng",
+  "enMnemonic": "Dong-cheeng! The ilex has red berries — 冬青!",
+  "zhHomo": "爱雷克斯",
+  "zhMnemonic": "爱雷克斯，冬青叶子绿绿、果子红红！"
+ },
+ "imago": {
+  "enHomo": "chung-chong",
+  "enMnemonic": "Chung-chong! The caterpillar is all grown up — 成虫!",
+  "zhHomo": "伊梅狗",
+  "zhMnemonic": "伊梅狗，毛毛虫变成成虫啦！"
+ },
+ "inch": {
+  "enHomo": "ying-tsoon",
+  "enMnemonic": "Ying-tsoon! Just one inch long — 英寸!",
+  "zhHomo": "因吃",
+  "zhMnemonic": "因吃因吃，一英寸只有这么长！"
+ },
+ "inlay": {
+  "enHomo": "shyahng-chyen",
+  "enMnemonic": "Shyahng-chyen! Press shells into the box — inlay, 镶嵌!",
+  "zhHomo": "因雷",
+  "zhMnemonic": "因雷因雷，把小贝壳镶嵌进盒子！"
+ },
+ "inlet": {
+  "enHomo": "shyow-hye-wahn",
+  "enMnemonic": "Shyow-hye-wahn! Sea water curves into the inlet — 小海湾!",
+  "zhHomo": "因莱特",
+  "zhMnemonic": "因莱特，海水弯进小海湾！"
+ },
+ "inn": {
+  "enHomo": "shyow-lyoo-gwahn",
+  "enMnemonic": "Shyow-lyoo-gwahn! Sleep tight at the little inn — 小旅馆!",
+  "zhHomo": "因",
+  "zhMnemonic": "因因因，小旅馆里睡个好觉！"
+ },
+ "insect": {
+  "enHomo": "koon-chong",
+  "enMnemonic": "Koon-chong! Count the insect's six legs — 昆虫!",
+  "zhHomo": "因赛克特",
+  "zhMnemonic": "因赛克特，小昆虫有六条腿！"
+ },
+ "iota": {
+  "enHomo": "ee-dyen-dyen",
+  "enMnemonic": "Ee-dyen-dyen! Just a tiny iota, a little bit — 一点点!",
+  "zhHomo": "爱欧塔",
+  "zhMnemonic": "爱欧塔，只有一点点，别浪费！"
+ },
+ "iris": {
+  "enHomo": "ywen-way-hwah",
+  "enMnemonic": "Ywen-way-hwah! Purple iris flowers bloom — 鸢尾花!",
+  "zhHomo": "爱瑞斯",
+  "zhMnemonic": "爱瑞斯，鸢尾花紫紫的真漂亮！"
+ },
+ "iron": {
+  "enHomo": "yoon-doh",
+  "enMnemonic": "Yoon-doh! The iron makes clothes smooth — 熨斗!",
+  "zhHomo": "爱恩",
+  "zhMnemonic": "爱恩爱恩，熨斗把衣服熨平平！"
+ },
+ "island": {
+  "enHomo": "shyow-dow",
+  "enMnemonic": "Shyow-dow! A little island in the sea — 小岛!",
+  "zhHomo": "爱兰德",
+  "zhMnemonic": "爱兰德，小岛真可爱。"
+ },
+ "isle": {
+  "enHomo": "shyow-dow",
+  "enMnemonic": "Shyow-dow! Palm trees on the isle — 小岛!",
+  "zhHomo": "爱欧",
+  "zhMnemonic": "爱欧爱欧，小岛上有棵椰子树！"
+ },
+ "itch": {
+  "enHomo": "fah-yahng",
+  "enMnemonic": "Fah-yahng! Scratch, scratch, it itches — 发痒!",
+  "zhHomo": "伊吃",
+  "zhMnemonic": "伊吃伊吃，胳膊痒痒挠一挠！"
+ },
+ "ivory": {
+  "enHomo": "shyahng-yah",
+  "enMnemonic": "Shyahng-yah! Ivory is smooth and white — 象牙!",
+  "zhHomo": "爱沃瑞",
+  "zhMnemonic": "爱沃瑞，象牙白白的！"
+ },
+ "ivy": {
+  "enHomo": "chahng-chwoon-tung",
+  "enMnemonic": "Chahng-chwoon-tung! Ivy climbs up the wall — 常春藤!",
+  "zhHomo": "爱维",
+  "zhMnemonic": "爱维爱维，常春藤爬满墙！"
+ },
+ "jab": {
+  "enHomo": "chwoh",
+  "enMnemonic": "Chwoh! Jab, jab, poke with your finger — 戳!",
+  "zhHomo": "杰布",
+  "zhMnemonic": "杰布杰布，手指轻轻戳一戳！"
+ },
+ "jaguar": {
+  "enHomo": "may-joh-bow",
+  "enMnemonic": "May-joh-bow! The jaguar runs super fast — 美洲豹!",
+  "zhHomo": "杰瓜",
+  "zhMnemonic": "杰瓜杰瓜，美洲豹跑得飞快！"
+ },
+ "jar": {
+  "enHomo": "gwahn-dzuh",
+  "enMnemonic": "Gwahn-dzuh! Cookies hide in the jar — 罐子!",
+  "zhHomo": "家",
+  "zhMnemonic": "我家有个大罐子。"
+ },
+ "jasmine": {
+  "enHomo": "moh-lee",
+  "enMnemonic": "Moh-lee! Jasmine flowers smell sweet — 茉莉!",
+  "zhHomo": "杰斯敏",
+  "zhMnemonic": "杰斯敏，茉莉花香香的！"
+ },
+ "jaw": {
+  "enHomo": "shyah-bah",
+  "enMnemonic": "Shyah-bah! Move your jaw, chew-chew — 下巴!",
+  "zhHomo": "卓",
+  "zhMnemonic": "卓卓卓，下巴动一动，嚼嚼嚼！"
+ },
+ "jay": {
+  "enHomo": "song-yah",
+  "enMnemonic": "Song-yah! The jay has blue feathers — 松鸦!",
+  "zhHomo": "杰",
+  "zhMnemonic": "杰杰杰，松鸦蓝蓝的羽毛真好看！"
+ },
+ "jazz": {
+  "enHomo": "jweh-shuh-yweh",
+  "enMnemonic": "Jweh-shuh-yweh! Jazz music makes you sway — 爵士乐!",
+  "zhHomo": "杰兹",
+  "zhMnemonic": "杰兹杰兹，爵士乐摇摇摆摆！"
+ },
+ "jelly": {
+  "enHomo": "gwoh-dong",
+  "enMnemonic": "Gwoh-dong! Jelly wiggles and jiggles — 果冻!",
+  "zhHomo": "杰利",
+  "zhMnemonic": "杰利杰利，果冻晃呀晃！"
+ },
+ "jet": {
+  "enHomo": "pun-chee-jee",
+  "enMnemonic": "Pun-chee-jee! The jet zooms into the sky — 喷气机!",
+  "zhHomo": "杰特",
+  "zhMnemonic": "杰特杰特，喷气机飞上天！"
+ },
+ "jewel": {
+  "enHomo": "bow-shuh",
+  "enMnemonic": "Bow-shuh! The jewel sparkles bright — 宝石!",
+  "zhHomo": "朱欧",
+  "zhMnemonic": "朱欧朱欧，宝石闪闪发光！"
+ },
+ "jib": {
+  "enHomo": "chyen-fahn",
+  "enMnemonic": "Chyen-fahn! Wind fills the jib sail — 前帆!",
+  "zhHomo": "吉布",
+  "zhMnemonic": "吉布吉布，前帆被风吹得鼓鼓的！"
+ },
+ "jigsaw": {
+  "enHomo": "peen-too",
+  "enMnemonic": "Peen-too! Fit the jigsaw pieces together — 拼图!",
+  "zhHomo": "吉格索",
+  "zhMnemonic": "吉格索，拼图一片片拼好啦！"
+ },
+ "jive": {
+  "enHomo": "yow-bye-woo",
+  "enMnemonic": "Yow-bye-woo! Dance the jive, swing-swing — 摇摆舞!",
+  "zhHomo": "摘夫",
+  "zhMnemonic": "摘夫摘夫，摇摆舞跳起来！"
+ },
+ "jog": {
+  "enHomo": "mahn-pow",
+  "enMnemonic": "Mahn-pow! Jog slowly, slow and steady — 慢跑!",
+  "zhHomo": "扎格",
+  "zhMnemonic": "扎格扎格，慢慢跑，不着急！"
+ },
+ "jolt": {
+  "enHomo": "mung-dee-ee-jun",
+  "enMnemonic": "Mung-dee-ee-jun! Bump! The car gives a jolt — 猛地一震!",
+  "zhHomo": "周特",
+  "zhMnemonic": "周特周特，车子猛地一震！"
+ },
+ "joy": {
+  "enHomo": "kwye-luh",
+  "enMnemonic": "Kwye-luh! Joy makes you laugh — 快乐!",
+  "zhHomo": "卓伊",
+  "zhMnemonic": "卓伊卓伊，快乐得笑哈哈！"
+ },
+ "judge": {
+  "enHomo": "fah-gwahn",
+  "enMnemonic": "Fah-gwahn! The judge taps the hammer — 法官!",
+  "zhHomo": "贾吉",
+  "zhMnemonic": "贾吉贾吉，法官敲敲小锤子！"
+ },
+ "judo": {
+  "enHomo": "roh-dow",
+  "enMnemonic": "Roh-dow! Judo throws, then stand tall — 柔道!",
+  "zhHomo": "朱都",
+  "zhMnemonic": "朱都朱都，柔道摔一摔，站稳稳！"
+ },
+ "juggle": {
+  "enHomo": "zah-shwah",
+  "enMnemonic": "Zah-shwah! Juggle three balls in the air — 杂耍!",
+  "zhHomo": "扎格欧",
+  "zhMnemonic": "扎格欧，三个球杂耍抛来抛去！"
+ },
+ "juice": {
+  "enHomo": "gwoh-juh",
+  "enMnemonic": "Gwoh-juh! Sweet juice in my cup — 果汁!",
+  "zhHomo": "久斯",
+  "zhMnemonic": "久斯久斯，果汁甜甜。"
+ },
+ "jump": {
+  "enHomo": "tyow",
+  "enMnemonic": "Tyow! Jump up high — 跳!",
+  "zhHomo": "张普",
+  "zhMnemonic": "张普张普，跳得高高。"
+ },
+ "junco": {
+  "enHomo": "dung-sheen-tsow-chweh",
+  "enMnemonic": "Dung-sheen-tsow-chweh! The junco hops in the snow — 灯芯草雀!",
+  "zhHomo": "庄扣",
+  "zhMnemonic": "庄扣庄扣，灯芯草雀在雪地里跳！"
+ },
+ "kangaroo": {
+  "enHomo": "dye-shoo",
+  "enMnemonic": "Dye-shoo! The kangaroo hops and hops — 袋鼠!",
+  "zhHomo": "康格鲁",
+  "zhMnemonic": "康格鲁，袋鼠跳跳跳。"
+ },
+ "kart": {
+  "enHomo": "kah-deeng-chuh",
+  "enMnemonic": "Kah-deeng-chuh! Zoom around the corner in the kart — 卡丁车!",
+  "zhHomo": "卡特",
+  "zhMnemonic": "卡特卡特，卡丁车转弯啦！"
+ },
+ "kazoo": {
+  "enHomo": "kah-dzoo-dee",
+  "enMnemonic": "Kah-dzoo-dee! Hum into the kazoo, buzz-buzz — 卡祖笛!",
+  "zhHomo": "卡祖",
+  "zhMnemonic": "卡祖卡祖，卡祖笛嗡嗡响！"
+ },
+ "keg": {
+  "enHomo": "shyow-tong",
+  "enMnemonic": "Shyow-tong! A little keg full of water — 小桶!",
+  "zhHomo": "克格",
+  "zhMnemonic": "克格克格，小桶里装满水！"
+ },
+ "key": {
+  "enHomo": "yow-shuh",
+  "enMnemonic": "Yow-shuh! Turn the key, open the door — 钥匙!",
+  "zhHomo": "奇",
+  "zhMnemonic": "好奇的钥匙开门。"
+ },
+ "kick": {
+  "enHomo": "tee",
+  "enMnemonic": "Tee! Kick the ball far — 踢!",
+  "zhHomo": "刻克",
+  "zhMnemonic": "刻克刻克，踢一脚，球飞啦！"
+ },
+ "kid": {
+  "enHomo": "hye-dzuh",
+  "enMnemonic": "Hye-dzuh! The kid laughs out loud — 孩子!",
+  "zhHomo": "克德",
+  "zhMnemonic": "克德克德，小孩子笑哈哈！"
+ },
+ "king": {
+  "enHomo": "gwoh-wahng",
+  "enMnemonic": "Gwoh-wahng! The king wears a gold crown — 国王!",
+  "zhHomo": "金",
+  "zhMnemonic": "金金金，国王戴着金皇冠！"
+ },
+ "kiss": {
+  "enHomo": "cheen-cheen",
+  "enMnemonic": "Cheen-cheen! Kiss Mommy on the cheek — 亲亲!",
+  "zhHomo": "可思",
+  "zhMnemonic": "可思可思，亲亲妈妈。"
+ },
+ "kit": {
+  "enHomo": "tow-jwahng",
+  "enMnemonic": "Tow-jwahng! A kit with every tool — 套装!",
+  "zhHomo": "克特",
+  "zhMnemonic": "克特克特，套装工具样样齐！"
+ },
+ "kite": {
+  "enHomo": "fung-jung",
+  "enMnemonic": "Fung-jung! The kite flies high — 风筝!",
+  "zhHomo": "凯特",
+  "zhMnemonic": "凯特放风筝，飞得高。"
+ },
+ "kiwi": {
+  "enHomo": "mee-hoh-tow",
+  "enMnemonic": "Mee-hoh-tow! Kiwi is fuzzy outside, green inside — 猕猴桃!",
+  "zhHomo": "奇异",
+  "zhMnemonic": "奇异奇异，猕猴桃毛茸茸。"
+ },
+ "koala": {
+  "enHomo": "kow-lah",
+  "enMnemonic": "Kow-lah! The koala hugs the tree — 考拉!",
+  "zhHomo": "扣阿拉",
+  "zhMnemonic": "扣阿拉，考拉抱大树。"
+ },
+ "koi": {
+  "enHomo": "jeen-lee",
+  "enMnemonic": "Jeen-lee! Koi fish swim in the pond — 锦鲤!",
+  "zhHomo": "阔伊",
+  "zhMnemonic": "阔伊阔伊，锦鲤在水里游！"
+ },
+ "ladybug": {
+  "enHomo": "pyow-chong",
+  "enMnemonic": "Pyow-chong! The ladybug has red spots — 瓢虫!",
+  "zhHomo": "蕾迪巴格",
+  "zhMnemonic": "蕾迪巴格，瓢虫红点点。"
+ },
+ "lake": {
+  "enHomo": "hoo",
+  "enMnemonic": "Hoo! The lake is blue and shiny — 湖!",
+  "zhHomo": "雷克",
+  "zhMnemonic": "雷克雷克，湖水蓝蓝亮亮的！"
+ },
+ "lap": {
+  "enHomo": "dah-tway",
+  "enMnemonic": "Dah-tway! Sit on Mommy's lap — 大腿!",
+  "zhHomo": "拉普",
+  "zhMnemonic": "拉普拉普，坐在妈妈大腿上！"
+ },
+ "lark": {
+  "enHomo": "yoon-chweh",
+  "enMnemonic": "Yoon-chweh! The lark sings in the sky — 云雀!",
+  "zhHomo": "拉克",
+  "zhMnemonic": "拉克拉克，云雀飞上云端唱歌！"
+ },
+ "lazy": {
+  "enHomo": "lahn-dwoh",
+  "enMnemonic": "Lahn-dwoh! The lazy cat naps all day — 懒惰!",
+  "zhHomo": "雷兹",
+  "zhMnemonic": "雷兹雷兹，小猫懒惰，躺着晒太阳！"
+ },
+ "leaf": {
+  "enHomo": "yeh-dzuh",
+  "enMnemonic": "Yeh-dzuh! A leaf floats down — 叶子!",
+  "zhHomo": "利夫",
+  "zhMnemonic": "利夫利夫，叶子飘飘。"
+ },
+ "leap": {
+  "enHomo": "tyow-yweh",
+  "enMnemonic": "Tyow-yweh! Leap over the stream like a frog — 跳跃!",
+  "zhHomo": "利普",
+  "zhMnemonic": "利普利普，青蛙跳跃过小河！"
+ },
+ "leg": {
+  "enHomo": "tway",
+  "enMnemonic": "Tway! Wiggle your leg — 腿!",
+  "zhHomo": "来格",
+  "zhMnemonic": "来格来格，抖抖腿。"
+ },
+ "lemon": {
+  "enHomo": "neeng-mung",
+  "enMnemonic": "Neeng-mung! Lemon is sour, sour — 柠檬!",
+  "zhHomo": "来猛",
+  "zhMnemonic": "柠檬好酸，来猛了！"
+ },
+ "letter": {
+  "enHomo": "dzuh-moo",
+  "enMnemonic": "Dzuh-moo! Letters A, B, C — 字母!",
+  "zhHomo": "来特",
+  "zhMnemonic": "来特来特，字母ABC。"
+ },
+ "lid": {
+  "enHomo": "gye-dzuh",
+  "enMnemonic": "Gye-dzuh! Put the lid on tight — 盖子!",
+  "zhHomo": "利德",
+  "zhMnemonic": "利德利德，盖上盖子，香气跑不掉！"
+ },
+ "lilac": {
+  "enHomo": "deeng-shyahng-hwah",
+  "enMnemonic": "Deeng-shyahng-hwah! Lilac flowers smell sweet — 丁香花!",
+  "zhHomo": "来拉克",
+  "zhMnemonic": "来拉克，丁香花紫紫的，香香的！"
+ },
+ "lion": {
+  "enHomo": "shuh-dzuh",
+  "enMnemonic": "Shuh-dzuh! The lion roars — 狮子!",
+  "zhHomo": "来恩",
+  "zhMnemonic": "来恩来恩，狮子吼一吼。"
+ },
+ "lip": {
+  "enHomo": "dzway-chwoon",
+  "enMnemonic": "Dzway-chwoon! Red lips smile — 嘴唇!",
+  "zhHomo": "利普",
+  "zhMnemonic": "利普利普，嘴唇红红的！"
+ },
+ "listen": {
+  "enHomo": "teeng",
+  "enMnemonic": "Teeng! Listen with your ears — 听!",
+  "zhHomo": "里森",
+  "zhMnemonic": "里森里森，竖耳听。"
+ },
+ "lob": {
+  "enHomo": "cheeng-pow",
+  "enMnemonic": "Cheeng-pow! Lob the ball up gently — 轻抛!",
+  "zhHomo": "拉布",
+  "zhMnemonic": "拉布拉布，轻抛小球，慢慢来！"
+ },
+ "lock": {
+  "enHomo": "swoh",
+  "enMnemonic": "Swoh! Lock the door, click — 锁!",
+  "zhHomo": "拉克",
+  "zhMnemonic": "拉克拉克，锁好门。"
+ },
+ "log": {
+  "enHomo": "moo-toh",
+  "enMnemonic": "Moo-toh! A round log rolls — 木头!",
+  "zhHomo": "劳格",
+  "zhMnemonic": "劳格劳格，木头圆圆滚滚！"
+ },
+ "lollipop": {
+  "enHomo": "bahng-bahng-tahng",
+  "enMnemonic": "Bahng-bahng-tahng! Lick the lollipop, yum — 棒棒糖!",
+  "zhHomo": "拉力棒",
+  "zhMnemonic": "拉力棒，棒棒糖舔一舔。"
+ },
+ "look": {
+  "enHomo": "kahn",
+  "enMnemonic": "Kahn! Look, look at that — 看!",
+  "zhHomo": "路克",
+  "zhMnemonic": "路克路克，看一看。"
+ },
+ "loom": {
+  "enHomo": "juh-boo-jee",
+  "enMnemonic": "Juh-boo-jee! The loom weaves pretty cloth — 织布机!",
+  "zhHomo": "鲁姆",
+  "zhMnemonic": "鲁姆鲁姆，织布机织出花布！"
+ },
+ "love": {
+  "enHomo": "eye",
+  "enMnemonic": "Eye! I love you — 爱!",
+  "zhHomo": "拉夫",
+  "zhMnemonic": "拉夫拉夫，爱你哟。"
+ },
+ "lunch": {
+  "enHomo": "woo-fahn",
+  "enMnemonic": "Woo-fahn! Yummy lunch is ready — 午饭!",
+  "zhHomo": "览吃",
+  "zhMnemonic": "览吃览吃，午饭香香。"
+ },
+ "lynx": {
+  "enHomo": "shuh-lee",
+  "enMnemonic": "Shuh-lee! The shy lynx peeks from the trees — shuh-lee!",
+  "zhHomo": "灵克斯",
+  "zhMnemonic": "灵克斯，猞猁耳朵尖尖！"
+ },
+ "magnet": {
+  "enHomo": "tsuh-tyeh",
+  "enMnemonic": "Tsuh-tyeh! The magnet sticks to the fridge — tsuh-tyeh pulls it tight!",
+  "zhHomo": "麦格耐特",
+  "zhMnemonic": "麦格耐特，磁铁吸吸。"
+ },
+ "mango": {
+  "enHomo": "mahng-gwoh",
+  "enMnemonic": "Mahng-gwoh! A sweet mango drips juice — mahng-gwoh, yum!",
+  "zhHomo": "芒果",
+  "zhMnemonic": "芒果芒果，英文也叫芒果！"
+ },
+ "map": {
+  "enHomo": "dee-too",
+  "enMnemonic": "Dee-too! Follow the dee-too map to find the treasure!",
+  "zhHomo": "麦普",
+  "zhMnemonic": "麦普麦普，地图找宝藏。"
+ },
+ "maple": {
+  "enHomo": "fung-yeh",
+  "enMnemonic": "Fung-yeh! A red maple leaf flutters down — fung-yeh!",
+  "zhHomo": "美剖",
+  "zhMnemonic": "美剖美剖，枫叶红红。"
+ },
+ "mat": {
+  "enHomo": "dyen-dzuh",
+  "enMnemonic": "Dyen-dzuh! Sit on the soft mat — dyen-dzuh is cozy!",
+  "zhHomo": "麦特",
+  "zhMnemonic": "麦特，垫子软软坐一坐！"
+ },
+ "meat": {
+  "enHomo": "roh",
+  "enMnemonic": "Roh! A big bite of meat — roh gives you strength!",
+  "zhHomo": "米特",
+  "zhMnemonic": "米特米特，吃肉长力气。"
+ },
+ "medal": {
+  "enHomo": "jyahng-pie",
+  "enMnemonic": "Jyahng-pie! Win a shiny medal — jyahng-pie, hooray!",
+  "zhHomo": "美斗",
+  "zhMnemonic": "美斗美斗，奖牌真美。"
+ },
+ "melon": {
+  "enHomo": "tyen-gwah",
+  "enMnemonic": "Tyen-gwah! A sweet melon, round and juicy — tyen-gwah!",
+  "zhHomo": "美伦",
+  "zhMnemonic": "美伦抱着甜瓜笑！"
+ },
+ "milk": {
+  "enHomo": "nyoh-nie",
+  "enMnemonic": "Nyoh-nie! Drink your milk — nyoh-nie helps you grow!",
+  "zhHomo": "米尔克",
+  "zhMnemonic": "米尔克喝牛奶长高高。"
+ },
+ "mirror": {
+  "enHomo": "jing-dzuh",
+  "enMnemonic": "Jing-dzuh! Look in the mirror and smile — jing-dzuh sees you!",
+  "zhHomo": "米肉",
+  "zhMnemonic": "米肉米肉，照镜子。"
+ },
+ "mix": {
+  "enHomo": "hoon-huh",
+  "enMnemonic": "Hoon-huh! Stir and mix it all together — hoon-huh!",
+  "zhHomo": "米克斯",
+  "zhMnemonic": "米克斯，米粒和豆子搅一搅！"
+ },
+ "mole": {
+  "enHomo": "yen-shoo",
+  "enMnemonic": "Yen-shoo! The little mole digs under the ground — yen-shoo!",
+  "zhHomo": "莫尔",
+  "zhMnemonic": "莫尔，鼹鼠在土里钻！"
+ },
+ "mom": {
+  "enHomo": "mah-mah",
+  "enMnemonic": "Mah-mah! Hug your mom — mah-mah, I love you!",
+  "zhHomo": "妈姆",
+  "zhMnemonic": "妈姆妈姆，我爱妈妈。"
+ },
+ "monkey": {
+  "enHomo": "hoh-dzuh",
+  "enMnemonic": "Hoh-dzuh! The monkey swings in the tree — hoh-dzuh!",
+  "zhHomo": "芒奇",
+  "zhMnemonic": "芒奇芒奇，猴子爬树。"
+ },
+ "moon": {
+  "enHomo": "yweh-lyahng",
+  "enMnemonic": "Yweh-lyahng! The moon glows in the night sky — yweh-lyahng!",
+  "zhHomo": "木恩",
+  "zhMnemonic": "木恩木恩，月亮弯弯。"
+ },
+ "moose": {
+  "enHomo": "twoh-loo",
+  "enMnemonic": "Twoh-loo! The moose has giant antlers — twoh-loo!",
+  "zhHomo": "木斯",
+  "zhMnemonic": "木斯，驼鹿的角大大的！"
+ },
+ "mop": {
+  "enHomo": "twoh-bah",
+  "enMnemonic": "Twoh-bah! Push the mop and clean the floor — twoh-bah!",
+  "zhHomo": "妈普",
+  "zhMnemonic": "妈普拿拖把擦地板！"
+ },
+ "mountain": {
+  "enHomo": "gaow-shahn",
+  "enMnemonic": "Gaow-shahn! Climb the tall mountain — gaow-shahn touches the clouds!",
+  "zhHomo": "茂腾",
+  "zhMnemonic": "茂腾茂腾，高山云腾腾。"
+ },
+ "mouse": {
+  "enHomo": "laow-shoo",
+  "enMnemonic": "Laow-shoo! The tiny mouse runs away — laow-shoo, squeak!",
+  "zhHomo": "猫斯",
+  "zhMnemonic": "猫斯来了，老鼠快跑！"
+ },
+ "mouth": {
+  "enHomo": "dzway-bah",
+  "enMnemonic": "Dzway-bah! Open your mouth wide — dzway-bah, ahh!",
+  "zhHomo": "冒思",
+  "zhMnemonic": "冒思冒思，张开嘴巴。"
+ },
+ "mow": {
+  "enHomo": "guh-tsaow",
+  "enMnemonic": "Guh-tsaow! Mow the grass, clip clip — guh-tsaow!",
+  "zhHomo": "莫",
+  "zhMnemonic": "莫把草割得整整齐齐！"
+ },
+ "mud": {
+  "enHomo": "nee",
+  "enMnemonic": "Nee! Squish, squish in the mud — nee on my shoes!",
+  "zhHomo": "马德",
+  "zhMnemonic": "马德踩了一脚泥！"
+ },
+ "mug": {
+  "enHomo": "mah-kuh-bay",
+  "enMnemonic": "Mah-kuh-bay! Fill your mug with warm milk — mah-kuh-bay!",
+  "zhHomo": "马格",
+  "zhMnemonic": "马格，马克杯里装满水！"
+ },
+ "mushroom": {
+  "enHomo": "moh-goo",
+  "enMnemonic": "Moh-goo! The mushroom wears a little umbrella hat — moh-goo!",
+  "zhHomo": "妈施如姆",
+  "zhMnemonic": "妈施如姆，蘑菇撑小伞。"
+ },
+ "music": {
+  "enHomo": "yeen-yweh",
+  "enMnemonic": "Yeen-yweh! Dance to the music — yeen-yweh, la la la!",
+  "zhHomo": "妙兹克",
+  "zhMnemonic": "妙兹克，音乐真美妙。"
+ },
+ "myna": {
+  "enHomo": "bah-guh",
+  "enMnemonic": "Bah-guh! The myna bird copies your words — bah-guh, hello!",
+  "zhHomo": "麦娜",
+  "zhMnemonic": "麦娜，八哥学说话！"
+ },
+ "nacho": {
+  "enHomo": "yoo-mee-pyen",
+  "enMnemonic": "Yoo-mee-pyen! Crunchy nacho chips — yoo-mee-pyen, crunch!",
+  "zhHomo": "娜秋",
+  "zhMnemonic": "娜秋爱吃脆玉米片！"
+ },
+ "nail": {
+  "enHomo": "jih-jyah",
+  "enMnemonic": "Jih-jyah! Clip your little nail — jih-jyah is tiny!",
+  "zhHomo": "内尔",
+  "zhMnemonic": "内尔剪剪小指甲！"
+ },
+ "nap": {
+  "enHomo": "shyaow-shway",
+  "enMnemonic": "Shyaow-shway! Time for a little nap — shyaow-shway, shh!",
+  "zhHomo": "奈普",
+  "zhMnemonic": "奈普午后小睡一会儿！"
+ },
+ "navel": {
+  "enHomo": "doo-chee",
+  "enMnemonic": "Doo-chee! Poke your belly button — doo-chee, giggle!",
+  "zhHomo": "内沃",
+  "zhMnemonic": "内沃摸摸小肚脐！"
+ },
+ "nectar": {
+  "enHomo": "hwah-mee",
+  "enMnemonic": "Hwah-mee! Bees sip sweet nectar from flowers — hwah-mee!",
+  "zhHomo": "内克特",
+  "zhMnemonic": "内克特，蜜蜂采花蜜真甜！"
+ },
+ "nest": {
+  "enHomo": "nyaow-chaow",
+  "enMnemonic": "Nyaow-chaow! Baby birds sleep in the nest — nyaow-chaow!",
+  "zhHomo": "内斯特",
+  "zhMnemonic": "内斯特，鸟巢里有小鸟蛋！"
+ },
+ "net": {
+  "enHomo": "wahng",
+  "enMnemonic": "Wahng! Catch a fish in the net — wahng, got it!",
+  "zhHomo": "耐特",
+  "zhMnemonic": "耐特拿网捞小鱼。"
+ },
+ "nib": {
+  "enHomo": "bee-jyen",
+  "enMnemonic": "Bee-jyen! The pen's nib makes a dot — bee-jyen!",
+  "zhHomo": "尼布",
+  "zhMnemonic": "尼布的笔尖尖尖的！"
+ },
+ "night": {
+  "enHomo": "yeh-wahn",
+  "enMnemonic": "Yeh-wahn! Stars come out at night — yeh-wahn, good night!",
+  "zhHomo": "乃特",
+  "zhMnemonic": "乃特乃特，晚安夜晚。"
+ },
+ "nine": {
+  "enHomo": "jyoh",
+  "enMnemonic": "Jyoh! Count to nine — one, two... jyoh!",
+  "zhHomo": "耐恩",
+  "zhMnemonic": "耐恩数到九。"
+ },
+ "no": {
+  "enHomo": "boo",
+  "enMnemonic": "Boo! Shake your head and say no — boo!",
+  "zhHomo": "闹",
+  "zhMnemonic": "不要闹，说不！"
+ },
+ "nod": {
+  "enHomo": "dyen-toh",
+  "enMnemonic": "Dyen-toh! Nod your head yes — dyen-toh, up and down!",
+  "zhHomo": "诺德",
+  "zhMnemonic": "诺德点头说好！"
+ },
+ "noodles": {
+  "enHomo": "myen-tyaow",
+  "enMnemonic": "Myen-tyaow! Slurp the long noodles — myen-tyaow, yum!",
+  "zhHomo": "努斗斯",
+  "zhMnemonic": "努斗斯，面条长又长。"
+ },
+ "nose": {
+  "enHomo": "bee-dzuh",
+  "enMnemonic": "Bee-dzuh! Sniff with your nose — bee-dzuh smells flowers!",
+  "zhHomo": "闹兹",
+  "zhMnemonic": "闹兹闹兹，鼻子闻闻。"
+ },
+ "note": {
+  "enHomo": "jih-tyaow",
+  "enMnemonic": "Jih-tyaow! Write a little note — jih-tyaow for Mom!",
+  "zhHomo": "诺特",
+  "zhMnemonic": "诺特写了一张小纸条！"
+ },
+ "oak": {
+  "enHomo": "shyahng-shoo",
+  "enMnemonic": "Shyahng-shoo! The big oak tree gives shade — shyahng-shoo!",
+  "zhHomo": "欧克",
+  "zhMnemonic": "欧克，橡树高又壮！"
+ },
+ "oat": {
+  "enHomo": "yen-my",
+  "enMnemonic": "Yen-my! Warm oat porridge for breakfast — yen-my!",
+  "zhHomo": "欧特",
+  "zhMnemonic": "欧特早上吃燕麦粥！"
+ },
+ "octopus": {
+  "enHomo": "jahng-yoo",
+  "enMnemonic": "Jahng-yoo! The octopus waves eight arms — jahng-yoo!",
+  "zhHomo": "阿克特帕斯",
+  "zhMnemonic": "阿克特帕斯，章鱼八只脚。"
+ },
+ "oil": {
+  "enHomo": "yoh",
+  "enMnemonic": "Yoh! A drop of oil makes it shiny — yoh!",
+  "zhHomo": "奥伊尔",
+  "zhMnemonic": "奥伊尔，油瓶里的油亮亮！"
+ },
+ "okra": {
+  "enHomo": "chyoh-kway",
+  "enMnemonic": "Chyoh-kway! Green okra in the garden — chyoh-kway!",
+  "zhHomo": "欧克拉",
+  "zhMnemonic": "欧克拉，秋葵绿绿的！"
+ },
+ "one": {
+  "enHomo": "ee",
+  "enMnemonic": "Ee! Just one, number one — ee!",
+  "zhHomo": "万",
+  "zhMnemonic": "万里挑一，就是一！"
+ },
+ "onion": {
+  "enHomo": "yahng-tsoong",
+  "enMnemonic": "Yahng-tsoong! Cutting onion makes eyes water — yahng-tsoong!",
+  "zhHomo": "阿念",
+  "zhMnemonic": "阿念切洋葱，眼泪流。"
+ },
+ "onyx": {
+  "enHomo": "hay-mah-now",
+  "enMnemonic": "Hay-mah-now! Black onyx shines like night — hay-mah-now!",
+  "zhHomo": "奥尼克斯",
+  "zhMnemonic": "奥尼克斯，黑玛瑙亮晶晶！"
+ },
+ "ooze": {
+  "enHomo": "shun-choo",
+  "enMnemonic": "Shun-choo! Water slowly oozes out — shun-choo, drip drip!",
+  "zhHomo": "乌兹",
+  "zhMnemonic": "乌兹，水慢慢渗出来啦！"
+ },
+ "orange": {
+  "enHomo": "chung-suh",
+  "enMnemonic": "Chung-suh! Orange like the sunset — chung-suh glows!",
+  "zhHomo": "奥瑞吉",
+  "zhMnemonic": "奥瑞吉，橙色像夕阳。"
+ },
+ "orca": {
+  "enHomo": "hoo-jing",
+  "enMnemonic": "Hoo-jing! The orca jumps from the sea — hoo-jing, splash!",
+  "zhHomo": "奥卡",
+  "zhMnemonic": "奥卡，虎鲸游得快！"
+ },
+ "oryx": {
+  "enHomo": "jyen-ling",
+  "enMnemonic": "Jyen-ling! The oryx has long straight horns — jyen-ling!",
+  "zhHomo": "奥瑞克斯",
+  "zhMnemonic": "奥瑞克斯，剑羚的角像长剑！"
+ },
+ "owl": {
+  "enHomo": "maow-toh-yeeng",
+  "enMnemonic": "Maow-toh-yeeng! The owl hoots at night — maow-toh-yeeng, hoo hoo!",
+  "zhHomo": "奥尔",
+  "zhMnemonic": "奥尔奥尔，猫头鹰咕咕。"
+ },
+ "ox": {
+  "enHomo": "goong-nyoh",
+  "enMnemonic": "Goong-nyoh! The strong ox pulls the cart — goong-nyoh!",
+  "zhHomo": "奥克斯",
+  "zhMnemonic": "奥克斯，公牛力气大！"
+ },
+ "paint": {
+  "enHomo": "yen-lyaow",
+  "enMnemonic": "Yen-lyaow! Dip your brush in paint — yen-lyaow makes colors!",
+  "zhHomo": "喷特",
+  "zhMnemonic": "喷特喷特，颜料喷喷。"
+ },
+ "palm": {
+  "enHomo": "dzoong-lyoo-shoo",
+  "enMnemonic": "Dzoong-lyoo-shoo! The palm tree sways by the sea — dzoong-lyoo-shoo!",
+  "zhHomo": "怕姆",
+  "zhMnemonic": "怕姆怕姆，棕榈树摇。"
+ },
+ "pancake": {
+  "enHomo": "jyen-bing",
+  "enMnemonic": "Jyen-bing! Flip the pancake — jyen-bing, golden and round!",
+  "zhHomo": "盼凯克",
+  "zhMnemonic": "盼凯克，煎饼翻一翻。"
+ },
+ "panda": {
+  "enHomo": "shyong-maow",
+  "enMnemonic": "Shyong-maow! The panda munches bamboo — shyong-maow!",
+  "zhHomo": "潘达",
+  "zhMnemonic": "潘达潘达，熊猫吃竹子。"
+ },
+ "paper": {
+  "enHomo": "jih",
+  "enMnemonic": "Jih! Draw a sun on the paper — jih!",
+  "zhHomo": "佩破",
+  "zhMnemonic": "佩破佩破，纸一撕就破。"
+ },
+ "parrot": {
+  "enHomo": "yeeng-woo",
+  "enMnemonic": "Yeeng-woo! The parrot says hello — yeeng-woo talks!",
+  "zhHomo": "怕瑞特",
+  "zhMnemonic": "怕瑞特，鹦鹉学说话。"
+ },
+ "pea": {
+  "enHomo": "wahn-doh",
+  "enMnemonic": "Wahn-doh! Little green peas roll around — wahn-doh!",
+  "zhHomo": "皮",
+  "zhMnemonic": "皮，豌豆圆圆像小皮球！"
+ },
+ "peach": {
+  "enHomo": "taow-dzuh",
+  "enMnemonic": "Taow-dzuh! A soft, sweet peach — taow-dzuh, bite!",
+  "zhHomo": "皮吃",
+  "zhMnemonic": "皮吃皮吃，桃子剥皮吃。"
+ },
+ "peacock": {
+  "enHomo": "koong-chweh",
+  "enMnemonic": "Koong-chweh! The peacock opens its pretty tail — koong-chweh!",
+  "zhHomo": "匹靠",
+  "zhMnemonic": "匹靠匹靠，孔雀开屏。"
+ },
+ "pear": {
+  "enHomo": "lee",
+  "enMnemonic": "Lee! A juicy pear — lee is sweet!",
+  "zhHomo": "拍尔",
+  "zhMnemonic": "拍尔拍尔，梨子甜甜。"
+ },
+ "pecan": {
+  "enHomo": "shahn-huh-taow",
+  "enMnemonic": "Shahn-huh-taow! Crack the pecan nut — shahn-huh-taow, crunchy!",
+  "zhHomo": "皮坎",
+  "zhMnemonic": "皮坎，山核桃香香脆脆！"
+ },
+ "pen": {
+  "enHomo": "bee",
+  "enMnemonic": "Bee! Write with a pen — bee makes words!",
+  "zhHomo": "盆",
+  "zhMnemonic": "盆里放着一支笔。"
+ },
+ "pencil": {
+  "enHomo": "chyen-bee",
+  "enMnemonic": "Chyen-bee! Sharpen your pencil and draw — chyen-bee!",
+  "zhHomo": "盼搜",
+  "zhMnemonic": "盼搜盼搜，铅笔写字。"
+ },
+ "penguin": {
+  "enHomo": "chee-uh",
+  "enMnemonic": "Chee-uh! The penguin waddles on ice — chee-uh!",
+  "zhHomo": "喷归",
+  "zhMnemonic": "喷归喷归，企鹅回家。"
+ },
+ "pepper": {
+  "enHomo": "tyen-jyaow",
+  "enMnemonic": "Tyen-jyaow! A crunchy sweet pepper — tyen-jyaow, red and green!",
+  "zhHomo": "派泼",
+  "zhMnemonic": "派泼派泼，甜椒脆脆。"
+ },
+ "pet": {
+  "enHomo": "choong-woo",
+  "enMnemonic": "Choong-woo! My pet dog wags its tail — choong-woo!",
+  "zhHomo": "佩特",
+  "zhMnemonic": "佩特是我的小宠物！"
+ },
+ "phone": {
+  "enHomo": "dyen-hwah",
+  "enMnemonic": "Dyen-hwah! Ring ring, answer the phone — dyen-hwah!",
+  "zhHomo": "风恩",
+  "zhMnemonic": "电话像风一样快。"
+ },
+ "piano": {
+  "enHomo": "gahng-cheen",
+  "enMnemonic": "Gahng-cheen! Play the piano, ding dong — gahng-cheen!",
+  "zhHomo": "皮安诺",
+  "zhMnemonic": "皮安诺，弹钢琴叮咚。"
+ },
+ "picnic": {
+  "enHomo": "yeh-tsahn",
+  "enMnemonic": "Yeh-tsahn! A picnic on the grass — yeh-tsahn, sandwiches!",
+  "zhHomo": "匹克尼克",
+  "zhMnemonic": "匹克尼克，草地野餐。"
+ },
+ "pie": {
+  "enHomo": "pie",
+  "enMnemonic": "Pie! A warm apple pie — pie smells sweet!",
+  "zhHomo": "派",
+  "zhMnemonic": "派派派，苹果派香香。"
+ },
+ "pig": {
+  "enHomo": "shyaow-joo",
+  "enMnemonic": "Shyaow-joo! The little pig goes oink — shyaow-joo!",
+  "zhHomo": "皮格",
+  "zhMnemonic": "皮格皮格，小猪哼哼。"
+ },
+ "pineapple": {
+  "enHomo": "boh-lwoh",
+  "enMnemonic": "Boh-lwoh! The pineapple wears a crown — boh-lwoh!",
+  "zhHomo": "派那婆",
+  "zhMnemonic": "派那婆，菠萝戴皇冠。"
+ },
+ "pink": {
+  "enHomo": "fun-suh",
+  "enMnemonic": "Fun-suh! Pink flowers in spring — fun-suh is pretty!",
+  "zhHomo": "品克",
+  "zhMnemonic": "品克品克，粉粉的花。"
+ },
+ "pizza": {
+  "enHomo": "pee-sah",
+  "enMnemonic": "Pee-sah! Cheesy pizza, hot and round — pee-sah!",
+  "zhHomo": "皮萨",
+  "zhMnemonic": "皮萨皮萨，香喷喷。"
+ },
+ "plane": {
+  "enHomo": "fay-jee",
+  "enMnemonic": "Fay-jee! The plane flies through clouds — fay-jee, zoom!",
+  "zhHomo": "铺雷",
+  "zhMnemonic": "铺雷铺雷，飞机穿云。"
+ },
+ "planet": {
+  "enHomo": "sheeng-chyoh",
+  "enMnemonic": "Sheeng-chyoh! Our planet Earth spins round — sheeng-chyoh!",
+  "zhHomo": "普兰内特",
+  "zhMnemonic": "普兰内特，星球转转。"
+ },
+ "play": {
+  "enHomo": "wahn",
+  "enMnemonic": "Wahn! Come and play with me — wahn!",
+  "zhHomo": "普雷",
+  "zhMnemonic": "普雷普雷，一起玩。"
+ },
+ "please": {
+  "enHomo": "cheeng",
+  "enMnemonic": "Cheeng! Say please, be polite — cheeng!",
+  "zhHomo": "普利斯",
+  "zhMnemonic": "普利斯，请帮帮我。"
+ },
+ "pop": {
+  "enHomo": "baow-ky",
+  "enMnemonic": "Baow-ky! Pop! The bubble bursts — baow-ky!",
+  "zhHomo": "泡普",
+  "zhMnemonic": "泡普，泡泡砰地爆开啦！"
+ },
+ "popcorn": {
+  "enHomo": "baow-mee-hwah",
+  "enMnemonic": "Baow-mee-hwah! Popcorn pops in the pot — baow-mee-hwah, pop pop!",
+  "zhHomo": "泡泡康",
+  "zhMnemonic": "泡泡康，爆米花砰砰响。"
+ },
+ "potato": {
+  "enHomo": "too-doh",
+  "enMnemonic": "Too-doh! A round potato rolls — too-doh!",
+  "zhHomo": "破特头",
+  "zhMnemonic": "破忒头，土豆圆滚滚。"
+ },
+ "pug": {
+  "enHomo": "hah-bah-goh",
+  "enMnemonic": "Hah-bah-goh! The pug has a wrinkly face — hah-bah-goh!",
+  "zhHomo": "帕格",
+  "zhMnemonic": "帕格，哈巴狗脸皱皱！"
+ },
+ "puma": {
+  "enHomo": "may-joh-shih",
+  "enMnemonic": "May-joh-shih! The puma runs fast — may-joh-shih!",
+  "zhHomo": "普玛",
+  "zhMnemonic": "普玛，美洲狮跑得快！"
+ },
+ "purple": {
+  "enHomo": "dzuh-suh",
+  "enMnemonic": "Dzuh-suh! Purple grapes, purple dress — dzuh-suh!",
+  "zhHomo": "婆婆",
+  "zhMnemonic": "婆婆穿紫色衣服。"
+ },
+ "puzzle": {
+  "enHomo": "peen-too",
+  "enMnemonic": "Peen-too! Fit the puzzle pieces together — peen-too!",
+  "zhHomo": "怕租",
+  "zhMnemonic": "怕租怕租，拼图拼好。"
+ },
+ "qin": {
+  "enHomo": "goo-cheen",
+  "enMnemonic": "Goo-cheen! Pluck the qin strings, ding — goo-cheen sings!",
+  "zhHomo": "金",
+  "zhMnemonic": "金，古琴弹起来叮咚响！"
+ },
+ "quack": {
+  "enHomo": "gah-gah-jyaow",
+  "enMnemonic": "Gah-gah-jyaow! The duck quacks — gah-gah-jyaow, quack quack!",
+  "zhHomo": "夸克",
+  "zhMnemonic": "夸克，鸭子嘎嘎叫！"
+ },
+ "quad": {
+  "enHomo": "suh-loon-chuh",
+  "enMnemonic": "Suh-loon-chuh! The quad bike has four wheels — suh-loon-chuh, vroom!",
+  "zhHomo": "夸德",
+  "zhMnemonic": "夸德，四轮车跑山路！"
+ },
+ "quail": {
+  "enHomo": "ahn-choon",
+  "enMnemonic": "Ahn-choon! The tiny quail hides in grass — ahn-choon!",
+  "zhHomo": "奎尔",
+  "zhMnemonic": "奎尔，鹌鹑小小一只！"
+ },
+ "quake": {
+  "enHomo": "dee-jun",
+  "enMnemonic": "Dee-jun! The ground shakes in a quake — dee-jun, rumble!",
+  "zhHomo": "奎克",
+  "zhMnemonic": "奎克，地震时房子摇一摇！"
+ },
+ "quarry": {
+  "enHomo": "tsy-shih-chahng",
+  "enMnemonic": "Tsy-shih-chahng! Big rocks from the quarry — tsy-shih-chahng!",
+  "zhHomo": "夸瑞",
+  "zhMnemonic": "夸瑞，采石场里石头多！"
+ },
+ "quartz": {
+  "enHomo": "shih-yeeng",
+  "enMnemonic": "Shih-yeeng! Quartz sparkles in the sun — shih-yeeng!",
+  "zhHomo": "夸茨",
+  "zhMnemonic": "夸茨，石英亮闪闪！"
+ },
+ "quay": {
+  "enHomo": "mah-toh",
+  "enMnemonic": "Mah-toh! Boats wait at the quay — mah-toh!",
+  "zhHomo": "基",
+  "zhMnemonic": "基，码头边停着小船！"
+ },
+ "queen": {
+  "enHomo": "nyoo-wahng",
+  "enMnemonic": "Nyoo-wahng! The queen wears a crown — nyoo-wahng!",
+  "zhHomo": "快因",
+  "zhMnemonic": "快因快因，女王来了！"
+ },
+ "quench": {
+  "enHomo": "jyeh-kuh",
+  "enMnemonic": "Jyeh-kuh! Drink water to quench your thirst — jyeh-kuh!",
+  "zhHomo": "昆奇",
+  "zhMnemonic": "昆奇，喝口水真解渴！"
+ },
+ "queue": {
+  "enHomo": "pie-dway",
+  "enMnemonic": "Pie-dway! Stand in a queue and wait — pie-dway!",
+  "zhHomo": "丘",
+  "zhMnemonic": "丘，大家排队等一等！"
+ },
+ "quiche": {
+  "enHomo": "fah-shih-dahn-pie",
+  "enMnemonic": "Fah-shih-dahn-pie! A warm, eggy quiche — fah-shih-dahn-pie!",
+  "zhHomo": "基什",
+  "zhMnemonic": "基什，法式蛋派香喷喷！"
+ },
+ "quick": {
+  "enHomo": "kwy-duh",
+  "enMnemonic": "Kwy-duh! Quick, run fast — kwy-duh!",
+  "zhHomo": "奎克",
+  "zhMnemonic": "奎克跑得真快！"
+ },
+ "quiet": {
+  "enHomo": "ahn-jing-duh",
+  "enMnemonic": "Ahn-jing-duh! Shh, be quiet — ahn-jing-duh!",
+  "zhHomo": "夸耶特",
+  "zhMnemonic": "夸耶特，安安静静的！"
+ },
+ "quilt": {
+  "enHomo": "bay-dzuh",
+  "enMnemonic": "Bay-dzuh! Snuggle under the warm quilt — bay-dzuh!",
+  "zhHomo": "奎尔特",
+  "zhMnemonic": "奎尔特，被子软软暖暖的！"
+ },
+ "quince": {
+  "enHomo": "wun-poh",
+  "enMnemonic": "Wun-poh! The quince fruit is yellow — wun-poh!",
+  "zhHomo": "昆斯",
+  "zhMnemonic": "昆斯，榅桲果子黄黄的！"
+ },
+ "quinoa": {
+  "enHomo": "lee-my",
+  "enMnemonic": "Lee-my! Tiny quinoa seeds for lunch — lee-my!",
+  "zhHomo": "基诺阿",
+  "zhMnemonic": "基诺阿，藜麦小小有营养！"
+ },
+ "quit": {
+  "enHomo": "teeng-jih",
+  "enMnemonic": "Teeng-jih! Stop and quit — teeng-jih, all done!",
+  "zhHomo": "奎特",
+  "zhMnemonic": "奎特说停就停！"
+ },
+ "quiver": {
+  "enHomo": "chahn-doh",
+  "enMnemonic": "Chahn-doh! Brrr, I quiver in the cold — chahn-doh!",
+  "zhHomo": "奎沃",
+  "zhMnemonic": "奎沃，冷得直颤抖！"
+ },
+ "quiz": {
+  "enHomo": "tsuh-yen",
+  "enMnemonic": "Tsuh-yen! Answer the quiz questions — tsuh-yen!",
+  "zhHomo": "奎兹",
+  "zhMnemonic": "奎兹，测验题我都会！"
+ },
+ "quoit": {
+  "enHomo": "taow-hwahn",
+  "enMnemonic": "Taow-hwahn! Toss the ring in quoit — taow-hwahn, it lands!",
+  "zhHomo": "夸伊特",
+  "zhMnemonic": "夸伊特，套环游戏套中啦！"
+ },
+ "quokka": {
+  "enHomo": "dwahn-way-eye-die-shoo",
+  "enMnemonic": "Dwahn-way-eye-die-shoo! The quokka always smiles — dwahn-way-eye-die-shoo!",
+  "zhHomo": "夸卡",
+  "zhMnemonic": "夸卡，短尾矮袋鼠总在笑！"
+ },
+ "quoll": {
+  "enHomo": "die-yoh",
+  "enMnemonic": "Die-yoh! The quoll comes out at night — die-yoh!",
+  "zhHomo": "夸尔",
+  "zhMnemonic": "夸尔，袋鼬夜里出来！"
+ },
+ "rabbit": {
+  "enHomo": "too-dzuh",
+  "enMnemonic": "Too-dzuh! The rabbit hops, hop hop — too-dzuh!",
+  "zhHomo": "瑞比特",
+  "zhMnemonic": "瑞比特，兔子蹦蹦跳。"
+ },
+ "radio": {
+  "enHomo": "shoh-yeen-jee",
+  "enMnemonic": "Shoh-yeen-jee! Music plays on the radio — shoh-yeen-jee!",
+  "zhHomo": "瑞迪欧",
+  "zhMnemonic": "瑞迪欧，收音机里唱着歌！"
+ },
+ "raft": {
+  "enHomo": "moo-fah",
+  "enMnemonic": "Moo-fah! Float on a raft down the river — moo-fah!",
+  "zhHomo": "瑞福特",
+  "zhMnemonic": "瑞福特，木筏漂在河面上！"
+ },
+ "rag": {
+  "enHomo": "mah-boo",
+  "enMnemonic": "Mah-boo! Wipe the table with a rag — mah-boo!",
+  "zhHomo": "瑞格",
+  "zhMnemonic": "瑞格拿抹布擦桌子！"
+ },
+ "ragu": {
+  "enHomo": "roh-jyahng",
+  "enMnemonic": "Roh-jyahng! Meat sauce on pasta — roh-jyahng, yum!",
+  "zhHomo": "瑞古",
+  "zhMnemonic": "瑞古，肉酱拌面香香的！"
+ },
+ "rain": {
+  "enHomo": "yoo",
+  "enMnemonic": "Yoo! Rain falls, pitter patter — yoo!",
+  "zhHomo": "瑞恩",
+  "zhMnemonic": "瑞恩瑞恩，下雨啦。"
+ },
+ "rainbow": {
+  "enHomo": "tsy-hoong",
+  "enMnemonic": "Tsy-hoong! A rainbow after rain — tsy-hoong, seven colors!",
+  "zhHomo": "瑞恩包",
+  "zhMnemonic": "瑞恩包，彩虹七种色。"
+ },
+ "rake": {
+  "enHomo": "pah-tsuh",
+  "enMnemonic": "Pah-tsuh! Papa rakes the leaves with the pah-tsuh — that's a rake!",
+  "zhHomo": "瑞克",
+  "zhMnemonic": "瑞克瑞克，用耙子耙落叶！"
+ },
+ "ram": {
+  "enHomo": "goong-yahng",
+  "enMnemonic": "Goong-yahng! The ram with curly horns is a goong-yahng!",
+  "zhHomo": "瑞姆",
+  "zhMnemonic": "瑞姆瑞姆，公羊的角弯弯！"
+ },
+ "ramp": {
+  "enHomo": "paw-dow",
+  "enMnemonic": "Paw-dow! Roll up the paw-dow ramp, whee!",
+  "zhHomo": "瑞姆普",
+  "zhMnemonic": "瑞姆普，滑板冲上坡道！"
+ },
+ "ranch": {
+  "enHomo": "moo-chahng",
+  "enMnemonic": "Moo-chahng! Cows moo on the moo-chahng ranch!",
+  "zhHomo": "瑞恩奇",
+  "zhMnemonic": "瑞恩奇，牧场上牛羊吃草！"
+ },
+ "rap": {
+  "enHomo": "shwaw-chahng",
+  "enMnemonic": "Shwaw-chahng! Say it fast to the beat — shwaw-chahng rap!",
+  "zhHomo": "瑞普",
+  "zhMnemonic": "瑞普瑞普，跟着节拍说唱！"
+ },
+ "rat": {
+  "enHomo": "low-shoo",
+  "enMnemonic": "Low-shoo! The low-shoo rat squeaks and runs away!",
+  "zhHomo": "瑞特",
+  "zhMnemonic": "瑞特瑞特，老鼠吱吱跑！"
+ },
+ "ray": {
+  "enHomo": "gwahng-shyen",
+  "enMnemonic": "Gwahng-shyen! A ray of sunshine is gwahng-shyen!",
+  "zhHomo": "瑞",
+  "zhMnemonic": "瑞瑞瑞，阳光射出一道光线！"
+ },
+ "read": {
+  "enHomo": "doo",
+  "enMnemonic": "Doo! Doo, doo, read a book — that's dú!",
+  "zhHomo": "瑞的",
+  "zhMnemonic": "瑞的瑞的，读读书。"
+ },
+ "red": {
+  "enHomo": "hohng-suh",
+  "enMnemonic": "Hohng-suh! The apple is hohng-suh red!",
+  "zhHomo": "锐得",
+  "zhMnemonic": "锐得锐得，红红的苹果。"
+ },
+ "reef": {
+  "enHomo": "shahn-hoo-jyow",
+  "enMnemonic": "Shahn-hoo-jyow! Fish swim round the shahn-hoo-jyow reef!",
+  "zhHomo": "瑞夫",
+  "zhMnemonic": "瑞夫瑞夫，珊瑚礁里小鱼游！"
+ },
+ "rhea": {
+  "enHomo": "may-joh-twoh",
+  "enMnemonic": "May-joh-twoh! The big rhea runs fast — may-joh-twoh!",
+  "zhHomo": "瑞娅",
+  "zhMnemonic": "瑞娅瑞娅，美洲鸵跑得快！"
+ },
+ "rice": {
+  "enHomo": "mee-fahn",
+  "enMnemonic": "Mee-fahn! Yummy mee-fahn rice for lunch!",
+  "zhHomo": "赖斯",
+  "zhMnemonic": "赖斯赖斯，香香米饭。"
+ },
+ "rink": {
+  "enHomo": "lyoh-beeng-chahng",
+  "enMnemonic": "Lyoh-beeng-chahng! Skate round the lyoh-beeng-chahng rink!",
+  "zhHomo": "瑞恩克",
+  "zhMnemonic": "瑞恩克，溜冰场上滑呀滑！"
+ },
+ "rip": {
+  "enHomo": "suh",
+  "enMnemonic": "Suh! Suh, tear the paper — that's rip!",
+  "zhHomo": "锐普",
+  "zhMnemonic": "锐普锐普，撕开纸张嘶啦！"
+ },
+ "river": {
+  "enHomo": "shyow-huh",
+  "enMnemonic": "Shyow-huh! The shyow-huh river flows along!",
+  "zhHomo": "瑞我",
+  "zhMnemonic": "瑞我瑞我，小河流流。"
+ },
+ "roast": {
+  "enHomo": "kow",
+  "enMnemonic": "Kow! Kow the corn on the fire — roast it!",
+  "zhHomo": "肉斯特",
+  "zhMnemonic": "肉斯特，烤肉香喷喷！"
+ },
+ "robot": {
+  "enHomo": "jee-chee-ren",
+  "enMnemonic": "Jee-chee-ren! The jee-chee-ren robot beeps and walks!",
+  "zhHomo": "肉包特",
+  "zhMnemonic": "肉包特，机器人爱吃肉包。"
+ },
+ "rock": {
+  "enHomo": "shir-toh",
+  "enMnemonic": "Shir-toh! The shir-toh rock is hard and heavy!",
+  "zhHomo": "洛克",
+  "zhMnemonic": "洛克洛克，石头硬硬。"
+ },
+ "rocket": {
+  "enHomo": "hwoh-jyen",
+  "enMnemonic": "Hwoh-jyen! Blast off, hwoh-jyen rocket!",
+  "zhHomo": "拉开特",
+  "zhMnemonic": "拉开特，火箭发射！"
+ },
+ "rod": {
+  "enHomo": "dyow-gahn",
+  "enMnemonic": "Dyow-gahn! Hold the dyow-gahn rod and catch a fish!",
+  "zhHomo": "拉德",
+  "zhMnemonic": "拉德拉德，钓竿钓大鱼！"
+ },
+ "rook": {
+  "enHomo": "by-dzway-yah",
+  "enMnemonic": "By-dzway-yah! The rook caws, by-dzway-yah!",
+  "zhHomo": "鲁克",
+  "zhMnemonic": "鲁克鲁克，白嘴鸦呱呱叫！"
+ },
+ "rose": {
+  "enHomo": "may-gway",
+  "enMnemonic": "May-gway! Smell the may-gway rose, so sweet!",
+  "zhHomo": "肉丝",
+  "zhMnemonic": "肉丝肉丝，玫瑰香香。"
+ },
+ "ruler": {
+  "enHomo": "chir-dzuh",
+  "enMnemonic": "Chir-dzuh! Measure it with a chir-dzuh ruler!",
+  "zhHomo": "如拉",
+  "zhMnemonic": "如拉如拉，尺子量一量。"
+ },
+ "run": {
+  "enHomo": "pow",
+  "enMnemonic": "Pow! Pow, pow, run fast!",
+  "zhHomo": "软",
+  "zhMnemonic": "腿不软，快快跑！"
+ },
+ "sad": {
+  "enHomo": "nahn-gwoh",
+  "enMnemonic": "Nahn-gwoh! Don't feel nahn-gwoh, here's a hug!",
+  "zhHomo": "赛得",
+  "zhMnemonic": "赛得赛得，别难过。"
+ },
+ "salad": {
+  "enHomo": "shah-lah",
+  "enMnemonic": "Shah-lah! Crunchy shah-lah salad, yum!",
+  "zhHomo": "沙拉",
+  "zhMnemonic": "沙拉沙拉，英文也叫沙拉！"
+ },
+ "salt": {
+  "enHomo": "yen",
+  "enMnemonic": "Yen! A pinch of yen makes the soup salty!",
+  "zhHomo": "索尔特",
+  "zhMnemonic": "索尔特，盐巴咸咸的！"
+ },
+ "sandwich": {
+  "enHomo": "sahn-meeng-jir",
+  "enMnemonic": "Sahn-meeng-jir! Stack the sahn-meeng-jir sandwich high!",
+  "zhHomo": "三维奇",
+  "zhMnemonic": "三维奇，三明治叠三层。"
+ },
+ "saw": {
+  "enHomo": "jyoo-dzuh",
+  "enMnemonic": "Jyoo-dzuh! Saw the wood with a jyoo-dzuh!",
+  "zhHomo": "索",
+  "zhMnemonic": "索索索，锯子锯木头！"
+ },
+ "sax": {
+  "enHomo": "sah-kuh-suh",
+  "enMnemonic": "Sah-kuh-suh! Blow the sah-kuh-suh saxophone, toot toot!",
+  "zhHomo": "萨克斯",
+  "zhMnemonic": "萨克斯，吹起来嘟嘟响！"
+ },
+ "school": {
+  "enHomo": "shweh-shyow",
+  "enMnemonic": "Shweh-shyow! Off to shweh-shyow school we go!",
+  "zhHomo": "斯酷",
+  "zhMnemonic": "斯酷斯酷，学校好酷！"
+ },
+ "scissors": {
+  "enHomo": "jyen-dow",
+  "enMnemonic": "Jyen-dow! Snip, snip with the jyen-dow scissors!",
+  "zhHomo": "西热斯",
+  "zhMnemonic": "西热斯，剪刀咔嚓。"
+ },
+ "scoot": {
+  "enHomo": "hwah-sheeng",
+  "enMnemonic": "Hwah-sheeng! Scoot and glide, hwah-sheeng!",
+  "zhHomo": "斯库特",
+  "zhMnemonic": "斯库特，滑板车滑行啦！"
+ },
+ "sea": {
+  "enHomo": "dah-high",
+  "enMnemonic": "Dah-high! Splash in the dah-high sea!",
+  "zhHomo": "西",
+  "zhMnemonic": "西边有大海。"
+ },
+ "seal": {
+  "enHomo": "high-bow",
+  "enMnemonic": "High-bow! The high-bow seal claps its flippers!",
+  "zhHomo": "西尔",
+  "zhMnemonic": "西尔西尔，海豹拍拍手。"
+ },
+ "seek": {
+  "enHomo": "shoon-jow",
+  "enMnemonic": "Shoon-jow! Shoon-jow, where is the kitty? Seek it!",
+  "zhHomo": "西克",
+  "zhMnemonic": "西克西克，寻找小猫咪！"
+ },
+ "seven": {
+  "enHomo": "chee",
+  "enMnemonic": "Chee! Count to chee — seven stars!",
+  "zhHomo": "赛文",
+  "zhMnemonic": "赛文数到七。"
+ },
+ "sew": {
+  "enHomo": "fohng",
+  "enMnemonic": "Fohng! Fohng the button on with needle and thread!",
+  "zhHomo": "索欧",
+  "zhMnemonic": "索欧索欧，针线缝衣服！"
+ },
+ "shark": {
+  "enHomo": "shah-yoo",
+  "enMnemonic": "Shah-yoo! The shah-yoo shark swims by!",
+  "zhHomo": "沙克",
+  "zhMnemonic": "沙克沙克，鲨鱼来啦！"
+ },
+ "sheep": {
+  "enHomo": "myen-yahng",
+  "enMnemonic": "Myen-yahng! Baa, baa, myen-yahng sheep!",
+  "zhHomo": "嘘普",
+  "zhMnemonic": "嘘普嘘普，绵羊睡觉了。"
+ },
+ "shell": {
+  "enHomo": "bay-kuh",
+  "enMnemonic": "Bay-kuh! Pick up a pretty bay-kuh shell!",
+  "zhHomo": "筛欧",
+  "zhMnemonic": "筛欧筛欧，捡贝壳。"
+ },
+ "ship": {
+  "enHomo": "loon-chwahn",
+  "enMnemonic": "Loon-chwahn! The loon-chwahn ship sails away!",
+  "zhHomo": "西普",
+  "zhMnemonic": "西普西普，大轮船出发。"
+ },
+ "shirt": {
+  "enHomo": "chun-shahn",
+  "enMnemonic": "Chun-shahn! Button up your chun-shahn shirt!",
+  "zhHomo": "舍特",
+  "zhMnemonic": "舍特舍特，穿衬衫。"
+ },
+ "shoe": {
+  "enHomo": "shyeh-dzuh",
+  "enMnemonic": "Shyeh-dzuh! Put on your shyeh-dzuh shoes!",
+  "zhHomo": "舒",
+  "zhMnemonic": "穿上鞋子好舒服。"
+ },
+ "shrub": {
+  "enHomo": "gwahn-moo-tsohng",
+  "enMnemonic": "Gwahn-moo-tsohng! A little bird hides in the gwahn-moo-tsohng shrub!",
+  "zhHomo": "舒拉布",
+  "zhMnemonic": "舒拉布，灌木丛里藏小鸟！"
+ },
+ "sing": {
+  "enHomo": "chahng-guh",
+  "enMnemonic": "Chahng-guh! Chahng-guh a happy song!",
+  "zhHomo": "星",
+  "zhMnemonic": "星星听我唱歌。"
+ },
+ "sip": {
+  "enHomo": "shyow-koh-huh",
+  "enMnemonic": "Shyow-koh-huh! Sip your juice slowly, shyow-koh-huh!",
+  "zhHomo": "丝普",
+  "zhMnemonic": "丝普丝普，小口喝果汁！"
+ },
+ "sister": {
+  "enHomo": "jyeh-jyeh",
+  "enMnemonic": "Jyeh-jyeh! My jyeh-jyeh sister sings with me!",
+  "zhHomo": "西斯特",
+  "zhMnemonic": "西斯特，姐姐唱歌。"
+ },
+ "six": {
+  "enHomo": "lyoh",
+  "enMnemonic": "Lyoh! Six little balloons — lyoh!",
+  "zhHomo": "塞克斯",
+  "zhMnemonic": "塞克斯，六个小气球。"
+ },
+ "skate": {
+  "enHomo": "lyoh-beeng",
+  "enMnemonic": "Lyoh-beeng! Glide and spin, lyoh-beeng skating!",
+  "zhHomo": "斯盖特",
+  "zhMnemonic": "斯盖特，溜冰转圈圈！"
+ },
+ "sky": {
+  "enHomo": "tyen-kohng",
+  "enMnemonic": "Tyen-kohng! Look up at the blue tyen-kohng sky!",
+  "zhHomo": "斯盖",
+  "zhMnemonic": "斯盖斯盖，天空盖住我。"
+ },
+ "sled": {
+  "enHomo": "shweh-chyow",
+  "enMnemonic": "Shweh-chyow! Zoom down the hill on the shweh-chyow sled!",
+  "zhHomo": "斯莱德",
+  "zhMnemonic": "斯莱德，雪橇滑下山！"
+ },
+ "sleep": {
+  "enHomo": "shway-jyow",
+  "enMnemonic": "Shway-jyow! Close your eyes, shway-jyow, sleep tight!",
+  "zhHomo": "斯利普",
+  "zhMnemonic": "斯利普，闭眼睡觉觉。"
+ },
+ "sleepy": {
+  "enHomo": "koon-luh",
+  "enMnemonic": "Koon-luh! Yawn, I'm koon-luh, so sleepy!",
+  "zhHomo": "斯利皮",
+  "zhMnemonic": "斯利皮，困得打哈欠。"
+ },
+ "sleet": {
+  "enHomo": "yoo-jyah-shweh",
+  "enMnemonic": "Yoo-jyah-shweh! Rain and snow mix together — yoo-jyah-shweh sleet!",
+  "zhHomo": "斯利特",
+  "zhMnemonic": "斯利特，雨夹雪沙沙下！"
+ },
+ "sloth": {
+  "enHomo": "shoo-lahn",
+  "enMnemonic": "Shoo-lahn! The shoo-lahn sloth moves so slowly!",
+  "zhHomo": "斯洛斯",
+  "zhMnemonic": "斯洛斯，树懒慢慢爬！"
+ },
+ "snack": {
+  "enHomo": "leeng-shir",
+  "enMnemonic": "Leeng-shir! Time for a leeng-shir snack!",
+  "zhHomo": "斯奈克",
+  "zhMnemonic": "斯奈克，吃点小零食！"
+ },
+ "snail": {
+  "enHomo": "woh-nyoh",
+  "enMnemonic": "Woh-nyoh! The woh-nyoh snail crawls slowly!",
+  "zhHomo": "斯内尔",
+  "zhMnemonic": "斯内尔，蜗牛慢慢爬。"
+ },
+ "snake": {
+  "enHomo": "shuh",
+  "enMnemonic": "Shuh! The shuh snake goes sss!",
+  "zhHomo": "斯内克",
+  "zhMnemonic": "斯内克，蛇儿嘶嘶。"
+ },
+ "snow": {
+  "enHomo": "shweh",
+  "enMnemonic": "Shweh! Shweh is falling, white snow!",
+  "zhHomo": "斯诺",
+  "zhMnemonic": "斯诺斯诺，下雪了。"
+ },
+ "snowman": {
+  "enHomo": "shweh-ren",
+  "enMnemonic": "Shweh-ren! Build a fat shweh-ren snowman!",
+  "zhHomo": "斯诺曼",
+  "zhMnemonic": "斯诺曼，雪人胖胖。"
+ },
+ "sock": {
+  "enHomo": "wah-dzuh",
+  "enMnemonic": "Wah-dzuh! Where is my wah-dzuh sock?",
+  "zhHomo": "傻克",
+  "zhMnemonic": "傻克找袜子。"
+ },
+ "sofa": {
+  "enHomo": "shah-fah",
+  "enMnemonic": "Shah-fah! Sit on the soft shah-fah sofa!",
+  "zhHomo": "搜发",
+  "zhMnemonic": "搜发搜发，沙发软软。"
+ },
+ "sorry": {
+  "enHomo": "dway-boo-chee",
+  "enMnemonic": "Dway-boo-chee! I say dway-boo-chee — sorry!",
+  "zhHomo": "骚瑞",
+  "zhMnemonic": "骚瑞骚瑞，对不起。"
+ },
+ "soup": {
+  "enHomo": "tahng",
+  "enMnemonic": "Tahng! Sip the warm tahng soup!",
+  "zhHomo": "苏普",
+  "zhMnemonic": "苏普苏普，热汤暖暖。"
+ },
+ "soy": {
+  "enHomo": "dah-doh",
+  "enMnemonic": "Dah-doh! Round dah-doh soybeans in a pod!",
+  "zhHomo": "索伊",
+  "zhMnemonic": "索伊索伊，大豆圆圆的！"
+ },
+ "spider": {
+  "enHomo": "jir-joo",
+  "enMnemonic": "Jir-joo! The jir-joo spider spins a web!",
+  "zhHomo": "斯拜德",
+  "zhMnemonic": "斯拜德，蜘蛛织网。"
+ },
+ "splash": {
+  "enHomo": "shway-hwah",
+  "enMnemonic": "Shway-hwah! Splash, shway-hwah water everywhere!",
+  "zhHomo": "斯普拉什",
+  "zhMnemonic": "斯普拉什，水花溅溅。"
+ },
+ "spoon": {
+  "enHomo": "show-dzuh",
+  "enMnemonic": "Show-dzuh! Scoop soup with a show-dzuh spoon!",
+  "zhHomo": "斯普恩",
+  "zhMnemonic": "斯普恩，勺子舀汤喝。"
+ },
+ "square": {
+  "enHomo": "juhng-fahng-sheeng",
+  "enMnemonic": "Juhng-fahng-sheeng! Four equal sides — a juhng-fahng-sheeng square!",
+  "zhHomo": "斯归尔",
+  "zhMnemonic": "斯归尔，方方正正。"
+ },
+ "squirrel": {
+  "enHomo": "sohng-shoo",
+  "enMnemonic": "Sohng-shoo! The sohng-shoo squirrel hides its nuts!",
+  "zhHomo": "斯括柔",
+  "zhMnemonic": "斯括柔，松鼠藏松果。"
+ },
+ "star": {
+  "enHomo": "sheeng-sheeng",
+  "enMnemonic": "Sheeng-sheeng! Twinkle, twinkle, sheeng-sheeng star!",
+  "zhHomo": "斯达",
+  "zhMnemonic": "斯达斯达，星星闪呀闪。"
+ },
+ "storm": {
+  "enHomo": "bow-fohng-yoo",
+  "enMnemonic": "Bow-fohng-yoo! Whoosh, a bow-fohng-yoo storm is here!",
+  "zhHomo": "斯道姆",
+  "zhMnemonic": "斯道姆，暴风雨来了。"
+ },
+ "strawberry": {
+  "enHomo": "tsow-may",
+  "enMnemonic": "Tsow-may! Sweet red tsow-may strawberry!",
+  "zhHomo": "斯坠贝瑞",
+  "zhMnemonic": "斯坠贝瑞，草莓甜又红。"
+ },
+ "sun": {
+  "enHomo": "tie-yahng",
+  "enMnemonic": "Tie-yahng! The tie-yahng sun is warm!",
+  "zhHomo": "桑",
+  "zhMnemonic": "桑桑太阳暖洋洋。"
+ },
+ "sunflower": {
+  "enHomo": "shyahng-rir-kway",
+  "enMnemonic": "Shyahng-rir-kway! The shyahng-rir-kway sunflower smiles at the sun!",
+  "zhHomo": "桑夫拉沃",
+  "zhMnemonic": "桑夫拉沃，向日葵笑。"
+ },
+ "sunset": {
+  "enHomo": "rir-lwoh",
+  "enMnemonic": "Rir-lwoh! The sun goes down — rir-lwoh sunset!",
+  "zhHomo": "桑赛特",
+  "zhMnemonic": "桑赛特，太阳下山。"
+ },
+ "surf": {
+  "enHomo": "chohng-lahng",
+  "enMnemonic": "Chohng-lahng! Ride the wave, chohng-lahng surfing!",
+  "zhHomo": "瑟夫",
+  "zhMnemonic": "瑟夫瑟夫，冲浪板上站稳！"
+ },
+ "swan": {
+  "enHomo": "tyen-uh",
+  "enMnemonic": "Tyen-uh! The tyen-uh swan glides on the lake!",
+  "zhHomo": "四万",
+  "zhMnemonic": "四万四万，天鹅游游。"
+ },
+ "swim": {
+  "enHomo": "yoh-yohng",
+  "enMnemonic": "Yoh-yohng! Splash and swim, yoh-yohng!",
+  "zhHomo": "斯问",
+  "zhMnemonic": "斯问斯问，游泳去。"
+ },
+ "taco": {
+  "enHomo": "mwoh-shee-guh-jwen-beeng",
+  "enMnemonic": "Mwoh-shee-guh-jwen-beeng! Wrap up a tasty taco!",
+  "zhHomo": "塔可",
+  "zhMnemonic": "塔可塔可，卷饼包满馅！"
+ },
+ "taffy": {
+  "enHomo": "rwahn-tahng",
+  "enMnemonic": "Rwahn-tahng! Stretchy rwahn-tahng taffy, yum!",
+  "zhHomo": "塔菲",
+  "zhMnemonic": "塔菲塔菲，软糖拉长长！"
+ },
+ "tag": {
+  "enHomo": "jwoh-ren-yoh-shee",
+  "enMnemonic": "Jwoh-ren-yoh-shee! Tag, you're it — jwoh-ren-yoh-shee!",
+  "zhHomo": "泰格",
+  "zhMnemonic": "泰格泰格，捉人游戏跑跑跑！"
+ },
+ "tango": {
+  "enHomo": "tahn-guh",
+  "enMnemonic": "Tahn-guh! Dance the tahn-guh tango, step, step!",
+  "zhHomo": "探戈",
+  "zhMnemonic": "探戈探戈，跳起探戈舞！"
+ },
+ "tap": {
+  "enHomo": "shway-lohng-toh",
+  "enMnemonic": "Shway-lohng-toh! Turn the shway-lohng-toh tap, drip drop!",
+  "zhHomo": "泰普",
+  "zhMnemonic": "泰普泰普，水龙头滴滴答！"
+ },
+ "taxi": {
+  "enHomo": "choo-dzoo-chuh",
+  "enMnemonic": "Choo-dzoo-chuh! Wave for a choo-dzoo-chuh taxi!",
+  "zhHomo": "泰克西",
+  "zhMnemonic": "泰克西，出租车来啦。"
+ },
+ "tea": {
+  "enHomo": "chah",
+  "enMnemonic": "Chah! Sip some warm chah tea!",
+  "zhHomo": "踢",
+  "zhMnemonic": "踢踢球，喝口茶。"
+ },
+ "teacher": {
+  "enHomo": "low-shir",
+  "enMnemonic": "Low-shir! Our low-shir teacher helps us learn!",
+  "zhHomo": "踢彻",
+  "zhMnemonic": "老师带我们踢球。"
+ },
+ "teddy": {
+  "enHomo": "tie-dee-shyohng",
+  "enMnemonic": "Tie-dee-shyohng! Hug your tie-dee-shyohng teddy bear!",
+  "zhHomo": "泰迪",
+  "zhMnemonic": "泰迪泰迪，泰迪熊抱抱。"
+ },
+ "ten": {
+  "enHomo": "shir",
+  "enMnemonic": "Shir! Jump ten times — shir!",
+  "zhHomo": "腾",
+  "zhMnemonic": "腾空跳十下！"
+ },
+ "tent": {
+  "enHomo": "jahng-pohng",
+  "enMnemonic": "Jahng-pohng! Sleep in a jahng-pohng tent!",
+  "zhHomo": "坦特",
+  "zhMnemonic": "坦特坦特，搭个小帐篷。"
+ },
+ "thaw": {
+  "enHomo": "rohng-hwah",
+  "enMnemonic": "Rohng-hwah! The ice melts away — rohng-hwah!",
+  "zhHomo": "梭",
+  "zhMnemonic": "梭梭梭，冰雪融化啦！"
+ },
+ "think": {
+  "enHomo": "shyahng",
+  "enMnemonic": "Shyahng! Shyahng, shyahng, think of an idea!",
+  "zhHomo": "新克",
+  "zhMnemonic": "新克新克，想一想。"
+ },
+ "three": {
+  "enHomo": "sahn",
+  "enMnemonic": "Sahn! Count sahn — one, two, three!",
+  "zhHomo": "思锐",
+  "zhMnemonic": "思锐数到三。"
+ },
+ "tie": {
+  "enHomo": "leeng-die",
+  "enMnemonic": "Leeng-die! Tie your leeng-die necktie neatly!",
+  "zhHomo": "泰",
+  "zhMnemonic": "泰泰泰，领带系整齐！"
+ },
+ "tiger": {
+  "enHomo": "low-hoo",
+  "enMnemonic": "Low-hoo! Roar, low-hoo tiger!",
+  "zhHomo": "太个",
+  "zhMnemonic": "太个太个，老虎太厉害。"
+ },
+ "tin": {
+  "enHomo": "gwahn-toh",
+  "enMnemonic": "Gwahn-toh! Open the gwahn-toh tin can!",
+  "zhHomo": "廷",
+  "zhMnemonic": "廷廷廷，打开小罐头！"
+ },
+ "tire": {
+  "enHomo": "loon-tie",
+  "enMnemonic": "Loon-tie! The loon-tie tire rolls round and round!",
+  "zhHomo": "泰尔",
+  "zhMnemonic": "泰尔泰尔，轮胎圆圆转！"
+ },
+ "toad": {
+  "enHomo": "chahn-choo",
+  "enMnemonic": "Chahn-choo! The chahn-choo toad hops along!",
+  "zhHomo": "托德",
+  "zhMnemonic": "托德托德，蟾蜍蹦蹦跳！"
+ },
+ "toe": {
+  "enHomo": "jyow-jir",
+  "enMnemonic": "Jyow-jir! Wiggle your jyow-jir toes!",
+  "zhHomo": "托",
+  "zhMnemonic": "托托托，脚趾动一动！"
+ },
+ "tofu": {
+  "enHomo": "doh-foo",
+  "enMnemonic": "Doh-foo! Soft white doh-foo tofu!",
+  "zhHomo": "豆腐",
+  "zhMnemonic": "豆腐豆腐，白白嫩嫩！"
+ },
+ "tomato": {
+  "enHomo": "fahn-chyeh",
+  "enMnemonic": "Fahn-chyeh! A big red fahn-chyeh tomato!",
+  "zhHomo": "特妹透",
+  "zhMnemonic": "特妹透爱吃番茄。"
+ },
+ "tooth": {
+  "enHomo": "yah-chir",
+  "enMnemonic": "Yah-chir! Brush your yah-chir teeth white!",
+  "zhHomo": "兔斯",
+  "zhMnemonic": "兔子的牙齿白白的。"
+ },
+ "top": {
+  "enHomo": "twoh-lwoh",
+  "enMnemonic": "Twoh-lwoh! Spin the twoh-lwoh top!",
+  "zhHomo": "塔普",
+  "zhMnemonic": "塔普塔普，陀螺转圈圈！"
+ },
+ "tornado": {
+  "enHomo": "lohng-jwen-fohng",
+  "enMnemonic": "Lohng-jwen-fohng! The lohng-jwen-fohng tornado spins round!",
+  "zhHomo": "特内豆",
+  "zhMnemonic": "特内豆，龙卷风转转转！"
+ },
+ "toy": {
+  "enHomo": "wahn-jyoo",
+  "enMnemonic": "Wahn-jyoo! Play with your wahn-jyoo toy!",
+  "zhHomo": "托伊",
+  "zhMnemonic": "托伊托伊，我的玩具真好玩！"
+ },
+ "train": {
+  "enHomo": "hwoh-chuh",
+  "enMnemonic": "Hwoh-chuh! Choo-choo, hwoh-chuh train!",
+  "zhHomo": "吹恩",
+  "zhMnemonic": "吹恩吹恩，火车呜呜。"
+ },
+ "tree": {
+  "enHomo": "shoo",
+  "enMnemonic": "Shoo! A tall green shoo tree!",
+  "zhHomo": "翠",
+  "zhMnemonic": "翠绿的大树。"
+ },
+ "triangle": {
+  "enHomo": "sahn-jyow-sheeng",
+  "enMnemonic": "Sahn-jyow-sheeng! Three pointy corners — a sahn-jyow-sheeng triangle!",
+  "zhHomo": "揣安阁",
+  "zhMnemonic": "揣安阁，三角形尖尖。"
+ },
+ "trophy": {
+  "enHomo": "jyahng-bay",
+  "enMnemonic": "Jyahng-bay! Lift the jyahng-bay trophy high!",
+  "zhHomo": "吹飞",
+  "zhMnemonic": "吹飞吹飞，奖杯举高高。"
+ },
+ "truck": {
+  "enHomo": "kah-chuh",
+  "enMnemonic": "Kah-chuh! The kah-chuh truck carries boxes!",
+  "zhHomo": "吹克",
+  "zhMnemonic": "吹克吹克，卡车运货。"
+ },
+ "trumpet": {
+  "enHomo": "shyow-how",
+  "enMnemonic": "Shyow-how! Toot the shyow-how trumpet!",
+  "zhHomo": "春拍特",
+  "zhMnemonic": "春拍特，小号嘟嘟。"
+ },
+ "tub": {
+  "enHomo": "yoo-gahng",
+  "enMnemonic": "Yoo-gahng! Splash in the yoo-gahng tub!",
+  "zhHomo": "塔布",
+  "zhMnemonic": "塔布塔布，浴缸里泡泡浴！"
+ },
+ "tuba": {
+  "enHomo": "dah-how",
+  "enMnemonic": "Dah-how! The big dah-how tuba goes boom-boom!",
+  "zhHomo": "图巴",
+  "zhMnemonic": "图巴图巴，大号声音低低的！"
+ },
+ "tug": {
+  "enHomo": "twoh-chwahn",
+  "enMnemonic": "Twoh-chwahn! The twoh-chwahn tugboat pulls the big ship!",
+  "zhHomo": "塔格",
+  "zhMnemonic": "塔格塔格，拖船拉大船！"
+ },
+ "tulip": {
+  "enHomo": "yoo-jeen-shyahng",
+  "enMnemonic": "Yoo-jeen-shyahng! A pretty yoo-jeen-shyahng tulip!",
+  "zhHomo": "兔里普",
+  "zhMnemonic": "兔里普，郁金香开。"
+ },
+ "tuna": {
+  "enHomo": "jeen-chyahng-yoo",
+  "enMnemonic": "Jeen-chyahng-yoo! The jeen-chyahng-yoo tuna swims fast!",
+  "zhHomo": "图纳",
+  "zhMnemonic": "图纳图纳，金枪鱼游得快！"
+ },
+ "turtle": {
+  "enHomo": "woo-gway",
+  "enMnemonic": "Woo-gway! The woo-gway turtle hides its head!",
+  "zhHomo": "特头",
+  "zhMnemonic": "特头特头，乌龟缩缩头。"
+ },
+ "tusk": {
+  "enHomo": "lyow-yah",
+  "enMnemonic": "Lyow-yah! The elephant's long lyow-yah tusk!",
+  "zhHomo": "塔斯克",
+  "zhMnemonic": "塔斯克，大象獠牙长长！"
+ },
+ "tux": {
+  "enHomo": "yen-way-foo",
+  "enMnemonic": "Yen-way-foo! Dress up in a yen-way-foo tuxedo!",
+  "zhHomo": "塔克斯",
+  "zhMnemonic": "塔克斯，燕尾服真帅气！"
+ },
+ "two": {
+  "enHomo": "er",
+  "enMnemonic": "Er! Two little rabbits — er!",
+  "zhHomo": "兔",
+  "zhMnemonic": "两只小兔，就是二。"
+ },
+ "ube": {
+  "enHomo": "dzuh-shoo",
+  "enMnemonic": "Dzuh-shoo! The purple dzuh-shoo is sweet — that's ube!",
+  "zhHomo": "乌贝",
+  "zhMnemonic": "乌贝乌贝，紫薯甜甜的。"
+ },
+ "udon": {
+  "enHomo": "woo-dong-mee-en",
+  "enMnemonic": "Woo-dong-mee-en! Slurp the thick woo-dong-mee-en noodles — yum, udon!",
+  "zhHomo": "乌冬",
+  "zhMnemonic": "乌冬乌冬，面条粗粗滑滑。"
+ },
+ "ufo": {
+  "enHomo": "fay-dee-eh",
+  "enMnemonic": "Fay-dee-eh! The fay-dee-eh spins in the sky — a UFO!",
+  "zhHomo": "优艾弗欧",
+  "zhMnemonic": "优艾弗欧，飞碟在天上转。"
+ },
+ "ugh": {
+  "enHomo": "uh",
+  "enMnemonic": "Uh! Uh, my socks are wet — ugh!",
+  "zhHomo": "啊格",
+  "zhMnemonic": "啊格啊格，呃，鞋子湿啦。"
+ },
+ "uke": {
+  "enHomo": "yoh-kuh-lee-lee",
+  "enMnemonic": "Yoh-kuh-lee-lee! Strum the little yoh-kuh-lee-lee — that's a uke!",
+  "zhHomo": "优克",
+  "zhMnemonic": "优克优克，弹起尤克里里。"
+ },
+ "umbrella": {
+  "enHomo": "yoo-sahn",
+  "enMnemonic": "Yoo-sahn! Open the yoo-sahn when it rains — an umbrella!",
+  "zhHomo": "安布瑞拉",
+  "zhMnemonic": "安布瑞拉，下雨撑伞啦。"
+ },
+ "ump": {
+  "enHomo": "tsai-pahn",
+  "enMnemonic": "Tsai-pahn! The tsai-pahn says play — he's the ump!",
+  "zhHomo": "安普",
+  "zhMnemonic": "安普安普，裁判喊开始。"
+ },
+ "uncle": {
+  "enHomo": "shoo-shoo",
+  "enMnemonic": "Shoo-shoo! Shoo-shoo gives a big hug — that's uncle!",
+  "zhHomo": "安扣",
+  "zhMnemonic": "安扣安扣，叔叔来抱抱。"
+ },
+ "unicorn": {
+  "enHomo": "doo-jee-ow-show",
+  "enMnemonic": "Doo-jee-ow-show! The doo-jee-ow-show has one magic horn — a unicorn!",
+  "zhHomo": "优你康",
+  "zhMnemonic": "优你康，独角兽会魔法。"
+ },
+ "unicycle": {
+  "enHomo": "doo-loon-chuh",
+  "enMnemonic": "Doo-loon-chuh! Ride the one-wheel doo-loon-chuh — a unicycle!",
+  "zhHomo": "优尼赛扣",
+  "zhMnemonic": "优尼赛扣，独轮车一个轮。"
+ },
+ "uniform": {
+  "enHomo": "juh-foo",
+  "enMnemonic": "Juh-foo! Wear your juh-foo to school — a uniform!",
+  "zhHomo": "优尼佛姆",
+  "zhMnemonic": "优尼佛姆，穿上制服真精神。"
+ },
+ "untie": {
+  "enHomo": "jee-eh-kai",
+  "enMnemonic": "Jee-eh-kai! Jee-eh-kai the knot — untie it!",
+  "zhHomo": "安泰",
+  "zhMnemonic": "安泰安泰，解开鞋带啦。"
+ },
+ "unzip": {
+  "enHomo": "lah-kai-lah-lee-en",
+  "enMnemonic": "Lah-kai-lah-lee-en! Lah-kai-lah-lee-en your coat — unzip it!",
+  "zhHomo": "安兹普",
+  "zhMnemonic": "安兹普，拉开拉链拿外套。"
+ },
+ "up": {
+  "enHomo": "shee-ahng-shahng",
+  "enMnemonic": "Shee-ahng-shahng! Reach shee-ahng-shahng, up to the sky!",
+  "zhHomo": "阿普",
+  "zhMnemonic": "阿普阿普，手举向上高。"
+ },
+ "updo": {
+  "enHomo": "pahn-fah",
+  "enMnemonic": "Pahn-fah! Mom's pahn-fah is up high — an updo!",
+  "zhHomo": "阿普杜",
+  "zhMnemonic": "阿普杜，头发盘起来啦。"
+ },
+ "urchin": {
+  "enHomo": "hai-dahn",
+  "enMnemonic": "Hai-dahn! Don't touch the spiky hai-dahn — a sea urchin!",
+  "zhHomo": "厄钦",
+  "zhMnemonic": "厄钦厄钦，海胆刺刺的。"
+ },
+ "urial": {
+  "enHomo": "pahn-yahng",
+  "enMnemonic": "Pahn-yahng! The pahn-yahng has curly horns — a urial!",
+  "zhHomo": "尤瑞尔",
+  "zhMnemonic": "尤瑞尔，盘羊的角弯弯。"
+ },
+ "urn": {
+  "enHomo": "wung",
+  "enMnemonic": "Wung! Put water in the wung — that's an urn!",
+  "zhHomo": "厄恩",
+  "zhMnemonic": "厄恩厄恩，瓮里装着水。"
+ },
+ "utensil": {
+  "enHomo": "tsahn-joo",
+  "enMnemonic": "Tsahn-joo! Pick up your tsahn-joo and eat — a utensil!",
+  "zhHomo": "优滕搜",
+  "zhMnemonic": "优滕搜，餐具摆整齐。"
+ },
+ "vale": {
+  "enHomo": "shahn-goo",
+  "enMnemonic": "Shahn-goo! Flowers grow in the shahn-goo — a vale!",
+  "zhHomo": "维尔",
+  "zhMnemonic": "维尔维尔，山谷绿油油。"
+ },
+ "valve": {
+  "enHomo": "fah-mun",
+  "enMnemonic": "Fah-mun! Turn the fah-mun and water flows — a valve!",
+  "zhHomo": "瓦尔夫",
+  "zhMnemonic": "瓦尔夫，转开阀门水流出。"
+ },
+ "van": {
+  "enHomo": "hwoh-chuh",
+  "enMnemonic": "Hwoh-chuh! The hwoh-chuh carries boxes — a van!",
+  "zhHomo": "万恩",
+  "zhMnemonic": "万恩万恩，货车送箱子。"
+ },
+ "vane": {
+  "enHomo": "fung-shee-ahng-bee-ow",
+  "enMnemonic": "Fung-shee-ahng-bee-ow! It points where wind blows — a vane!",
+  "zhHomo": "维恩",
+  "zhMnemonic": "维恩维恩，风向标转呀转。"
+ },
+ "vanilla": {
+  "enHomo": "shee-ahng-tsow",
+  "enMnemonic": "Shee-ahng-tsow! Shee-ahng-tsow ice cream smells sweet — vanilla!",
+  "zhHomo": "瓦尼拉",
+  "zhMnemonic": "瓦尼拉，香草冰淇淋香香。"
+ },
+ "vault": {
+  "enHomo": "bow-shee-en-koo",
+  "enMnemonic": "Bow-shee-en-koo! Gold sleeps in the bow-shee-en-koo — a vault!",
+  "zhHomo": "沃尔特",
+  "zhMnemonic": "沃尔特，保险库门厚厚。"
+ },
+ "veal": {
+  "enHomo": "shee-ow-nee-oh-row",
+  "enMnemonic": "Shee-ow-nee-oh-row! Tender shee-ow-nee-oh-row for dinner — veal!",
+  "zhHomo": "威欧",
+  "zhMnemonic": "威欧威欧，小牛肉嫩嫩。"
+ },
+ "veg": {
+  "enHomo": "shoo-tsai",
+  "enMnemonic": "Shoo-tsai! Eat green shoo-tsai — veg is yummy!",
+  "zhHomo": "韦杰",
+  "zhMnemonic": "韦杰韦杰，蔬菜绿绿的。"
+ },
+ "velcro": {
+  "enHomo": "mwoh-shoo-tee-eh",
+  "enMnemonic": "Mwoh-shoo-tee-eh! Rip the mwoh-shoo-tee-eh on your shoes — velcro!",
+  "zhHomo": "韦尔克柔",
+  "zhMnemonic": "韦尔克柔，魔术贴撕拉响。"
+ },
+ "veld": {
+  "enHomo": "nahn-fay-tsow-yoo-en",
+  "enMnemonic": "Nahn-fay-tsow-yoo-en! Grass goes on forever — that's the veld!",
+  "zhHomo": "韦尔特",
+  "zhMnemonic": "韦尔特，南非草原望不到边。"
+ },
+ "vent": {
+  "enHomo": "tong-fung-koh",
+  "enMnemonic": "Tong-fung-koh! Cool air comes from the tong-fung-koh — a vent!",
+  "zhHomo": "韦恩特",
+  "zhMnemonic": "韦恩特，通风口吹凉风。"
+ },
+ "vest": {
+  "enHomo": "bay-sheen",
+  "enMnemonic": "Bay-sheen! Wear a bay-sheen on a hot day — a vest!",
+  "zhHomo": "韦斯特",
+  "zhMnemonic": "韦斯特，穿上背心真凉快。"
+ },
+ "vet": {
+  "enHomo": "show-ee",
+  "enMnemonic": "Show-ee! The show-ee helps the puppy — a vet!",
+  "zhHomo": "韦特",
+  "zhMnemonic": "韦特韦特，兽医给小狗看病。"
+ },
+ "vetch": {
+  "enHomo": "yeh-wahn-doh",
+  "enMnemonic": "Yeh-wahn-doh! Purple yeh-wahn-doh flowers — that's vetch!",
+  "zhHomo": "韦奇",
+  "zhMnemonic": "韦奇韦奇，野豌豆开紫花。"
+ },
+ "villa": {
+  "enHomo": "bee-eh-shoo",
+  "enMnemonic": "Bee-eh-shoo! A big bee-eh-shoo with a garden — a villa!",
+  "zhHomo": "维拉",
+  "zhMnemonic": "维拉维拉，别墅有大花园。"
+ },
+ "vine": {
+  "enHomo": "tung-wahn",
+  "enMnemonic": "Tung-wahn! The tung-wahn climbs the wall — a vine!",
+  "zhHomo": "歪恩",
+  "zhMnemonic": "歪恩歪恩，藤蔓爬上墙。"
+ },
+ "viola": {
+  "enHomo": "jong-tee-cheen",
+  "enMnemonic": "Jong-tee-cheen! The jong-tee-cheen sings low — a viola!",
+  "zhHomo": "歪欧拉",
+  "zhMnemonic": "歪欧拉，中提琴声音低低。"
+ },
+ "violet": {
+  "enHomo": "dzuh-lwoh-lahn",
+  "enMnemonic": "Dzuh-lwoh-lahn! The purple dzuh-lwoh-lahn blooms — a violet!",
+  "zhHomo": "歪欧利特",
+  "zhMnemonic": "歪欧利特，紫罗兰紫紫的。"
+ },
+ "violin": {
+  "enHomo": "shee-ow-tee-cheen",
+  "enMnemonic": "Shee-ow-tee-cheen! Play the shee-ow-tee-cheen — a violin!",
+  "zhHomo": "歪奥林",
+  "zhMnemonic": "歪奥林拉小提琴。"
+ },
+ "viper": {
+  "enHomo": "koo-ay-shuh",
+  "enMnemonic": "Koo-ay-shuh! Stay away from the koo-ay-shuh — a viper!",
+  "zhHomo": "歪普",
+  "zhMnemonic": "歪普歪普，蝰蛇吐舌头。"
+ },
+ "volcano": {
+  "enHomo": "hwoh-shahn",
+  "enMnemonic": "Hwoh-shahn! The hwoh-shahn goes boom — a volcano!",
+  "zhHomo": "窝凯诺",
+  "zhMnemonic": "窝凯诺，火山轰隆。"
+ },
+ "wad": {
+  "enHomo": "ee-too-ahn",
+  "enMnemonic": "Ee-too-ahn! Squish paper into ee-too-ahn — a wad!",
+  "zhHomo": "沃德",
+  "zhMnemonic": "沃德沃德，一团纸团圆圆。"
+ },
+ "wade": {
+  "enHomo": "tahng-shway",
+  "enMnemonic": "Tahng-shway! Tahng-shway through the stream — wade, splash!",
+  "zhHomo": "韦德",
+  "zhMnemonic": "韦德韦德，蹚水过小溪。"
+ },
+ "wagon": {
+  "enHomo": "shee-ow-tway-chuh",
+  "enMnemonic": "Shee-ow-tway-chuh! Pull toys in the shee-ow-tway-chuh — a wagon!",
+  "zhHomo": "瓦根",
+  "zhMnemonic": "瓦根瓦根，小推车拉玩具。"
+ },
+ "walk": {
+  "enHomo": "zoh-loo",
+  "enMnemonic": "Zoh-loo! Zoh-loo to the park — walk, walk!",
+  "zhHomo": "沃克",
+  "zhMnemonic": "沃克沃克，慢慢走路。"
+ },
+ "wash": {
+  "enHomo": "shee",
+  "enMnemonic": "Shee! Shee, shee your hands — wash them clean!",
+  "zhHomo": "我洗",
+  "zhMnemonic": "我洗我洗，洗洗手。"
+ },
+ "wasp": {
+  "enHomo": "hwahng-fung",
+  "enMnemonic": "Hwahng-fung! The hwahng-fung buzzes by — a wasp!",
+  "zhHomo": "沃斯普",
+  "zhMnemonic": "沃斯普，黄蜂嗡嗡飞。"
+ },
+ "watch": {
+  "enHomo": "show-bee-ow",
+  "enMnemonic": "Show-bee-ow! Tick-tock goes the show-bee-ow — a watch!",
+  "zhHomo": "哇吃",
+  "zhMnemonic": "哇吃！手表滴答响。"
+ },
+ "water": {
+  "enHomo": "shway",
+  "enMnemonic": "Shway! Drink cool shway — water is good!",
+  "zhHomo": "沃特",
+  "zhMnemonic": "沃特沃特，多喝水。"
+ },
+ "watermelon": {
+  "enHomo": "shee-gwah",
+  "enMnemonic": "Shee-gwah! Big round shee-gwah — watermelon!",
+  "zhHomo": "沃特麦隆",
+  "zhMnemonic": "沃特麦隆，西瓜大又圆。"
+ },
+ "web": {
+  "enHomo": "juh-joo-wahng",
+  "enMnemonic": "Juh-joo-wahng! The spider spins a juh-joo-wahng — a web!",
+  "zhHomo": "外波",
+  "zhMnemonic": "外波外波，蜘蛛网大大。"
+ },
+ "whale": {
+  "enHomo": "jeeng-yoo",
+  "enMnemonic": "Jeeng-yoo! The big jeeng-yoo sprays water — a whale!",
+  "zhHomo": "威尔",
+  "zhMnemonic": "威尔威尔，鲸鱼喷水。"
+ },
+ "wheat": {
+  "enHomo": "shee-ow-mai",
+  "enMnemonic": "Shee-ow-mai! Golden shee-ow-mai makes bread — wheat!",
+  "zhHomo": "威特",
+  "zhMnemonic": "威特威特，小麦金黄金黄。"
+ },
+ "whiff": {
+  "enHomo": "chee-way",
+  "enMnemonic": "Chee-way! I smell a yummy chee-way — a whiff of bread!",
+  "zhHomo": "威夫",
+  "zhMnemonic": "威夫威夫，闻到面包气味。"
+ },
+ "whirl": {
+  "enHomo": "shoo-en-jwahn",
+  "enMnemonic": "Shoo-en-jwahn! The top goes shoo-en-jwahn — whirl, whirl!",
+  "zhHomo": "沃尔",
+  "zhMnemonic": "沃尔沃尔，陀螺旋转转。"
+ },
+ "whisk": {
+  "enHomo": "dah-dahn-chee",
+  "enMnemonic": "Dah-dahn-chee! Stir eggs with the dah-dahn-chee — a whisk!",
+  "zhHomo": "威斯克",
+  "zhMnemonic": "威斯克，打蛋器搅鸡蛋。"
+ },
+ "white": {
+  "enHomo": "bai-suh",
+  "enMnemonic": "Bai-suh! Snow is bai-suh — white, white!",
+  "zhHomo": "怀特",
+  "zhMnemonic": "怀特爷爷白胡子。"
+ },
+ "wig": {
+  "enHomo": "jee-ah-fah",
+  "enMnemonic": "Jee-ah-fah! Put on a curly jee-ah-fah — a wig!",
+  "zhHomo": "威格",
+  "zhMnemonic": "威格威格，假发卷卷的。"
+ },
+ "win": {
+  "enHomo": "yeeng",
+  "enMnemonic": "Yeeng! We yeeng the game — win, hooray!",
+  "zhHomo": "威恩",
+  "zhMnemonic": "威恩威恩，我们赢啦！"
+ },
+ "wind": {
+  "enHomo": "fung",
+  "enMnemonic": "Fung! The fung blows my kite — wind!",
+  "zhHomo": "温德",
+  "zhMnemonic": "温德温德，风儿吹。"
+ },
+ "window": {
+  "enHomo": "chwahng-hoo",
+  "enMnemonic": "Chwahng-hoo! Look out the chwahng-hoo — a window!",
+  "zhHomo": "温斗",
+  "zhMnemonic": "温斗温斗，看看窗外。"
+ },
+ "wok": {
+  "enHomo": "chow-gwoh",
+  "enMnemonic": "Chow-gwoh! Stir veggies in the chow-gwoh — a wok!",
+  "zhHomo": "哇克",
+  "zhMnemonic": "哇克哇克，炒锅炒青菜。"
+ },
+ "wolf": {
+  "enHomo": "lahng",
+  "enMnemonic": "Lahng! The lahng howls at the moon — a wolf!",
+  "zhHomo": "乌夫",
+  "zhMnemonic": "乌夫乌夫，狼嗷呜叫。"
+ },
+ "wood": {
+  "enHomo": "moo-toh",
+  "enMnemonic": "Moo-toh! Knock, knock on the moo-toh — wood!",
+  "zhHomo": "乌德",
+  "zhMnemonic": "乌德乌德，木头敲敲。"
+ },
+ "worm": {
+  "enHomo": "chee-oh-yeen",
+  "enMnemonic": "Chee-oh-yeen! The chee-oh-yeen wiggles — a worm!",
+  "zhHomo": "沃姆",
+  "zhMnemonic": "沃姆沃姆，蚯蚓扭扭。"
+ },
+ "wren": {
+  "enHomo": "jee-ow-lee-ow",
+  "enMnemonic": "Jee-ow-lee-ow! The tiny jee-ow-lee-ow sings — a wren!",
+  "zhHomo": "瑞恩",
+  "zhMnemonic": "瑞恩瑞恩，鹪鹩小小只。"
+ },
+ "wrist": {
+  "enHomo": "show-wahn",
+  "enMnemonic": "Show-wahn! Put the watch on your show-wahn — your wrist!",
+  "zhHomo": "瑞斯特",
+  "zhMnemonic": "瑞斯特，手腕戴手表。"
+ },
+ "write": {
+  "enHomo": "shee-eh",
+  "enMnemonic": "Shee-eh! Shee-eh your name — write it!",
+  "zhHomo": "外特",
+  "zhMnemonic": "外特外特，写名字。"
+ },
+ "x-ray": {
+  "enHomo": "gwahng",
+  "enMnemonic": "Gwahng! X-gwahng sees your bones — an X-ray!",
+  "zhHomo": "爱克斯瑞",
+  "zhMnemonic": "爱克斯瑞，看见骨头。"
+ },
+ "xebec": {
+  "enHomo": "sahn-way-fahn-chwahn",
+  "enMnemonic": "Sahn-way-fahn-chwahn! Three sails up — a xebec ship!",
+  "zhHomo": "泽贝克",
+  "zhMnemonic": "泽贝克，三桅帆船扬帆。"
+ },
+ "xenon": {
+  "enHomo": "shee-en-chee",
+  "enMnemonic": "Shee-en-chee! Shee-en-chee makes lamps glow — xenon!",
+  "zhHomo": "兹农",
+  "zhMnemonic": "兹农兹农，氙气让灯发亮。"
+ },
+ "xenops": {
+  "enHomo": "ee-goh-dzway-choo-eh",
+  "enMnemonic": "Ee-goh-dzway-choo-eh! This little bird pecks bark — a xenops!",
+  "zhHomo": "兹诺普斯",
+  "zhMnemonic": "兹诺普斯，异钩嘴雀啄树皮。"
+ },
+ "xerus": {
+  "enHomo": "dee-song-shoo",
+  "enMnemonic": "Dee-song-shoo! The dee-song-shoo digs a hole — a xerus!",
+  "zhHomo": "泽瑞斯",
+  "zhMnemonic": "泽瑞斯，地松鼠挖洞洞。"
+ },
+ "xigua": {
+  "enHomo": "shee-gwah",
+  "enMnemonic": "Shee-gwah! Sweet shee-gwah — that's xigua, watermelon!",
+  "zhHomo": "希瓜",
+  "zhMnemonic": "希瓜希瓜，西瓜甜又沙。"
+ },
+ "xmas": {
+  "enHomo": "shung-dahn-jee-eh",
+  "enMnemonic": "Shung-dahn-jee-eh! Lights and gifts at shung-dahn-jee-eh — Xmas!",
+  "zhHomo": "克里斯马斯",
+  "zhMnemonic": "克里斯马斯，圣诞节挂彩灯。"
+ },
+ "xolo": {
+  "enHomo": "mwoh-shee-guh-woo-mow-choo-en",
+  "enMnemonic": "Mwoh-shee-guh-woo-mow-choo-en! A dog with no fur — a xolo!",
+  "zhHomo": "秀洛",
+  "zhMnemonic": "秀洛秀洛，无毛犬光溜溜。"
+ },
+ "xray": {
+  "enHomo": "gwahng",
+  "enMnemonic": "Gwahng! X-gwahng shows the bone — an xray!",
+  "zhHomo": "爱克斯瑞",
+  "zhMnemonic": "爱克斯瑞，照见小骨头。"
+ },
+ "xyst": {
+  "enHomo": "joo-lahng",
+  "enMnemonic": "Joo-lahng! Tall pillars in a row — a xyst!",
+  "zhHomo": "兹斯特",
+  "zhMnemonic": "兹斯特，柱廊排排站。"
+ },
+ "yacht": {
+  "enHomo": "yoh-teeng",
+  "enMnemonic": "Yoh-teeng! Sail the yoh-teeng on the sea — a yacht!",
+  "zhHomo": "亚特",
+  "zhMnemonic": "亚特亚特，游艇海上跑。"
+ },
+ "yak": {
+  "enHomo": "mow-nee-oh",
+  "enMnemonic": "Mow-nee-oh! The shaggy mow-nee-oh climbs — a yak!",
+  "zhHomo": "亚克",
+  "zhMnemonic": "亚克亚克，牦牛毛长长。"
+ },
+ "yam": {
+  "enHomo": "shahn-yow",
+  "enMnemonic": "Shahn-yow! Crunchy shahn-yow in soup — a yam!",
+  "zhHomo": "亚姆",
+  "zhMnemonic": "亚姆亚姆，山药脆脆的。"
+ },
+ "yap": {
+  "enHomo": "wahng-wahng-jee-ow",
+  "enMnemonic": "Wahng-wahng-jee-ow! The puppy goes wahng-wahng-jee-ow — yap, yap!",
+  "zhHomo": "亚普",
+  "zhMnemonic": "亚普亚普，小狗汪汪叫。"
+ },
+ "yay": {
+  "enHomo": "wahn-sway",
+  "enMnemonic": "Wahn-sway! Wahn-sway, we did it — yay!",
+  "zhHomo": "耶",
+  "zhMnemonic": "耶耶耶，万岁万岁！"
+ },
+ "yeast": {
+  "enHomo": "jee-ow-moo",
+  "enMnemonic": "Jee-ow-moo! Jee-ow-moo makes bread grow — yeast!",
+  "zhHomo": "易斯特",
+  "zhMnemonic": "易斯特，酵母让面包长大。"
+ },
+ "yell": {
+  "enHomo": "dah-hahn",
+  "enMnemonic": "Dah-hahn! Dah-hahn for your team — yell, go go!",
+  "zhHomo": "耶尔",
+  "zhMnemonic": "耶尔耶尔，大喊加油。"
+ },
+ "yellow": {
+  "enHomo": "hwahng-suh",
+  "enMnemonic": "Hwahng-suh! The banana is hwahng-suh — yellow!",
+  "zhHomo": "耶楼",
+  "zhMnemonic": "耶楼耶楼，黄黄的香蕉。"
+ },
+ "yes": {
+  "enHomo": "shuh-duh",
+  "enMnemonic": "Shuh-duh! Shuh-duh, shuh-duh — yes, yes!",
+  "zhHomo": "耶斯",
+  "zhMnemonic": "耶斯耶斯，是的是的！"
+ },
+ "yeti": {
+  "enHomo": "shoo-eh-run",
+  "enMnemonic": "Shoo-eh-run! Big footprints of the shoo-eh-run — a yeti!",
+  "zhHomo": "耶提",
+  "zhMnemonic": "耶提耶提，雪人脚印大大。"
+ },
+ "yip": {
+  "enHomo": "jee-en-fay",
+  "enMnemonic": "Jee-en-fay! The puppy's jee-en-fay — yip!",
+  "zhHomo": "伊普",
+  "zhMnemonic": "伊普伊普，小狗尖吠一声。"
+ },
+ "yo-yo": {
+  "enHomo": "lee-oh-lee-oh-chee-oh",
+  "enMnemonic": "Lee-oh-lee-oh-chee-oh! Up and down it goes — a yo-yo!",
+  "zhHomo": "哟哟",
+  "zhMnemonic": "哟哟哟哟，溜溜球上下跑。"
+ },
+ "yodel": {
+  "enHomo": "yoo-eh-duh-er-chahng-fah",
+  "enMnemonic": "Yoo-eh-duh-er-chahng-fah! Sing high, sing low — yodel!",
+  "zhHomo": "哟斗",
+  "zhMnemonic": "哟斗哟斗，山上唱歌回声响。"
+ },
+ "yoga": {
+  "enHomo": "yoo-jee-ah",
+  "enMnemonic": "Yoo-jee-ah! Stretch like a cat in yoo-jee-ah — yoga!",
+  "zhHomo": "哟嘎",
+  "zhMnemonic": "哟嘎哟嘎，瑜伽伸懒腰。"
+ },
+ "yogurt": {
+  "enHomo": "soo-ahn-nai",
+  "enMnemonic": "Soo-ahn-nai! Tangy soo-ahn-nai — yogurt!",
+  "zhHomo": "哟格特",
+  "zhMnemonic": "哟格特，酸奶酸酸甜甜。"
+ },
+ "yolk": {
+  "enHomo": "dahn-hwahng",
+  "enMnemonic": "Dahn-hwahng! The round dahn-hwahng — an egg yolk!",
+  "zhHomo": "哟克",
+  "zhMnemonic": "哟克哟克，蛋黄圆圆黄黄。"
+ },
+ "yucca": {
+  "enHomo": "suh-lahn",
+  "enMnemonic": "Suh-lahn! Pointy suh-lahn leaves — a yucca!",
+  "zhHomo": "亚卡",
+  "zhMnemonic": "亚卡亚卡，丝兰叶子尖尖。"
+ },
+ "yucky": {
+  "enHomo": "uh-sheen-duh",
+  "enMnemonic": "Uh-sheen-duh! Uh, uh-sheen-duh taste — yucky!",
+  "zhHomo": "亚奇",
+  "zhMnemonic": "亚奇亚奇，呸，恶心的味道。"
+ },
+ "yule": {
+  "enHomo": "shung-dahn-jee-eh",
+  "enMnemonic": "Shung-dahn-jee-eh! Sing songs at shung-dahn-jee-eh — yule!",
+  "zhHomo": "优尔",
+  "zhMnemonic": "优尔优尔，圣诞节唱歌。"
+ },
+ "yum": {
+  "enHomo": "how-chuh",
+  "enMnemonic": "How-chuh! How-chuh, how-chuh — yum!",
+  "zhHomo": "呀姆",
+  "zhMnemonic": "呀姆呀姆，好吃好吃！"
+ },
+ "yummy": {
+  "enHomo": "how-chuh",
+  "enMnemonic": "How-chuh! So how-chuh — yummy, yummy!",
+  "zhHomo": "呀米",
+  "zhMnemonic": "呀米呀米，真好吃！"
+ },
+ "yurt": {
+  "enHomo": "mung-goo-bow",
+  "enMnemonic": "Mung-goo-bow! Sleep in the round mung-goo-bow — a yurt!",
+  "zhHomo": "优尔特",
+  "zhMnemonic": "优尔特，蒙古包圆圆的。"
+ },
+ "yuzu": {
+  "enHomo": "yoh-dzuh",
+  "enMnemonic": "Yoh-dzuh! Smell the yoh-dzuh — a yuzu fruit!",
+  "zhHomo": "优祖",
+  "zhMnemonic": "优祖优祖，柚子香香的。"
+ },
+ "zany": {
+  "enHomo": "hwah-jee-duh",
+  "enMnemonic": "Hwah-jee-duh! The hwah-jee-duh clown — so zany!",
+  "zhHomo": "泽尼",
+  "zhMnemonic": "泽尼泽尼，小丑滑稽的。"
+ },
+ "zap": {
+  "enHomo": "dee-en-jee",
+  "enMnemonic": "Dee-en-jee! Dee-en-jee goes zap — lightning!",
+  "zhHomo": "扎普",
+  "zhMnemonic": "扎普扎普，电击闪闪亮。"
+ },
+ "zeal": {
+  "enHomo": "ruh-chun",
+  "enMnemonic": "Ruh-chun! Practice with ruh-chun — that's zeal!",
+  "zhHomo": "兹尔",
+  "zhMnemonic": "兹尔兹尔，热忱地练习。"
+ },
+ "zebra": {
+  "enHomo": "bahn-mah",
+  "enMnemonic": "Bahn-mah! The striped bahn-mah runs — a zebra!",
+  "zhHomo": "宅不拉",
+  "zhMnemonic": "宅不拉，斑马跑出门。"
+ },
+ "zed": {
+  "enHomo": "dzuh-moo",
+  "enMnemonic": "Dzuh-moo Z! Z is the last dzuh-moo — zed!",
+  "zhHomo": "泽德",
+  "zhMnemonic": "泽德泽德，字母Z最后到。"
+ },
+ "zen": {
+  "enHomo": "chahn",
+  "enMnemonic": "Chahn! Sit quiet like chahn — zen and calm.",
+  "zhHomo": "泽恩",
+  "zhMnemonic": "泽恩泽恩，禅坐静静的。"
+ },
+ "zeppelin": {
+  "enHomo": "fay-teeng",
+  "enMnemonic": "Fay-teeng! The big fay-teeng floats — a zeppelin!",
+  "zhHomo": "泽普林",
+  "zhMnemonic": "泽普林，飞艇慢慢飘。"
+ },
+ "zero": {
+  "enHomo": "leeng",
+  "enMnemonic": "Leeng! A round leeng — that's zero!",
+  "zhHomo": "子肉",
+  "zhMnemonic": "子肉圆圆，像个零。"
+ },
+ "zest": {
+  "enHomo": "neeng-mung-pee",
+  "enMnemonic": "Neeng-mung-pee! Grate the neeng-mung-pee — lemon zest!",
+  "zhHomo": "泽斯特",
+  "zhMnemonic": "泽斯特，柠檬皮香香的。"
+ },
+ "zig": {
+  "enHomo": "juh-dzuh-sheeng",
+  "enMnemonic": "Juh-dzuh-sheeng! Turn in a juh-dzuh-sheeng — zig, zag!",
+  "zhHomo": "兹格",
+  "zhMnemonic": "兹格兹格，之字形拐弯。"
+ },
+ "zinc": {
+  "enHomo": "sheen",
+  "enMnemonic": "Sheen! Shiny sheen metal — that's zinc!",
+  "zhHomo": "兹恩克",
+  "zhMnemonic": "兹恩克，锌是亮亮的金属。"
+ },
+ "zing": {
+  "enHomo": "hwoh-lee",
+  "enMnemonic": "Hwoh-lee! Full of hwoh-lee — zing, let's go!",
+  "zhHomo": "辛",
+  "zhMnemonic": "辛辛辛，活力满满跑。"
+ },
+ "zip": {
+  "enHomo": "lah-lee-en",
+  "enMnemonic": "Lah-lee-en! Pull the lah-lee-en up — zip!",
+  "zhHomo": "兹普",
+  "zhMnemonic": "兹普兹普，拉链拉上啦。"
+ },
+ "zither": {
+  "enHomo": "chee-tuh-cheen",
+  "enMnemonic": "Chee-tuh-cheen! Pluck the chee-tuh-cheen — a zither!",
+  "zhHomo": "兹泽",
+  "zhMnemonic": "兹泽兹泽，齐特琴叮咚响。"
+ },
+ "ziti": {
+  "enHomo": "ee-dah-lee-shee-mee-en",
+  "enMnemonic": "Ee-dah-lee-shee-mee-en! Twirl the ee-dah-lee-shee-mee-en — ziti!",
+  "zhHomo": "兹提",
+  "zhMnemonic": "兹提兹提，意大利细面卷卷。"
+ },
+ "zone": {
+  "enHomo": "choo-yoo",
+  "enMnemonic": "Choo-yoo! This choo-yoo is for playing — a zone!",
+  "zhHomo": "佐恩",
+  "zhMnemonic": "佐恩佐恩，这片区域是球场。"
+ },
+ "zoo": {
+  "enHomo": "dong-woo-yoo-en",
+  "enMnemonic": "Dong-woo-yoo-en! See elephants at the dong-woo-yoo-en — the zoo!",
+  "zhHomo": "祖",
+  "zhMnemonic": "祖祖祖，动物园看大象。"
+ },
+ "zucchini": {
+  "enHomo": "shee-hoo-loo",
+  "enMnemonic": "Shee-hoo-loo! Long green shee-hoo-loo — zucchini!",
+  "zhHomo": "祖奇尼",
+  "zhMnemonic": "祖奇尼，西葫芦绿绿长长。"
+ }
+}
