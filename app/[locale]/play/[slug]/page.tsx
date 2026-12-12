@@ -334,16 +334,6 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
       <header className="mt-8">
         <h1 className="text-4xl font-bold text-balance sm:text-5xl">{t(copy.h1(displayWord))}</h1>
         <p className="mt-4 text-lg leading-8 text-muted-foreground">{t(copy.definition(displayWord))}</p>
-        {word.hasVideoPage ? (
-          <p className="mt-5">
-            <Link
-              href={localePath(locale, `/words/${word.slug}`)}
-              className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 font-bold text-primary-foreground transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-            >
-              ▶ {t(copy.watchTitle(displayWord))}
-            </Link>
-          </p>
-        ) : null}
       </header>
 
       <div className="mt-8">
@@ -462,7 +452,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           {word.hasVideoPage ? (
             <li>
               <Link href={localePath(locale, `/words/${word.slug}`)} className={chipClass}>
-                📖 {t(copy.wordPage(displayWord))}
+                ▶ {t(copy.watchTitle(displayWord))}
               </Link>
             </li>
           ) : null}
