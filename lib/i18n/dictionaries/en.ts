@@ -47,6 +47,7 @@ export const en: Dictionary = {
     learnMethods: 'Kids English learning methods',
     learnAgeGuide: 'Age guide (ages 2–6)',
     learnFlashcards: 'Free printable flashcards',
+    learnFreeResources: 'Free English resources for kids',
     about: 'About us',
     contact: 'Contact',
     privacy: 'Privacy policy',

@@ -1168,3 +1168,109 @@ export const AGE_GUIDE_EN: GuideContent = {
   ],
   updatedLabel: 'Last updated: December 12, 2026',
 }
+
+export const FREE_RESOURCES_EN: GuideContent = {
+  meta: {
+    title: 'Free English Resources for Kids: Videos, Flashcards, Worksheets',
+    description:
+      'All EnWords free English resources for kids aged 2 to 6 in one place: hundreds of A–Z letter and word videos, printable flashcards and tracing worksheets, word lists, stories and parent guides. Free, no ads, no sign-up.',
+  },
+  breadcrumbName: 'Free resources',
+  eyebrow: 'Free resources · Ages 2 to 6',
+  h1: 'Free English resources for kids: no sign-up, just start',
+  summary:
+    'Short answer: everything on EnWords is free, with no ads, no sign-up and no login. This page gathers it in one place — hundreds of A–Z letter and word videos (still growing), 26 printable English flashcards, 26 A–Z tracing worksheets, word lists by letter and theme, English stories, and age and methods guides for parents. Pick one type for your child\'s age and start there; there is no need to use everything at once.',
+  sections: [
+    {
+      heading: 'Videos: one letter, one word, one tiny story',
+      paragraphs: [
+        'There are hundreds of short videos, and more are being added. Each video teaches one letter, one word and one tiny story, built for children aged 2 to 6 starting from zero: ages 2 to 3 watch the picture, hear the word and copy the sound; ages 3 to 5 learn letter shapes, letter sounds and words together; ages 5 to 6 can shadow short sentences from the stories. Videos are made with AI assistance and labelled as such.',
+      ],
+      bullets: [
+        'By letter: the Letters A–Z page collects the sound, example words and videos for every letter.',
+        'By theme: word lists for animals, food, body parts, everyday objects, nature and transport.',
+        'One video at a time, repeated over a few days. Move on when your child starts finishing words or copying actions unprompted.',
+      ],
+    },
+    {
+      heading: 'Printables: flashcards and tracing, straight from the browser',
+      paragraphs: [
+        'Both printable sets need no sign-up and no downloads to install: open the page in a browser, then print or save as PDF. Flashcards suit ages 3 to 6 for letters and words; tracing suits ages 4 to 6 who are starting to hold a pencil. Ages 2 to 3 are better with videos and picture cards first.',
+      ],
+      bullets: [
+        'Free printable A–Z flashcards: 26 cards (apple to zoo) with pronunciation, meaning and picture, each linking to its free word video.',
+        'Free printable alphabet tracing worksheets: 26 A–Z sheets — trace the letter, trace the word, then write it yourself — each linking to a pronunciation video.',
+        'Printing for home and classroom use is welcome; please keep the enwords.com name on the pages and do not sell them.',
+      ],
+    },
+    {
+      heading: 'Word lists and stories: meet the same word more than once',
+      paragraphs: [
+        'The word index lists basic English words by letter and theme with pronunciation, meaning and example sentences. English stories use simple, repeated sentences that suit bedtime reading together. After a video, point to the picture in a word list, repeat the word, or hear it again inside a story — meeting a word several ways sticks better than watching once.',
+      ],
+    },
+    {
+      heading: 'Parent guides: check the age first, then pick a resource',
+      paragraphs: [
+        'Not sure where to start? Read the age guide first: ages 2 to 3 watch, listen and copy; ages 3 to 5 letters and words; ages 5 to 6 early phonics. For more structure, the methods and children English learning guides give a 10 to 15 minute daily routine and criteria for choosing resources.',
+      ],
+      bullets: [
+        'English by age (ages 2 to 6): what to do at each stage and for how long each day.',
+        'Kids English learning methods: how listening first, songs, picture words and phonics combine.',
+        'Parent guides: answers to the questions parents ask most about starting English.',
+      ],
+    },
+    {
+      heading: 'What are the limits of these resources?',
+      paragraphs: [
+        'There is no paywall and no registration gate: no personal information is collected from children and there is no third-party advertising. Content covers the ages 2 to 6 early stage — listening, recognising, speaking and first letter sounds. It is not organised around an exam syllabus and does not promise any specific English level. EnWords is run by an individual, not a tutoring company.',
+      ],
+    },
+  ],
+  faqHeading: 'Common questions',
+  faq: [
+    {
+      question: 'Are EnWords resources really free? Do we need an account?',
+      answer:
+        'Yes, completely free, with no ads, no sign-up and no login. Videos, flashcards, worksheets, word lists, stories and parent guides all open directly.',
+    },
+    {
+      question: 'How do we print the flashcards and worksheets?',
+      answer:
+        'Open the flashcards or worksheets page in a browser and use the print function to print or save as PDF. No account and no software to install.',
+    },
+    {
+      question: 'What suits a 2-year-old?',
+      answer:
+        'Videos and stories first: watch the picture, hear the word, copy the actions, 5 to 10 minutes at a time. Flashcards work as picture cards; tracing can wait until age 4.',
+    },
+    {
+      question: 'Can teachers use the flashcards and worksheets in class?',
+      answer:
+        'Yes, printing for home and classroom use is welcome. Please keep the enwords.com name on the pages and do not sell them.',
+    },
+    {
+      question: 'How many videos are there? Will more be added?',
+      answer:
+        'There are hundreds of A–Z letter and word videos, still growing. Each video teaches one letter, one word and one tiny story.',
+    },
+    {
+      question: 'Are the resources AI-generated?',
+      answer:
+        'Videos are made with AI assistance and labelled as such. Content is for the ages 2 to 6 early stage and is maintained by an individual.',
+    },
+  ],
+  relatedHeading: 'Open the resources',
+  related: [
+    { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+    { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/words', label: 'Word videos' },
+    { path: '/videos', label: 'All videos' },
+    { path: '/stories', label: 'English stories' },
+    { path: '/age-guide', label: 'English by age: ages 2 to 6' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 12, 2026',
+}

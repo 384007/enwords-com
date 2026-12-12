@@ -45,6 +45,7 @@ export const zh = {
     learnMethods: '小孩学英文方法',
     learnAgeGuide: '分龄指南（2–6岁）',
     learnFlashcards: '免费打印闪卡',
+    learnFreeResources: '儿童英语免费资源',
     about: '关于我们',
     contact: '联系我们',
     privacy: '隐私政策',
