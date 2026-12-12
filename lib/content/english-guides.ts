@@ -102,6 +102,9 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
     { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
@@ -470,6 +473,9 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
     { path: '/kids-learn-english', label: 'How kids learn English at home' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
@@ -615,10 +621,425 @@ export const CHILDREN_ENGLISH_LEARNING_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
     { path: '/kids-learn-english', label: 'How kids learn English at home' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/words', label: 'Word videos and word lists' },
+    { path: '/stories', label: 'English stories' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 12, 2026',
+}
+
+export const CHILDREN_ENGLISH_ENLIGHTENMENT_EN: GuideContent = {
+  meta: {
+    title: 'Children English Enlightenment: Starting from Zero at Ages 2–6',
+    description:
+      'Children English enlightenment from zero: what to do at ages 2 to 3, 4, and 5 to 6, a first-week plan for complete beginners, and the mistakes that slow early English down.',
+  },
+  breadcrumbName: 'Children English Enlightenment',
+  eyebrow: 'Children English enlightenment · Starting from zero',
+  h1: 'Children English Enlightenment: Where to Start from Zero',
+  summary:
+    'Short answer: children English enlightenment needs no textbook or class to begin. Start with ten minutes of English input a day. Ages 2 to 3 are for songs, actions and picture words; age 4 adds letter shapes and common sounds; ages 5 to 6 begin phonics and short sentences. Listen first, speak second, read last — interest and habit matter more than pace.',
+  sections: [
+    {
+      heading: 'What is English enlightenment, and how is it different from formal study?',
+      paragraphs: [
+        'English enlightenment is the stage before formal reading and writing, when children meet English through listening, watching and playing. The goals are familiarity with English sounds, a growing listening vocabulary, and willingness to speak — not spelling, grammar or tests. A good enlightenment stage makes later phonics and reading far easier; pushing literacy too early ties English to pressure.',
+      ],
+      bullets: [
+        'Enlightenment stage: songs, picture words, action commands, stories, letter sounds.',
+        'Formal stage: blending rules, reading comprehension, spelling and grammar, added gradually from ages 5 to 6.',
+        'The test: your child understands, speaks willingly and enjoys it. That means it is working.',
+      ],
+    },
+    {
+      heading: 'Step one from zero: daily English input',
+      paragraphs: [
+        'For a child with no English at all, the first step is not letters — it is letting the ears get used to English. Pick a fixed time, such as after breakfast or before bed, and use the same song or short video for a week. Repetition is not laziness; it is how young children learn. Hearing the same content many times turns sound into meaning.',
+      ],
+      bullets: [
+        'Choose short videos with clear pronunciation and slow speech that teach one letter or one word at a time. EnWords offers hundreds of free ABC English videos and keeps adding more, each teaching one letter, one word and one short story, with no sign-up — a good starting point from zero.',
+        'Listen and move along with your child. Children imitate parents more willingly than screens.',
+        'Use only one or two items in the first week. Humming along or copying actions is a great start.',
+      ],
+    },
+    {
+      heading: 'Ages 2 to 3: songs, actions and picture words',
+      paragraphs: [
+        'Toddlers learn through rhythm, movement and pictures. No letters and no phonics yet — the job is connecting English sounds to real things: touching body parts during a song, following action commands, pointing at the picture they hear. Five to ten minutes at a time is plenty; stop when attention fades and come back tomorrow.',
+      ],
+      bullets: [
+        'Content: English songs, everyday words such as colors, animals and food, commands like Stand up and Sit down.',
+        'Play: say a word and let your child point or fetch. Celebrate pointing; do not demand repetition.',
+        'Signs of progress: pointing or acting correctly on hearing a familiar word, humming songs unprompted.',
+      ],
+    },
+    {
+      heading: 'Age 4: adding letters and sounds',
+      paragraphs: [
+        'Around age 4, children become sensitive to how letters map to sounds, and the 26 letters can begin in earnest. Teach common letter sounds before letter names, one example word per letter — B for ball. One letter at a time, with the letter page for sound, example words and video, then replay it in a game. That beats reciting the whole alphabet at once.',
+      ],
+      bullets: [
+        'Two or three new letters a week, with old letters returning in games.',
+        'Connect letters to life: spot them on signs, spell your child’s name with fridge magnets.',
+        'Shared reading becomes a fixed routine: 5 to 10 minutes of a repetitive short story at bedtime.',
+      ],
+    },
+    {
+      heading: 'Ages 5 to 6: phonics and simple sentences',
+      paragraphs: [
+        'Children aged 5 to 6 with some listening vocabulary can start phonics: short vowel sounds first (a, e, i, o, u), then blending simple words such as c-a-t. At the same time, move from single words to short sentences such as “I see a red apple,” learning new words inside stories and joining in with repeated lines — the foundation for school reading.',
+      ],
+      bullets: [
+        'Phonics order: common letter sounds, simple blending, then letter combinations. Do not skip steps.',
+        'Keep daily story time. Pause at familiar words and let your child fill them in.',
+        'Start recognizing high-frequency words such as the, is, I and see inside stories.',
+      ],
+    },
+    {
+      heading: 'A first-week plan from zero',
+      bullets: [
+        'Days 1–2: one English song with actions, twice a day for a few minutes.',
+        'Days 3–4: three everyday words with pictures, such as apple, cat and dog, played as a pointing game.',
+        'Days 5–6: age 4 and up, meet the letter A and the word apple; ages 2 to 3, keep songs and picture words.',
+        'Day 7: review the week and let your child choose a favorite song or video to enjoy again.',
+      ],
+    },
+    {
+      heading: 'Mistakes parents make in the enlightenment stage',
+      bullets: [
+        'Demanding spelling and word lists first: this stage is for listening and speaking; literacy comes later.',
+        'Correcting every pronunciation error: children stop speaking when they fear mistakes. Model the right sound instead.',
+        'Changing content too often: endless new material with no repetition means nothing sticks.',
+        'Testing vocabulary counts: judge by listening, willingness and habit, not words memorized.',
+        'Staying silent because your own English is imperfect: standard audio and video model pronunciation while you practice alongside.',
+      ],
+    },
+  ],
+  faqHeading: 'Common questions',
+  faq: [
+    {
+      question: 'What is the best age to start children English enlightenment?',
+      answer:
+        'Around age 2 with songs and pictures, letters and sounds from around age 4, phonics at ages 5 to 6. There is no age after which it is too late; age-appropriate content and short daily repetition matter more than starting early.',
+    },
+    {
+      question: 'Do we need to buy textbooks to start from zero?',
+      answer:
+        'No. Free letter videos, word videos, songs and short stories cover the enlightenment stage. Build the habit with free resources first, then buy materials once you know what your child enjoys.',
+    },
+    {
+      question: 'How long should we practice each day?',
+      answer:
+        'Five to ten minutes at ages 2 to 3, ten to fifteen minutes at ages 4 to 6, three to five days a week. Short, fixed and repeated is the rhythm that lasts.',
+    },
+    {
+      question: 'Letters or words first?',
+      answer:
+        'Listening vocabulary first, letters second. Once children understand common words, letter sounds from around age 4 connect sound to meaning and stick far better.',
+    },
+    {
+      question: 'My child still will not speak after months. Is that normal?',
+      answer:
+        'Yes. The silent period varies by child. Following instructions and pointing correctly means input is accumulating. Choice questions and letting your child teach you lower the barrier to speaking.',
+    },
+    {
+      question: 'Will English enlightenment hurt the home language?',
+      answer:
+        'Usually not. Children can develop two languages at once, and mixing is normal. Keep the home language in daily use and reading, attach English to fixed routines, and both can grow.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+    { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/kids-learn-english', label: 'How kids learn English at home' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/words', label: 'Word videos and word lists' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 12, 2026',
+}
+
+export const CHILDREN_ENGLISH_TEXTBOOKS_EN: GuideContent = {
+  meta: {
+    title: 'Children English Textbooks and Materials: How to Choose by Type',
+    description:
+      'Children English textbooks compared by type: graded readers, phonics programs, flashcards, picture books and workbooks — what to buy at each age, and free alternatives that cover the early stage.',
+  },
+  breadcrumbName: 'Children English Textbooks',
+  eyebrow: 'Children English textbooks · Buying guide',
+  h1: 'Children English Textbooks: Choose the Type Before the Brand',
+  summary:
+    'Short answer: choose children English materials by type first, brand second. Ages 2 to 3 need only picture books and songs. Ages 4 to 6 run on graded readers plus a phonics program, with flashcards as a game aid and workbooks last. Free resources cover the early stage; before buying, make sure your child will actually use it daily — an unused textbook teaches nothing.',
+  sections: [
+    {
+      heading: 'The five types of children English materials',
+      paragraphs: [
+        'Children English materials fall into five types with completely different jobs. Choosing the wrong type wastes more than choosing the wrong brand. Start from what your child needs now: listening input, word recognition, decoding, or reading volume.',
+      ],
+      bullets: [
+        'Picture books: big pictures, few words, repeated patterns. For shared reading and listening vocabulary, from age 2.',
+        'Graded readers: short books leveled by difficulty, read step by step. The main source of reading volume at ages 4 to 6.',
+        'Phonics programs: systematic letter sounds and blending rules, for age 4 and up with some listening behind them.',
+        'Flashcards: picture-word cards for recognition games. Useful as a game aid, weak on their own — no sentences, no context.',
+        'Workbooks: tracing, matching and coloring exercises, for ages 5 to 6 and up. Not needed in the early stage.',
+      ],
+    },
+    {
+      heading: 'Choosing graded readers',
+      paragraphs: [
+        'The point of graded readers is the difficulty ladder: each level only slightly harder than the last, so children can finish most of a book themselves and feel successful. Check three things: the lowest level is truly simple (one sentence a page, words repeated), pictures help children guess meaning, and audio pronunciation is clear. Err one level too easy rather than too hard — books children cannot read only damage interest.',
+      ],
+      bullets: [
+        'Trial the lowest level first: if your child can follow and guess, consider the set.',
+        'Prefer sets with audio, so pronunciation is modeled even if your English is limited.',
+        'Read several books at one level before moving up. Repetition beats racing ahead.',
+        'Libraries and second-hand copies are cheap ways to test before buying a full set.',
+      ],
+    },
+    {
+      heading: 'Choosing a phonics program',
+      paragraphs: [
+        'Phonics materials teach how letters map to sounds. A good program has a clear order: common letter sounds, simple blending, then letter combinations, with only a little new content per lesson and common example words. Check whether it assumes listening vocabulary — phonics connects sounds to letters, and children who have barely heard English end up memorizing rules by rote.',
+      ],
+      bullets: [
+        'Start from around age 4, after plenty of listening. Do not rush it.',
+        'Check the order: short vowels early, one focus per lesson, everyday example words.',
+        'Prefer programs with audio or video. Phonics is where wrong pronunciation hurts most.',
+        'After each new letter sound, replay the example word on the letter page and in word videos.',
+      ],
+    },
+    {
+      heading: 'Flashcards and workbooks: worth buying?',
+      paragraphs: [
+        'Flashcards work as game props — pointing, matching, treasure hunts — but cards alone carry no sentences or context, so words memorized from cards fade quickly. Treat them as toys, not textbooks. Workbooks suit children aged 5 to 6 who are starting to write letters; tracing and coloring build hand control, but using workbooks instead of listening and speaking early on gets the order backwards.',
+      ],
+      bullets: [
+        'Flashcards: clear pictures, everyday words. How you play matters more than how many cards you own.',
+        'Workbooks: from around age 5, a few pages at a time, never a race to finish.',
+        'Neither is essential. Free word lists and printable materials cover most of the same ground.',
+      ],
+    },
+    {
+      heading: 'Matching materials to age and goal',
+      bullets: [
+        'Ages 2 to 3: picture books and songs, no textbooks. The goal is listening and picture recognition.',
+        'Age 4: shared reading plus letter-sound materials, meeting letters and example words.',
+        'Ages 5 to 6: graded readers plus a phonics program, flashcards as a game aid.',
+        'Goal is speaking: audio-led listen-and-repeat material and stories first, workbooks last.',
+        'Goal is reading: graded readers daily for ten minutes, levels rising slowly.',
+      ],
+    },
+    {
+      heading: 'Free alternatives: use first, buy later',
+      paragraphs: [
+        'Most early-stage needs are covered free. EnWords offers hundreds of free ABC English videos and keeps adding more, each teaching one letter, one word and one short story; letter pages give sounds, example words and phonetics, the word index organizes basic words by letter and theme, and story pages work for shared reading. Use free resources for a month and you will know whether your child loves videos, stories or card games — then buy precisely, with far less waste.',
+      ],
+      bullets: [
+        'Letters and sounds: the A–Z letter pages, with sound, example words and video for each letter.',
+        'Word recognition: the word index by theme, with phonetics, meanings and example sentences.',
+        'Shared reading: English story pages with simple, repeated sentences for bedtime.',
+        'Borrow picture books and graded readers from the library before buying sets.',
+      ],
+    },
+    {
+      heading: 'Common buying traps',
+      bullets: [
+        'Buying a full high-level set at once: unreadable books gather dust. Trial the lowest level first.',
+        'Trusting marketing over difficulty: open lesson one — your child should manage most of it.',
+        'Owning many materials, using none daily: one set used repeatedly beats a shelf of sets.',
+        'Judging your child by textbook progress: early on, interest and habit are the metrics.',
+        'Ignoring audio quality: unclear pronunciation is a reason to skip a program entirely.',
+      ],
+    },
+  ],
+  faqHeading: 'Common questions',
+  faq: [
+    {
+      question: 'At what age should we buy children English textbooks?',
+      answer:
+        'Ages 2 to 3 need none — picture books and songs are enough. Letter-sound materials around age 4, graded readers and phonics at ages 5 to 6. Build the habit with free resources first, then buy what is missing.',
+    },
+    {
+      question: 'Graded readers or picture books — what is the difference?',
+      answer:
+        'Picture books are single stories built for enjoyment and shared reading. Graded readers control vocabulary and sentences by level so children can gradually read alone. They complement each other: picture books feed interest, graded readers build volume.',
+    },
+    {
+      question: 'Is a phonics program worth buying?',
+      answer:
+        'From around age 4 with listening vocabulary in place, a systematic program helps. But free letter-sound videos with example words cover the introduction. Learn letter sounds free first, then decide when blending begins.',
+    },
+    {
+      question: 'Are flashcards worth it?',
+      answer:
+        'As game props, yes; as a main textbook, no. Cards lack sentences and context, so card-only words fade. Combined with videos, stories and real-object games they work well, and printed free word lists can substitute.',
+    },
+    {
+      question: 'We bought materials and my child will not use them. Now what?',
+      answer:
+        'Check difficulty first — too hard is the usual cause, so drop a level. Then change the format: shared reading instead of solo, games instead of exercises, ten minutes a day. If resistance continues, shelve it and return to favorite songs and stories.',
+    },
+    {
+      question: 'Can free resources replace textbooks entirely?',
+      answer:
+        'For the early stage, largely yes: letter sounds, words, stories and songs are all available free at good quality. Textbooks earn their keep later, when systematic reading begins and graded readers add structure and print experience.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+    { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/kids-learn-english', label: 'How kids learn English at home' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/words', label: 'Word videos and word lists' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 12, 2026',
+}
+
+export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
+  meta: {
+    title: 'Children English Cartoons: How to Choose and Watch by Age',
+    description:
+      'Children English cartoons that actually teach: choosing criteria for ages 2 to 3 and 4 to 6, subtitles on or off, session length, and how co-watching turns screen time into listening practice.',
+  },
+  breadcrumbName: 'Children English Cartoons',
+  eyebrow: 'Children English cartoons · Choosing and watching',
+  h1: 'Children English Cartoons: Choosing and Watching Well',
+  summary:
+    'Short answer: English cartoons are excellent listening input, but results depend on the choice and the watching. Pick slow speech, repeated lines and pictures that match the words. Ages 2 to 3 suit songs and word shorts; ages 4 to 6 can follow simple story cartoons. Ten to fifteen minutes, watched together with pointing and naming, then replayed in a game, beats long solo viewing every time.',
+  sections: [
+    {
+      heading: 'What makes a cartoon good for learning English?',
+      paragraphs: [
+        'Not every English cartoon teaches. Input children cannot understand is just background noise. Learning-friendly cartoons share four traits: slow speech, simple repeated lines, pictures that help children guess meaning, and only a little new content per episode. Song and word shorts fit best; fast, complex story cartoons wait until children have a base.',
+      ],
+      bullets: [
+        'Pace: slower than everyday conversation, with pauses between sentences.',
+        'Lines: short sentences, key phrases repeated with one word swapped.',
+        'Pictures: what is said is what is shown, so meaning can be guessed.',
+        'Length: a few to fifteen minutes per episode, easy to rewatch.',
+      ],
+    },
+    {
+      heading: 'Ages 2 to 3: songs and word shorts',
+      paragraphs: [
+        'Toddlers have short attention and learn through sound, rhythm and pictures. English song animations and word shorts fit: body parts, colors and animals, a few words per episode, actions to copy. Song channels such as Super Simple Songs are made for exactly this age. Five to ten minutes at a time, the same clip repeatedly — humming and copying actions means learning is happening.',
+      ],
+      bullets: [
+        'Content: songs with movement, colors, animals, food, simple commands.',
+        'Watching: sing and move along; children imitate parents.',
+        'Length: 5 to 10 minutes, stopping while they still want more.',
+      ],
+    },
+    {
+      heading: 'Ages 4 to 6: simple story cartoons',
+      paragraphs: [
+        'Children aged 4 to 6 can follow simple plots, so everyday-life cartoons with short lines work well — family and kindergarten settings such as Peppa Pig and Bluey, where sentences are brief and situations familiar enough to map onto real life. Letter and phonics animations also fit now, tying sounds to example words. Preview an episode yourself: if your child could guess most of it from the pictures, the level is right.',
+      ],
+      bullets: [
+        'Settings: home, kindergarten, animals — situations children already know.',
+        'Lines: everyday short sentences, new words shown on screen as they are spoken.',
+        'Pairing: rotate cartoons with letter and word videos for a fuller input mix. EnWords has hundreds of free ABC videos and keeps adding more, each teaching one letter, one word and one short story.',
+      ],
+    },
+    {
+      heading: 'Subtitles on or off?',
+      paragraphs: [
+        'In the early stage, keep home-language subtitles off. Children read them and switch their ears off, leaving English as background sound. English subtitles do nothing for children who cannot read yet, so turn them off too; from ages 5 to 6, once reading begins, English subtitles help connect sound to spelling. The principle: ears first, eyes on the pictures guessing meaning.',
+      ],
+      bullets: [
+        'Ages 2 to 4: no subtitles; understand through pictures and repetition.',
+        'Ages 5 to 6, early reading: English subtitles can support sound-spelling links.',
+        'Home-language subtitles: avoid; children will simply read those instead.',
+      ],
+    },
+    {
+      heading: 'How to co-watch',
+      paragraphs: [
+        'Co-watching is where cartoon learning succeeds or fails. You do not need to narrate everything — point and repeat when a key word appears, pause for one choice question, and play a short game afterwards. That participation ties cartoon words to real interaction, and memory deepens accordingly.',
+      ],
+      bullets: [
+        'Point and repeat: when a learned word appears, point at the screen and say it again.',
+        'Choice questions lower pressure: “Is it a cat or a dog?”',
+        'Replay in play: a treasure hunt or role play using the episode’s words and lines.',
+        'Repeat episodes: three to five viewings before switching. Joining in with lines means it has sunk in.',
+      ],
+    },
+    {
+      heading: 'How long, and managing screen time',
+      paragraphs: [
+        'Ten to fifteen minutes of learning viewing is enough, less at ages 2 to 3. What matters is not total minutes but interaction afterwards. Put cartoons at a fixed time — one episode after dinner, then a game or story — so children know the routine and stopping is easier to accept.',
+      ],
+      bullets: [
+        'Fixed time, fixed episode count, agreed before pressing play.',
+        'Switch activity right after: game, story or outdoors, using the new words.',
+        'Meet “one more” with “next episode tomorrow” instead of a battle.',
+      ],
+    },
+    {
+      heading: 'Common cartoon mistakes',
+      bullets: [
+        'Watching without involvement: long solo viewing converts poorly into language.',
+        'Level too high: incomprehensible dialogue means children watch the pictures and learn no English.',
+        'Home-language subtitles on: eyes read, ears idle.',
+        'Constantly new episodes: without repetition, words are heard once and forgotten.',
+        'Quizzing afterwards: “What word did you learn?” turns fun into a test. Replay in a game instead.',
+      ],
+    },
+  ],
+  faqHeading: 'Common questions',
+  faq: [
+    {
+      question: 'Can children really learn English from cartoons?',
+      answer:
+        'Yes, with the right choice and method. Slow speech, repeated lines and matching pictures make cartoons strong listening input; co-watching with pointing, then replaying words in play, makes them stick. Long solo viewing of too-hard cartoons does little.',
+    },
+    {
+      question: 'What English cartoons suit ages 2 to 3?',
+      answer:
+        'English song animations and word shorts, such as Super Simple Songs: slow rhythm, copyable actions, a few words per clip. Five to ten minutes at a time, the same clip repeatedly.',
+    },
+    {
+      question: 'What English cartoons suit ages 4 to 6?',
+      answer:
+        'Simple everyday-life story cartoons with short lines, such as Peppa Pig and Bluey, plus letter and phonics content. Preview an episode first: if your child could guess the gist from pictures, the level fits.',
+    },
+    {
+      question: 'Should subtitles be on?',
+      answer:
+        'No home-language subtitles in the early stage — children just read those. Pre-readers need no subtitles at all; from ages 5 to 6, English subtitles can support early reading by linking sound to spelling.',
+    },
+    {
+      question: 'How long should children watch each day?',
+      answer:
+        'Ten to fifteen minutes of learning viewing, five to ten at ages 2 to 3. Fixed time plus interaction afterwards beats long continuous watching.',
+    },
+    {
+      question: 'My child only wants cartoons in our home language. What now?',
+      answer:
+        'Start from favorite themes with very simple English shorts, keep them brief, and watch together, laughing and copying actions. Build the experience that English cartoons are fun too, then grow the amount gradually.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+    { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/kids-learn-english', label: 'How kids learn English at home' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/stories', label: 'English stories' },
     { path: '/parents', label: 'Parent guides' },
   ],
