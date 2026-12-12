@@ -1,5 +1,5 @@
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
-import { b2PosterUrl, b2VideoUrl, getVideoCopy, getPublishedVideos, getVideoDate } from '@/lib/videos'
+import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getVideoCopy, getPublishedVideos, getVideoDate } from '@/lib/videos'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { WORD_VIDEO_ENTRIES } from '@/lib/content/word-videos'
 import { getDictionary } from '@/lib/i18n'
@@ -55,8 +55,8 @@ export async function GET() {
   // Word pages whose video is a real B2 file with a poster (content_loc),
   // or a real public YouTube video with a verified thumbnail (player_loc).
   // B2 entries get both: content_loc is the mp4, player_loc is the word
-  // page that embeds the player. No publication date is known for these
-  // videos, so it is omitted rather than guessed.
+  // page that embeds the player. Publication date is the day the B2 word
+  // videos went live on this site (2026-12-11).
   const wordEntries = WORD_VIDEO_ENTRIES.flatMap((entry) => {
     const b2Url = b2VideoUrl(entry.b2File)
     const posterUrl = b2PosterUrl(entry.b2Poster)
@@ -81,6 +81,7 @@ export async function GET() {
         `      <video:title>${escapeXml(title)}</video:title>`,
         `      <video:description>${escapeXml(description)}</video:description>`,
         mediaTag,
+        `      <video:publication_date>${WORD_VIDEO_UPLOAD_DATE}</video:publication_date>`,
         '    </video:video>',
         '  </url>',
       ].join('\n')

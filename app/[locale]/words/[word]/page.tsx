@@ -10,7 +10,7 @@ import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { learningResourceNode, pageGraph, pageUrl, videoObjectNode } from '@/lib/seo/schema'
-import { b2PosterUrl, b2VideoUrl, getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
+import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -111,6 +111,7 @@ export default async function WordPage({ params }: WordPageProps) {
                     contentUrl: b2Url,
                     transcript: firstParagraph,
                     thumbnailUrl: posterUrl,
+                    uploadDate: WORD_VIDEO_UPLOAD_DATE,
                     idSuffix: `-${entry.word}`,
                   }),
                 ]

@@ -21,7 +21,7 @@ import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, letterToSlug, slugToLetter, type Letter } from '@/lib/letters'
 import { learningResourceNode, pageGraph, pageUrl, videoObjectNode } from '@/lib/seo/schema'
-import { b2PosterUrl, b2VideoUrl, getVideosByLetter, youtubeEmbedUrl } from '@/lib/videos'
+import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getVideosByLetter, youtubeEmbedUrl } from '@/lib/videos'
 
 type LetterPageProps = {
   params: Promise<{ locale: string; letter: string }>
@@ -106,6 +106,7 @@ export default async function LetterPage({ params }: LetterPageProps) {
       ...(b2Url ? { contentUrl: b2Url } : {}),
       transcript: firstParagraph,
       thumbnailUrl: posterUrl ?? entry.thumbnailUrl ?? '',
+      uploadDate: WORD_VIDEO_UPLOAD_DATE,
       idSuffix: `-${entry.word}`,
     })
   })

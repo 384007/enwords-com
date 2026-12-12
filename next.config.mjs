@@ -44,6 +44,41 @@ const nextConfig = {
       // The early-english guide is Chinese-only; English visitors land on the
       // preschool guide, matching the language switcher's target.
       { source: '/en/early-english', destination: '/en/preschool-english', permanent: true },
+      // Locale-less top-level URLs (typed, shared or crawled without the
+      // /en prefix) land on the English page instead of 404ing. Chinese-only
+      // pages point at their real locale; specific rules come before the
+      // generic :path* ones.
+      { source: '/preschool', destination: '/en/preschool-english', permanent: true },
+      { source: '/preschool-english', destination: '/en/preschool-english', permanent: true },
+      { source: '/toddler-english', destination: '/en/toddler-english', permanent: true },
+      { source: '/early-english', destination: '/zh/early-english', permanent: true },
+      { source: '/english-words-for-kids', destination: '/en/english-words-for-kids', permanent: true },
+      { source: '/kids-learn-english', destination: '/en/kids-learn-english', permanent: true },
+      { source: '/kids-english-learning-methods', destination: '/en/kids-english-learning-methods', permanent: true },
+      { source: '/children-english-learning', destination: '/en/children-english-learning', permanent: true },
+      { source: '/children-english-enlightenment', destination: '/en/children-english-enlightenment', permanent: true },
+      { source: '/children-english-textbooks', destination: '/en/children-english-textbooks', permanent: true },
+      { source: '/children-english-cartoons', destination: '/en/children-english-cartoons', permanent: true },
+      { source: '/about', destination: '/en/about', permanent: true },
+      { source: '/contact', destination: '/en/contact', permanent: true },
+      { source: '/privacy', destination: '/en/privacy', permanent: true },
+      { source: '/disclosure', destination: '/en/disclosure', permanent: true },
+      { source: '/letters', destination: '/en/letters', permanent: true },
+      { source: '/letters/:path*', destination: '/en/letters/:path*', permanent: true },
+      { source: '/words', destination: '/en/words', permanent: true },
+      { source: '/words/:path*', destination: '/en/words/:path*', permanent: true },
+      { source: '/videos', destination: '/en/videos', permanent: true },
+      { source: '/videos/:path*', destination: '/en/videos/:path*', permanent: true },
+      { source: '/parents/teach-english-words', destination: '/zh/parents/teach-english-words', permanent: true },
+      { source: '/parents', destination: '/en/parents', permanent: true },
+      { source: '/parents/:path*', destination: '/en/parents/:path*', permanent: true },
+      { source: '/stories/garden-nest-mystery', destination: '/zh/stories/garden-nest-mystery', permanent: true },
+      { source: '/stories/kitchen-cookie-mystery', destination: '/zh/stories/kitchen-cookie-mystery', permanent: true },
+      { source: '/stories/zoo-overnight-roar', destination: '/zh/stories/zoo-overnight-roar', permanent: true },
+      { source: '/stories/seaside-overnight-footprints', destination: '/zh/stories/seaside-overnight-footprints', permanent: true },
+      { source: '/stories/forest-overnight-shadow', destination: '/zh/stories/forest-overnight-shadow', permanent: true },
+      { source: '/stories', destination: '/en/stories', permanent: true },
+      { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
   },
   async headers() {
