@@ -330,7 +330,7 @@ export const en: Dictionary = {
         'Everything on EnWords is free, with no ads, no sign-up and no login. Every video, word list, story and guide opens directly — no account, no payment, no paywall.',
         'The videos are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are also checked by a person. Content stays at the zero-base early stage — listening, recognising, speaking and first letter sounds — and does not promise any specific English level or test result.',
         'EnWords is run by an individual. It is not a tutoring company and has no institutional backing. The idea is simple: parents should be able to find usable English early-learning content for their child without paying or registering.',
-        'For content suggestions, questions or partnership ideas, please reach us through the contact page.',
+        'For content suggestions, questions or partnership ideas, email hello@enwords.com or reach us through the contact page.',
       ],
       linkLabels: {
         contact: 'Contact us',
@@ -341,7 +341,8 @@ export const en: Dictionary = {
     contact: {
       eyebrow: 'Contact',
       title: 'Contact us',
-      description: 'For content suggestions, questions or partnership ideas, reach us through our social profiles.',
+      description: 'For content suggestions, questions or partnership ideas, email hello@enwords.com or reach us through our social profiles.',
+      emailTitle: 'Contact email',
       socialTitle: 'Find us on social media',
       note: 'The site contains no affiliate links.',
     },

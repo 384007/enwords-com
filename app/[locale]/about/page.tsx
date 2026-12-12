@@ -6,6 +6,7 @@ import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { pageGraph } from '@/lib/seo/schema'
+import { CONTACT_EMAIL } from '@/lib/site'
 
 type AboutPageProps = {
   params: Promise<{ locale: string }>
@@ -49,7 +50,13 @@ export default async function AboutPage({ params }: AboutPageProps) {
           <p key={paragraph}>{paragraph}</p>
         ))}
       </div>
-      <ul className="mt-10 space-y-3 text-lg">
+      <p className="mt-10 text-lg">
+        {pages.contact.emailTitle}:{' '}
+        <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold text-accent underline-offset-4 hover:underline">
+          {CONTACT_EMAIL}
+        </a>
+      </p>
+      <ul className="mt-6 space-y-3 text-lg">
         <li>
           <Link href={localePath(locale, '/age-guide')} className="font-semibold text-accent underline-offset-4 hover:underline">
             {pages.about.linkLabels.ageGuide}

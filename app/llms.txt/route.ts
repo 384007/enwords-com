@@ -101,6 +101,8 @@ export function GET() {
     '',
     'EnWords is run by an individual; it is not a tutoring company and has no institutional backing. Videos are made with AI assistance and labelled as AI-generated where platforms provide that label. Content covers listening, recognising, speaking and first letter sounds for ages 2 to 6, and does not promise any specific English level or test result. The site does not collect personal information from children and carries no third-party advertising or advertising tracking aimed at children.',
     '',
+    'Contact email: hello@enwords.com.',
+    '',
     'EnWords is available in three languages: English, Simplified Chinese and Traditional Chinese. Pages in each language link to the matching page in the other language where the content is a translation.',
     '',
     ...SECTIONS.flatMap((section) => [
@@ -113,7 +115,7 @@ export function GET() {
     `- [Privacy](${absoluteUrl(localePath('en', '/privacy'))}): no personal information collected from children, no third-party ads or ad tracking aimed at children.`, 
     `- [Sitemap](${absoluteUrl('/sitemap.xml')}): all pages in every language.`,
     `- [Video sitemap](${absoluteUrl('/video-sitemap.xml')}): video pages that have a playable source.`,
-    `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions.`,
+    `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions; contact email hello@enwords.com.`,
     '',
   ].join('\n')
 

@@ -13,9 +13,13 @@ export const SITE = {
  *  generated word data stores relative B2 file keys only. */
 export const B2_VIDEO_BASE_URL = 'https://videos.enwords.com/file/enwords-videos' as const
 
+/** Official contact email (Cloudflare Email Routing forwards to the
+ *  operator's mailbox). Published on the contact and about pages, in
+ *  llms.txt and in the EducationalOrganization JSON-LD. */
+export const CONTACT_EMAIL = 'hello@enwords.com'
+
 /** Verified public social profiles, used in the footer, the contact page and
- *  the Organization sameAs JSON-LD. No contact email is published: there is
- *  no verified mailbox for the site, and no address may be invented. */
+ *  the Organization sameAs JSON-LD. */
 export const SOCIAL_LINKS = [
   { label: 'Instagram', url: 'https://www.instagram.com/suitsui72' },
   { label: 'TikTok', url: 'https://www.tiktok.com/@bitcoinlion' },
