@@ -1217,7 +1217,7 @@ export const FREE_RESOURCES: GuideContent = {
   eyebrow: '免费资源 · 2–6 岁',
   h1: '儿童英语免费资源：不用注册，直接用',
   summary:
-    '简短回答：EnWords 的全部内容都免费、无广告、免注册免登录。这一页把站内资源汇总在一处——几百支 A–Z 字母单词视频（还在不断增加）、26 张可打印英文闪卡、26 个 A–Z 描红练习、按字母和主题分的单词表、英文故事，以及给家长的分龄和方法指南。按孩子年龄挑一类开始即可，不用一次全用。',
+    '简短回答：EnWords 的全部内容都免费、无广告、免注册免登录。这一页把站内资源汇总在一处——几百支 A–Z 字母单词视频（还在不断增加）、听音点选单词小游戏、26 张可打印英文闪卡、26 个 A–Z 描红练习、按字母和主题分的单词表、英文故事，以及给家长的分龄和方法指南。按孩子年龄挑一类开始即可，不用一次全用。',
   sections: [
     {
       heading: '视频：一个字母、一个单词、一个小故事',
@@ -1300,6 +1300,7 @@ export const FREE_RESOURCES: GuideContent = {
   ],
   relatedHeading: '直接打开资源',
   related: [
+    { path: '/game', label: '免费儿童英语单词小游戏（2–6 岁听音点选）' },
     { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡（免注册）' },
     { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
     { path: '/letters', label: '字母 A–Z 发音与例词' },

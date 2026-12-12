@@ -1179,7 +1179,7 @@ export const FREE_RESOURCES_EN: GuideContent = {
   eyebrow: 'Free resources · Ages 2 to 6',
   h1: 'Free English resources for kids: no sign-up, just start',
   summary:
-    'Short answer: everything on EnWords is free, with no ads, no sign-up and no login. This page gathers it in one place — hundreds of A–Z letter and word videos (still growing), 26 printable English flashcards, 26 A–Z tracing worksheets, word lists by letter and theme, English stories, and age and methods guides for parents. Pick one type for your child\'s age and start there; there is no need to use everything at once.',
+    'Short answer: everything on EnWords is free, with no ads, no sign-up and no login. This page gathers it in one place — hundreds of A–Z letter and word videos (still growing), listen-and-tap word games, 26 printable English flashcards, 26 A–Z tracing worksheets, word lists by letter and theme, English stories, and age and methods guides for parents. Pick one type for your child\'s age and start there; there is no need to use everything at once.',
   sections: [
     {
       heading: 'Videos: one letter, one word, one tiny story',
@@ -1262,6 +1262,7 @@ export const FREE_RESOURCES_EN: GuideContent = {
   ],
   relatedHeading: 'Open the resources',
   related: [
+    { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
     { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
     { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
