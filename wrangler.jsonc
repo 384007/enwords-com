@@ -3,7 +3,10 @@
   "name": "enwords-com",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-09",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -16,5 +19,6 @@
   ],
   "observability": {
     "enabled": true
-  }
+  },
+  "account_id": "e7406eaaafd4d38aa87b6b4d38428719"
 }

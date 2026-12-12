@@ -27,6 +27,7 @@ const EN_GUIDE_LINKS = [
   { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
   { path: '/free-resources', label: 'Free resources: videos, flashcards, worksheets and stories' },
   { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+  { path: '/game', label: 'Free English word games: listen, tap, match and spell (ages 2–6)' },
 ]
 
 /** Question pages exist in English and Traditional Chinese only. */
