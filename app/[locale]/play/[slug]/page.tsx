@@ -1,0 +1,369 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { notFound } from 'next/navigation'
+import { JsonLd } from '@/components/json-ld'
+import { WordTapGame } from '@/components/word-tap-game'
+import {
+  PLAY_WORD_SLUGS,
+  findPlayWord,
+  gameOptionsFor,
+  nextPlayWord,
+  playWordsForLetter,
+  type PlayWord,
+} from '@/lib/content/play-words'
+import { findWordVideo } from '@/lib/content/word-videos'
+import { getDictionary, resolveLocale } from '@/lib/i18n'
+import { localePath, type Locale } from '@/lib/i18n/config'
+import { buildPageMetadata } from '@/lib/i18n/metadata'
+import { toTraditional } from '@/lib/i18n/traditional'
+import { pageGraph } from '@/lib/seo/schema'
+
+export const dynamicParams = false
+
+type PlayPageProps = {
+  params: Promise<{ locale: string; slug: string }>
+}
+
+export function generateStaticParams() {
+  return PLAY_WORD_SLUGS.map((slug) => ({ slug }))
+}
+
+const COPY = {
+  en: {
+    title: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Free Listen & Tap Game for Kids Ages 2–6`,
+    description: (w: PlayWord) =>
+      `The word "${w.slug}" (${w.ipa}) means ${w.zh} in Chinese. Play the free listen-and-tap game for ages 2–6: hear "${w.slug}", tap the matching picture, and learn it in the sentence "${w.exampleEn}"`,
+    h1: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Listen & Tap Game for Ages 2–6`,
+    definition: (w: PlayWord) =>
+      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Tap Listen below, then tap the picture that matches "${w.slug}".`,
+    listen: 'Listen: "{word}"',
+    hint: 'Tap Listen, then tap the picture for "{word}".',
+    wrong: 'Almost! Tap the picture for "{word}".',
+    solved: '🎉 Yay! That is "{word}" ({zh})!',
+    playAgain: 'Play Again',
+    next: 'Next: {word}',
+    stars: 'Stars',
+    ages: 'Ages 2–6 · Tap to play',
+    factsTitle: (w: PlayWord) => `About the word "${w.slug}"`,
+    pronunciation: 'Pronunciation (IPA)',
+    phonics: 'Phonics chunks',
+    meaning: 'Chinese meaning',
+    age: 'Recommended age',
+    ageValue: 'Ages 2–6',
+    exampleTitle: 'Example sentence',
+    howTitle: (w: PlayWord) => `How to play and teach "${w.slug}"`,
+    howSteps: (w: PlayWord) =>
+      `1. Tap the Listen button so your child hears "${w.slug}" spoken slowly and clearly. 2. Ask your child to tap the matching picture card — big buttons, no dragging, no reading needed. 3. Celebrate the star, then say the example sentence together: "${w.exampleEn}"`,
+    rhymes: (w: PlayWord) => `Rhyming words to try next: ${w.rhymes.join(', ')}.`,
+    faqTitle: (w: PlayWord) => `Parent FAQ: teaching "${w.slug}" to ages 2–6`,
+    faqs: (w: PlayWord) => [
+      {
+        question: `How do you teach the word "${w.slug}" to a 2–6 year old?`,
+        answer: `Play the pronunciation ${w.ipa}, show a clear picture, and repeat a short sentence such as "${w.exampleEn}" during daily routines. The listen-and-tap game above pairs the sound with the picture so toddlers connect the word to its meaning (${w.zh}) without needing to read.`,
+      },
+      {
+        question: `How is "${w.slug}" pronounced?`,
+        answer: `"${w.slug}" is pronounced ${w.ipa}${w.phonics ? ` and splits into the phonics chunks ${w.phonics}` : ''}. Say it slowly, tap each sound, then blend the sounds back together with your child.`,
+      },
+      {
+        question: `Is the "${w.slug}" game on EnWords free and safe for young children?`,
+        answer:
+          'Yes. It runs in the browser with no sign-up, no ads and no behavioural tracking; stars and progress are saved only on your own device. The game is AI-assisted content, labelled as such, and checked by a person.',
+      },
+    ],
+    keepTitle: 'Keep learning on EnWords',
+    wordPage: (w: PlayWord) => `"${w.word}" word and video page`,
+    letterPage: (w: PlayWord) => `All letter ${w.letter} words`,
+    nextGame: (w: PlayWord) => `Next word game: ${w.word}`,
+    allGames: 'All word games',
+    moreLetter: (w: PlayWord) => `More letter ${w.letter} word games`,
+    watchTitle: (w: PlayWord) => `Watch the "${w.word}" ABC video`,
+    aiNote:
+      'This game page is AI-assisted content, labelled as AI-generated where platforms provide that label, and checked by a person. No ads, no sign-up, no tracking; progress stays on your device.',
+  },
+  zh: {
+    title: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁免费听音点选小游戏`,
+    description: (w: PlayWord) =>
+      `英文单词 ${w.slug} 读作 ${w.ipa}，中文意思是「${w.zh}」。免费听音点选小游戏，适合 2–6 岁：听一听 ${w.slug}，点对图片，再学例句「${w.exampleEn}」`,
+    h1: (w: PlayWord) => `学单词 ${w.word}（${w.zh}）– 2–6 岁听音点选小游戏`,
+    definition: (w: PlayWord) =>
+      `${w.slug} 是英文单词，读作 ${w.ipa}，中文意思是「${w.zh}」。小孩子学这个词最好的办法是听它用在短句里：「${w.exampleEn}」${w.exampleZh ? `（${w.exampleZh}）` : ''}点下面的「听一听」，再点出和 ${w.slug} 对应的图片。`,
+    listen: '听一听：{word}',
+    hint: '先点「听一听」，再点出 {word} 的图片。',
+    wrong: '差一点！点出 {word} 的图片。',
+    solved: '🎉 对啦！这就是 {word}（{zh}）！',
+    playAgain: '再玩一次',
+    next: '下一个：{word}',
+    stars: '星星',
+    ages: '2–6 岁 · 点一点就能玩',
+    factsTitle: (w: PlayWord) => `关于单词 ${w.slug}`,
+    pronunciation: '发音（音标）',
+    phonics: '自然拼读拆分',
+    meaning: '中文意思',
+    age: '适合年龄',
+    ageValue: '2–6 岁',
+    exampleTitle: '例句',
+    howTitle: (w: PlayWord) => `怎么玩、怎么教 ${w.slug}`,
+    howSteps: (w: PlayWord) =>
+      `1. 点「听一听」，让孩子慢慢听清 ${w.slug} 的发音。2. 让孩子点出对应的图片卡——按钮很大，不用拖拽，不用识字。3. 拿到星星后一起读例句：「${w.exampleEn}」`,
+    rhymes: (w: PlayWord) => `接着可以练押韵词：${w.rhymes.join('、')}。`,
+    faqTitle: (w: PlayWord) => `家长常见问题：怎么教 2–6 岁孩子 ${w.slug}`,
+    faqs: (w: PlayWord) => [
+      {
+        question: `怎么教 2–6 岁孩子学单词 ${w.slug}？`,
+        answer: `先播放发音 ${w.ipa}，给孩子看清楚的图片，再在日常生活中重复短句「${w.exampleEn}」。上面的听音点选游戏把声音和图片配在一起，孩子不用识字就能把 ${w.slug} 和意思「${w.zh}」连起来。`,
+      },
+      {
+        question: `${w.slug} 怎么读？`,
+        answer: `${w.slug} 读作 ${w.ipa}${w.phonics ? `，自然拼读可以拆成 ${w.phonics}` : ''}。慢慢读，逐个音点一遍，再和孩子一起把音拼回去。`,
+      },
+      {
+        question: `EnWords 的 ${w.slug} 小游戏免费吗？对小孩子安全吗？`,
+        answer:
+          '免费。直接在浏览器里玩，不用注册、没有广告、没有行为追踪；星星和进度只存在你自己的设备上。游戏为 AI 辅助生成内容，已按规则标注，并经人工核对。',
+      },
+    ],
+    keepTitle: '在 EnWords 继续学',
+    wordPage: (w: PlayWord) => `${w.word} 单词和视频页`,
+    letterPage: (w: PlayWord) => `字母 ${w.letter} 的全部单词`,
+    nextGame: (w: PlayWord) => `下一个单词游戏：${w.word}`,
+    allGames: '全部单词游戏',
+    moreLetter: (w: PlayWord) => `更多字母 ${w.letter} 的单词游戏`,
+    watchTitle: (w: PlayWord) => `看 ${w.word} 的 ABC 视频`,
+    aiNote:
+      '本游戏页为 AI 辅助生成内容，发布时按平台规则标注 AI 生成内容，并经人工核对。没有广告、不用注册、没有追踪；进度只存在你的设备上。',
+  },
+} as const
+
+function copyFor(locale: Locale) {
+  return locale === 'en' ? COPY.en : COPY.zh
+}
+
+function localizedZh(word: PlayWord, locale: Locale) {
+  return locale === 'zh-hant' ? word.zht : word.zh
+}
+
+async function loadWord(params: PlayPageProps['params']) {
+  const locale = await resolveLocale(params)
+  const { slug } = await params
+  const word = findPlayWord(slug)
+  if (!word) notFound()
+  return { locale, word }
+}
+
+export async function generateMetadata({ params }: PlayPageProps): Promise<Metadata> {
+  const { locale, word } = await loadWord(params)
+  const copy = copyFor(locale)
+  const title = copy.title(word)
+  return buildPageMetadata({
+    locale,
+    path: `/play/${word.slug}`,
+    title: locale === 'zh-hant' ? toTraditional(title) : title,
+    description: locale === 'zh-hant' ? toTraditional(copy.description(word)) : copy.description(word),
+  })
+}
+
+export default async function PlayWordPage({ params }: PlayPageProps) {
+  const { locale, word } = await loadWord(params)
+  const copy = copyFor(locale)
+  const dict = getDictionary(locale)
+  const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
+  const zh = localizedZh(word, locale)
+  const displayWord: PlayWord = { ...word, zh }
+  const next = nextPlayWord(word.slug)
+  const options = gameOptionsFor(word)
+  const sameLetter = playWordsForLetter(word.letter).filter((item) => item.slug !== word.slug).slice(0, 8)
+  const video = findWordVideo(word.slug)
+  const watchLinks = [
+    video?.youtubeUrl ? { label: 'YouTube', url: video.youtubeUrl } : null,
+    video?.instagramUrl ? { label: 'Instagram', url: video.instagramUrl } : null,
+    video?.tiktokUrl ? { label: 'TikTok', url: video.tiktokUrl } : null,
+  ].filter((link): link is { label: string; url: string } => link !== null)
+  const pagePath = `/play/${word.slug}`
+  const title = t(copy.title(displayWord))
+  const description = t(copy.description(displayWord))
+  const faqs = copy.faqs(displayWord).map((faq) => ({
+    question: t(faq.question),
+    answer: t(faq.answer),
+  }))
+  const exampleZh = locale === 'zh-hant' ? word.exampleZht : word.exampleZh
+  const mnemonic = locale === 'zh-hant' ? word.mnemonicZht : word.mnemonicZh
+
+  const chipClass =
+    'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
+
+  return (
+    <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
+      <JsonLd
+        data={pageGraph({
+          locale,
+          path: pagePath,
+          name: title,
+          description,
+          crumbs: [
+            { name: dict.nav.home, path: localePath(locale) },
+            { name: t(locale === 'en' ? 'Word Games' : '单词游戏'), path: localePath(locale, '/game') },
+            {
+              name: t(locale === 'en' ? `Letter ${word.letter}` : `字母 ${word.letter}`),
+              path: localePath(locale, `/letters/${word.letter.toLowerCase()}`),
+            },
+            { name: word.word, path: localePath(locale, pagePath) },
+          ],
+          faq: faqs,
+          learningResourceType: 'Interactive Game',
+        })}
+      />
+
+      <nav aria-label={dict.common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
+        <Link href={localePath(locale, '/game')} className="rounded hover:text-accent">
+          ← {t(copy.allGames)}
+        </Link>
+        <Link href={localePath(locale, `/letters/${word.letter.toLowerCase()}`)} className="rounded hover:text-accent">
+          {t(copy.letterPage(displayWord))}
+        </Link>
+      </nav>
+
+      <header className="mt-8">
+        <h1 className="text-4xl font-bold text-balance sm:text-5xl">{t(copy.h1(displayWord))}</h1>
+        <p className="mt-4 text-lg leading-8 text-muted-foreground">{t(copy.definition(displayWord))}</p>
+      </header>
+
+      <div className="mt-8">
+        <WordTapGame
+          targetSlug={word.slug}
+          targetWord={word.word}
+          targetZh={zh}
+          exampleEn={word.exampleEn}
+          options={options.map((option) => ({
+            slug: option.slug,
+            word: option.word,
+            emoji: option.emoji,
+            letter: option.letter,
+          }))}
+          nextSlug={next.slug}
+          nextWord={next.word}
+          nextHref={localePath(locale, `/play/${next.slug}`)}
+          labels={{
+            listen: t(copy.listen),
+            hint: t(copy.hint),
+            wrong: t(copy.wrong),
+            solved: t(copy.solved),
+            playAgain: t(copy.playAgain),
+            next: t(copy.next),
+            stars: t(copy.stars),
+            ages: t(copy.ages),
+          }}
+        />
+      </div>
+
+      <section aria-labelledby="play-facts-title" className="mt-12">
+        <h2 id="play-facts-title" className="text-2xl font-bold">
+          {t(copy.factsTitle(displayWord))}
+        </h2>
+        <dl className="mt-5 grid grid-cols-2 gap-4">
+          {[
+            [copy.pronunciation, word.ipa],
+            ...(word.phonics ? [[copy.phonics, word.phonics] as const] : []),
+            [copy.meaning, zh],
+            [copy.age, copy.ageValue],
+          ].map(([label, value]) => (
+            <div key={label} className="rounded-3xl border border-border bg-card p-5">
+              <dt className="text-sm font-semibold text-muted-foreground">{t(label)}</dt>
+              <dd className="mt-1 text-xl font-bold">{t(value)}</dd>
+            </div>
+          ))}
+        </dl>
+        <h3 className="mt-8 text-lg font-bold">{t(copy.exampleTitle)}</h3>
+        <div className="mt-3 rounded-3xl border border-border bg-card p-6">
+          <p className="text-xl font-semibold">{word.exampleEn}</p>
+          {exampleZh && locale !== 'en' ? <p className="mt-2 text-muted-foreground">{exampleZh}</p> : null}
+          {mnemonic && locale !== 'en' ? <p className="mt-3 leading-7">{mnemonic}</p> : null}
+        </div>
+      </section>
+
+      <section aria-labelledby="play-how-title" className="mt-12">
+        <h2 id="play-how-title" className="text-2xl font-bold">
+          {t(copy.howTitle(displayWord))}
+        </h2>
+        <p className="mt-4 leading-8 text-muted-foreground">{t(copy.howSteps(displayWord))}</p>
+        {word.rhymes.length > 0 ? (
+          <p className="mt-3 leading-8 text-muted-foreground">{t(copy.rhymes(displayWord))}</p>
+        ) : null}
+        {watchLinks.length > 0 ? (
+          <>
+            <h3 className="mt-8 text-lg font-bold">{t(copy.watchTitle(displayWord))}</h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {watchLinks.map((link) => (
+                <li key={link.label}>
+                  <a href={link.url} target="_blank" rel="noopener noreferrer" className={chipClass}>
+                    {link.label} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
+      </section>
+
+      <section aria-labelledby="play-faq-title" className="mt-12">
+        <h2 id="play-faq-title" className="text-2xl font-bold">
+          {t(copy.faqTitle(displayWord))}
+        </h2>
+        <div className="mt-5 space-y-4">
+          {faqs.map((faq) => (
+            <div key={faq.question} className="rounded-3xl border border-border bg-card p-6">
+              <h3 className="text-lg font-bold">{faq.question}</h3>
+              <p className="mt-2 leading-7 text-muted-foreground">{faq.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="play-keep-title" className="mt-12">
+        <h2 id="play-keep-title" className="text-2xl font-bold">
+          {t(copy.keepTitle)}
+        </h2>
+        <ul className="mt-5 flex flex-wrap gap-2">
+          {word.hasVideoPage ? (
+            <li>
+              <Link href={localePath(locale, `/words/${word.slug}`)} className={chipClass}>
+                📖 {t(copy.wordPage(displayWord))}
+              </Link>
+            </li>
+          ) : null}
+          <li>
+            <Link href={localePath(locale, `/letters/${word.letter.toLowerCase()}`)} className={chipClass}>
+              🔤 {t(copy.letterPage(displayWord))}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, `/play/${next.slug}`)} className={chipClass}>
+              ➡️ {t(copy.nextGame(next))}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/game')} className={chipClass}>
+              🗺️ {t(copy.allGames)}
+            </Link>
+          </li>
+        </ul>
+        {sameLetter.length > 0 ? (
+          <>
+            <h3 className="mt-8 text-lg font-bold">{t(copy.moreLetter(displayWord))}</h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {sameLetter.map((item) => (
+                <li key={item.slug}>
+                  <Link href={localePath(locale, `/play/${item.slug}`)} className={chipClass}>
+                    {item.emoji ? `${item.emoji} ` : ''}
+                    {item.word}（{locale === 'zh-hant' ? item.zht : item.zh}）
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
+        <p className="mt-10 text-sm leading-6 text-muted-foreground">{t(copy.aiNote)}</p>
+      </section>
+    </article>
+  )
+}

@@ -4,6 +4,7 @@ import { CONTENT_UPDATED } from '@/lib/content/guides'
 import { PARENT_QUESTION_SLUGS } from '@/lib/content/parent-questions'
 import { WORD_VIDEO_SLUGS } from '@/lib/content/word-videos'
 import { QUALIFYING_THEMES } from '@/lib/content/word-themes'
+import { PLAY_WORD_SLUGS } from '@/lib/content/play-words'
 import { LETTERS, letterToSlug } from '@/lib/letters'
 import { absoluteUrl } from '@/lib/seo/schema'
 import { getPublishedVideos, getVideoDate } from '@/lib/videos'
@@ -70,6 +71,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/printable-flashcards', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/printable-worksheets', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/free-resources', locales: LOCALES, lastModified: '2026-12-12' },
+    { path: '/game', locales: LOCALES, lastModified: '2026-12-12' },
+    // Per-word listen-and-tap game pages (GEO, Dec 2026): one indexable
+    // page per word in the merged game + ABC word bank.
+    ...PLAY_WORD_SLUGS.map((slug) => ({
+      path: `/play/${slug}`,
+      locales: LOCALES,
+      lastModified: '2026-12-12',
+    })),
     { path: '/early-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/preschool', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/preschool-english', locales: ['en'], lastModified: CONTENT_UPDATED },

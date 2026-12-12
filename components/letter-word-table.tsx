@@ -58,6 +58,12 @@ export function LetterWordTable({ letter, rows, locale, copy, title }: LetterWor
                     ) : (
                       row.word
                     )}
+                    <Link
+                      href={localePath(locale, `/play/${row.word}`)}
+                      className="mt-1 block text-sm font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+                    >
+                      🎮 {locale === 'en' ? 'Play' : locale === 'zh-hant' ? '玩小遊戲' : '玩小游戏'}
+                    </Link>
                   </td>
                   <td className="px-5 py-4 whitespace-nowrap">{row.ipa}</td>
                   {showMeaning ? <td className="px-5 py-4">{meaning}</td> : null}

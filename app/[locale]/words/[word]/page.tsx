@@ -196,6 +196,14 @@ export default async function WordPage({ params }: WordPageProps) {
             ))}
           </ul>
         </div>
+        <p className="mt-6">
+          <Link
+            href={localePath(locale, `/play/${entry.word}`)}
+            className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : locale === 'zh-hant' ? `玩 ${displayWord} 聽音點選小遊戲` : `玩 ${displayWord} 听音点选小游戏`}
+          </Link>
+        </p>
         {cmsVideo ? (
           <p className="mt-6">
             <Link

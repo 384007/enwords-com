@@ -1,0 +1,6573 @@
+[
+ {
+  "slug": "hello",
+  "ipa": "/həˈloʊ/",
+  "zh": "你好",
+  "zht": "你好",
+  "emoji": "👋",
+  "scene": "harbor",
+  "distractors": [
+   "boat",
+   "star"
+  ],
+  "exampleEn": "Hello, Sui!",
+  "exampleZh": "你好，瑞瑞！",
+  "exampleZht": "你好，瑞瑞！",
+  "phonics": "hel-lo",
+  "rhymes": [
+   "yellow",
+   "mellow"
+  ],
+  "mnemonicZh": "哈喽哈喽，见面说你好！",
+  "mnemonicZht": "哈嘍哈嘍，見面說你好！"
+ },
+ {
+  "slug": "star",
+  "ipa": "/stɑːr/",
+  "zh": "星星",
+  "zht": "星星",
+  "emoji": "⭐",
+  "scene": "night",
+  "distractors": [
+   "heart",
+   "circle"
+  ],
+  "exampleEn": "Look, a star!",
+  "exampleZh": "看，一颗星星！",
+  "exampleZht": "看，一顆星星！",
+  "phonics": "st-ar",
+  "rhymes": [
+   "car",
+   "far",
+   "jar"
+  ],
+  "mnemonicZh": "斯达斯达，星星闪呀闪。",
+  "mnemonicZht": "斯達斯達，星星閃呀閃。"
+ },
+ {
+  "slug": "heart",
+  "ipa": "/hɑːrt/",
+  "zh": "爱心",
+  "zht": "愛心",
+  "emoji": "❤️",
+  "scene": "living",
+  "distractors": [
+   "star",
+   "gift"
+  ],
+  "exampleEn": "I draw a heart.",
+  "exampleZh": "我画一颗爱心。",
+  "exampleZht": "我畫一顆愛心。",
+  "phonics": "h-ear-t",
+  "rhymes": [
+   "art",
+   "cart",
+   "part"
+  ],
+  "mnemonicZh": "哈特哈特，爱心送给你。",
+  "mnemonicZht": "哈特哈特，愛心送給你。"
+ },
+ {
+  "slug": "boat",
+  "ipa": "/boʊt/",
+  "zh": "小船",
+  "zht": "小船",
+  "emoji": "⛵",
+  "scene": "harbor",
+  "distractors": [
+   "ship",
+   "anchor"
+  ],
+  "exampleEn": "I see a boat.",
+  "exampleZh": "我看见一条小船。",
+  "exampleZht": "我看見一條小船。",
+  "phonics": "b-oa-t",
+  "rhymes": [
+   "goat",
+   "coat",
+   "float"
+  ],
+  "mnemonicZh": "波特坐小船，摇呀摇。",
+  "mnemonicZht": "波特坐小船，搖呀搖。"
+ },
+ {
+  "slug": "hat",
+  "ipa": "/hæt/",
+  "zh": "帽子",
+  "zht": "帽子",
+  "emoji": "🎩",
+  "scene": "harbor",
+  "distractors": [
+   "gift",
+   "watch"
+  ],
+  "exampleEn": "Put on your hat.",
+  "exampleZh": "戴上你的帽子。",
+  "exampleZht": "戴上你的帽子。",
+  "phonics": "h-a-t",
+  "rhymes": [
+   "cat",
+   "bat",
+   "mat"
+  ],
+  "mnemonicZh": "嘿特嘿特，戴上小帽子。",
+  "mnemonicZht": "嘿特嘿特，戴上小帽子。"
+ },
+ {
+  "slug": "red",
+  "ipa": "/rɛd/",
+  "zh": "红色",
+  "zht": "紅色",
+  "emoji": "🔴",
+  "scene": "garden",
+  "distractors": [
+   "blue",
+   "green"
+  ],
+  "exampleEn": "The rose is red.",
+  "exampleZh": "玫瑰是红色的。",
+  "exampleZht": "玫瑰是紅色的。",
+  "phonics": "r-e-d",
+  "rhymes": [
+   "bed",
+   "bread",
+   "Ted"
+  ],
+  "mnemonicZh": "锐得锐得，红红的苹果。",
+  "mnemonicZht": "銳得銳得，紅紅的蘋果。"
+ },
+ {
+  "slug": "one",
+  "ipa": "/wʌn/",
+  "zh": "一",
+  "zht": "一",
+  "emoji": "1️⃣",
+  "scene": "playground",
+  "distractors": [
+   "two",
+   "three"
+  ],
+  "exampleEn": "I have one nose.",
+  "exampleZh": "我有一个鼻子。",
+  "exampleZht": "我有一個鼻子。",
+  "phonics": "o-ne",
+  "rhymes": [],
+  "mnemonicZh": "万里挑一，就是一！",
+  "mnemonicZht": "萬里挑一，就是一！"
+ },
+ {
+  "slug": "crab",
+  "ipa": "/kræb/",
+  "zh": "螃蟹",
+  "zht": "螃蟹",
+  "emoji": "🦀",
+  "scene": "beach",
+  "distractors": [
+   "octopus",
+   "net"
+  ],
+  "exampleEn": "The crab walks sideways.",
+  "exampleZh": "螃蟹横着走。",
+  "exampleZht": "螃蟹橫著走。",
+  "phonics": "cr-a-b",
+  "rhymes": [
+   "grab",
+   "cab"
+  ],
+  "mnemonicZh": "克拉布，螃蟹横着走。",
+  "mnemonicZht": "克拉布，螃蟹橫著走。"
+ },
+ {
+  "slug": "drum",
+  "ipa": "/drʌm/",
+  "zh": "鼓",
+  "zht": "鼓",
+  "emoji": "🥁",
+  "scene": "stage",
+  "distractors": [
+   "piano",
+   "violin"
+  ],
+  "exampleEn": "Bang the drum!",
+  "exampleZh": "敲敲鼓！",
+  "exampleZht": "敲敲鼓！",
+  "phonics": "dr-u-m",
+  "rhymes": [
+   "hum",
+   "gum",
+   "thumb"
+  ],
+  "mnemonicZh": "抓姆抓姆，咚咚敲鼓。",
+  "mnemonicZht": "抓姆抓姆，咚咚敲鼓。"
+ },
+ {
+  "slug": "kite",
+  "ipa": "/kaɪt/",
+  "zh": "风筝",
+  "zht": "風箏",
+  "emoji": "🪁",
+  "scene": "sky",
+  "distractors": [
+   "flag",
+   "yo-yo"
+  ],
+  "exampleEn": "My kite flies high.",
+  "exampleZh": "我的风筝飞得高。",
+  "exampleZht": "我的風箏飛得高。",
+  "phonics": "k-i-te",
+  "rhymes": [
+   "bite",
+   "light",
+   "night"
+  ],
+  "mnemonicZh": "凯特放风筝，飞得高。",
+  "mnemonicZht": "凱特放風箏，飛得高。"
+ },
+ {
+  "slug": "ship",
+  "ipa": "/ʃɪp/",
+  "zh": "轮船",
+  "zht": "輪船",
+  "emoji": "🚢",
+  "scene": "harbor",
+  "distractors": [
+   "boat",
+   "anchor"
+  ],
+  "exampleEn": "The big ship sails.",
+  "exampleZh": "大轮船起航了。",
+  "exampleZht": "大輪船起航了。",
+  "phonics": "sh-i-p",
+  "rhymes": [
+   "dip",
+   "zip",
+   "lip"
+  ],
+  "mnemonicZh": "西普西普，大轮船出发。",
+  "mnemonicZht": "西普西普，大輪船出發。"
+ },
+ {
+  "slug": "blue",
+  "ipa": "/bluː/",
+  "zh": "蓝色",
+  "zht": "藍色",
+  "emoji": "🔵",
+  "scene": "underwater",
+  "distractors": [
+   "red",
+   "green"
+  ],
+  "exampleEn": "The sea is blue.",
+  "exampleZh": "大海是蓝色的。",
+  "exampleZht": "大海是藍色的。",
+  "phonics": "bl-ue",
+  "rhymes": [
+   "shoe",
+   "two",
+   "zoo"
+  ],
+  "mnemonicZh": "布鲁布鲁，蓝蓝的大海。",
+  "mnemonicZht": "布魯布魯，藍藍的大海。"
+ },
+ {
+  "slug": "two",
+  "ipa": "/tuː/",
+  "zh": "二",
+  "zht": "二",
+  "emoji": "2️⃣",
+  "scene": "playground",
+  "distractors": [
+   "one",
+   "three"
+  ],
+  "exampleEn": "I have two hands.",
+  "exampleZh": "我有两只手。",
+  "exampleZht": "我有兩隻手。",
+  "phonics": "t-wo",
+  "rhymes": [],
+  "mnemonicZh": "两只小兔，就是二。",
+  "mnemonicZht": "兩隻小兔，就是二。"
+ },
+ {
+  "slug": "circle",
+  "ipa": "/ˈsɜːrkəl/",
+  "zh": "圆形",
+  "zht": "圓形",
+  "emoji": "⭕",
+  "scene": "playground",
+  "distractors": [
+   "square",
+   "triangle"
+  ],
+  "exampleEn": "Draw a circle.",
+  "exampleZh": "画一个圆。",
+  "exampleZht": "畫一個圓。",
+  "phonics": "cir-cle",
+  "rhymes": [],
+  "mnemonicZh": "色扣色扣，画个大圆圈。",
+  "mnemonicZht": "色扣色扣，畫個大圓圈。"
+ },
+ {
+  "slug": "anchor",
+  "ipa": "/ˈæŋkər/",
+  "zh": "锚",
+  "zht": "錨",
+  "emoji": "⚓",
+  "scene": "harbor",
+  "distractors": [
+   "boat",
+   "ship"
+  ],
+  "exampleEn": "Drop the anchor!",
+  "exampleZh": "放下锚！",
+  "exampleZht": "放下錨！",
+  "phonics": "an-chor",
+  "rhymes": [],
+  "mnemonicZh": "安克安克，船锚放下去。",
+  "mnemonicZht": "安克安克，船錨放下去。"
+ },
+ {
+  "slug": "gift",
+  "ipa": "/ɡɪft/",
+  "zh": "礼物",
+  "zht": "禮物",
+  "emoji": "🎁",
+  "scene": "living",
+  "distractors": [
+   "hat",
+   "envelope"
+  ],
+  "exampleEn": "This gift is for you.",
+  "exampleZh": "这个礼物给你。",
+  "exampleZht": "這個禮物給你。",
+  "phonics": "g-i-f-t",
+  "rhymes": [
+   "lift",
+   "sift"
+  ],
+  "mnemonicZh": "给夫特，给你一个礼物。",
+  "mnemonicZht": "給夫特，給你一個禮物。"
+ },
+ {
+  "slug": "octopus",
+  "ipa": "/ˈɑːktəpəs/",
+  "zh": "章鱼",
+  "zht": "章魚",
+  "emoji": "🐙",
+  "scene": "underwater",
+  "distractors": [
+   "crab",
+   "net"
+  ],
+  "exampleEn": "The octopus waves hello.",
+  "exampleZh": "章鱼挥手打招呼。",
+  "exampleZht": "章魚揮手打招呼。",
+  "phonics": "oc-to-pus",
+  "rhymes": [],
+  "mnemonicZh": "阿克特帕斯，章鱼八只脚。",
+  "mnemonicZht": "阿克特帕斯，章魚八隻腳。"
+ },
+ {
+  "slug": "green",
+  "ipa": "/ɡriːn/",
+  "zh": "绿色",
+  "zht": "綠色",
+  "emoji": "🟢",
+  "scene": "forest",
+  "distractors": [
+   "yellow",
+   "blue"
+  ],
+  "exampleEn": "The grass is green.",
+  "exampleZh": "小草是绿色的。",
+  "exampleZht": "小草是綠色的。",
+  "phonics": "gr-ee-n",
+  "rhymes": [
+   "queen",
+   "bean",
+   "seen"
+  ],
+  "mnemonicZh": "格林格林，绿绿的森林。",
+  "mnemonicZht": "格林格林，綠綠的森林。"
+ },
+ {
+  "slug": "three",
+  "ipa": "/θriː/",
+  "zh": "三",
+  "zht": "三",
+  "emoji": "3️⃣",
+  "scene": "garden",
+  "distractors": [
+   "two",
+   "four"
+  ],
+  "exampleEn": "Three little pigs.",
+  "exampleZh": "三只小猪。",
+  "exampleZht": "三隻小豬。",
+  "phonics": "thr-ee",
+  "rhymes": [
+   "tree",
+   "bee",
+   "see"
+  ],
+  "mnemonicZh": "思锐数到三。",
+  "mnemonicZht": "思銳數到三。"
+ },
+ {
+  "slug": "square",
+  "ipa": "/skwɛr/",
+  "zh": "正方形",
+  "zht": "正方形",
+  "emoji": "🟦",
+  "scene": "classroom",
+  "distractors": [
+   "circle",
+   "triangle"
+  ],
+  "exampleEn": "The box is a square.",
+  "exampleZh": "盒子是正方形。",
+  "exampleZht": "盒子是正方形。",
+  "phonics": "squ-are",
+  "rhymes": [
+   "chair",
+   "bear",
+   "hair"
+  ],
+  "mnemonicZh": "斯归尔，方方正正。",
+  "mnemonicZht": "斯歸爾，方方正正。"
+ },
+ {
+  "slug": "flag",
+  "ipa": "/flæɡ/",
+  "zh": "旗子",
+  "zht": "旗子",
+  "emoji": "🚩",
+  "scene": "mountain",
+  "distractors": [
+   "kite",
+   "map"
+  ],
+  "exampleEn": "Wave the flag!",
+  "exampleZh": "挥挥旗子！",
+  "exampleZht": "揮揮旗子！",
+  "phonics": "fl-a-g",
+  "rhymes": [
+   "bag",
+   "tag",
+   "wag"
+  ],
+  "mnemonicZh": "芙莱格挥挥旗子。",
+  "mnemonicZht": "芙萊格揮揮旗子。"
+ },
+ {
+  "slug": "piano",
+  "ipa": "/piˈænoʊ/",
+  "zh": "钢琴",
+  "zht": "鋼琴",
+  "emoji": "🎹",
+  "scene": "stage",
+  "distractors": [
+   "drum",
+   "violin"
+  ],
+  "exampleEn": "I play the piano.",
+  "exampleZh": "我弹钢琴。",
+  "exampleZht": "我彈鋼琴。",
+  "phonics": "pi-an-o",
+  "rhymes": [],
+  "mnemonicZh": "皮安诺，弹钢琴叮咚。",
+  "mnemonicZht": "皮安諾，彈鋼琴叮咚。"
+ },
+ {
+  "slug": "yellow",
+  "ipa": "/ˈjɛloʊ/",
+  "zh": "黄色",
+  "zht": "黃色",
+  "emoji": "🟡",
+  "scene": "beach",
+  "distractors": [
+   "orange",
+   "green"
+  ],
+  "exampleEn": "The sun is yellow.",
+  "exampleZh": "太阳是黄色的。",
+  "exampleZht": "太陽是黃色的。",
+  "phonics": "yel-low",
+  "rhymes": [
+   "hello",
+   "mellow"
+  ],
+  "mnemonicZh": "耶楼耶楼，黄黄的香蕉。",
+  "mnemonicZht": "耶樓耶樓，黃黃的香蕉。"
+ },
+ {
+  "slug": "four",
+  "ipa": "/fɔːr/",
+  "zh": "四",
+  "zht": "四",
+  "emoji": "4️⃣",
+  "scene": "farm",
+  "distractors": [
+   "three",
+   "five"
+  ],
+  "exampleEn": "A cat has four legs.",
+  "exampleZh": "小猫有四条腿。",
+  "exampleZht": "小貓有四條腿。",
+  "phonics": "f-our",
+  "rhymes": [
+   "door",
+   "floor",
+   "more"
+  ],
+  "mnemonicZh": "四个福字贴门上。",
+  "mnemonicZht": "四個福字貼門上。"
+ },
+ {
+  "slug": "triangle",
+  "ipa": "/ˈtraɪæŋɡəl/",
+  "zh": "三角形",
+  "zht": "三角形",
+  "emoji": "🔺",
+  "scene": "mountain",
+  "distractors": [
+   "circle",
+   "square"
+  ],
+  "exampleEn": "A triangle has three sides.",
+  "exampleZh": "三角形有三条边。",
+  "exampleZht": "三角形有三條邊。",
+  "phonics": "tri-an-gle",
+  "rhymes": [],
+  "mnemonicZh": "揣安阁，三角形尖尖。",
+  "mnemonicZht": "揣安閣，三角形尖尖。"
+ },
+ {
+  "slug": "umbrella",
+  "ipa": "/ʌmˈbrɛlə/",
+  "zh": "雨伞",
+  "zht": "雨傘",
+  "emoji": "☂️",
+  "scene": "sky",
+  "distractors": [
+   "hat",
+   "tent"
+  ],
+  "exampleEn": "Open the umbrella.",
+  "exampleZh": "撑开雨伞。",
+  "exampleZht": "撐開雨傘。",
+  "phonics": "um-brel-la",
+  "rhymes": [],
+  "mnemonicZh": "安布瑞拉，下雨撑伞啦。",
+  "mnemonicZht": "安布瑞拉，下雨撐傘啦。"
+ },
+ {
+  "slug": "robot",
+  "ipa": "/ˈroʊbɑːt/",
+  "zh": "机器人",
+  "zht": "機器人",
+  "emoji": "🤖",
+  "scene": "classroom",
+  "distractors": [
+   "yo-yo",
+   "watch"
+  ],
+  "exampleEn": "The robot can dance.",
+  "exampleZh": "机器人会跳舞。",
+  "exampleZht": "機器人會跳舞。",
+  "phonics": "ro-bot",
+  "rhymes": [],
+  "mnemonicZh": "肉包特，机器人爱吃肉包。",
+  "mnemonicZht": "肉包特，機器人愛吃肉包。"
+ },
+ {
+  "slug": "pink",
+  "ipa": "/pɪŋk/",
+  "zh": "粉色",
+  "zht": "粉色",
+  "emoji": "🎀",
+  "scene": "garden",
+  "distractors": [
+   "purple",
+   "red"
+  ],
+  "exampleEn": "I like pink.",
+  "exampleZh": "我喜欢粉色。",
+  "exampleZht": "我喜歡粉色。",
+  "phonics": "p-i-nk",
+  "rhymes": [
+   "sink",
+   "wink",
+   "think"
+  ],
+  "mnemonicZh": "品克品克，粉粉的花。",
+  "mnemonicZht": "品克品克，粉粉的花。"
+ },
+ {
+  "slug": "five",
+  "ipa": "/faɪv/",
+  "zh": "五",
+  "zht": "五",
+  "emoji": "5️⃣",
+  "scene": "beach",
+  "distractors": [
+   "four",
+   "six"
+  ],
+  "exampleEn": "Give me five!",
+  "exampleZh": "跟我击个掌！",
+  "exampleZht": "跟我擊個掌！",
+  "phonics": "f-i-ve",
+  "rhymes": [
+   "hive",
+   "dive"
+  ],
+  "mnemonicZh": "怀夫伸出五根手指。",
+  "mnemonicZht": "懷夫伸出五根手指。"
+ },
+ {
+  "slug": "tent",
+  "ipa": "/tɛnt/",
+  "zh": "帐篷",
+  "zht": "帳篷",
+  "emoji": "⛺",
+  "scene": "night",
+  "distractors": [
+   "umbrella",
+   "flag"
+  ],
+  "exampleEn": "We sleep in a tent.",
+  "exampleZh": "我们睡在帐篷里。",
+  "exampleZht": "我們睡在帳篷裡。",
+  "phonics": "t-e-n-t",
+  "rhymes": [
+   "bent",
+   "went"
+  ],
+  "mnemonicZh": "坦特坦特，搭个小帐篷。",
+  "mnemonicZht": "坦特坦特，搭個小帳篷。"
+ },
+ {
+  "slug": "map",
+  "ipa": "/mæp/",
+  "zh": "地图",
+  "zht": "地圖",
+  "emoji": "🗺️",
+  "scene": "harbor",
+  "distractors": [
+   "flag",
+   "envelope"
+  ],
+  "exampleEn": "Look at the map.",
+  "exampleZh": "看看地图。",
+  "exampleZht": "看看地圖。",
+  "phonics": "m-a-p",
+  "rhymes": [
+   "cap",
+   "nap",
+   "tap"
+  ],
+  "mnemonicZh": "麦普麦普，地图找宝藏。",
+  "mnemonicZht": "麥普麥普，地圖找寶藏。"
+ },
+ {
+  "slug": "watch",
+  "ipa": "/wɑːtʃ/",
+  "zh": "手表",
+  "zht": "手錶",
+  "emoji": "⌚",
+  "scene": "street",
+  "distractors": [
+   "lock",
+   "hat"
+  ],
+  "exampleEn": "Look at my watch.",
+  "exampleZh": "看我的手表。",
+  "exampleZht": "看我的手錶。",
+  "phonics": "w-a-tch",
+  "rhymes": [],
+  "mnemonicZh": "哇吃！手表滴答响。",
+  "mnemonicZht": "哇吃！手錶滴答響。"
+ },
+ {
+  "slug": "orange",
+  "ipa": "/ˈɔːrɪndʒ/",
+  "zh": "橙色",
+  "zht": "橙色",
+  "emoji": "🟠",
+  "scene": "desert",
+  "distractors": [
+   "yellow",
+   "red"
+  ],
+  "exampleEn": "The sky is orange.",
+  "exampleZh": "天空是橙色的。",
+  "exampleZht": "天空是橙色的。",
+  "phonics": "or-ange",
+  "rhymes": [],
+  "mnemonicZh": "奥瑞吉，橙色像夕阳。",
+  "mnemonicZht": "奧瑞吉，橙色像夕陽。"
+ },
+ {
+  "slug": "six",
+  "ipa": "/sɪks/",
+  "zh": "六",
+  "zht": "六",
+  "emoji": "6️⃣",
+  "scene": "sky",
+  "distractors": [
+   "five",
+   "seven"
+  ],
+  "exampleEn": "Six balloons fly.",
+  "exampleZh": "六个气球飞起来。",
+  "exampleZht": "六個氣球飛起來。",
+  "phonics": "s-i-x",
+  "rhymes": [
+   "mix",
+   "fix",
+   "sticks"
+  ],
+  "mnemonicZh": "塞克斯，六个小气球。",
+  "mnemonicZht": "塞克斯，六個小氣球。"
+ },
+ {
+  "slug": "envelope",
+  "ipa": "/ˈɛnvəloʊp/",
+  "zh": "信封",
+  "zht": "信封",
+  "emoji": "✉️",
+  "scene": "street",
+  "distractors": [
+   "gift",
+   "map"
+  ],
+  "exampleEn": "Open the envelope.",
+  "exampleZh": "打开信封。",
+  "exampleZht": "打開信封。",
+  "phonics": "en-ve-lope",
+  "rhymes": [],
+  "mnemonicZh": "安沃楼普，信封装好信。",
+  "mnemonicZht": "安沃樓普，信封裝好信。"
+ },
+ {
+  "slug": "ice",
+  "ipa": "/aɪs/",
+  "zh": "冰",
+  "zht": "冰",
+  "emoji": "🧊",
+  "scene": "arctic",
+  "distractors": [
+   "jar",
+   "zero"
+  ],
+  "exampleEn": "The ice is cold.",
+  "exampleZh": "冰很凉。",
+  "exampleZht": "冰很涼。",
+  "phonics": "i-ce",
+  "rhymes": [
+   "rice",
+   "mice",
+   "nice"
+  ],
+  "mnemonicZh": "爱斯爱斯，冰冰凉凉。",
+  "mnemonicZht": "愛斯愛斯，冰冰涼涼。"
+ },
+ {
+  "slug": "lock",
+  "ipa": "/lɑːk/",
+  "zh": "锁",
+  "zht": "鎖",
+  "emoji": "🔒",
+  "scene": "living",
+  "distractors": [
+   "watch",
+   "jar"
+  ],
+  "exampleEn": "Open the lock.",
+  "exampleZh": "打开锁。",
+  "exampleZht": "打開鎖。",
+  "phonics": "l-o-ck",
+  "rhymes": [
+   "sock",
+   "rock",
+   "clock"
+  ],
+  "mnemonicZh": "拉克拉克，锁好门。",
+  "mnemonicZht": "拉克拉克，鎖好門。"
+ },
+ {
+  "slug": "purple",
+  "ipa": "/ˈpɜːrpəl/",
+  "zh": "紫色",
+  "zht": "紫色",
+  "emoji": "🟣",
+  "scene": "night",
+  "distractors": [
+   "pink",
+   "blue"
+  ],
+  "exampleEn": "Purple is pretty.",
+  "exampleZh": "紫色真漂亮。",
+  "exampleZht": "紫色真漂亮。",
+  "phonics": "pur-ple",
+  "rhymes": [],
+  "mnemonicZh": "婆婆穿紫色衣服。",
+  "mnemonicZht": "婆婆穿紫色衣服。"
+ },
+ {
+  "slug": "seven",
+  "ipa": "/ˈsɛvən/",
+  "zh": "七",
+  "zht": "七",
+  "emoji": "7️⃣",
+  "scene": "space",
+  "distractors": [
+   "six",
+   "eight"
+  ],
+  "exampleEn": "Seven stars shine.",
+  "exampleZh": "七颗星星闪闪亮。",
+  "exampleZht": "七顆星星閃閃亮。",
+  "phonics": "sev-en",
+  "rhymes": [
+   "heaven",
+   "eleven"
+  ],
+  "mnemonicZh": "赛文数到七。",
+  "mnemonicZht": "賽文數到七。"
+ },
+ {
+  "slug": "violin",
+  "ipa": "/ˌvaɪəˈlɪn/",
+  "zh": "小提琴",
+  "zht": "小提琴",
+  "emoji": "🎻",
+  "scene": "stage",
+  "distractors": [
+   "piano",
+   "drum"
+  ],
+  "exampleEn": "Listen to the violin.",
+  "exampleZh": "听小提琴。",
+  "exampleZht": "聽小提琴。",
+  "phonics": "vi-o-lin",
+  "rhymes": [],
+  "mnemonicZh": "歪奥林拉小提琴。",
+  "mnemonicZht": "歪奧林拉小提琴。"
+ },
+ {
+  "slug": "jar",
+  "ipa": "/dʒɑːr/",
+  "zh": "罐子",
+  "zht": "罐子",
+  "emoji": "🫙",
+  "scene": "night",
+  "distractors": [
+   "lock",
+   "ice"
+  ],
+  "exampleEn": "The jar glows.",
+  "exampleZh": "罐子在发光。",
+  "exampleZht": "罐子在發光。",
+  "phonics": "j-ar",
+  "rhymes": [
+   "star",
+   "car",
+   "far"
+  ],
+  "mnemonicZh": "我家有个大罐子。",
+  "mnemonicZht": "我家有個大罐子。"
+ },
+ {
+  "slug": "net",
+  "ipa": "/nɛt/",
+  "zh": "网",
+  "zht": "網",
+  "emoji": "🥅",
+  "scene": "beach",
+  "distractors": [
+   "crab",
+   "boat"
+  ],
+  "exampleEn": "Catch it in the net!",
+  "exampleZh": "用网接住它！",
+  "exampleZht": "用網接住它！",
+  "phonics": "n-e-t",
+  "rhymes": [
+   "wet",
+   "pet",
+   "jet"
+  ],
+  "mnemonicZh": "耐特拿网捞小鱼。",
+  "mnemonicZht": "耐特拿網撈小魚。"
+ },
+ {
+  "slug": "white",
+  "ipa": "/waɪt/",
+  "zh": "白色",
+  "zht": "白色",
+  "emoji": "⚪",
+  "scene": "arctic",
+  "distractors": [
+   "black",
+   "blue"
+  ],
+  "exampleEn": "Snow is white.",
+  "exampleZh": "雪是白色的。",
+  "exampleZht": "雪是白色的。",
+  "phonics": "wh-i-te",
+  "rhymes": [
+   "kite",
+   "light",
+   "night"
+  ],
+  "mnemonicZh": "怀特爷爷白胡子。",
+  "mnemonicZht": "懷特爺爺白鬍子。"
+ },
+ {
+  "slug": "eight",
+  "ipa": "/eɪt/",
+  "zh": "八",
+  "zht": "八",
+  "emoji": "8️⃣",
+  "scene": "underwater",
+  "distractors": [
+   "seven",
+   "nine"
+  ],
+  "exampleEn": "An octopus has eight arms.",
+  "exampleZh": "章鱼有八只脚。",
+  "exampleZht": "章魚有八隻腳。",
+  "phonics": "eigh-t",
+  "rhymes": [
+   "gate",
+   "plate",
+   "late"
+  ],
+  "mnemonicZh": "诶特诶特，章鱼八只脚。",
+  "mnemonicZht": "誒特誒特，章魚八隻腳。"
+ },
+ {
+  "slug": "queen",
+  "ipa": "/kwiːn/",
+  "zh": "女王",
+  "zht": "女王",
+  "emoji": "👸",
+  "scene": "garden",
+  "distractors": [
+   "robot",
+   "hat"
+  ],
+  "exampleEn": "The queen smiles.",
+  "exampleZh": "女王笑了。",
+  "exampleZht": "女王笑了。",
+  "phonics": "qu-ee-n",
+  "rhymes": [
+   "green",
+   "bean"
+  ],
+  "mnemonicZh": "快因快因，女王来了！",
+  "mnemonicZht": "快因快因，女王來了！"
+ },
+ {
+  "slug": "x-ray",
+  "ipa": "/ˈɛksreɪ/",
+  "zh": "X光",
+  "zht": "X光",
+  "emoji": "🩻",
+  "scene": "classroom",
+  "distractors": [
+   "robot",
+   "watch"
+  ],
+  "exampleEn": "The x-ray shows bones.",
+  "exampleZh": "X光能看见骨头。",
+  "exampleZht": "X光能看見骨頭。",
+  "phonics": "x-ray",
+  "rhymes": [],
+  "mnemonicZh": "爱克斯瑞，看见骨头。",
+  "mnemonicZht": "愛克斯瑞，看見骨頭。"
+ },
+ {
+  "slug": "black",
+  "ipa": "/blæk/",
+  "zh": "黑色",
+  "zht": "黑色",
+  "emoji": "⚫",
+  "scene": "night",
+  "distractors": [
+   "white",
+   "brown"
+  ],
+  "exampleEn": "The night is black.",
+  "exampleZh": "夜晚是黑色的。",
+  "exampleZht": "夜晚是黑色的。",
+  "phonics": "bl-a-ck",
+  "rhymes": [
+   "back",
+   "snack"
+  ],
+  "mnemonicZh": "布莱克穿黑衣服。",
+  "mnemonicZht": "布萊克穿黑衣服。"
+ },
+ {
+  "slug": "nine",
+  "ipa": "/naɪn/",
+  "zh": "九",
+  "zht": "九",
+  "emoji": "9️⃣",
+  "scene": "forest",
+  "distractors": [
+   "eight",
+   "ten"
+  ],
+  "exampleEn": "Nine leaves fall.",
+  "exampleZh": "九片叶子落下。",
+  "exampleZht": "九片葉子落下。",
+  "phonics": "n-i-ne",
+  "rhymes": [
+   "line",
+   "fine",
+   "pine"
+  ],
+  "mnemonicZh": "耐恩数到九。",
+  "mnemonicZht": "耐恩數到九。"
+ },
+ {
+  "slug": "yo-yo",
+  "ipa": "/ˈjoʊjoʊ/",
+  "zh": "溜溜球",
+  "zht": "溜溜球",
+  "emoji": "🪀",
+  "scene": "playground",
+  "distractors": [
+   "kite",
+   "robot"
+  ],
+  "exampleEn": "My yo-yo goes up and down.",
+  "exampleZh": "我的溜溜球上上下下。",
+  "exampleZht": "我的溜溜球上上下下。",
+  "phonics": "yo-yo",
+  "rhymes": [],
+  "mnemonicZh": "哟哟哟哟，溜溜球上下跑。",
+  "mnemonicZht": "喲喲喲喲，溜溜球上下跑。"
+ },
+ {
+  "slug": "brown",
+  "ipa": "/braʊn/",
+  "zh": "棕色",
+  "zht": "棕色",
+  "emoji": "🟤",
+  "scene": "farm",
+  "distractors": [
+   "black",
+   "orange"
+  ],
+  "exampleEn": "The bear is brown.",
+  "exampleZh": "小熊是棕色的。",
+  "exampleZht": "小熊是棕色的。",
+  "phonics": "br-ow-n",
+  "rhymes": [
+   "town",
+   "down",
+   "clown"
+  ],
+  "mnemonicZh": "布朗小熊是棕色的。",
+  "mnemonicZht": "布朗小熊是棕色的。"
+ },
+ {
+  "slug": "ten",
+  "ipa": "/tɛn/",
+  "zh": "十",
+  "zht": "十",
+  "emoji": "🔟",
+  "scene": "stage",
+  "distractors": [
+   "nine",
+   "one"
+  ],
+  "exampleEn": "Count to ten!",
+  "exampleZh": "数到十！",
+  "exampleZht": "數到十！",
+  "phonics": "t-e-n",
+  "rhymes": [
+   "hen",
+   "pen",
+   "men"
+  ],
+  "mnemonicZh": "腾空跳十下！",
+  "mnemonicZht": "騰空跳十下！"
+ },
+ {
+  "slug": "zero",
+  "ipa": "/ˈzɪroʊ/",
+  "zh": "零",
+  "zht": "零",
+  "emoji": "0️⃣",
+  "scene": "space",
+  "distractors": [
+   "one",
+   "ten"
+  ],
+  "exampleEn": "Zero is round.",
+  "exampleZh": "零是圆的。",
+  "exampleZht": "零是圓的。",
+  "phonics": "ze-ro",
+  "rhymes": [
+   "hero"
+  ],
+  "mnemonicZh": "子肉圆圆，像个零。",
+  "mnemonicZht": "子肉圓圓，像個零。"
+ },
+ {
+  "slug": "apple",
+  "ipa": "/ˈæpəl/",
+  "zh": "苹果",
+  "zht": "蘋果",
+  "emoji": "🍎",
+  "scene": "orchard",
+  "distractors": [
+   "pear",
+   "peach"
+  ],
+  "exampleEn": "I eat an apple.",
+  "exampleZh": "我吃一个苹果。",
+  "exampleZht": "我吃一個蘋果。",
+  "phonics": "ap-ple",
+  "rhymes": [
+   "chapel",
+   "grapple"
+  ],
+  "mnemonicZh": "阿婆爱吃大苹果。",
+  "mnemonicZht": "阿婆愛吃大蘋果。"
+ },
+ {
+  "slug": "banana",
+  "ipa": "/bəˈnænə/",
+  "zh": "香蕉",
+  "zht": "香蕉",
+  "emoji": "🍌",
+  "scene": "jungle",
+  "distractors": [
+   "mango",
+   "pear"
+  ],
+  "exampleEn": "Monkeys love bananas.",
+  "exampleZh": "猴子爱香蕉。",
+  "exampleZht": "猴子愛香蕉。",
+  "phonics": "ba-na-na",
+  "rhymes": [],
+  "mnemonicZh": "猴子不拿拿，香蕉自己剥。",
+  "mnemonicZht": "猴子不拿拿，香蕉自己剝。"
+ },
+ {
+  "slug": "cake",
+  "ipa": "/keɪk/",
+  "zh": "蛋糕",
+  "zht": "蛋糕",
+  "emoji": "🍰",
+  "scene": "living",
+  "distractors": [
+   "cookie",
+   "pie"
+  ],
+  "exampleEn": "The cake is sweet.",
+  "exampleZh": "蛋糕甜甜的。",
+  "exampleZht": "蛋糕甜甜的。",
+  "phonics": "c-a-ke",
+  "rhymes": [
+   "bake",
+   "lake",
+   "make"
+  ],
+  "mnemonicZh": "凯克吃蛋糕，甜甜甜。",
+  "mnemonicZht": "凱克吃蛋糕，甜甜甜。"
+ },
+ {
+  "slug": "milk",
+  "ipa": "/mɪlk/",
+  "zh": "牛奶",
+  "zht": "牛奶",
+  "emoji": "🥛",
+  "scene": "farm",
+  "distractors": [
+   "juice",
+   "water"
+  ],
+  "exampleEn": "I drink milk.",
+  "exampleZh": "我喝牛奶。",
+  "exampleZht": "我喝牛奶。",
+  "phonics": "m-i-l-k",
+  "rhymes": [
+   "silk"
+  ],
+  "mnemonicZh": "米尔克喝牛奶长高高。",
+  "mnemonicZht": "米爾克喝牛奶長高高。"
+ },
+ {
+  "slug": "egg",
+  "ipa": "/ɛɡ/",
+  "zh": "鸡蛋",
+  "zht": "雞蛋",
+  "emoji": "🥚",
+  "scene": "farm",
+  "distractors": [
+   "bread",
+   "rice"
+  ],
+  "exampleEn": "The egg cracks.",
+  "exampleZh": "鸡蛋裂开了。",
+  "exampleZht": "雞蛋裂開了。",
+  "phonics": "e-gg",
+  "rhymes": [
+   "leg",
+   "peg",
+   "beg"
+  ],
+  "mnemonicZh": "爱格爱格，鸡蛋圆圆。",
+  "mnemonicZht": "愛格愛格，雞蛋圓圓。"
+ },
+ {
+  "slug": "carrot",
+  "ipa": "/ˈkærət/",
+  "zh": "胡萝卜",
+  "zht": "胡蘿蔔",
+  "emoji": "🥕",
+  "scene": "farm",
+  "distractors": [
+   "corn",
+   "potato"
+  ],
+  "exampleEn": "Rabbits eat carrots.",
+  "exampleZh": "兔子吃胡萝卜。",
+  "exampleZht": "兔子吃胡蘿蔔。",
+  "phonics": "car-rot",
+  "rhymes": [],
+  "mnemonicZh": "开瑞特，兔子爱萝卜。",
+  "mnemonicZht": "開瑞特，兔子愛蘿蔔。"
+ },
+ {
+  "slug": "cookie",
+  "ipa": "/ˈkʊki/",
+  "zh": "饼干",
+  "zht": "餅乾",
+  "emoji": "🍪",
+  "scene": "kitchen",
+  "distractors": [
+   "cake",
+   "candy"
+  ],
+  "exampleEn": "One cookie for me!",
+  "exampleZh": "给我一块饼干！",
+  "exampleZht": "給我一塊餅乾！",
+  "phonics": "coo-kie",
+  "rhymes": [
+   "rookie"
+  ],
+  "mnemonicZh": "酷奇酷奇，饼干好酷！",
+  "mnemonicZht": "酷奇酷奇，餅乾好酷！"
+ },
+ {
+  "slug": "pear",
+  "ipa": "/pɛr/",
+  "zh": "梨",
+  "zht": "梨",
+  "emoji": "🍐",
+  "scene": "orchard",
+  "distractors": [
+   "apple",
+   "peach"
+  ],
+  "exampleEn": "The pear is sweet.",
+  "exampleZh": "梨很甜。",
+  "exampleZht": "梨很甜。",
+  "phonics": "p-ear",
+  "rhymes": [
+   "bear",
+   "chair",
+   "hair"
+  ],
+  "mnemonicZh": "拍尔拍尔，梨子甜甜。",
+  "mnemonicZht": "拍爾拍爾，梨子甜甜。"
+ },
+ {
+  "slug": "grape",
+  "ipa": "/ɡreɪp/",
+  "zh": "葡萄",
+  "zht": "葡萄",
+  "emoji": "🍇",
+  "scene": "market",
+  "distractors": [
+   "cherry",
+   "kiwi"
+  ],
+  "exampleEn": "I like grapes.",
+  "exampleZh": "我喜欢葡萄。",
+  "exampleZht": "我喜歡葡萄。",
+  "phonics": "gr-a-pe",
+  "rhymes": [
+   "tape",
+   "cape"
+  ],
+  "mnemonicZh": "格瑞普，一串紫葡萄。",
+  "mnemonicZht": "格瑞普，一串紫葡萄。"
+ },
+ {
+  "slug": "lemon",
+  "ipa": "/ˈlɛmən/",
+  "zh": "柠檬",
+  "zht": "檸檬",
+  "emoji": "🍋",
+  "scene": "kitchen",
+  "distractors": [
+   "mango",
+   "pear"
+  ],
+  "exampleEn": "The lemon is sour!",
+  "exampleZh": "柠檬好酸！",
+  "exampleZht": "檸檬好酸！",
+  "phonics": "lem-on",
+  "rhymes": [],
+  "mnemonicZh": "柠檬好酸，来猛了！",
+  "mnemonicZht": "檸檬好酸，來猛了！"
+ },
+ {
+  "slug": "bread",
+  "ipa": "/brɛd/",
+  "zh": "面包",
+  "zht": "麵包",
+  "emoji": "🍞",
+  "scene": "kitchen",
+  "distractors": [
+   "cake",
+   "butter"
+  ],
+  "exampleEn": "Warm bread, yum!",
+  "exampleZh": "热乎乎的面包，好吃！",
+  "exampleZht": "熱呼呼的麵包，好吃！",
+  "phonics": "br-ea-d",
+  "rhymes": [
+   "bed",
+   "red"
+  ],
+  "mnemonicZh": "不瑞德，早餐吃面包。",
+  "mnemonicZht": "不瑞德，早餐吃麵包。"
+ },
+ {
+  "slug": "pizza",
+  "ipa": "/ˈpiːtsə/",
+  "zh": "披萨",
+  "zht": "披薩",
+  "emoji": "🍕",
+  "scene": "kitchen",
+  "distractors": [
+   "burger",
+   "pie"
+  ],
+  "exampleEn": "Pizza is hot.",
+  "exampleZh": "披萨很烫。",
+  "exampleZht": "披薩很燙。",
+  "phonics": "piz-za",
+  "rhymes": [],
+  "mnemonicZh": "皮萨皮萨，香喷喷。",
+  "mnemonicZht": "皮薩皮薩，香噴噴。"
+ },
+ {
+  "slug": "water",
+  "ipa": "/ˈwɔːtər/",
+  "zh": "水",
+  "zht": "水",
+  "emoji": "💧",
+  "scene": "track",
+  "distractors": [
+   "milk",
+   "juice"
+  ],
+  "exampleEn": "I drink water.",
+  "exampleZh": "我喝水。",
+  "exampleZht": "我喝水。",
+  "phonics": "wa-ter",
+  "rhymes": [],
+  "mnemonicZh": "沃特沃特，多喝水。",
+  "mnemonicZht": "沃特沃特，多喝水。"
+ },
+ {
+  "slug": "juice",
+  "ipa": "/dʒuːs/",
+  "zh": "果汁",
+  "zht": "果汁",
+  "emoji": "🧃",
+  "scene": "picnic",
+  "distractors": [
+   "milk",
+   "tea"
+  ],
+  "exampleEn": "Orange juice, please.",
+  "exampleZh": "请给我橙汁。",
+  "exampleZht": "請給我柳橙汁。",
+  "phonics": "j-ui-ce",
+  "rhymes": [
+   "goose",
+   "moose"
+  ],
+  "mnemonicZh": "久斯久斯，果汁甜甜。",
+  "mnemonicZht": "久斯久斯，果汁甜甜。"
+ },
+ {
+  "slug": "peach",
+  "ipa": "/piːtʃ/",
+  "zh": "桃子",
+  "zht": "桃子",
+  "emoji": "🍑",
+  "scene": "orchard",
+  "distractors": [
+   "apple",
+   "pear"
+  ],
+  "exampleEn": "The peach is soft.",
+  "exampleZh": "桃子软软的。",
+  "exampleZht": "桃子軟軟的。",
+  "phonics": "p-ea-ch",
+  "rhymes": [
+   "beach",
+   "teach"
+  ],
+  "mnemonicZh": "皮吃皮吃，桃子剥皮吃。",
+  "mnemonicZht": "皮吃皮吃，桃子剝皮吃。"
+ },
+ {
+  "slug": "cherry",
+  "ipa": "/ˈtʃɛri/",
+  "zh": "樱桃",
+  "zht": "櫻桃",
+  "emoji": "🍒",
+  "scene": "picnic",
+  "distractors": [
+   "grape",
+   "strawberry"
+  ],
+  "exampleEn": "Two red cherries.",
+  "exampleZh": "两颗红樱桃。",
+  "exampleZht": "兩顆紅櫻桃。",
+  "phonics": "cher-ry",
+  "rhymes": [
+   "berry",
+   "merry"
+  ],
+  "mnemonicZh": "切瑞切瑞，樱桃红红。",
+  "mnemonicZht": "切瑞切瑞，櫻桃紅紅。"
+ },
+ {
+  "slug": "corn",
+  "ipa": "/kɔːrn/",
+  "zh": "玉米",
+  "zht": "玉米",
+  "emoji": "🌽",
+  "scene": "farm",
+  "distractors": [
+   "carrot",
+   "potato"
+  ],
+  "exampleEn": "Corn is yellow.",
+  "exampleZh": "玉米是黄色的。",
+  "exampleZht": "玉米是黃色的。",
+  "phonics": "c-or-n",
+  "rhymes": [
+   "horn",
+   "born"
+  ],
+  "mnemonicZh": "孔孔玉米粒，黄澄澄。",
+  "mnemonicZht": "孔孔玉米粒，黃澄澄。"
+ },
+ {
+  "slug": "tomato",
+  "ipa": "/təˈmeɪtoʊ/",
+  "zh": "番茄",
+  "zht": "番茄",
+  "emoji": "🍅",
+  "scene": "garden",
+  "distractors": [
+   "apple",
+   "cherry"
+  ],
+  "exampleEn": "The tomato is red.",
+  "exampleZh": "番茄是红色的。",
+  "exampleZht": "番茄是紅色的。",
+  "phonics": "to-ma-to",
+  "rhymes": [],
+  "mnemonicZh": "特妹透爱吃番茄。",
+  "mnemonicZht": "特妹透愛吃番茄。"
+ },
+ {
+  "slug": "rice",
+  "ipa": "/raɪs/",
+  "zh": "米饭",
+  "zht": "米飯",
+  "emoji": "🍚",
+  "scene": "kitchen",
+  "distractors": [
+   "noodles",
+   "soup"
+  ],
+  "exampleEn": "I eat rice.",
+  "exampleZh": "我吃米饭。",
+  "exampleZht": "我吃米飯。",
+  "phonics": "r-i-ce",
+  "rhymes": [
+   "ice",
+   "mice",
+   "nice"
+  ],
+  "mnemonicZh": "赖斯赖斯，香香米饭。",
+  "mnemonicZht": "賴斯賴斯，香香米飯。"
+ },
+ {
+  "slug": "soup",
+  "ipa": "/suːp/",
+  "zh": "汤",
+  "zht": "湯",
+  "emoji": "🍲",
+  "scene": "kitchen",
+  "distractors": [
+   "rice",
+   "tea"
+  ],
+  "exampleEn": "The soup is hot.",
+  "exampleZh": "汤很烫。",
+  "exampleZht": "湯很燙。",
+  "phonics": "s-ou-p",
+  "rhymes": [
+   "hoop",
+   "loop"
+  ],
+  "mnemonicZh": "苏普苏普，热汤暖暖。",
+  "mnemonicZht": "蘇普蘇普，熱湯暖暖。"
+ },
+ {
+  "slug": "candy",
+  "ipa": "/ˈkændi/",
+  "zh": "糖果",
+  "zht": "糖果",
+  "emoji": "🍬",
+  "scene": "market",
+  "distractors": [
+   "lollipop",
+   "cookie"
+  ],
+  "exampleEn": "A candy for you.",
+  "exampleZh": "给你一颗糖。",
+  "exampleZht": "給你一顆糖。",
+  "phonics": "can-dy",
+  "rhymes": [
+   "sandy",
+   "handy"
+  ],
+  "mnemonicZh": "坎迪坎迪，糖果甜甜。",
+  "mnemonicZht": "坎迪坎迪，糖果甜甜。"
+ },
+ {
+  "slug": "strawberry",
+  "ipa": "/ˈstrɔːbɛri/",
+  "zh": "草莓",
+  "zht": "草莓",
+  "emoji": "🍓",
+  "scene": "garden",
+  "distractors": [
+   "cherry",
+   "tomato"
+  ],
+  "exampleEn": "Strawberries are red.",
+  "exampleZh": "草莓是红色的。",
+  "exampleZht": "草莓是紅色的。",
+  "phonics": "straw-ber-ry",
+  "rhymes": [],
+  "mnemonicZh": "斯坠贝瑞，草莓甜又红。",
+  "mnemonicZht": "斯墜貝瑞，草莓甜又紅。"
+ },
+ {
+  "slug": "watermelon",
+  "ipa": "/ˈwɔːtərmɛlən/",
+  "zh": "西瓜",
+  "zht": "西瓜",
+  "emoji": "🍉",
+  "scene": "beach",
+  "distractors": [
+   "coconut",
+   "pineapple"
+  ],
+  "exampleEn": "Watermelon is juicy.",
+  "exampleZh": "西瓜汁多多。",
+  "exampleZht": "西瓜汁多多。",
+  "phonics": "wa-ter-mel-on",
+  "rhymes": [],
+  "mnemonicZh": "沃特麦隆，西瓜大又圆。",
+  "mnemonicZht": "沃特麥隆，西瓜大又圓。"
+ },
+ {
+  "slug": "potato",
+  "ipa": "/pəˈteɪtoʊ/",
+  "zh": "土豆",
+  "zht": "馬鈴薯",
+  "emoji": "🥔",
+  "scene": "farm",
+  "distractors": [
+   "carrot",
+   "onion"
+  ],
+  "exampleEn": "A big potato.",
+  "exampleZh": "一个大土豆。",
+  "exampleZht": "一個大馬鈴薯。",
+  "phonics": "po-ta-to",
+  "rhymes": [],
+  "mnemonicZh": "破忒头，土豆圆滚滚。",
+  "mnemonicZht": "破忒頭，馬鈴薯圓滾滾。"
+ },
+ {
+  "slug": "cheese",
+  "ipa": "/tʃiːz/",
+  "zh": "奶酪",
+  "zht": "起司",
+  "emoji": "🧀",
+  "scene": "kitchen",
+  "distractors": [
+   "butter",
+   "bread"
+  ],
+  "exampleEn": "Mice like cheese.",
+  "exampleZh": "老鼠喜欢奶酪。",
+  "exampleZht": "老鼠喜歡起司。",
+  "phonics": "ch-ee-se",
+  "rhymes": [
+   "peas",
+   "bees",
+   "knees"
+  ],
+  "mnemonicZh": "起司起司，拍照笑一笑！",
+  "mnemonicZht": "起司起司，拍照笑一笑！"
+ },
+ {
+  "slug": "honey",
+  "ipa": "/ˈhʌni/",
+  "zh": "蜂蜜",
+  "zht": "蜂蜜",
+  "emoji": "🍯",
+  "scene": "forest",
+  "distractors": [
+   "butter",
+   "juice"
+  ],
+  "exampleEn": "Bees make honey.",
+  "exampleZh": "蜜蜂酿蜂蜜。",
+  "exampleZht": "蜜蜂釀蜂蜜。",
+  "phonics": "hon-ey",
+  "rhymes": [
+   "bunny",
+   "funny",
+   "money"
+  ],
+  "mnemonicZh": "哈尼哈尼，蜂蜜甜甜。",
+  "mnemonicZht": "哈尼哈尼，蜂蜜甜甜。"
+ },
+ {
+  "slug": "noodles",
+  "ipa": "/ˈnuːdəlz/",
+  "zh": "面条",
+  "zht": "麵條",
+  "emoji": "🍜",
+  "scene": "kitchen",
+  "distractors": [
+   "rice",
+   "soup"
+  ],
+  "exampleEn": "Long, long noodles!",
+  "exampleZh": "长长的面条！",
+  "exampleZht": "長長的麵條！",
+  "phonics": "noo-dles",
+  "rhymes": [
+   "poodles"
+  ],
+  "mnemonicZh": "努斗斯，面条长又长。",
+  "mnemonicZht": "努鬥斯，麵條長又長。"
+ },
+ {
+  "slug": "donut",
+  "ipa": "/ˈdoʊnʌt/",
+  "zh": "甜甜圈",
+  "zht": "甜甜圈",
+  "emoji": "🍩",
+  "scene": "kitchen",
+  "distractors": [
+   "cookie",
+   "cake"
+  ],
+  "exampleEn": "The donut is round.",
+  "exampleZh": "甜甜圈圆圆的。",
+  "exampleZht": "甜甜圈圓圓的。",
+  "phonics": "do-nut",
+  "rhymes": [],
+  "mnemonicZh": "都那特，甜甜圈有个洞。",
+  "mnemonicZht": "都那特，甜甜圈有個洞。"
+ },
+ {
+  "slug": "mango",
+  "ipa": "/ˈmæŋɡoʊ/",
+  "zh": "芒果",
+  "zht": "芒果",
+  "emoji": "🥭",
+  "scene": "jungle",
+  "distractors": [
+   "banana",
+   "peach"
+  ],
+  "exampleEn": "The mango is sweet.",
+  "exampleZh": "芒果很甜。",
+  "exampleZht": "芒果很甜。",
+  "phonics": "man-go",
+  "rhymes": [],
+  "mnemonicZh": "芒果芒果，英文也叫芒果！",
+  "mnemonicZht": "芒果芒果，英文也叫芒果！"
+ },
+ {
+  "slug": "pineapple",
+  "ipa": "/ˈpaɪnæpəl/",
+  "zh": "菠萝",
+  "zht": "鳳梨",
+  "emoji": "🍍",
+  "scene": "beach",
+  "distractors": [
+   "coconut",
+   "mango"
+  ],
+  "exampleEn": "The pineapple has a crown.",
+  "exampleZh": "菠萝戴着皇冠。",
+  "exampleZht": "鳳梨戴著皇冠。",
+  "phonics": "pine-ap-ple",
+  "rhymes": [],
+  "mnemonicZh": "派那婆，菠萝戴皇冠。",
+  "mnemonicZht": "派那婆，鳳梨戴皇冠。"
+ },
+ {
+  "slug": "broccoli",
+  "ipa": "/ˈbrɑːkəli/",
+  "zh": "西兰花",
+  "zht": "花椰菜",
+  "emoji": "🥦",
+  "scene": "garden",
+  "distractors": [
+   "pepper",
+   "salad"
+  ],
+  "exampleEn": "Broccoli is a little tree.",
+  "exampleZh": "西兰花像小树。",
+  "exampleZht": "花椰菜像小樹。",
+  "phonics": "broc-co-li",
+  "rhymes": [],
+  "mnemonicZh": "不拉可利，西兰花像小树。",
+  "mnemonicZht": "不拉可利，花椰菜像小樹。"
+ },
+ {
+  "slug": "mushroom",
+  "ipa": "/ˈmʌʃruːm/",
+  "zh": "蘑菇",
+  "zht": "蘑菇",
+  "emoji": "🍄",
+  "scene": "forest",
+  "distractors": [
+   "onion",
+   "broccoli"
+  ],
+  "exampleEn": "A mushroom pops up.",
+  "exampleZh": "冒出一朵蘑菇。",
+  "exampleZht": "冒出一朵蘑菇。",
+  "phonics": "mush-room",
+  "rhymes": [],
+  "mnemonicZh": "妈施如姆，蘑菇撑小伞。",
+  "mnemonicZht": "媽施如姆，蘑菇撐小傘。"
+ },
+ {
+  "slug": "burger",
+  "ipa": "/ˈbɜːrɡər/",
+  "zh": "汉堡",
+  "zht": "漢堡",
+  "emoji": "🍔",
+  "scene": "street",
+  "distractors": [
+   "sandwich",
+   "pizza"
+  ],
+  "exampleEn": "A big burger!",
+  "exampleZh": "一个大汉堡！",
+  "exampleZht": "一個大漢堡！",
+  "phonics": "bur-ger",
+  "rhymes": [],
+  "mnemonicZh": "拨个汉堡给我吃。",
+  "mnemonicZht": "撥個漢堡給我吃。"
+ },
+ {
+  "slug": "sandwich",
+  "ipa": "/ˈsænwɪtʃ/",
+  "zh": "三明治",
+  "zht": "三明治",
+  "emoji": "🥪",
+  "scene": "picnic",
+  "distractors": [
+   "burger",
+   "bread"
+  ],
+  "exampleEn": "I make a sandwich.",
+  "exampleZh": "我做三明治。",
+  "exampleZht": "我做三明治。",
+  "phonics": "sand-wich",
+  "rhymes": [],
+  "mnemonicZh": "三维奇，三明治叠三层。",
+  "mnemonicZht": "三維奇，三明治疊三層。"
+ },
+ {
+  "slug": "tea",
+  "ipa": "/tiː/",
+  "zh": "茶",
+  "zht": "茶",
+  "emoji": "🍵",
+  "scene": "garden",
+  "distractors": [
+   "milk",
+   "juice"
+  ],
+  "exampleEn": "Grandma drinks tea.",
+  "exampleZh": "奶奶喝茶。",
+  "exampleZht": "奶奶喝茶。",
+  "phonics": "t-ea",
+  "rhymes": [
+   "bee",
+   "tree",
+   "see"
+  ],
+  "mnemonicZh": "踢踢球，喝口茶。",
+  "mnemonicZht": "踢踢球，喝口茶。"
+ },
+ {
+  "slug": "coconut",
+  "ipa": "/ˈkoʊkənʌt/",
+  "zh": "椰子",
+  "zht": "椰子",
+  "emoji": "🥥",
+  "scene": "beach",
+  "distractors": [
+   "pineapple",
+   "mango"
+  ],
+  "exampleEn": "The coconut falls down.",
+  "exampleZh": "椰子掉下来了。",
+  "exampleZht": "椰子掉下來了。",
+  "phonics": "co-co-nut",
+  "rhymes": [],
+  "mnemonicZh": "扣扣纳特，椰子硬邦邦。",
+  "mnemonicZht": "扣扣納特，椰子硬邦邦。"
+ },
+ {
+  "slug": "kiwi",
+  "ipa": "/ˈkiːwi/",
+  "zh": "猕猴桃",
+  "zht": "奇異果",
+  "emoji": "🥝",
+  "scene": "market",
+  "distractors": [
+   "grape",
+   "pear"
+  ],
+  "exampleEn": "The kiwi is green inside.",
+  "exampleZh": "猕猴桃里面是绿的。",
+  "exampleZht": "奇異果裡面是綠的。",
+  "phonics": "ki-wi",
+  "rhymes": [],
+  "mnemonicZh": "奇异奇异，猕猴桃毛茸茸。",
+  "mnemonicZht": "奇異奇異，奇異果毛茸茸。"
+ },
+ {
+  "slug": "onion",
+  "ipa": "/ˈʌnjən/",
+  "zh": "洋葱",
+  "zht": "洋蔥",
+  "emoji": "🧅",
+  "scene": "kitchen",
+  "distractors": [
+   "potato",
+   "pepper"
+  ],
+  "exampleEn": "The onion makes me cry.",
+  "exampleZh": "洋葱让我流泪。",
+  "exampleZht": "洋蔥讓我流淚。",
+  "phonics": "on-ion",
+  "rhymes": [],
+  "mnemonicZh": "阿念切洋葱，眼泪流。",
+  "mnemonicZht": "阿念切洋蔥，眼淚流。"
+ },
+ {
+  "slug": "pepper",
+  "ipa": "/ˈpɛpər/",
+  "zh": "甜椒",
+  "zht": "甜椒",
+  "emoji": "🫑",
+  "scene": "kitchen",
+  "distractors": [
+   "broccoli",
+   "onion"
+  ],
+  "exampleEn": "A green pepper.",
+  "exampleZh": "一个青椒。",
+  "exampleZht": "一個青椒。",
+  "phonics": "pep-per",
+  "rhymes": [],
+  "mnemonicZh": "派泼派泼，甜椒脆脆。",
+  "mnemonicZht": "派潑派潑，甜椒脆脆。"
+ },
+ {
+  "slug": "butter",
+  "ipa": "/ˈbʌtər/",
+  "zh": "黄油",
+  "zht": "奶油",
+  "emoji": "🧈",
+  "scene": "kitchen",
+  "distractors": [
+   "cheese",
+   "bread"
+  ],
+  "exampleEn": "Butter on bread.",
+  "exampleZh": "面包抹黄油。",
+  "exampleZht": "麵包抹奶油。",
+  "phonics": "but-ter",
+  "rhymes": [
+   "cutter",
+   "flutter"
+  ],
+  "mnemonicZh": "巴特抹黄油，香又滑。",
+  "mnemonicZht": "巴特抹奶油，香又滑。"
+ },
+ {
+  "slug": "fries",
+  "ipa": "/fraɪz/",
+  "zh": "薯条",
+  "zht": "薯條",
+  "emoji": "🍟",
+  "scene": "street",
+  "distractors": [
+   "burger",
+   "potato"
+  ],
+  "exampleEn": "Hot fries!",
+  "exampleZh": "热薯条！",
+  "exampleZht": "熱薯條！",
+  "phonics": "fr-ie-s",
+  "rhymes": [
+   "eyes",
+   "pies",
+   "flies"
+  ],
+  "mnemonicZh": "福来斯，薯条脆脆。",
+  "mnemonicZht": "福來斯，薯條脆脆。"
+ },
+ {
+  "slug": "meat",
+  "ipa": "/miːt/",
+  "zh": "肉",
+  "zht": "肉",
+  "emoji": "🍖",
+  "scene": "picnic",
+  "distractors": [
+   "fries",
+   "burger"
+  ],
+  "exampleEn": "Dad cooks meat.",
+  "exampleZh": "爸爸烤肉。",
+  "exampleZht": "爸爸烤肉。",
+  "phonics": "m-ea-t",
+  "rhymes": [
+   "feet",
+   "sweet",
+   "eat"
+  ],
+  "mnemonicZh": "米特米特，吃肉长力气。",
+  "mnemonicZht": "米特米特，吃肉長力氣。"
+ },
+ {
+  "slug": "salad",
+  "ipa": "/ˈsæləd/",
+  "zh": "沙拉",
+  "zht": "沙拉",
+  "emoji": "🥗",
+  "scene": "garden",
+  "distractors": [
+   "broccoli",
+   "soup"
+  ],
+  "exampleEn": "A green salad.",
+  "exampleZh": "一盘绿沙拉。",
+  "exampleZht": "一盤綠沙拉。",
+  "phonics": "sal-ad",
+  "rhymes": [],
+  "mnemonicZh": "沙拉沙拉，英文也叫沙拉！",
+  "mnemonicZht": "沙拉沙拉，英文也叫沙拉！"
+ },
+ {
+  "slug": "popcorn",
+  "ipa": "/ˈpɑːpkɔːrn/",
+  "zh": "爆米花",
+  "zht": "爆米花",
+  "emoji": "🍿",
+  "scene": "stage",
+  "distractors": [
+   "corn",
+   "candy"
+  ],
+  "exampleEn": "Pop, pop, popcorn!",
+  "exampleZh": "砰砰，爆米花！",
+  "exampleZht": "砰砰，爆米花！",
+  "phonics": "pop-corn",
+  "rhymes": [],
+  "mnemonicZh": "泡泡康，爆米花砰砰响。",
+  "mnemonicZht": "泡泡康，爆米花砰砰響。"
+ },
+ {
+  "slug": "chocolate",
+  "ipa": "/ˈtʃɑːklət/",
+  "zh": "巧克力",
+  "zht": "巧克力",
+  "emoji": "🍫",
+  "scene": "living",
+  "distractors": [
+   "candy",
+   "cookie"
+  ],
+  "exampleEn": "I love chocolate.",
+  "exampleZh": "我爱巧克力。",
+  "exampleZht": "我愛巧克力。",
+  "phonics": "choc-o-late",
+  "rhymes": [],
+  "mnemonicZh": "巧克力巧克力，英文也像它！",
+  "mnemonicZht": "巧克力巧克力，英文也像它！"
+ },
+ {
+  "slug": "pie",
+  "ipa": "/paɪ/",
+  "zh": "派",
+  "zht": "派",
+  "emoji": "🥧",
+  "scene": "orchard",
+  "distractors": [
+   "cake",
+   "pizza"
+  ],
+  "exampleEn": "Apple pie, yum!",
+  "exampleZh": "苹果派，好吃！",
+  "exampleZht": "蘋果派，好吃！",
+  "phonics": "p-ie",
+  "rhymes": [
+   "sky",
+   "fly",
+   "eye"
+  ],
+  "mnemonicZh": "派派派，苹果派香香。",
+  "mnemonicZht": "派派派，蘋果派香香。"
+ },
+ {
+  "slug": "dumpling",
+  "ipa": "/ˈdʌmplɪŋ/",
+  "zh": "饺子",
+  "zht": "餃子",
+  "emoji": "🥟",
+  "scene": "kitchen",
+  "distractors": [
+   "noodles",
+   "rice"
+  ],
+  "exampleEn": "Grandma makes dumplings.",
+  "exampleZh": "奶奶包饺子。",
+  "exampleZht": "奶奶包餃子。",
+  "phonics": "dump-ling",
+  "rhymes": [],
+  "mnemonicZh": "当普林，奶奶包饺子。",
+  "mnemonicZht": "當普林，奶奶包餃子。"
+ },
+ {
+  "slug": "pancake",
+  "ipa": "/ˈpænkeɪk/",
+  "zh": "煎饼",
+  "zht": "鬆餅",
+  "emoji": "🥞",
+  "scene": "kitchen",
+  "distractors": [
+   "bread",
+   "cake"
+  ],
+  "exampleEn": "Flip the pancake!",
+  "exampleZh": "翻煎饼！",
+  "exampleZht": "翻鬆餅！",
+  "phonics": "pan-cake",
+  "rhymes": [],
+  "mnemonicZh": "盼凯克，煎饼翻一翻。",
+  "mnemonicZht": "盼凱克，鬆餅翻一翻。"
+ },
+ {
+  "slug": "lollipop",
+  "ipa": "/ˈlɑːlipɑːp/",
+  "zh": "棒棒糖",
+  "zht": "棒棒糖",
+  "emoji": "🍭",
+  "scene": "playground",
+  "distractors": [
+   "candy",
+   "donut"
+  ],
+  "exampleEn": "A big lollipop!",
+  "exampleZh": "一根大棒棒糖！",
+  "exampleZht": "一根大棒棒糖！",
+  "phonics": "lol-li-pop",
+  "rhymes": [],
+  "mnemonicZh": "拉力棒，棒棒糖舔一舔。",
+  "mnemonicZht": "拉力棒，棒棒糖舔一舔。"
+ },
+ {
+  "slug": "spoon",
+  "ipa": "/spuːn/",
+  "zh": "勺子",
+  "zht": "湯匙",
+  "emoji": "🥄",
+  "scene": "kitchen",
+  "distractors": [
+   "bowl",
+   "cookie"
+  ],
+  "exampleEn": "Use a spoon.",
+  "exampleZh": "用勺子。",
+  "exampleZht": "用湯匙。",
+  "phonics": "sp-oo-n",
+  "rhymes": [
+   "moon",
+   "soon",
+   "noon"
+  ],
+  "mnemonicZh": "斯普恩，勺子舀汤喝。",
+  "mnemonicZht": "斯普恩，湯匙舀湯喝。"
+ },
+ {
+  "slug": "bowl",
+  "ipa": "/boʊl/",
+  "zh": "碗",
+  "zht": "碗",
+  "emoji": "🥣",
+  "scene": "kitchen",
+  "distractors": [
+   "spoon",
+   "soup"
+  ],
+  "exampleEn": "A bowl of rice.",
+  "exampleZh": "一碗米饭。",
+  "exampleZht": "一碗米飯。",
+  "phonics": "b-ow-l",
+  "rhymes": [
+   "hole",
+   "roll"
+  ],
+  "mnemonicZh": "播一播，碗里装米饭。",
+  "mnemonicZht": "播一播，碗裡裝米飯。"
+ },
+ {
+  "slug": "yummy",
+  "ipa": "/ˈjʌmi/",
+  "zh": "好吃",
+  "zht": "好吃",
+  "emoji": "😋",
+  "scene": "picnic",
+  "distractors": [
+   "cake",
+   "candy"
+  ],
+  "exampleEn": "It is yummy!",
+  "exampleZh": "真好吃！",
+  "exampleZht": "真好吃！",
+  "phonics": "yum-my",
+  "rhymes": [
+   "tummy",
+   "mummy"
+  ],
+  "mnemonicZh": "呀米呀米，真好吃！",
+  "mnemonicZht": "呀米呀米，真好吃！"
+ },
+ {
+  "slug": "cat",
+  "ipa": "/kæt/",
+  "zh": "小猫",
+  "zht": "小貓",
+  "emoji": "🐱",
+  "scene": "garden",
+  "distractors": [
+   "dog",
+   "mouse"
+  ],
+  "exampleEn": "The cat jumps!",
+  "exampleZh": "小猫跳起来！",
+  "exampleZht": "小貓跳起來！",
+  "phonics": "c-a-t",
+  "rhymes": [
+   "hat",
+   "bat",
+   "mat"
+  ],
+  "mnemonicZh": "开特开特，小猫喵喵。",
+  "mnemonicZht": "開特開特，小貓喵喵。"
+ },
+ {
+  "slug": "dog",
+  "ipa": "/dɔːɡ/",
+  "zh": "小狗",
+  "zht": "小狗",
+  "emoji": "🐶",
+  "scene": "playground",
+  "distractors": [
+   "cat",
+   "fox"
+  ],
+  "exampleEn": "My dog can run.",
+  "exampleZh": "我的小狗会跑。",
+  "exampleZht": "我的小狗會跑。",
+  "phonics": "d-o-g",
+  "rhymes": [
+   "frog",
+   "log",
+   "fog"
+  ],
+  "mnemonicZh": "多格多格，小狗汪汪。",
+  "mnemonicZht": "多格多格，小狗汪汪。"
+ },
+ {
+  "slug": "duck",
+  "ipa": "/dʌk/",
+  "zh": "鸭子",
+  "zht": "鴨子",
+  "emoji": "🦆",
+  "scene": "pond",
+  "distractors": [
+   "swan",
+   "chicken"
+  ],
+  "exampleEn": "The duck says quack.",
+  "exampleZh": "鸭子嘎嘎叫。",
+  "exampleZht": "鴨子嘎嘎叫。",
+  "phonics": "d-u-ck",
+  "rhymes": [
+   "truck",
+   "luck"
+  ],
+  "mnemonicZh": "大克大克，鸭子嘎嘎。",
+  "mnemonicZht": "大克大克，鴨子嘎嘎。"
+ },
+ {
+  "slug": "pig",
+  "ipa": "/pɪɡ/",
+  "zh": "小猪",
+  "zht": "小豬",
+  "emoji": "🐷",
+  "scene": "farm",
+  "distractors": [
+   "cow",
+   "sheep"
+  ],
+  "exampleEn": "The pig likes mud.",
+  "exampleZh": "小猪喜欢泥巴。",
+  "exampleZht": "小豬喜歡泥巴。",
+  "phonics": "p-i-g",
+  "rhymes": [
+   "big",
+   "dig",
+   "wig"
+  ],
+  "mnemonicZh": "皮格皮格，小猪哼哼。",
+  "mnemonicZht": "皮格皮格，小豬哼哼。"
+ },
+ {
+  "slug": "cow",
+  "ipa": "/kaʊ/",
+  "zh": "奶牛",
+  "zht": "乳牛",
+  "emoji": "🐮",
+  "scene": "farm",
+  "distractors": [
+   "pig",
+   "horse"
+  ],
+  "exampleEn": "The cow says moo.",
+  "exampleZh": "奶牛哞哞叫。",
+  "exampleZht": "乳牛哞哞叫。",
+  "phonics": "c-ow",
+  "rhymes": [
+   "now",
+   "how",
+   "wow"
+  ],
+  "mnemonicZh": "考考你，奶牛怎么叫？哞！",
+  "mnemonicZht": "考考你，乳牛怎麼叫？哞！"
+ },
+ {
+  "slug": "fish",
+  "ipa": "/fɪʃ/",
+  "zh": "鱼",
+  "zht": "魚",
+  "emoji": "🐟",
+  "scene": "pond",
+  "distractors": [
+   "shark",
+   "whale"
+  ],
+  "exampleEn": "The fish can swim.",
+  "exampleZh": "鱼会游泳。",
+  "exampleZht": "魚會游泳。",
+  "phonics": "f-i-sh",
+  "rhymes": [
+   "dish",
+   "wish"
+  ],
+  "mnemonicZh": "非师非师，小鱼游游。",
+  "mnemonicZht": "非師非師，小魚游游。"
+ },
+ {
+  "slug": "bird",
+  "ipa": "/bɜːrd/",
+  "zh": "小鸟",
+  "zht": "小鳥",
+  "emoji": "🐦",
+  "scene": "sky",
+  "distractors": [
+   "owl",
+   "parrot"
+  ],
+  "exampleEn": "The bird sings.",
+  "exampleZh": "小鸟在唱歌。",
+  "exampleZht": "小鳥在唱歌。",
+  "phonics": "b-ir-d",
+  "rhymes": [
+   "word",
+   "heard"
+  ],
+  "mnemonicZh": "波德波德，小鸟唱歌。",
+  "mnemonicZht": "波德波德，小鳥唱歌。"
+ },
+ {
+  "slug": "rabbit",
+  "ipa": "/ˈræbɪt/",
+  "zh": "兔子",
+  "zht": "兔子",
+  "emoji": "🐰",
+  "scene": "garden",
+  "distractors": [
+   "mouse",
+   "hamster"
+  ],
+  "exampleEn": "The rabbit hops.",
+  "exampleZh": "兔子蹦蹦跳。",
+  "exampleZht": "兔子蹦蹦跳。",
+  "phonics": "rab-bit",
+  "rhymes": [],
+  "mnemonicZh": "瑞比特，兔子蹦蹦跳。",
+  "mnemonicZht": "瑞比特，兔子蹦蹦跳。"
+ },
+ {
+  "slug": "sheep",
+  "ipa": "/ʃiːp/",
+  "zh": "绵羊",
+  "zht": "綿羊",
+  "emoji": "🐑",
+  "scene": "mountain",
+  "distractors": [
+   "goat",
+   "cow"
+  ],
+  "exampleEn": "The sheep is fluffy.",
+  "exampleZh": "绵羊毛茸茸的。",
+  "exampleZht": "綿羊毛茸茸的。",
+  "phonics": "sh-ee-p",
+  "rhymes": [
+   "sleep",
+   "jeep",
+   "deep"
+  ],
+  "mnemonicZh": "嘘普嘘普，绵羊睡觉了。",
+  "mnemonicZht": "噓普噓普，綿羊睡覺了。"
+ },
+ {
+  "slug": "horse",
+  "ipa": "/hɔːrs/",
+  "zh": "马",
+  "zht": "馬",
+  "emoji": "🐴",
+  "scene": "farm",
+  "distractors": [
+   "zebra",
+   "cow"
+  ],
+  "exampleEn": "The horse runs fast.",
+  "exampleZh": "马跑得快。",
+  "exampleZht": "馬跑得快。",
+  "phonics": "h-or-se",
+  "rhymes": [
+   "course"
+  ],
+  "mnemonicZh": "好斯好斯，马儿跑得快。",
+  "mnemonicZht": "好斯好斯，馬兒跑得快。"
+ },
+ {
+  "slug": "frog",
+  "ipa": "/frɔːɡ/",
+  "zh": "青蛙",
+  "zht": "青蛙",
+  "emoji": "🐸",
+  "scene": "pond",
+  "distractors": [
+   "turtle",
+   "snail"
+  ],
+  "exampleEn": "The frog jumps.",
+  "exampleZh": "青蛙跳。",
+  "exampleZht": "青蛙跳。",
+  "phonics": "fr-o-g",
+  "rhymes": [
+   "dog",
+   "log"
+  ],
+  "mnemonicZh": "夫绕格，青蛙呱呱跳。",
+  "mnemonicZht": "夫繞格，青蛙呱呱跳。"
+ },
+ {
+  "slug": "bear",
+  "ipa": "/bɛr/",
+  "zh": "熊",
+  "zht": "熊",
+  "emoji": "🐻",
+  "scene": "forest",
+  "distractors": [
+   "panda",
+   "koala"
+  ],
+  "exampleEn": "A big brown bear.",
+  "exampleZh": "一只大棕熊。",
+  "exampleZht": "一隻大棕熊。",
+  "phonics": "b-ear",
+  "rhymes": [
+   "chair",
+   "hair",
+   "pear"
+  ],
+  "mnemonicZh": "贝尔贝尔，大熊抱抱。",
+  "mnemonicZht": "貝爾貝爾，大熊抱抱。"
+ },
+ {
+  "slug": "lion",
+  "ipa": "/ˈlaɪən/",
+  "zh": "狮子",
+  "zht": "獅子",
+  "emoji": "🦁",
+  "scene": "savanna",
+  "distractors": [
+   "tiger",
+   "bear"
+  ],
+  "exampleEn": "The lion roars!",
+  "exampleZh": "狮子吼！",
+  "exampleZht": "獅子吼！",
+  "phonics": "li-on",
+  "rhymes": [],
+  "mnemonicZh": "来恩来恩，狮子吼一吼。",
+  "mnemonicZht": "來恩來恩，獅子吼一吼。"
+ },
+ {
+  "slug": "monkey",
+  "ipa": "/ˈmʌŋki/",
+  "zh": "猴子",
+  "zht": "猴子",
+  "emoji": "🐵",
+  "scene": "jungle",
+  "distractors": [
+   "parrot",
+   "koala"
+  ],
+  "exampleEn": "The monkey swings.",
+  "exampleZh": "猴子荡来荡去。",
+  "exampleZht": "猴子盪來盪去。",
+  "phonics": "mon-key",
+  "rhymes": [],
+  "mnemonicZh": "芒奇芒奇，猴子爬树。",
+  "mnemonicZht": "芒奇芒奇，猴子爬樹。"
+ },
+ {
+  "slug": "chicken",
+  "ipa": "/ˈtʃɪkən/",
+  "zh": "鸡",
+  "zht": "雞",
+  "emoji": "🐔",
+  "scene": "farm",
+  "distractors": [
+   "duck",
+   "bird"
+  ],
+  "exampleEn": "The chicken says cluck.",
+  "exampleZh": "小鸡咯咯叫。",
+  "exampleZht": "小雞咯咯叫。",
+  "phonics": "chick-en",
+  "rhymes": [],
+  "mnemonicZh": "吃啃吃啃，小鸡啄米。",
+  "mnemonicZht": "吃啃吃啃，小雞啄米。"
+ },
+ {
+  "slug": "goat",
+  "ipa": "/ɡoʊt/",
+  "zh": "山羊",
+  "zht": "山羊",
+  "emoji": "🐐",
+  "scene": "mountain",
+  "distractors": [
+   "sheep",
+   "deer"
+  ],
+  "exampleEn": "The goat climbs.",
+  "exampleZh": "山羊爬山。",
+  "exampleZht": "山羊爬山。",
+  "phonics": "g-oa-t",
+  "rhymes": [
+   "boat",
+   "coat"
+  ],
+  "mnemonicZh": "狗特狗特，山羊爬山。",
+  "mnemonicZht": "狗特狗特，山羊爬山。"
+ },
+ {
+  "slug": "owl",
+  "ipa": "/aʊl/",
+  "zh": "猫头鹰",
+  "zht": "貓頭鷹",
+  "emoji": "🦉",
+  "scene": "night",
+  "distractors": [
+   "bat",
+   "bird"
+  ],
+  "exampleEn": "The owl says hoot.",
+  "exampleZh": "猫头鹰咕咕叫。",
+  "exampleZht": "貓頭鷹咕咕叫。",
+  "phonics": "ow-l",
+  "rhymes": [
+   "towel",
+   "howl"
+  ],
+  "mnemonicZh": "奥尔奥尔，猫头鹰咕咕。",
+  "mnemonicZht": "奧爾奧爾，貓頭鷹咕咕。"
+ },
+ {
+  "slug": "turtle",
+  "ipa": "/ˈtɜːrtəl/",
+  "zh": "乌龟",
+  "zht": "烏龜",
+  "emoji": "🐢",
+  "scene": "beach",
+  "distractors": [
+   "snail",
+   "frog"
+  ],
+  "exampleEn": "The turtle is slow.",
+  "exampleZh": "乌龟慢慢爬。",
+  "exampleZht": "烏龜慢慢爬。",
+  "phonics": "tur-tle",
+  "rhymes": [],
+  "mnemonicZh": "特头特头，乌龟缩缩头。",
+  "mnemonicZht": "特頭特頭，烏龜縮縮頭。"
+ },
+ {
+  "slug": "elephant",
+  "ipa": "/ˈɛlɪfənt/",
+  "zh": "大象",
+  "zht": "大象",
+  "emoji": "🐘",
+  "scene": "savanna",
+  "distractors": [
+   "hippo",
+   "giraffe"
+  ],
+  "exampleEn": "The elephant is big.",
+  "exampleZh": "大象好大。",
+  "exampleZht": "大象好大。",
+  "phonics": "el-e-phant",
+  "rhymes": [],
+  "mnemonicZh": "爱乐番特，大象鼻子长。",
+  "mnemonicZht": "愛樂番特，大象鼻子長。"
+ },
+ {
+  "slug": "panda",
+  "ipa": "/ˈpændə/",
+  "zh": "熊猫",
+  "zht": "熊貓",
+  "emoji": "🐼",
+  "scene": "forest",
+  "distractors": [
+   "bear",
+   "koala"
+  ],
+  "exampleEn": "The panda eats bamboo.",
+  "exampleZh": "熊猫吃竹子。",
+  "exampleZht": "熊貓吃竹子。",
+  "phonics": "pan-da",
+  "rhymes": [],
+  "mnemonicZh": "潘达潘达，熊猫吃竹子。",
+  "mnemonicZht": "潘達潘達，熊貓吃竹子。"
+ },
+ {
+  "slug": "bee",
+  "ipa": "/biː/",
+  "zh": "蜜蜂",
+  "zht": "蜜蜂",
+  "emoji": "🐝",
+  "scene": "garden",
+  "distractors": [
+   "butterfly",
+   "ladybug"
+  ],
+  "exampleEn": "The bee says buzz.",
+  "exampleZh": "蜜蜂嗡嗡叫。",
+  "exampleZht": "蜜蜂嗡嗡叫。",
+  "phonics": "b-ee",
+  "rhymes": [
+   "tree",
+   "see",
+   "tea"
+  ],
+  "mnemonicZh": "比比谁快，蜜蜂嗡嗡。",
+  "mnemonicZht": "比比誰快，蜜蜂嗡嗡。"
+ },
+ {
+  "slug": "tiger",
+  "ipa": "/ˈtaɪɡər/",
+  "zh": "老虎",
+  "zht": "老虎",
+  "emoji": "🐯",
+  "scene": "jungle",
+  "distractors": [
+   "lion",
+   "zebra"
+  ],
+  "exampleEn": "The tiger has stripes.",
+  "exampleZh": "老虎有条纹。",
+  "exampleZht": "老虎有條紋。",
+  "phonics": "ti-ger",
+  "rhymes": [],
+  "mnemonicZh": "太个太个，老虎太厉害。",
+  "mnemonicZht": "太個太個，老虎太厲害。"
+ },
+ {
+  "slug": "zebra",
+  "ipa": "/ˈziːbrə/",
+  "zh": "斑马",
+  "zht": "斑馬",
+  "emoji": "🦓",
+  "scene": "savanna",
+  "distractors": [
+   "horse",
+   "giraffe"
+  ],
+  "exampleEn": "The zebra runs.",
+  "exampleZh": "斑马在跑。",
+  "exampleZht": "斑馬在跑。",
+  "phonics": "ze-bra",
+  "rhymes": [],
+  "mnemonicZh": "宅不拉，斑马跑出门。",
+  "mnemonicZht": "宅不拉，斑馬跑出門。"
+ },
+ {
+  "slug": "giraffe",
+  "ipa": "/dʒəˈræf/",
+  "zh": "长颈鹿",
+  "zht": "長頸鹿",
+  "emoji": "🦒",
+  "scene": "savanna",
+  "distractors": [
+   "zebra",
+   "elephant"
+  ],
+  "exampleEn": "The giraffe is tall.",
+  "exampleZh": "长颈鹿好高。",
+  "exampleZht": "長頸鹿好高。",
+  "phonics": "gi-raffe",
+  "rhymes": [],
+  "mnemonicZh": "主瑞夫，长颈鹿高高。",
+  "mnemonicZht": "主瑞夫，長頸鹿高高。"
+ },
+ {
+  "slug": "mouse",
+  "ipa": "/maʊs/",
+  "zh": "老鼠",
+  "zht": "老鼠",
+  "emoji": "🐭",
+  "scene": "living",
+  "distractors": [
+   "hamster",
+   "cat"
+  ],
+  "exampleEn": "The mouse is small.",
+  "exampleZh": "老鼠小小的。",
+  "exampleZht": "老鼠小小的。",
+  "phonics": "m-ou-se",
+  "rhymes": [
+   "house"
+  ],
+  "mnemonicZh": "猫斯来了，老鼠快跑！",
+  "mnemonicZht": "貓斯來了，老鼠快跑！"
+ },
+ {
+  "slug": "butterfly",
+  "ipa": "/ˈbʌtərflaɪ/",
+  "zh": "蝴蝶",
+  "zht": "蝴蝶",
+  "emoji": "🦋",
+  "scene": "garden",
+  "distractors": [
+   "bee",
+   "ladybug"
+  ],
+  "exampleEn": "The butterfly flies.",
+  "exampleZh": "蝴蝶飞呀飞。",
+  "exampleZht": "蝴蝶飛呀飛。",
+  "phonics": "but-ter-fly",
+  "rhymes": [],
+  "mnemonicZh": "巴特弗莱，蝴蝶飞飞。",
+  "mnemonicZht": "巴特弗萊，蝴蝶飛飛。"
+ },
+ {
+  "slug": "ant",
+  "ipa": "/ænt/",
+  "zh": "蚂蚁",
+  "zht": "螞蟻",
+  "emoji": "🐜",
+  "scene": "picnic",
+  "distractors": [
+   "spider",
+   "bee"
+  ],
+  "exampleEn": "The ant is busy.",
+  "exampleZh": "蚂蚁很忙。",
+  "exampleZht": "螞蟻很忙。",
+  "phonics": "a-n-t",
+  "rhymes": [
+   "plant",
+   "pants"
+  ],
+  "mnemonicZh": "安特安特，蚂蚁搬家。",
+  "mnemonicZht": "安特安特，螞蟻搬家。"
+ },
+ {
+  "slug": "snail",
+  "ipa": "/sneɪl/",
+  "zh": "蜗牛",
+  "zht": "蝸牛",
+  "emoji": "🐌",
+  "scene": "garden",
+  "distractors": [
+   "turtle",
+   "ant"
+  ],
+  "exampleEn": "The snail is slow.",
+  "exampleZh": "蜗牛慢吞吞。",
+  "exampleZht": "蝸牛慢吞吞。",
+  "phonics": "sn-ai-l",
+  "rhymes": [
+   "tail",
+   "mail",
+   "whale"
+  ],
+  "mnemonicZh": "斯内尔，蜗牛慢慢爬。",
+  "mnemonicZht": "斯內爾，蝸牛慢慢爬。"
+ },
+ {
+  "slug": "snake",
+  "ipa": "/sneɪk/",
+  "zh": "蛇",
+  "zht": "蛇",
+  "emoji": "🐍",
+  "scene": "desert",
+  "distractors": [
+   "crocodile",
+   "camel"
+  ],
+  "exampleEn": "The snake says hiss.",
+  "exampleZh": "蛇嘶嘶叫。",
+  "exampleZht": "蛇嘶嘶叫。",
+  "phonics": "sn-a-ke",
+  "rhymes": [
+   "cake",
+   "lake"
+  ],
+  "mnemonicZh": "斯内克，蛇儿嘶嘶。",
+  "mnemonicZht": "斯內克，蛇兒嘶嘶。"
+ },
+ {
+  "slug": "hippo",
+  "ipa": "/ˈhɪpoʊ/",
+  "zh": "河马",
+  "zht": "河馬",
+  "emoji": "🦛",
+  "scene": "pond",
+  "distractors": [
+   "elephant",
+   "crocodile"
+  ],
+  "exampleEn": "The hippo loves water.",
+  "exampleZh": "河马爱玩水。",
+  "exampleZht": "河馬愛玩水。",
+  "phonics": "hip-po",
+  "rhymes": [],
+  "mnemonicZh": "嘻波嘻波，河马玩水。",
+  "mnemonicZht": "嘻波嘻波，河馬玩水。"
+ },
+ {
+  "slug": "koala",
+  "ipa": "/koʊˈɑːlə/",
+  "zh": "考拉",
+  "zht": "無尾熊",
+  "emoji": "🐨",
+  "scene": "forest",
+  "distractors": [
+   "panda",
+   "kangaroo"
+  ],
+  "exampleEn": "The koala sleeps.",
+  "exampleZh": "考拉在睡觉。",
+  "exampleZht": "無尾熊在睡覺。",
+  "phonics": "ko-a-la",
+  "rhymes": [],
+  "mnemonicZh": "扣阿拉，考拉抱大树。",
+  "mnemonicZht": "扣阿拉，無尾熊抱大樹。"
+ },
+ {
+  "slug": "fox",
+  "ipa": "/fɑːks/",
+  "zh": "狐狸",
+  "zht": "狐狸",
+  "emoji": "🦊",
+  "scene": "arctic",
+  "distractors": [
+   "wolf",
+   "dog"
+  ],
+  "exampleEn": "The fox is clever.",
+  "exampleZh": "狐狸很聪明。",
+  "exampleZht": "狐狸很聰明。",
+  "phonics": "f-o-x",
+  "rhymes": [
+   "box",
+   "socks"
+  ],
+  "mnemonicZh": "发克斯，狐狸很聪明。",
+  "mnemonicZht": "發克斯，狐狸很聰明。"
+ },
+ {
+  "slug": "whale",
+  "ipa": "/weɪl/",
+  "zh": "鲸鱼",
+  "zht": "鯨魚",
+  "emoji": "🐳",
+  "scene": "underwater",
+  "distractors": [
+   "dolphin",
+   "shark"
+  ],
+  "exampleEn": "The whale is huge.",
+  "exampleZh": "鲸鱼好大好大。",
+  "exampleZht": "鯨魚好大好大。",
+  "phonics": "wh-a-le",
+  "rhymes": [
+   "tail",
+   "snail"
+  ],
+  "mnemonicZh": "威尔威尔，鲸鱼喷水。",
+  "mnemonicZht": "威爾威爾，鯨魚噴水。"
+ },
+ {
+  "slug": "penguin",
+  "ipa": "/ˈpɛŋɡwɪn/",
+  "zh": "企鹅",
+  "zht": "企鵝",
+  "emoji": "🐧",
+  "scene": "arctic",
+  "distractors": [
+   "seal",
+   "swan"
+  ],
+  "exampleEn": "The penguin slides.",
+  "exampleZh": "企鹅滑呀滑。",
+  "exampleZht": "企鵝滑呀滑。",
+  "phonics": "pen-guin",
+  "rhymes": [],
+  "mnemonicZh": "喷归喷归，企鹅回家。",
+  "mnemonicZht": "噴歸噴歸，企鵝回家。"
+ },
+ {
+  "slug": "dolphin",
+  "ipa": "/ˈdɑːlfɪn/",
+  "zh": "海豚",
+  "zht": "海豚",
+  "emoji": "🐬",
+  "scene": "harbor",
+  "distractors": [
+   "whale",
+   "seal"
+  ],
+  "exampleEn": "The dolphin jumps.",
+  "exampleZh": "海豚跳出水面。",
+  "exampleZht": "海豚跳出水面。",
+  "phonics": "dol-phin",
+  "rhymes": [],
+  "mnemonicZh": "刀芬刀芬，海豚跳跳。",
+  "mnemonicZht": "刀芬刀芬，海豚跳跳。"
+ },
+ {
+  "slug": "shark",
+  "ipa": "/ʃɑːrk/",
+  "zh": "鲨鱼",
+  "zht": "鯊魚",
+  "emoji": "🦈",
+  "scene": "underwater",
+  "distractors": [
+   "whale",
+   "fish"
+  ],
+  "exampleEn": "The shark swims fast.",
+  "exampleZh": "鲨鱼游得快。",
+  "exampleZht": "鯊魚游得快。",
+  "phonics": "sh-ar-k",
+  "rhymes": [
+   "park",
+   "dark",
+   "bark"
+  ],
+  "mnemonicZh": "沙克沙克，鲨鱼来啦！",
+  "mnemonicZht": "沙克沙克，鯊魚來啦！"
+ },
+ {
+  "slug": "ladybug",
+  "ipa": "/ˈleɪdibʌɡ/",
+  "zh": "瓢虫",
+  "zht": "瓢蟲",
+  "emoji": "🐞",
+  "scene": "garden",
+  "distractors": [
+   "bee",
+   "ant"
+  ],
+  "exampleEn": "The ladybug is red.",
+  "exampleZh": "瓢虫是红色的。",
+  "exampleZht": "瓢蟲是紅色的。",
+  "phonics": "la-dy-bug",
+  "rhymes": [],
+  "mnemonicZh": "蕾迪巴格，瓢虫红点点。",
+  "mnemonicZht": "蕾迪巴格，瓢蟲紅點點。"
+ },
+ {
+  "slug": "spider",
+  "ipa": "/ˈspaɪdər/",
+  "zh": "蜘蛛",
+  "zht": "蜘蛛",
+  "emoji": "🕷️",
+  "scene": "night",
+  "distractors": [
+   "ant",
+   "bat"
+  ],
+  "exampleEn": "The spider climbs.",
+  "exampleZh": "蜘蛛往上爬。",
+  "exampleZht": "蜘蛛往上爬。",
+  "phonics": "spi-der",
+  "rhymes": [],
+  "mnemonicZh": "斯拜德，蜘蛛织网。",
+  "mnemonicZht": "斯拜德，蜘蛛織網。"
+ },
+ {
+  "slug": "deer",
+  "ipa": "/dɪr/",
+  "zh": "小鹿",
+  "zht": "小鹿",
+  "emoji": "🦌",
+  "scene": "forest",
+  "distractors": [
+   "goat",
+   "horse"
+  ],
+  "exampleEn": "The deer is shy.",
+  "exampleZh": "小鹿很害羞。",
+  "exampleZht": "小鹿很害羞。",
+  "phonics": "d-eer",
+  "rhymes": [
+   "ear",
+   "near",
+   "hear"
+  ],
+  "mnemonicZh": "弟儿弟儿，小鹿害羞。",
+  "mnemonicZht": "弟兒弟兒，小鹿害羞。"
+ },
+ {
+  "slug": "wolf",
+  "ipa": "/wʊlf/",
+  "zh": "狼",
+  "zht": "狼",
+  "emoji": "🐺",
+  "scene": "night",
+  "distractors": [
+   "fox",
+   "dog"
+  ],
+  "exampleEn": "The wolf howls.",
+  "exampleZh": "狼在嚎叫。",
+  "exampleZht": "狼在嚎叫。",
+  "phonics": "w-o-lf",
+  "rhymes": [],
+  "mnemonicZh": "乌夫乌夫，狼嗷呜叫。",
+  "mnemonicZht": "烏夫烏夫，狼嗷嗚叫。"
+ },
+ {
+  "slug": "kangaroo",
+  "ipa": "/ˌkæŋɡəˈruː/",
+  "zh": "袋鼠",
+  "zht": "袋鼠",
+  "emoji": "🦘",
+  "scene": "desert",
+  "distractors": [
+   "koala",
+   "rabbit"
+  ],
+  "exampleEn": "The kangaroo hops.",
+  "exampleZh": "袋鼠跳跳跳。",
+  "exampleZht": "袋鼠跳跳跳。",
+  "phonics": "kan-ga-roo",
+  "rhymes": [],
+  "mnemonicZh": "康格鲁，袋鼠跳跳跳。",
+  "mnemonicZht": "康格魯，袋鼠跳跳跳。"
+ },
+ {
+  "slug": "hamster",
+  "ipa": "/ˈhæmstər/",
+  "zh": "仓鼠",
+  "zht": "倉鼠",
+  "emoji": "🐹",
+  "scene": "bedroom",
+  "distractors": [
+   "mouse",
+   "rabbit"
+  ],
+  "exampleEn": "The hamster runs.",
+  "exampleZh": "仓鼠跑啊跑。",
+  "exampleZht": "倉鼠跑啊跑。",
+  "phonics": "ham-ster",
+  "rhymes": [],
+  "mnemonicZh": "汉姆斯特，仓鼠跑轮子。",
+  "mnemonicZht": "漢姆斯特，倉鼠跑輪子。"
+ },
+ {
+  "slug": "squirrel",
+  "ipa": "/ˈskwɜːrəl/",
+  "zh": "松鼠",
+  "zht": "松鼠",
+  "emoji": "🐿️",
+  "scene": "forest",
+  "distractors": [
+   "hamster",
+   "mouse"
+  ],
+  "exampleEn": "The squirrel finds nuts.",
+  "exampleZh": "松鼠找坚果。",
+  "exampleZht": "松鼠找堅果。",
+  "phonics": "squir-rel",
+  "rhymes": [],
+  "mnemonicZh": "斯括柔，松鼠藏松果。",
+  "mnemonicZht": "斯括柔，松鼠藏松果。"
+ },
+ {
+  "slug": "seal",
+  "ipa": "/siːl/",
+  "zh": "海豹",
+  "zht": "海豹",
+  "emoji": "🦭",
+  "scene": "arctic",
+  "distractors": [
+   "penguin",
+   "dolphin"
+  ],
+  "exampleEn": "The seal claps.",
+  "exampleZh": "海豹拍拍手。",
+  "exampleZht": "海豹拍拍手。",
+  "phonics": "s-ea-l",
+  "rhymes": [
+   "wheel",
+   "meal"
+  ],
+  "mnemonicZh": "西尔西尔，海豹拍拍手。",
+  "mnemonicZht": "西爾西爾，海豹拍拍手。"
+ },
+ {
+  "slug": "camel",
+  "ipa": "/ˈkæməl/",
+  "zh": "骆驼",
+  "zht": "駱駝",
+  "emoji": "🐫",
+  "scene": "desert",
+  "distractors": [
+   "horse",
+   "snake"
+  ],
+  "exampleEn": "The camel walks far.",
+  "exampleZh": "骆驼走得远。",
+  "exampleZht": "駱駝走得遠。",
+  "phonics": "cam-el",
+  "rhymes": [],
+  "mnemonicZh": "开猫开猫，骆驼走沙漠。",
+  "mnemonicZht": "開貓開貓，駱駝走沙漠。"
+ },
+ {
+  "slug": "bat",
+  "ipa": "/bæt/",
+  "zh": "蝙蝠",
+  "zht": "蝙蝠",
+  "emoji": "🦇",
+  "scene": "night",
+  "distractors": [
+   "owl",
+   "spider"
+  ],
+  "exampleEn": "The bat flies at night.",
+  "exampleZh": "蝙蝠夜里飞。",
+  "exampleZht": "蝙蝠夜裡飛。",
+  "phonics": "b-a-t",
+  "rhymes": [
+   "cat",
+   "hat"
+  ],
+  "mnemonicZh": "拜特拜特，蝙蝠夜里飞。",
+  "mnemonicZht": "拜特拜特，蝙蝠夜裡飛。"
+ },
+ {
+  "slug": "crocodile",
+  "ipa": "/ˈkrɑːkədaɪl/",
+  "zh": "鳄鱼",
+  "zht": "鱷魚",
+  "emoji": "🐊",
+  "scene": "jungle",
+  "distractors": [
+   "snake",
+   "hippo"
+  ],
+  "exampleEn": "The crocodile snaps!",
+  "exampleZh": "鳄鱼咔嚓咬！",
+  "exampleZht": "鱷魚咔嚓咬！",
+  "phonics": "croc-o-dile",
+  "rhymes": [],
+  "mnemonicZh": "卡可代尔，鳄鱼咔嚓咬。",
+  "mnemonicZht": "卡可代爾，鱷魚咔嚓咬。"
+ },
+ {
+  "slug": "dinosaur",
+  "ipa": "/ˈdaɪnəsɔːr/",
+  "zh": "恐龙",
+  "zht": "恐龍",
+  "emoji": "🦕",
+  "scene": "jungle",
+  "distractors": [
+   "crocodile",
+   "elephant"
+  ],
+  "exampleEn": "The dinosaur stomps.",
+  "exampleZh": "恐龙咚咚走。",
+  "exampleZht": "恐龍咚咚走。",
+  "phonics": "di-no-saur",
+  "rhymes": [],
+  "mnemonicZh": "呆呢收，恐龙咚咚走。",
+  "mnemonicZht": "呆呢收，恐龍咚咚走。"
+ },
+ {
+  "slug": "unicorn",
+  "ipa": "/ˈjuːnɪkɔːrn/",
+  "zh": "独角兽",
+  "zht": "獨角獸",
+  "emoji": "🦄",
+  "scene": "sky",
+  "distractors": [
+   "horse",
+   "peacock"
+  ],
+  "exampleEn": "The unicorn is magic.",
+  "exampleZh": "独角兽会魔法。",
+  "exampleZht": "獨角獸會魔法。",
+  "phonics": "u-ni-corn",
+  "rhymes": [],
+  "mnemonicZh": "优你康，独角兽会魔法。",
+  "mnemonicZht": "優你康，獨角獸會魔法。"
+ },
+ {
+  "slug": "peacock",
+  "ipa": "/ˈpiːkɑːk/",
+  "zh": "孔雀",
+  "zht": "孔雀",
+  "emoji": "🦚",
+  "scene": "garden",
+  "distractors": [
+   "parrot",
+   "swan"
+  ],
+  "exampleEn": "The peacock opens its tail.",
+  "exampleZh": "孔雀开屏。",
+  "exampleZht": "孔雀開屏。",
+  "phonics": "pea-cock",
+  "rhymes": [],
+  "mnemonicZh": "匹靠匹靠，孔雀开屏。",
+  "mnemonicZht": "匹靠匹靠，孔雀開屏。"
+ },
+ {
+  "slug": "parrot",
+  "ipa": "/ˈpærət/",
+  "zh": "鹦鹉",
+  "zht": "鸚鵡",
+  "emoji": "🦜",
+  "scene": "jungle",
+  "distractors": [
+   "bird",
+   "peacock"
+  ],
+  "exampleEn": "The parrot talks.",
+  "exampleZh": "鹦鹉会说话。",
+  "exampleZht": "鸚鵡會說話。",
+  "phonics": "par-rot",
+  "rhymes": [],
+  "mnemonicZh": "怕瑞特，鹦鹉学说话。",
+  "mnemonicZht": "怕瑞特，鸚鵡學說話。"
+ },
+ {
+  "slug": "swan",
+  "ipa": "/swɑːn/",
+  "zh": "天鹅",
+  "zht": "天鵝",
+  "emoji": "🦢",
+  "scene": "pond",
+  "distractors": [
+   "duck",
+   "penguin"
+  ],
+  "exampleEn": "The swan is white.",
+  "exampleZh": "天鹅是白色的。",
+  "exampleZht": "天鵝是白色的。",
+  "phonics": "sw-a-n",
+  "rhymes": [
+   "on",
+   "gone"
+  ],
+  "mnemonicZh": "四万四万，天鹅游游。",
+  "mnemonicZht": "四萬四萬，天鵝游游。"
+ },
+ {
+  "slug": "mom",
+  "ipa": "/mɑːm/",
+  "zh": "妈妈",
+  "zht": "媽媽",
+  "emoji": "👩",
+  "scene": "living",
+  "distractors": [
+   "dad",
+   "grandma"
+  ],
+  "exampleEn": "I love Mom.",
+  "exampleZh": "我爱妈妈。",
+  "exampleZht": "我愛媽媽。",
+  "phonics": "m-o-m",
+  "rhymes": [
+   "Tom",
+   "bomb"
+  ],
+  "mnemonicZh": "妈姆妈姆，我爱妈妈。",
+  "mnemonicZht": "媽姆媽姆，我愛媽媽。"
+ },
+ {
+  "slug": "dad",
+  "ipa": "/dæd/",
+  "zh": "爸爸",
+  "zht": "爸爸",
+  "emoji": "👨",
+  "scene": "street",
+  "distractors": [
+   "mom",
+   "grandpa"
+  ],
+  "exampleEn": "Dad is tall.",
+  "exampleZh": "爸爸好高。",
+  "exampleZht": "爸爸好高。",
+  "phonics": "d-a-d",
+  "rhymes": [
+   "sad",
+   "glad"
+  ],
+  "mnemonicZh": "爹得爹得，爸爸最棒。",
+  "mnemonicZht": "爹得爹得，爸爸最棒。"
+ },
+ {
+  "slug": "baby",
+  "ipa": "/ˈbeɪbi/",
+  "zh": "宝宝",
+  "zht": "寶寶",
+  "emoji": "👶",
+  "scene": "bedroom",
+  "distractors": [
+   "mom",
+   "sister"
+  ],
+  "exampleEn": "The baby smiles.",
+  "exampleZh": "宝宝笑了。",
+  "exampleZht": "寶寶笑了。",
+  "phonics": "ba-by",
+  "rhymes": [
+   "maybe"
+  ],
+  "mnemonicZh": "贝比贝比，宝宝笑了。",
+  "mnemonicZht": "貝比貝比，寶寶笑了。"
+ },
+ {
+  "slug": "happy",
+  "ipa": "/ˈhæpi/",
+  "zh": "开心",
+  "zht": "開心",
+  "emoji": "😊",
+  "scene": "garden",
+  "distractors": [
+   "sad",
+   "angry"
+  ],
+  "exampleEn": "I am happy!",
+  "exampleZh": "我好开心！",
+  "exampleZht": "我好開心！",
+  "phonics": "hap-py",
+  "rhymes": [
+   "snappy",
+   "clappy"
+  ],
+  "mnemonicZh": "嗨皮嗨皮，开心跳舞！",
+  "mnemonicZht": "嗨皮嗨皮，開心跳舞！"
+ },
+ {
+  "slug": "hug",
+  "ipa": "/hʌɡ/",
+  "zh": "拥抱",
+  "zht": "擁抱",
+  "emoji": "🤗",
+  "scene": "living",
+  "distractors": [
+   "kiss",
+   "love"
+  ],
+  "exampleEn": "Give me a hug.",
+  "exampleZh": "抱抱我。",
+  "exampleZht": "抱抱我。",
+  "phonics": "h-u-g",
+  "rhymes": [
+   "bug",
+   "mug",
+   "rug"
+  ],
+  "mnemonicZh": "哈格哈格，抱抱你。",
+  "mnemonicZht": "哈格哈格，抱抱你。"
+ },
+ {
+  "slug": "run",
+  "ipa": "/rʌn/",
+  "zh": "跑",
+  "zht": "跑",
+  "emoji": "🏃",
+  "scene": "track",
+  "distractors": [
+   "jump",
+   "walk"
+  ],
+  "exampleEn": "I can run fast.",
+  "exampleZh": "我能跑得很快。",
+  "exampleZht": "我能跑得很快。",
+  "phonics": "r-u-n",
+  "rhymes": [
+   "sun",
+   "fun",
+   "one"
+  ],
+  "mnemonicZh": "腿不软，快快跑！",
+  "mnemonicZht": "腿不軟，快快跑！"
+ },
+ {
+  "slug": "jump",
+  "ipa": "/dʒʌmp/",
+  "zh": "跳",
+  "zht": "跳",
+  "emoji": "🤸",
+  "scene": "playground",
+  "distractors": [
+   "run",
+   "dance"
+  ],
+  "exampleEn": "Jump up high!",
+  "exampleZh": "跳高高！",
+  "exampleZht": "跳高高！",
+  "phonics": "j-u-m-p",
+  "rhymes": [
+   "bump",
+   "lump"
+  ],
+  "mnemonicZh": "张普张普，跳得高高。",
+  "mnemonicZht": "張普張普，跳得高高。"
+ },
+ {
+  "slug": "brother",
+  "ipa": "/ˈbrʌðər/",
+  "zh": "哥哥",
+  "zht": "哥哥",
+  "emoji": "👦",
+  "scene": "playground",
+  "distractors": [
+   "sister",
+   "baby"
+  ],
+  "exampleEn": "My brother plays ball.",
+  "exampleZh": "我哥哥在玩球。",
+  "exampleZht": "我哥哥在玩球。",
+  "phonics": "broth-er",
+  "rhymes": [
+   "mother",
+   "other"
+  ],
+  "mnemonicZh": "不拉热，哥哥牵我手。",
+  "mnemonicZht": "不拉熱，哥哥牽我手。"
+ },
+ {
+  "slug": "sister",
+  "ipa": "/ˈsɪstər/",
+  "zh": "姐姐",
+  "zht": "姐姐",
+  "emoji": "👧",
+  "scene": "garden",
+  "distractors": [
+   "brother",
+   "mom"
+  ],
+  "exampleEn": "My sister sings.",
+  "exampleZh": "我姐姐在唱歌。",
+  "exampleZht": "我姐姐在唱歌。",
+  "phonics": "sis-ter",
+  "rhymes": [],
+  "mnemonicZh": "西斯特，姐姐唱歌。",
+  "mnemonicZht": "西斯特，姐姐唱歌。"
+ },
+ {
+  "slug": "grandma",
+  "ipa": "/ˈɡrænmɑː/",
+  "zh": "奶奶",
+  "zht": "奶奶",
+  "emoji": "👵",
+  "scene": "kitchen",
+  "distractors": [
+   "grandpa",
+   "mom"
+  ],
+  "exampleEn": "Grandma reads a book.",
+  "exampleZh": "奶奶读书。",
+  "exampleZht": "奶奶讀書。",
+  "phonics": "grand-ma",
+  "rhymes": [],
+  "mnemonicZh": "格兰妈，奶奶讲故事。",
+  "mnemonicZht": "格蘭媽，奶奶講故事。"
+ },
+ {
+  "slug": "grandpa",
+  "ipa": "/ˈɡrænpɑː/",
+  "zh": "爷爷",
+  "zht": "爺爺",
+  "emoji": "👴",
+  "scene": "garden",
+  "distractors": [
+   "grandma",
+   "dad"
+  ],
+  "exampleEn": "Grandpa waters flowers.",
+  "exampleZh": "爷爷浇花。",
+  "exampleZht": "爺爺澆花。",
+  "phonics": "grand-pa",
+  "rhymes": [],
+  "mnemonicZh": "格兰爸，爷爷浇花。",
+  "mnemonicZht": "格蘭爸，爺爺澆花。"
+ },
+ {
+  "slug": "family",
+  "ipa": "/ˈfæməli/",
+  "zh": "家人",
+  "zht": "家人",
+  "emoji": "👪",
+  "scene": "living",
+  "distractors": [
+   "friend",
+   "house"
+  ],
+  "exampleEn": "I love my family.",
+  "exampleZh": "我爱我的家人。",
+  "exampleZht": "我愛我的家人。",
+  "phonics": "fam-i-ly",
+  "rhymes": [],
+  "mnemonicZh": "饭米粒，一家人一起吃饭。",
+  "mnemonicZht": "飯米粒，一家人一起吃飯。"
+ },
+ {
+  "slug": "love",
+  "ipa": "/lʌv/",
+  "zh": "爱",
+  "zht": "愛",
+  "emoji": "🥰",
+  "scene": "bedroom",
+  "distractors": [
+   "hug",
+   "kiss"
+  ],
+  "exampleEn": "I love you.",
+  "exampleZh": "我爱你。",
+  "exampleZht": "我愛你。",
+  "phonics": "l-o-ve",
+  "rhymes": [
+   "glove",
+   "dove"
+  ],
+  "mnemonicZh": "拉夫拉夫，爱你哟。",
+  "mnemonicZht": "拉夫拉夫，愛你喲。"
+ },
+ {
+  "slug": "sad",
+  "ipa": "/sæd/",
+  "zh": "难过",
+  "zht": "難過",
+  "emoji": "😢",
+  "scene": "bedroom",
+  "distractors": [
+   "happy",
+   "angry"
+  ],
+  "exampleEn": "Don't be sad.",
+  "exampleZh": "别难过。",
+  "exampleZht": "別難過。",
+  "phonics": "s-a-d",
+  "rhymes": [
+   "dad",
+   "mad",
+   "glad"
+  ],
+  "mnemonicZh": "赛得赛得，别难过。",
+  "mnemonicZht": "賽得賽得，別難過。"
+ },
+ {
+  "slug": "eye",
+  "ipa": "/aɪ/",
+  "zh": "眼睛",
+  "zht": "眼睛",
+  "emoji": "👁️",
+  "scene": "classroom",
+  "distractors": [
+   "ear",
+   "nose"
+  ],
+  "exampleEn": "Open your eyes.",
+  "exampleZh": "睁开眼睛。",
+  "exampleZht": "睜開眼睛。",
+  "phonics": "eye",
+  "rhymes": [
+   "my",
+   "sky",
+   "pie"
+  ],
+  "mnemonicZh": "我爱我的大眼睛。",
+  "mnemonicZht": "我愛我的大眼睛。"
+ },
+ {
+  "slug": "ear",
+  "ipa": "/ɪr/",
+  "zh": "耳朵",
+  "zht": "耳朵",
+  "emoji": "👂",
+  "scene": "stage",
+  "distractors": [
+   "eye",
+   "mouth"
+  ],
+  "exampleEn": "I hear with my ears.",
+  "exampleZh": "我用耳朵听。",
+  "exampleZht": "我用耳朵聽。",
+  "phonics": "ear",
+  "rhymes": [
+   "hear",
+   "near",
+   "deer"
+  ],
+  "mnemonicZh": "一耳一耳，耳朵听听。",
+  "mnemonicZht": "一耳一耳，耳朵聽聽。"
+ },
+ {
+  "slug": "nose",
+  "ipa": "/noʊz/",
+  "zh": "鼻子",
+  "zht": "鼻子",
+  "emoji": "👃",
+  "scene": "garden",
+  "distractors": [
+   "mouth",
+   "ear"
+  ],
+  "exampleEn": "Touch your nose.",
+  "exampleZh": "摸摸鼻子。",
+  "exampleZht": "摸摸鼻子。",
+  "phonics": "n-o-se",
+  "rhymes": [
+   "rose",
+   "toes"
+  ],
+  "mnemonicZh": "闹兹闹兹，鼻子闻闻。",
+  "mnemonicZht": "鬧茲鬧茲，鼻子聞聞。"
+ },
+ {
+  "slug": "mouth",
+  "ipa": "/maʊθ/",
+  "zh": "嘴巴",
+  "zht": "嘴巴",
+  "emoji": "👄",
+  "scene": "kitchen",
+  "distractors": [
+   "nose",
+   "tooth"
+  ],
+  "exampleEn": "Open your mouth.",
+  "exampleZh": "张开嘴巴。",
+  "exampleZht": "張開嘴巴。",
+  "phonics": "m-ou-th",
+  "rhymes": [
+   "south"
+  ],
+  "mnemonicZh": "冒思冒思，张开嘴巴。",
+  "mnemonicZht": "冒思冒思，張開嘴巴。"
+ },
+ {
+  "slug": "hand",
+  "ipa": "/hænd/",
+  "zh": "手",
+  "zht": "手",
+  "emoji": "✋",
+  "scene": "playground",
+  "distractors": [
+   "foot",
+   "arm"
+  ],
+  "exampleEn": "Clap your hands.",
+  "exampleZh": "拍拍手。",
+  "exampleZht": "拍拍手。",
+  "phonics": "h-a-n-d",
+  "rhymes": [
+   "sand",
+   "band"
+  ],
+  "mnemonicZh": "汉德汉德，拍拍小手。",
+  "mnemonicZht": "漢德漢德，拍拍小手。"
+ },
+ {
+  "slug": "foot",
+  "ipa": "/fʊt/",
+  "zh": "脚",
+  "zht": "腳",
+  "emoji": "🦶",
+  "scene": "beach",
+  "distractors": [
+   "hand",
+   "leg"
+  ],
+  "exampleEn": "Stomp your foot!",
+  "exampleZh": "跺跺脚！",
+  "exampleZht": "跺跺腳！",
+  "phonics": "f-oo-t",
+  "rhymes": [
+   "put"
+  ],
+  "mnemonicZh": "福特福特，跺跺小脚。",
+  "mnemonicZht": "福特福特，跺跺小腳。"
+ },
+ {
+  "slug": "sleep",
+  "ipa": "/sliːp/",
+  "zh": "睡觉",
+  "zht": "睡覺",
+  "emoji": "🛌",
+  "scene": "bedroom",
+  "distractors": [
+   "sleepy",
+   "bed"
+  ],
+  "exampleEn": "Time to sleep.",
+  "exampleZh": "该睡觉啦。",
+  "exampleZht": "該睡覺啦。",
+  "phonics": "sl-ee-p",
+  "rhymes": [
+   "sheep",
+   "jeep"
+  ],
+  "mnemonicZh": "斯利普，闭眼睡觉觉。",
+  "mnemonicZht": "斯利普，閉眼睡覺覺。"
+ },
+ {
+  "slug": "house",
+  "ipa": "/haʊs/",
+  "zh": "房子",
+  "zht": "房子",
+  "emoji": "🏠",
+  "scene": "street",
+  "distractors": [
+   "door",
+   "window"
+  ],
+  "exampleEn": "This is my house.",
+  "exampleZh": "这是我的房子。",
+  "exampleZht": "這是我的房子。",
+  "phonics": "h-ou-se",
+  "rhymes": [
+   "mouse"
+  ],
+  "mnemonicZh": "豪斯豪斯，我的小房子。",
+  "mnemonicZht": "豪斯豪斯，我的小房子。"
+ },
+ {
+  "slug": "door",
+  "ipa": "/dɔːr/",
+  "zh": "门",
+  "zht": "門",
+  "emoji": "🚪",
+  "scene": "living",
+  "distractors": [
+   "window",
+   "key"
+  ],
+  "exampleEn": "Open the door.",
+  "exampleZh": "开门。",
+  "exampleZht": "開門。",
+  "phonics": "d-oor",
+  "rhymes": [
+   "four",
+   "floor"
+  ],
+  "mnemonicZh": "多多敲敲门。",
+  "mnemonicZht": "多多敲敲門。"
+ },
+ {
+  "slug": "bed",
+  "ipa": "/bɛd/",
+  "zh": "床",
+  "zht": "床",
+  "emoji": "🛏️",
+  "scene": "bedroom",
+  "distractors": [
+   "sofa",
+   "chair"
+  ],
+  "exampleEn": "My bed is soft.",
+  "exampleZh": "我的床软软的。",
+  "exampleZht": "我的床軟軟的。",
+  "phonics": "b-e-d",
+  "rhymes": [
+   "red",
+   "head"
+  ],
+  "mnemonicZh": "白的床单软软的。",
+  "mnemonicZht": "白的床單軟軟的。"
+ },
+ {
+  "slug": "chair",
+  "ipa": "/tʃɛr/",
+  "zh": "椅子",
+  "zht": "椅子",
+  "emoji": "🪑",
+  "scene": "living",
+  "distractors": [
+   "sofa",
+   "bed"
+  ],
+  "exampleEn": "Sit on the chair.",
+  "exampleZh": "坐在椅子上。",
+  "exampleZht": "坐在椅子上。",
+  "phonics": "ch-air",
+  "rhymes": [
+   "bear",
+   "hair"
+  ],
+  "mnemonicZh": "切尔切尔，坐椅子。",
+  "mnemonicZht": "切爾切爾，坐椅子。"
+ },
+ {
+  "slug": "cup",
+  "ipa": "/kʌp/",
+  "zh": "杯子",
+  "zht": "杯子",
+  "emoji": "☕",
+  "scene": "kitchen",
+  "distractors": [
+   "clock",
+   "phone"
+  ],
+  "exampleEn": "A cup of milk.",
+  "exampleZh": "一杯牛奶。",
+  "exampleZht": "一杯牛奶。",
+  "phonics": "c-u-p",
+  "rhymes": [
+   "up",
+   "pup"
+  ],
+  "mnemonicZh": "卡普卡普，杯子装牛奶。",
+  "mnemonicZht": "卡普卡普，杯子裝牛奶。"
+ },
+ {
+  "slug": "walk",
+  "ipa": "/wɔːk/",
+  "zh": "走路",
+  "zht": "走路",
+  "emoji": "🚶",
+  "scene": "forest",
+  "distractors": [
+   "run",
+   "jump"
+  ],
+  "exampleEn": "We walk together.",
+  "exampleZh": "我们一起走。",
+  "exampleZht": "我們一起走。",
+  "phonics": "w-al-k",
+  "rhymes": [
+   "talk",
+   "chalk"
+  ],
+  "mnemonicZh": "沃克沃克，慢慢走路。",
+  "mnemonicZht": "沃克沃克，慢慢走路。"
+ },
+ {
+  "slug": "dance",
+  "ipa": "/dæns/",
+  "zh": "跳舞",
+  "zht": "跳舞",
+  "emoji": "💃",
+  "scene": "stage",
+  "distractors": [
+   "sing",
+   "jump"
+  ],
+  "exampleEn": "I like to dance.",
+  "exampleZh": "我喜欢跳舞。",
+  "exampleZht": "我喜歡跳舞。",
+  "phonics": "d-a-n-ce",
+  "rhymes": [
+   "pants",
+   "chance"
+  ],
+  "mnemonicZh": "当斯当斯，跳起舞来。",
+  "mnemonicZht": "當斯當斯，跳起舞來。"
+ },
+ {
+  "slug": "face",
+  "ipa": "/feɪs/",
+  "zh": "脸",
+  "zht": "臉",
+  "emoji": "🙂",
+  "scene": "bathroom",
+  "distractors": [
+   "hair",
+   "nose"
+  ],
+  "exampleEn": "Wash your face.",
+  "exampleZh": "洗洗脸。",
+  "exampleZht": "洗洗臉。",
+  "phonics": "f-a-ce",
+  "rhymes": [
+   "race",
+   "space"
+  ],
+  "mnemonicZh": "费斯费斯，洗洗脸。",
+  "mnemonicZht": "費斯費斯，洗洗臉。"
+ },
+ {
+  "slug": "leg",
+  "ipa": "/lɛɡ/",
+  "zh": "腿",
+  "zht": "腿",
+  "emoji": "🦵",
+  "scene": "track",
+  "distractors": [
+   "arm",
+   "foot"
+  ],
+  "exampleEn": "Shake your leg!",
+  "exampleZh": "抖抖腿！",
+  "exampleZht": "抖抖腿！",
+  "phonics": "l-e-g",
+  "rhymes": [
+   "egg",
+   "peg"
+  ],
+  "mnemonicZh": "来格来格，抖抖腿。",
+  "mnemonicZht": "來格來格，抖抖腿。"
+ },
+ {
+  "slug": "arm",
+  "ipa": "/ɑːrm/",
+  "zh": "手臂",
+  "zht": "手臂",
+  "emoji": "💪",
+  "scene": "playground",
+  "distractors": [
+   "leg",
+   "hand"
+  ],
+  "exampleEn": "Raise your arm.",
+  "exampleZh": "举起手臂。",
+  "exampleZht": "舉起手臂。",
+  "phonics": "ar-m",
+  "rhymes": [
+   "farm",
+   "warm"
+  ],
+  "mnemonicZh": "阿姆阿姆，举起手臂。",
+  "mnemonicZht": "阿姆阿姆，舉起手臂。"
+ },
+ {
+  "slug": "hair",
+  "ipa": "/hɛr/",
+  "zh": "头发",
+  "zht": "頭髮",
+  "emoji": "💇",
+  "scene": "bathroom",
+  "distractors": [
+   "face",
+   "ear"
+  ],
+  "exampleEn": "My hair is black.",
+  "exampleZh": "我的头发是黑色的。",
+  "exampleZht": "我的頭髮是黑色的。",
+  "phonics": "h-air",
+  "rhymes": [
+   "chair",
+   "bear"
+  ],
+  "mnemonicZh": "黑尔黑尔，头发黑黑。",
+  "mnemonicZht": "黑爾黑爾，頭髮黑黑。"
+ },
+ {
+  "slug": "tooth",
+  "ipa": "/tuːθ/",
+  "zh": "牙齿",
+  "zht": "牙齒",
+  "emoji": "🦷",
+  "scene": "bathroom",
+  "distractors": [
+   "mouth",
+   "face"
+  ],
+  "exampleEn": "My tooth is white.",
+  "exampleZh": "我的牙齿白白的。",
+  "exampleZht": "我的牙齒白白的。",
+  "phonics": "t-oo-th",
+  "rhymes": [
+   "booth"
+  ],
+  "mnemonicZh": "兔子的牙齿白白的。",
+  "mnemonicZht": "兔子的牙齒白白的。"
+ },
+ {
+  "slug": "kiss",
+  "ipa": "/kɪs/",
+  "zh": "亲亲",
+  "zht": "親親",
+  "emoji": "😘",
+  "scene": "bedroom",
+  "distractors": [
+   "hug",
+   "love"
+  ],
+  "exampleEn": "A kiss for Mom.",
+  "exampleZh": "亲亲妈妈。",
+  "exampleZht": "親親媽媽。",
+  "phonics": "k-i-ss",
+  "rhymes": [
+   "miss"
+  ],
+  "mnemonicZh": "可思可思，亲亲妈妈。",
+  "mnemonicZht": "可思可思，親親媽媽。"
+ },
+ {
+  "slug": "sofa",
+  "ipa": "/ˈsoʊfə/",
+  "zh": "沙发",
+  "zht": "沙發",
+  "emoji": "🛋️",
+  "scene": "living",
+  "distractors": [
+   "chair",
+   "bed"
+  ],
+  "exampleEn": "The sofa is soft.",
+  "exampleZh": "沙发软软的。",
+  "exampleZht": "沙發軟軟的。",
+  "phonics": "so-fa",
+  "rhymes": [],
+  "mnemonicZh": "搜发搜发，沙发软软。",
+  "mnemonicZht": "搜發搜發，沙發軟軟。"
+ },
+ {
+  "slug": "window",
+  "ipa": "/ˈwɪndoʊ/",
+  "zh": "窗户",
+  "zht": "窗戶",
+  "emoji": "🪟",
+  "scene": "bedroom",
+  "distractors": [
+   "door",
+   "mirror"
+  ],
+  "exampleEn": "Look out the window.",
+  "exampleZh": "看看窗外。",
+  "exampleZht": "看看窗外。",
+  "phonics": "win-dow",
+  "rhymes": [],
+  "mnemonicZh": "温斗温斗，看看窗外。",
+  "mnemonicZht": "溫斗溫斗，看看窗外。"
+ },
+ {
+  "slug": "bath",
+  "ipa": "/bæθ/",
+  "zh": "洗澡",
+  "zht": "洗澡",
+  "emoji": "🛁",
+  "scene": "bathroom",
+  "distractors": [
+   "wash",
+   "mirror"
+  ],
+  "exampleEn": "I take a bath.",
+  "exampleZh": "我洗澡。",
+  "exampleZht": "我洗澡。",
+  "phonics": "b-a-th",
+  "rhymes": [
+   "path",
+   "math"
+  ],
+  "mnemonicZh": "巴斯巴斯，洗个澡。",
+  "mnemonicZht": "巴斯巴斯，洗個澡。"
+ },
+ {
+  "slug": "mirror",
+  "ipa": "/ˈmɪrər/",
+  "zh": "镜子",
+  "zht": "鏡子",
+  "emoji": "🪞",
+  "scene": "bathroom",
+  "distractors": [
+   "window",
+   "clock"
+  ],
+  "exampleEn": "I see me in the mirror.",
+  "exampleZh": "我在镜子里看到自己。",
+  "exampleZht": "我在鏡子裡看到自己。",
+  "phonics": "mir-ror",
+  "rhymes": [],
+  "mnemonicZh": "米肉米肉，照镜子。",
+  "mnemonicZht": "米肉米肉，照鏡子。"
+ },
+ {
+  "slug": "clock",
+  "ipa": "/klɑːk/",
+  "zh": "时钟",
+  "zht": "時鐘",
+  "emoji": "🕰️",
+  "scene": "bedroom",
+  "distractors": [
+   "phone",
+   "mirror"
+  ],
+  "exampleEn": "The clock goes tick tock.",
+  "exampleZh": "时钟滴答滴答。",
+  "exampleZht": "時鐘滴答滴答。",
+  "phonics": "cl-o-ck",
+  "rhymes": [
+   "sock",
+   "rock",
+   "lock"
+  ],
+  "mnemonicZh": "克拉克，时钟滴答。",
+  "mnemonicZht": "克拉克，時鐘滴答。"
+ },
+ {
+  "slug": "wash",
+  "ipa": "/wɑːʃ/",
+  "zh": "洗",
+  "zht": "洗",
+  "emoji": "🧼",
+  "scene": "bathroom",
+  "distractors": [
+   "bath",
+   "tooth"
+  ],
+  "exampleEn": "Wash your hands.",
+  "exampleZh": "洗洗手。",
+  "exampleZht": "洗洗手。",
+  "phonics": "w-a-sh",
+  "rhymes": [
+   "gosh",
+   "squash"
+  ],
+  "mnemonicZh": "我洗我洗，洗洗手。",
+  "mnemonicZht": "我洗我洗，洗洗手。"
+ },
+ {
+  "slug": "phone",
+  "ipa": "/foʊn/",
+  "zh": "电话",
+  "zht": "電話",
+  "emoji": "📱",
+  "scene": "living",
+  "distractors": [
+   "clock",
+   "key"
+  ],
+  "exampleEn": "The phone rings.",
+  "exampleZh": "电话响了。",
+  "exampleZht": "電話響了。",
+  "phonics": "ph-o-ne",
+  "rhymes": [
+   "bone",
+   "cone"
+  ],
+  "mnemonicZh": "电话像风一样快。",
+  "mnemonicZht": "電話像風一樣快。"
+ },
+ {
+  "slug": "key",
+  "ipa": "/kiː/",
+  "zh": "钥匙",
+  "zht": "鑰匙",
+  "emoji": "🔑",
+  "scene": "living",
+  "distractors": [
+   "door",
+   "phone"
+  ],
+  "exampleEn": "Find the key.",
+  "exampleZh": "找到钥匙。",
+  "exampleZht": "找到鑰匙。",
+  "phonics": "k-ey",
+  "rhymes": [
+   "bee",
+   "tree"
+  ],
+  "mnemonicZh": "好奇的钥匙开门。",
+  "mnemonicZht": "好奇的鑰匙開門。"
+ },
+ {
+  "slug": "teddy",
+  "ipa": "/ˈtɛdi/",
+  "zh": "泰迪熊",
+  "zht": "泰迪熊",
+  "emoji": "🧸",
+  "scene": "bedroom",
+  "distractors": [
+   "sock",
+   "bed"
+  ],
+  "exampleEn": "I hug my teddy.",
+  "exampleZh": "我抱着泰迪熊。",
+  "exampleZht": "我抱著泰迪熊。",
+  "phonics": "ted-dy",
+  "rhymes": [
+   "ready",
+   "steady"
+  ],
+  "mnemonicZh": "泰迪泰迪，泰迪熊抱抱。",
+  "mnemonicZht": "泰迪泰迪，泰迪熊抱抱。"
+ },
+ {
+  "slug": "sock",
+  "ipa": "/sɑːk/",
+  "zh": "袜子",
+  "zht": "襪子",
+  "emoji": "🧦",
+  "scene": "bedroom",
+  "distractors": [
+   "shoe",
+   "shirt"
+  ],
+  "exampleEn": "Where is my sock?",
+  "exampleZh": "我的袜子在哪？",
+  "exampleZht": "我的襪子在哪？",
+  "phonics": "s-o-ck",
+  "rhymes": [
+   "rock",
+   "clock"
+  ],
+  "mnemonicZh": "傻克找袜子。",
+  "mnemonicZht": "傻克找襪子。"
+ },
+ {
+  "slug": "shoe",
+  "ipa": "/ʃuː/",
+  "zh": "鞋子",
+  "zht": "鞋子",
+  "emoji": "👟",
+  "scene": "street",
+  "distractors": [
+   "sock",
+   "cap"
+  ],
+  "exampleEn": "Put on your shoe.",
+  "exampleZh": "穿上鞋子。",
+  "exampleZht": "穿上鞋子。",
+  "phonics": "sh-oe",
+  "rhymes": [
+   "two",
+   "blue"
+  ],
+  "mnemonicZh": "穿上鞋子好舒服。",
+  "mnemonicZht": "穿上鞋子好舒服。"
+ },
+ {
+  "slug": "sing",
+  "ipa": "/sɪŋ/",
+  "zh": "唱歌",
+  "zht": "唱歌",
+  "emoji": "🎤",
+  "scene": "stage",
+  "distractors": [
+   "dance",
+   "jump"
+  ],
+  "exampleEn": "Let's sing a song.",
+  "exampleZh": "我们来唱歌。",
+  "exampleZht": "我們來唱歌。",
+  "phonics": "s-i-ng",
+  "rhymes": [
+   "ring",
+   "king"
+  ],
+  "mnemonicZh": "星星听我唱歌。",
+  "mnemonicZht": "星星聽我唱歌。"
+ },
+ {
+  "slug": "shirt",
+  "ipa": "/ʃɜːrt/",
+  "zh": "衬衫",
+  "zht": "襯衫",
+  "emoji": "👕",
+  "scene": "bedroom",
+  "distractors": [
+   "dress",
+   "sock"
+  ],
+  "exampleEn": "My shirt has flowers.",
+  "exampleZh": "我的衬衫有花花。",
+  "exampleZht": "我的襯衫有花花。",
+  "phonics": "sh-ir-t",
+  "rhymes": [
+   "dirt",
+   "skirt"
+  ],
+  "mnemonicZh": "舍特舍特，穿衬衫。",
+  "mnemonicZht": "捨特捨特，穿襯衫。"
+ },
+ {
+  "slug": "dress",
+  "ipa": "/drɛs/",
+  "zh": "裙子",
+  "zht": "裙子",
+  "emoji": "👗",
+  "scene": "stage",
+  "distractors": [
+   "shirt",
+   "cap"
+  ],
+  "exampleEn": "A pretty dress.",
+  "exampleZh": "一条漂亮的裙子。",
+  "exampleZht": "一條漂亮的裙子。",
+  "phonics": "dr-e-ss",
+  "rhymes": [
+   "mess",
+   "yes"
+  ],
+  "mnemonicZh": "拽斯拽斯，裙子转转。",
+  "mnemonicZht": "拽斯拽斯，裙子轉轉。"
+ },
+ {
+  "slug": "cap",
+  "ipa": "/kæp/",
+  "zh": "鸭舌帽",
+  "zht": "鴨舌帽",
+  "emoji": "🧢",
+  "scene": "playground",
+  "distractors": [
+   "shoe",
+   "shirt"
+  ],
+  "exampleEn": "My cap is blue.",
+  "exampleZh": "我的帽子是蓝色的。",
+  "exampleZht": "我的帽子是藍色的。",
+  "phonics": "c-a-p",
+  "rhymes": [
+   "map",
+   "nap"
+  ],
+  "mnemonicZh": "凯普凯普，戴帽子。",
+  "mnemonicZht": "凱普凱普，戴帽子。"
+ },
+ {
+  "slug": "angry",
+  "ipa": "/ˈæŋɡri/",
+  "zh": "生气",
+  "zht": "生氣",
+  "emoji": "😠",
+  "scene": "living",
+  "distractors": [
+   "happy",
+   "sad"
+  ],
+  "exampleEn": "Don't be angry.",
+  "exampleZh": "别生气。",
+  "exampleZht": "別生氣。",
+  "phonics": "an-gry",
+  "rhymes": [],
+  "mnemonicZh": "安格瑞，生气鼓鼓脸。",
+  "mnemonicZht": "安格瑞，生氣鼓鼓臉。"
+ },
+ {
+  "slug": "sleepy",
+  "ipa": "/ˈsliːpi/",
+  "zh": "困了",
+  "zht": "睏了",
+  "emoji": "😴",
+  "scene": "night",
+  "distractors": [
+   "sleep",
+   "happy"
+  ],
+  "exampleEn": "I am sleepy.",
+  "exampleZh": "我困了。",
+  "exampleZht": "我睏了。",
+  "phonics": "sleep-y",
+  "rhymes": [],
+  "mnemonicZh": "斯利皮，困得打哈欠。",
+  "mnemonicZht": "斯利皮，睏得打哈欠。"
+ },
+ {
+  "slug": "friend",
+  "ipa": "/frɛnd/",
+  "zh": "朋友",
+  "zht": "朋友",
+  "emoji": "🧑‍🤝‍🧑",
+  "scene": "playground",
+  "distractors": [
+   "family",
+   "brother"
+  ],
+  "exampleEn": "You are my friend.",
+  "exampleZh": "你是我的朋友。",
+  "exampleZht": "你是我的朋友。",
+  "phonics": "fr-ie-nd",
+  "rhymes": [
+   "end",
+   "bend"
+  ],
+  "mnemonicZh": "弗兰德，好朋友手拉手。",
+  "mnemonicZht": "弗蘭德，好朋友手拉手。"
+ },
+ {
+  "slug": "school",
+  "ipa": "/skuːl/",
+  "zh": "学校",
+  "zht": "學校",
+  "emoji": "🏫",
+  "scene": "street",
+  "distractors": [
+   "book",
+   "bus"
+  ],
+  "exampleEn": "I go to school.",
+  "exampleZh": "我去上学。",
+  "exampleZht": "我去上學。",
+  "phonics": "sch-oo-l",
+  "rhymes": [
+   "pool",
+   "cool"
+  ],
+  "mnemonicZh": "斯酷斯酷，学校好酷！",
+  "mnemonicZht": "斯酷斯酷，學校好酷！"
+ },
+ {
+  "slug": "book",
+  "ipa": "/bʊk/",
+  "zh": "书",
+  "zht": "書",
+  "emoji": "📖",
+  "scene": "classroom",
+  "distractors": [
+   "pencil",
+   "bag"
+  ],
+  "exampleEn": "Open the book.",
+  "exampleZh": "打开书。",
+  "exampleZht": "打開書。",
+  "phonics": "b-oo-k",
+  "rhymes": [
+   "look",
+   "cook"
+  ],
+  "mnemonicZh": "布克布克，翻开书。",
+  "mnemonicZht": "布克布克，翻開書。"
+ },
+ {
+  "slug": "ball",
+  "ipa": "/bɔːl/",
+  "zh": "球",
+  "zht": "球",
+  "emoji": "⚽",
+  "scene": "playground",
+  "distractors": [
+   "balloon",
+   "block"
+  ],
+  "exampleEn": "Kick the ball!",
+  "exampleZh": "踢球！",
+  "exampleZht": "踢球！",
+  "phonics": "b-all",
+  "rhymes": [
+   "tall",
+   "wall",
+   "fall"
+  ],
+  "mnemonicZh": "波波球，踢一踢。",
+  "mnemonicZht": "波波球，踢一踢。"
+ },
+ {
+  "slug": "bus",
+  "ipa": "/bʌs/",
+  "zh": "公交车",
+  "zht": "公車",
+  "emoji": "🚌",
+  "scene": "street",
+  "distractors": [
+   "car",
+   "train"
+  ],
+  "exampleEn": "The bus is yellow.",
+  "exampleZh": "公交车是黄色的。",
+  "exampleZht": "公車是黃色的。",
+  "phonics": "b-u-s",
+  "rhymes": [
+   "plus",
+   "fuss"
+  ],
+  "mnemonicZh": "巴士巴士，坐公交车。",
+  "mnemonicZht": "巴士巴士，坐公車。"
+ },
+ {
+  "slug": "car",
+  "ipa": "/kɑːr/",
+  "zh": "小汽车",
+  "zht": "小汽車",
+  "emoji": "🚗",
+  "scene": "street",
+  "distractors": [
+   "bus",
+   "taxi"
+  ],
+  "exampleEn": "The car goes beep.",
+  "exampleZh": "小汽车嘀嘀叫。",
+  "exampleZht": "小汽車嘀嘀叫。",
+  "phonics": "c-ar",
+  "rhymes": [
+   "star",
+   "far"
+  ],
+  "mnemonicZh": "卡卡车，嘀嘀嘀。",
+  "mnemonicZht": "卡卡車，嘀嘀嘀。"
+ },
+ {
+  "slug": "balloon",
+  "ipa": "/bəˈluːn/",
+  "zh": "气球",
+  "zht": "氣球",
+  "emoji": "🎈",
+  "scene": "sky",
+  "distractors": [
+   "ball",
+   "rocket"
+  ],
+  "exampleEn": "My balloon flies up.",
+  "exampleZh": "我的气球飞上天。",
+  "exampleZht": "我的氣球飛上天。",
+  "phonics": "bal-loon",
+  "rhymes": [
+   "moon",
+   "spoon"
+  ],
+  "mnemonicZh": "巴路恩，气球飞上天。",
+  "mnemonicZht": "巴路恩，氣球飛上天。"
+ },
+ {
+  "slug": "pencil",
+  "ipa": "/ˈpɛnsəl/",
+  "zh": "铅笔",
+  "zht": "鉛筆",
+  "emoji": "✏️",
+  "scene": "classroom",
+  "distractors": [
+   "pen",
+   "crayon"
+  ],
+  "exampleEn": "I write with a pencil.",
+  "exampleZh": "我用铅笔写字。",
+  "exampleZht": "我用鉛筆寫字。",
+  "phonics": "pen-cil",
+  "rhymes": [],
+  "mnemonicZh": "盼搜盼搜，铅笔写字。",
+  "mnemonicZht": "盼搜盼搜，鉛筆寫字。"
+ },
+ {
+  "slug": "teacher",
+  "ipa": "/ˈtiːtʃər/",
+  "zh": "老师",
+  "zht": "老師",
+  "emoji": "🧑‍🏫",
+  "scene": "classroom",
+  "distractors": [
+   "school",
+   "book"
+  ],
+  "exampleEn": "Hello, teacher!",
+  "exampleZh": "老师好！",
+  "exampleZht": "老師好！",
+  "phonics": "teach-er",
+  "rhymes": [],
+  "mnemonicZh": "老师带我们踢球。",
+  "mnemonicZht": "老師帶我們踢球。"
+ },
+ {
+  "slug": "bag",
+  "ipa": "/bæɡ/",
+  "zh": "书包",
+  "zht": "書包",
+  "emoji": "🎒",
+  "scene": "classroom",
+  "distractors": [
+   "book",
+   "pencil"
+  ],
+  "exampleEn": "My bag is red.",
+  "exampleZh": "我的书包是红色的。",
+  "exampleZht": "我的書包是紅色的。",
+  "phonics": "b-a-g",
+  "rhymes": [
+   "flag",
+   "tag"
+  ],
+  "mnemonicZh": "背格背格，背书包。",
+  "mnemonicZht": "背格背格，背書包。"
+ },
+ {
+  "slug": "crayon",
+  "ipa": "/ˈkreɪɑːn/",
+  "zh": "蜡笔",
+  "zht": "蠟筆",
+  "emoji": "🖍️",
+  "scene": "classroom",
+  "distractors": [
+   "pencil",
+   "brush"
+  ],
+  "exampleEn": "I color with a crayon.",
+  "exampleZh": "我用蜡笔涂色。",
+  "exampleZht": "我用蠟筆塗色。",
+  "phonics": "cray-on",
+  "rhymes": [],
+  "mnemonicZh": "克瑞昂，蜡笔画彩虹。",
+  "mnemonicZht": "克瑞昂，蠟筆畫彩虹。"
+ },
+ {
+  "slug": "bike",
+  "ipa": "/baɪk/",
+  "zh": "自行车",
+  "zht": "腳踏車",
+  "emoji": "🚲",
+  "scene": "street",
+  "distractors": [
+   "car",
+   "bus"
+  ],
+  "exampleEn": "I ride my bike.",
+  "exampleZh": "我骑自行车。",
+  "exampleZht": "我騎腳踏車。",
+  "phonics": "b-i-ke",
+  "rhymes": [
+   "like",
+   "hike"
+  ],
+  "mnemonicZh": "拜克拜克，骑单车。",
+  "mnemonicZht": "拜克拜克，騎單車。"
+ },
+ {
+  "slug": "train",
+  "ipa": "/treɪn/",
+  "zh": "火车",
+  "zht": "火車",
+  "emoji": "🚆",
+  "scene": "mountain",
+  "distractors": [
+   "bus",
+   "plane"
+  ],
+  "exampleEn": "The train goes choo choo.",
+  "exampleZh": "火车呜呜开。",
+  "exampleZht": "火車嗚嗚開。",
+  "phonics": "tr-ai-n",
+  "rhymes": [
+   "rain",
+   "plane"
+  ],
+  "mnemonicZh": "吹恩吹恩，火车呜呜。",
+  "mnemonicZht": "吹恩吹恩，火車嗚嗚。"
+ },
+ {
+  "slug": "plane",
+  "ipa": "/pleɪn/",
+  "zh": "飞机",
+  "zht": "飛機",
+  "emoji": "✈️",
+  "scene": "sky",
+  "distractors": [
+   "rocket",
+   "train"
+  ],
+  "exampleEn": "The plane flies high.",
+  "exampleZh": "飞机飞得高。",
+  "exampleZht": "飛機飛得高。",
+  "phonics": "pl-a-ne",
+  "rhymes": [
+   "rain",
+   "train"
+  ],
+  "mnemonicZh": "铺雷铺雷，飞机穿云。",
+  "mnemonicZht": "鋪雷鋪雷，飛機穿雲。"
+ },
+ {
+  "slug": "clap",
+  "ipa": "/klæp/",
+  "zh": "拍手",
+  "zht": "拍手",
+  "emoji": "👏",
+  "scene": "stage",
+  "distractors": [
+   "look",
+   "listen"
+  ],
+  "exampleEn": "Clap, clap, clap!",
+  "exampleZh": "拍拍拍！",
+  "exampleZht": "拍拍拍！",
+  "phonics": "cl-a-p",
+  "rhymes": [
+   "tap",
+   "nap"
+  ],
+  "mnemonicZh": "克莱普，拍拍手。",
+  "mnemonicZht": "克萊普，拍拍手。"
+ },
+ {
+  "slug": "paper",
+  "ipa": "/ˈpeɪpər/",
+  "zh": "纸",
+  "zht": "紙",
+  "emoji": "📄",
+  "scene": "classroom",
+  "distractors": [
+   "book",
+   "crayon"
+  ],
+  "exampleEn": "Fold the paper.",
+  "exampleZh": "折一折纸。",
+  "exampleZht": "折一折紙。",
+  "phonics": "pa-per",
+  "rhymes": [],
+  "mnemonicZh": "佩破佩破，纸一撕就破。",
+  "mnemonicZht": "佩破佩破，紙一撕就破。"
+ },
+ {
+  "slug": "paint",
+  "ipa": "/peɪnt/",
+  "zh": "颜料",
+  "zht": "顏料",
+  "emoji": "🎨",
+  "scene": "classroom",
+  "distractors": [
+   "brush",
+   "crayon"
+  ],
+  "exampleEn": "I paint a sun.",
+  "exampleZh": "我画太阳。",
+  "exampleZht": "我畫太陽。",
+  "phonics": "p-ai-n-t",
+  "rhymes": [
+   "faint",
+   "saint"
+  ],
+  "mnemonicZh": "喷特喷特，颜料喷喷。",
+  "mnemonicZht": "噴特噴特，顏料噴噴。"
+ },
+ {
+  "slug": "brush",
+  "ipa": "/brʌʃ/",
+  "zh": "画笔",
+  "zht": "畫筆",
+  "emoji": "🖌️",
+  "scene": "garden",
+  "distractors": [
+   "paint",
+   "pen"
+  ],
+  "exampleEn": "Dip the brush.",
+  "exampleZh": "蘸一蘸画笔。",
+  "exampleZht": "沾一沾畫筆。",
+  "phonics": "br-u-sh",
+  "rhymes": [
+   "rush",
+   "hush"
+  ],
+  "mnemonicZh": "不拉什，画笔刷刷。",
+  "mnemonicZht": "不拉什，畫筆刷刷。"
+ },
+ {
+  "slug": "rocket",
+  "ipa": "/ˈrɑːkɪt/",
+  "zh": "火箭",
+  "zht": "火箭",
+  "emoji": "🚀",
+  "scene": "space",
+  "distractors": [
+   "plane",
+   "car"
+  ],
+  "exampleEn": "The rocket blasts off!",
+  "exampleZh": "火箭发射！",
+  "exampleZht": "火箭發射！",
+  "phonics": "rock-et",
+  "rhymes": [],
+  "mnemonicZh": "拉开特，火箭发射！",
+  "mnemonicZht": "拉開特，火箭發射！"
+ },
+ {
+  "slug": "truck",
+  "ipa": "/trʌk/",
+  "zh": "卡车",
+  "zht": "卡車",
+  "emoji": "🚚",
+  "scene": "farm",
+  "distractors": [
+   "bus",
+   "taxi"
+  ],
+  "exampleEn": "A big truck.",
+  "exampleZh": "一辆大卡车。",
+  "exampleZht": "一輛大卡車。",
+  "phonics": "tr-u-ck",
+  "rhymes": [
+   "duck",
+   "luck"
+  ],
+  "mnemonicZh": "吹克吹克，卡车运货。",
+  "mnemonicZht": "吹克吹克，卡車運貨。"
+ },
+ {
+  "slug": "bell",
+  "ipa": "/bɛl/",
+  "zh": "铃铛",
+  "zht": "鈴鐺",
+  "emoji": "🔔",
+  "scene": "classroom",
+  "distractors": [
+   "music",
+   "clap"
+  ],
+  "exampleEn": "Ring the bell.",
+  "exampleZh": "摇摇铃铛。",
+  "exampleZht": "搖搖鈴鐺。",
+  "phonics": "b-e-ll",
+  "rhymes": [
+   "well",
+   "shell"
+  ],
+  "mnemonicZh": "白欧白欧，铃铛叮当。",
+  "mnemonicZht": "白歐白歐，鈴鐺叮噹。"
+ },
+ {
+  "slug": "look",
+  "ipa": "/lʊk/",
+  "zh": "看",
+  "zht": "看",
+  "emoji": "👀",
+  "scene": "garden",
+  "distractors": [
+   "listen",
+   "think"
+  ],
+  "exampleEn": "Look at me!",
+  "exampleZh": "看我！",
+  "exampleZht": "看我！",
+  "phonics": "l-oo-k",
+  "rhymes": [
+   "book",
+   "cook"
+  ],
+  "mnemonicZh": "路克路克，看一看。",
+  "mnemonicZht": "路克路克，看一看。"
+ },
+ {
+  "slug": "pen",
+  "ipa": "/pɛn/",
+  "zh": "笔",
+  "zht": "筆",
+  "emoji": "🖊️",
+  "scene": "classroom",
+  "distractors": [
+   "pencil",
+   "ruler"
+  ],
+  "exampleEn": "I have a pen.",
+  "exampleZh": "我有一支笔。",
+  "exampleZht": "我有一支筆。",
+  "phonics": "p-e-n",
+  "rhymes": [
+   "ten",
+   "hen"
+  ],
+  "mnemonicZh": "盆里放着一支笔。",
+  "mnemonicZht": "盆裡放著一支筆。"
+ },
+ {
+  "slug": "ruler",
+  "ipa": "/ˈruːlər/",
+  "zh": "尺子",
+  "zht": "尺子",
+  "emoji": "📏",
+  "scene": "classroom",
+  "distractors": [
+   "pen",
+   "scissors"
+  ],
+  "exampleEn": "The ruler is long.",
+  "exampleZh": "尺子长长的。",
+  "exampleZht": "尺子長長的。",
+  "phonics": "ru-ler",
+  "rhymes": [],
+  "mnemonicZh": "如拉如拉，尺子量一量。",
+  "mnemonicZht": "如拉如拉，尺子量一量。"
+ },
+ {
+  "slug": "scissors",
+  "ipa": "/ˈsɪzərz/",
+  "zh": "剪刀",
+  "zht": "剪刀",
+  "emoji": "✂️",
+  "scene": "classroom",
+  "distractors": [
+   "ruler",
+   "paper"
+  ],
+  "exampleEn": "Cut with scissors.",
+  "exampleZh": "用剪刀剪。",
+  "exampleZht": "用剪刀剪。",
+  "phonics": "scis-sors",
+  "rhymes": [],
+  "mnemonicZh": "西热斯，剪刀咔嚓。",
+  "mnemonicZht": "西熱斯，剪刀咔嚓。"
+ },
+ {
+  "slug": "taxi",
+  "ipa": "/ˈtæksi/",
+  "zh": "出租车",
+  "zht": "計程車",
+  "emoji": "🚕",
+  "scene": "street",
+  "distractors": [
+   "car",
+   "bus"
+  ],
+  "exampleEn": "Call a taxi!",
+  "exampleZh": "叫出租车！",
+  "exampleZht": "叫計程車！",
+  "phonics": "tax-i",
+  "rhymes": [],
+  "mnemonicZh": "泰克西，出租车来啦。",
+  "mnemonicZht": "泰克西，計程車來啦。"
+ },
+ {
+  "slug": "music",
+  "ipa": "/ˈmjuːzɪk/",
+  "zh": "音乐",
+  "zht": "音樂",
+  "emoji": "🎵",
+  "scene": "stage",
+  "distractors": [
+   "guitar",
+   "bell"
+  ],
+  "exampleEn": "I love music.",
+  "exampleZh": "我爱音乐。",
+  "exampleZht": "我愛音樂。",
+  "phonics": "mu-sic",
+  "rhymes": [],
+  "mnemonicZh": "妙兹克，音乐真美妙。",
+  "mnemonicZht": "妙茲克，音樂真美妙。"
+ },
+ {
+  "slug": "guitar",
+  "ipa": "/ɡɪˈtɑːr/",
+  "zh": "吉他",
+  "zht": "吉他",
+  "emoji": "🎸",
+  "scene": "stage",
+  "distractors": [
+   "trumpet",
+   "music"
+  ],
+  "exampleEn": "Play the guitar.",
+  "exampleZh": "弹吉他。",
+  "exampleZht": "彈吉他。",
+  "phonics": "gui-tar",
+  "rhymes": [],
+  "mnemonicZh": "吉他给他弹一弹。",
+  "mnemonicZht": "吉他給他彈一彈。"
+ },
+ {
+  "slug": "read",
+  "ipa": "/riːd/",
+  "zh": "读",
+  "zht": "讀",
+  "emoji": "📚",
+  "scene": "bedroom",
+  "distractors": [
+   "write",
+   "draw"
+  ],
+  "exampleEn": "I read a book.",
+  "exampleZh": "我读书。",
+  "exampleZht": "我讀書。",
+  "phonics": "r-ea-d",
+  "rhymes": [
+   "need",
+   "bead"
+  ],
+  "mnemonicZh": "瑞的瑞的，读读书。",
+  "mnemonicZht": "瑞的瑞的，讀讀書。"
+ },
+ {
+  "slug": "computer",
+  "ipa": "/kəmˈpjuːtər/",
+  "zh": "电脑",
+  "zht": "電腦",
+  "emoji": "💻",
+  "scene": "classroom",
+  "distractors": [
+   "game",
+   "book"
+  ],
+  "exampleEn": "The computer beeps.",
+  "exampleZh": "电脑嘀嘀响。",
+  "exampleZht": "電腦嗶嗶響。",
+  "phonics": "com-pu-ter",
+  "rhymes": [],
+  "mnemonicZh": "康皮优特，电脑嘀嘀。",
+  "mnemonicZht": "康皮優特，電腦嗶嗶。"
+ },
+ {
+  "slug": "trumpet",
+  "ipa": "/ˈtrʌmpɪt/",
+  "zh": "小号",
+  "zht": "小號",
+  "emoji": "🎺",
+  "scene": "stage",
+  "distractors": [
+   "guitar",
+   "bell"
+  ],
+  "exampleEn": "Toot the trumpet!",
+  "exampleZh": "吹小号！",
+  "exampleZht": "吹小號！",
+  "phonics": "trum-pet",
+  "rhymes": [],
+  "mnemonicZh": "春拍特，小号嘟嘟。",
+  "mnemonicZht": "春拍特，小號嘟嘟。"
+ },
+ {
+  "slug": "game",
+  "ipa": "/ɡeɪm/",
+  "zh": "游戏",
+  "zht": "遊戲",
+  "emoji": "🎮",
+  "scene": "living",
+  "distractors": [
+   "puzzle",
+   "computer"
+  ],
+  "exampleEn": "Let's play a game.",
+  "exampleZh": "我们玩游戏吧。",
+  "exampleZht": "我們玩遊戲吧。",
+  "phonics": "g-a-me",
+  "rhymes": [
+   "name",
+   "same"
+  ],
+  "mnemonicZh": "给姆一起玩游戏。",
+  "mnemonicZht": "給姆一起玩遊戲。"
+ },
+ {
+  "slug": "puzzle",
+  "ipa": "/ˈpʌzəl/",
+  "zh": "拼图",
+  "zht": "拼圖",
+  "emoji": "🧩",
+  "scene": "classroom",
+  "distractors": [
+   "block",
+   "game"
+  ],
+  "exampleEn": "Finish the puzzle.",
+  "exampleZh": "拼好拼图。",
+  "exampleZht": "拼好拼圖。",
+  "phonics": "puz-zle",
+  "rhymes": [],
+  "mnemonicZh": "怕租怕租，拼图拼好。",
+  "mnemonicZht": "怕租怕租，拼圖拼好。"
+ },
+ {
+  "slug": "block",
+  "ipa": "/blɑːk/",
+  "zh": "积木",
+  "zht": "積木",
+  "emoji": "🧱",
+  "scene": "playground",
+  "distractors": [
+   "puzzle",
+   "ball"
+  ],
+  "exampleEn": "Stack the blocks.",
+  "exampleZh": "搭积木。",
+  "exampleZht": "搭積木。",
+  "phonics": "bl-o-ck",
+  "rhymes": [
+   "sock",
+   "rock"
+  ],
+  "mnemonicZh": "不拉克，搭积木高高。",
+  "mnemonicZht": "不拉克，搭積木高高。"
+ },
+ {
+  "slug": "write",
+  "ipa": "/raɪt/",
+  "zh": "写",
+  "zht": "寫",
+  "emoji": "✍️",
+  "scene": "classroom",
+  "distractors": [
+   "read",
+   "draw"
+  ],
+  "exampleEn": "I write my name.",
+  "exampleZh": "我写我的名字。",
+  "exampleZht": "我寫我的名字。",
+  "phonics": "wr-i-te",
+  "rhymes": [
+   "kite",
+   "white"
+  ],
+  "mnemonicZh": "外特外特，写名字。",
+  "mnemonicZht": "外特外特，寫名字。"
+ },
+ {
+  "slug": "doll",
+  "ipa": "/dɑːl/",
+  "zh": "娃娃",
+  "zht": "娃娃",
+  "emoji": "🪆",
+  "scene": "bedroom",
+  "distractors": [
+   "ball",
+   "crown"
+  ],
+  "exampleEn": "The doll is cute.",
+  "exampleZh": "娃娃好可爱。",
+  "exampleZht": "娃娃好可愛。",
+  "phonics": "d-o-ll",
+  "rhymes": [
+   "ball (almost)"
+  ],
+  "mnemonicZh": "多欧多欧，娃娃可爱。",
+  "mnemonicZht": "多歐多歐，娃娃可愛。"
+ },
+ {
+  "slug": "crown",
+  "ipa": "/kraʊn/",
+  "zh": "皇冠",
+  "zht": "皇冠",
+  "emoji": "👑",
+  "scene": "stage",
+  "distractors": [
+   "medal",
+   "trophy"
+  ],
+  "exampleEn": "I wear a crown.",
+  "exampleZh": "我戴皇冠。",
+  "exampleZht": "我戴皇冠。",
+  "phonics": "cr-ow-n",
+  "rhymes": [
+   "down",
+   "town"
+  ],
+  "mnemonicZh": "克劳恩，皇冠闪闪。",
+  "mnemonicZht": "克勞恩，皇冠閃閃。"
+ },
+ {
+  "slug": "medal",
+  "ipa": "/ˈmɛdəl/",
+  "zh": "奖牌",
+  "zht": "獎牌",
+  "emoji": "🏅",
+  "scene": "track",
+  "distractors": [
+   "trophy",
+   "crown"
+  ],
+  "exampleEn": "I win a medal!",
+  "exampleZh": "我得了奖牌！",
+  "exampleZht": "我得了獎牌！",
+  "phonics": "med-al",
+  "rhymes": [
+   "pedal"
+  ],
+  "mnemonicZh": "美斗美斗，奖牌真美。",
+  "mnemonicZht": "美鬥美鬥，獎牌真美。"
+ },
+ {
+  "slug": "trophy",
+  "ipa": "/ˈtroʊfi/",
+  "zh": "奖杯",
+  "zht": "獎盃",
+  "emoji": "🏆",
+  "scene": "track",
+  "distractors": [
+   "medal",
+   "crown"
+  ],
+  "exampleEn": "A gold trophy!",
+  "exampleZh": "一个金奖杯！",
+  "exampleZht": "一個金獎盃！",
+  "phonics": "tro-phy",
+  "rhymes": [],
+  "mnemonicZh": "吹飞吹飞，奖杯举高高。",
+  "mnemonicZht": "吹飛吹飛，獎盃舉高高。"
+ },
+ {
+  "slug": "draw",
+  "ipa": "/drɔː/",
+  "zh": "画",
+  "zht": "畫",
+  "emoji": "🖼️",
+  "scene": "classroom",
+  "distractors": [
+   "write",
+   "read"
+  ],
+  "exampleEn": "Draw a cat.",
+  "exampleZh": "画一只猫。",
+  "exampleZht": "畫一隻貓。",
+  "phonics": "dr-aw",
+  "rhymes": [
+   "saw",
+   "paw"
+  ],
+  "mnemonicZh": "拽着笔画画。",
+  "mnemonicZht": "拽著筆畫畫。"
+ },
+ {
+  "slug": "count",
+  "ipa": "/kaʊnt/",
+  "zh": "数数",
+  "zht": "數數",
+  "emoji": "🧮",
+  "scene": "classroom",
+  "distractors": [
+   "read",
+   "write"
+  ],
+  "exampleEn": "Count with me!",
+  "exampleZh": "跟我一起数！",
+  "exampleZht": "跟我一起數！",
+  "phonics": "c-ou-n-t",
+  "rhymes": [
+   "mount",
+   "amount"
+  ],
+  "mnemonicZh": "抗特抗特，数一数。",
+  "mnemonicZht": "抗特抗特，數一數。"
+ },
+ {
+  "slug": "listen",
+  "ipa": "/ˈlɪsən/",
+  "zh": "听",
+  "zht": "聽",
+  "emoji": "🎧",
+  "scene": "forest",
+  "distractors": [
+   "look",
+   "think"
+  ],
+  "exampleEn": "Listen to the bird.",
+  "exampleZh": "听小鸟唱歌。",
+  "exampleZht": "聽小鳥唱歌。",
+  "phonics": "lis-ten",
+  "rhymes": [],
+  "mnemonicZh": "里森里森，竖耳听。",
+  "mnemonicZht": "里森里森，豎耳聽。"
+ },
+ {
+  "slug": "think",
+  "ipa": "/θɪŋk/",
+  "zh": "想",
+  "zht": "想",
+  "emoji": "🤔",
+  "scene": "classroom",
+  "distractors": [
+   "look",
+   "listen"
+  ],
+  "exampleEn": "Let me think.",
+  "exampleZh": "让我想一想。",
+  "exampleZht": "讓我想一想。",
+  "phonics": "th-i-nk",
+  "rhymes": [
+   "pink",
+   "wink"
+  ],
+  "mnemonicZh": "新克新克，想一想。",
+  "mnemonicZht": "新克新克，想一想。"
+ },
+ {
+  "slug": "play",
+  "ipa": "/pleɪ/",
+  "zh": "玩",
+  "zht": "玩",
+  "emoji": "🛝",
+  "scene": "playground",
+  "distractors": [
+   "game",
+   "ball"
+  ],
+  "exampleEn": "We play outside.",
+  "exampleZh": "我们在外面玩。",
+  "exampleZht": "我們在外面玩。",
+  "phonics": "pl-ay",
+  "rhymes": [
+   "day",
+   "say"
+  ],
+  "mnemonicZh": "普雷普雷，一起玩。",
+  "mnemonicZht": "普雷普雷，一起玩。"
+ },
+ {
+  "slug": "lunch",
+  "ipa": "/lʌntʃ/",
+  "zh": "午饭",
+  "zht": "午飯",
+  "emoji": "🍱",
+  "scene": "classroom",
+  "distractors": [
+   "play",
+   "school"
+  ],
+  "exampleEn": "Time for lunch.",
+  "exampleZh": "吃午饭啦。",
+  "exampleZht": "吃午飯啦。",
+  "phonics": "l-u-nch",
+  "rhymes": [
+   "munch",
+   "bunch"
+  ],
+  "mnemonicZh": "览吃览吃，午饭香香。",
+  "mnemonicZht": "覽吃覽吃，午飯香香。"
+ },
+ {
+  "slug": "yes",
+  "ipa": "/jɛs/",
+  "zh": "是的",
+  "zht": "是的",
+  "emoji": "✅",
+  "scene": "classroom",
+  "distractors": [
+   "no",
+   "please"
+  ],
+  "exampleEn": "Yes, I can!",
+  "exampleZh": "是的，我能行！",
+  "exampleZht": "是的，我能行！",
+  "phonics": "y-e-s",
+  "rhymes": [
+   "dress",
+   "mess"
+  ],
+  "mnemonicZh": "耶斯耶斯，是的是的！",
+  "mnemonicZht": "耶斯耶斯，是的是的！"
+ },
+ {
+  "slug": "no",
+  "ipa": "/noʊ/",
+  "zh": "不",
+  "zht": "不",
+  "emoji": "❌",
+  "scene": "classroom",
+  "distractors": [
+   "yes",
+   "sorry"
+  ],
+  "exampleEn": "No, thank you.",
+  "exampleZh": "不用了，谢谢。",
+  "exampleZht": "不用了，謝謝。",
+  "phonics": "n-o",
+  "rhymes": [
+   "go",
+   "toe",
+   "snow"
+  ],
+  "mnemonicZh": "不要闹，说不！",
+  "mnemonicZht": "不要鬧，說不！"
+ },
+ {
+  "slug": "please",
+  "ipa": "/pliːz/",
+  "zh": "请",
+  "zht": "請",
+  "emoji": "🙏",
+  "scene": "garden",
+  "distractors": [
+   "sorry",
+   "yes"
+  ],
+  "exampleEn": "Please help me.",
+  "exampleZh": "请帮帮我。",
+  "exampleZht": "請幫幫我。",
+  "phonics": "pl-ea-se",
+  "rhymes": [
+   "cheese",
+   "bees"
+  ],
+  "mnemonicZh": "普利斯，请帮帮我。",
+  "mnemonicZht": "普利斯，請幫幫我。"
+ },
+ {
+  "slug": "sorry",
+  "ipa": "/ˈsɑːri/",
+  "zh": "对不起",
+  "zht": "對不起",
+  "emoji": "🥺",
+  "scene": "playground",
+  "distractors": [
+   "please",
+   "no"
+  ],
+  "exampleEn": "I am sorry.",
+  "exampleZh": "对不起。",
+  "exampleZht": "對不起。",
+  "phonics": "sor-ry",
+  "rhymes": [],
+  "mnemonicZh": "骚瑞骚瑞，对不起。",
+  "mnemonicZht": "騷瑞騷瑞，對不起。"
+ },
+ {
+  "slug": "bye",
+  "ipa": "/baɪ/",
+  "zh": "再见",
+  "zht": "再見",
+  "emoji": "🙋",
+  "scene": "street",
+  "distractors": [
+   "yes",
+   "please"
+  ],
+  "exampleEn": "Bye, bye, Sui!",
+  "exampleZh": "再见，瑞瑞！",
+  "exampleZht": "再見，瑞瑞！",
+  "phonics": "b-ye",
+  "rhymes": [
+   "hi",
+   "my",
+   "sky"
+  ],
+  "mnemonicZh": "拜拜拜拜，再见啦！",
+  "mnemonicZht": "拜拜拜拜，再見啦！"
+ },
+ {
+  "slug": "letter",
+  "ipa": "/ˈlɛtər/",
+  "zh": "字母",
+  "zht": "字母",
+  "emoji": "🔤",
+  "scene": "classroom",
+  "distractors": [
+   "book",
+   "count"
+  ],
+  "exampleEn": "A is a letter.",
+  "exampleZh": "A是一个字母。",
+  "exampleZht": "A是一個字母。",
+  "phonics": "let-ter",
+  "rhymes": [
+   "better"
+  ],
+  "mnemonicZh": "来特来特，字母ABC。",
+  "mnemonicZht": "來特來特，字母ABC。"
+ },
+ {
+  "slug": "magnet",
+  "ipa": "/ˈmæɡnət/",
+  "zh": "磁铁",
+  "zht": "磁鐵",
+  "emoji": "🧲",
+  "scene": "classroom",
+  "distractors": [
+   "ruler",
+   "glasses"
+  ],
+  "exampleEn": "The magnet pulls.",
+  "exampleZh": "磁铁吸过来。",
+  "exampleZht": "磁鐵吸過來。",
+  "phonics": "mag-net",
+  "rhymes": [],
+  "mnemonicZh": "麦格耐特，磁铁吸吸。",
+  "mnemonicZht": "麥格耐特，磁鐵吸吸。"
+ },
+ {
+  "slug": "glasses",
+  "ipa": "/ˈɡlæsɪz/",
+  "zh": "眼镜",
+  "zht": "眼鏡",
+  "emoji": "👓",
+  "scene": "classroom",
+  "distractors": [
+   "magnet",
+   "book"
+  ],
+  "exampleEn": "Grandpa wears glasses.",
+  "exampleZh": "爷爷戴眼镜。",
+  "exampleZht": "爺爺戴眼鏡。",
+  "phonics": "glass-es",
+  "rhymes": [],
+  "mnemonicZh": "格拉斯，戴眼镜看清楚。",
+  "mnemonicZht": "格拉斯，戴眼鏡看清楚。"
+ },
+ {
+  "slug": "sun",
+  "ipa": "/sʌn/",
+  "zh": "太阳",
+  "zht": "太陽",
+  "emoji": "☀️",
+  "scene": "sky",
+  "distractors": [
+   "moon",
+   "cloud"
+  ],
+  "exampleEn": "The sun is up!",
+  "exampleZh": "太阳出来了！",
+  "exampleZht": "太陽出來了！",
+  "phonics": "s-u-n",
+  "rhymes": [
+   "fun",
+   "run",
+   "one"
+  ],
+  "mnemonicZh": "桑桑太阳暖洋洋。",
+  "mnemonicZht": "桑桑太陽暖洋洋。"
+ },
+ {
+  "slug": "moon",
+  "ipa": "/muːn/",
+  "zh": "月亮",
+  "zht": "月亮",
+  "emoji": "🌙",
+  "scene": "night",
+  "distractors": [
+   "sun",
+   "night"
+  ],
+  "exampleEn": "Good night, moon.",
+  "exampleZh": "晚安，月亮。",
+  "exampleZht": "晚安，月亮。",
+  "phonics": "m-oo-n",
+  "rhymes": [
+   "spoon",
+   "soon"
+  ],
+  "mnemonicZh": "木恩木恩，月亮弯弯。",
+  "mnemonicZht": "木恩木恩，月亮彎彎。"
+ },
+ {
+  "slug": "rain",
+  "ipa": "/reɪn/",
+  "zh": "雨",
+  "zht": "雨",
+  "emoji": "🌧️",
+  "scene": "garden",
+  "distractors": [
+   "snow",
+   "cloud"
+  ],
+  "exampleEn": "The rain falls down.",
+  "exampleZh": "雨落下来了。",
+  "exampleZht": "雨落下來了。",
+  "phonics": "r-ai-n",
+  "rhymes": [
+   "train",
+   "plane"
+  ],
+  "mnemonicZh": "瑞恩瑞恩，下雨啦。",
+  "mnemonicZht": "瑞恩瑞恩，下雨啦。"
+ },
+ {
+  "slug": "tree",
+  "ipa": "/triː/",
+  "zh": "树",
+  "zht": "樹",
+  "emoji": "🌳",
+  "scene": "garden",
+  "distractors": [
+   "flower",
+   "leaf"
+  ],
+  "exampleEn": "The tree is tall.",
+  "exampleZh": "大树好高。",
+  "exampleZht": "大樹好高。",
+  "phonics": "tr-ee",
+  "rhymes": [
+   "bee",
+   "see",
+   "three"
+  ],
+  "mnemonicZh": "翠绿的大树。",
+  "mnemonicZht": "翠綠的大樹。"
+ },
+ {
+  "slug": "flower",
+  "ipa": "/ˈflaʊər/",
+  "zh": "花",
+  "zht": "花",
+  "emoji": "🌸",
+  "scene": "garden",
+  "distractors": [
+   "tree",
+   "rose"
+  ],
+  "exampleEn": "Smell the flower.",
+  "exampleZh": "闻闻花香。",
+  "exampleZht": "聞聞花香。",
+  "phonics": "flow-er",
+  "rhymes": [
+   "tower",
+   "power"
+  ],
+  "mnemonicZh": "夫拉沃，花儿开。",
+  "mnemonicZht": "夫拉沃，花兒開。"
+ },
+ {
+  "slug": "swim",
+  "ipa": "/swɪm/",
+  "zh": "游泳",
+  "zht": "游泳",
+  "emoji": "🏊",
+  "scene": "beach",
+  "distractors": [
+   "fly",
+   "climb"
+  ],
+  "exampleEn": "I can swim!",
+  "exampleZh": "我会游泳！",
+  "exampleZht": "我會游泳！",
+  "phonics": "sw-i-m",
+  "rhymes": [
+   "him",
+   "Tim"
+  ],
+  "mnemonicZh": "斯问斯问，游泳去。",
+  "mnemonicZht": "斯問斯問，游泳去。"
+ },
+ {
+  "slug": "cloud",
+  "ipa": "/klaʊd/",
+  "zh": "云",
+  "zht": "雲",
+  "emoji": "☁️",
+  "scene": "sky",
+  "distractors": [
+   "rain",
+   "sun"
+  ],
+  "exampleEn": "The cloud is soft.",
+  "exampleZh": "云朵软软的。",
+  "exampleZht": "雲朵軟軟的。",
+  "phonics": "cl-ou-d",
+  "rhymes": [
+   "loud",
+   "proud"
+  ],
+  "mnemonicZh": "克劳德，云朵飘飘。",
+  "mnemonicZht": "克勞德，雲朵飄飄。"
+ },
+ {
+  "slug": "snow",
+  "ipa": "/snoʊ/",
+  "zh": "雪",
+  "zht": "雪",
+  "emoji": "❄️",
+  "scene": "arctic",
+  "distractors": [
+   "rain",
+   "cold"
+  ],
+  "exampleEn": "Snow is falling.",
+  "exampleZh": "下雪了。",
+  "exampleZht": "下雪了。",
+  "phonics": "sn-ow",
+  "rhymes": [
+   "go",
+   "no"
+  ],
+  "mnemonicZh": "斯诺斯诺，下雪了。",
+  "mnemonicZht": "斯諾斯諾，下雪了。"
+ },
+ {
+  "slug": "rainbow",
+  "ipa": "/ˈreɪnboʊ/",
+  "zh": "彩虹",
+  "zht": "彩虹",
+  "emoji": "🌈",
+  "scene": "sky",
+  "distractors": [
+   "sun",
+   "cloud"
+  ],
+  "exampleEn": "Look, a rainbow!",
+  "exampleZh": "看，彩虹！",
+  "exampleZht": "看，彩虹！",
+  "phonics": "rain-bow",
+  "rhymes": [],
+  "mnemonicZh": "瑞恩包，彩虹七种色。",
+  "mnemonicZht": "瑞恩包，彩虹七種色。"
+ },
+ {
+  "slug": "leaf",
+  "ipa": "/liːf/",
+  "zh": "叶子",
+  "zht": "葉子",
+  "emoji": "🍃",
+  "scene": "forest",
+  "distractors": [
+   "tree",
+   "grass"
+  ],
+  "exampleEn": "The leaf falls.",
+  "exampleZh": "叶子飘落。",
+  "exampleZht": "葉子飄落。",
+  "phonics": "l-ea-f",
+  "rhymes": [
+   "beef",
+   "chief"
+  ],
+  "mnemonicZh": "利夫利夫，叶子飘飘。",
+  "mnemonicZht": "利夫利夫，葉子飄飄。"
+ },
+ {
+  "slug": "grass",
+  "ipa": "/ɡræs/",
+  "zh": "草",
+  "zht": "草",
+  "emoji": "🌱",
+  "scene": "garden",
+  "distractors": [
+   "leaf",
+   "flower"
+  ],
+  "exampleEn": "Sit on the grass.",
+  "exampleZh": "坐在草地上。",
+  "exampleZht": "坐在草地上。",
+  "phonics": "gr-a-ss",
+  "rhymes": [
+   "glass",
+   "class"
+  ],
+  "mnemonicZh": "格瑞斯，小草绿绿。",
+  "mnemonicZht": "格瑞斯，小草綠綠。"
+ },
+ {
+  "slug": "sea",
+  "ipa": "/siː/",
+  "zh": "大海",
+  "zht": "大海",
+  "emoji": "🌊",
+  "scene": "beach",
+  "distractors": [
+   "river",
+   "beach"
+  ],
+  "exampleEn": "The sea is big.",
+  "exampleZh": "大海好大。",
+  "exampleZht": "大海好大。",
+  "phonics": "s-ea",
+  "rhymes": [
+   "see",
+   "bee",
+   "tea"
+  ],
+  "mnemonicZh": "西边有大海。",
+  "mnemonicZht": "西邊有大海。"
+ },
+ {
+  "slug": "beach",
+  "ipa": "/biːtʃ/",
+  "zh": "沙滩",
+  "zht": "沙灘",
+  "emoji": "🏖️",
+  "scene": "beach",
+  "distractors": [
+   "sea",
+   "island"
+  ],
+  "exampleEn": "Play on the beach.",
+  "exampleZh": "在沙滩上玩。",
+  "exampleZht": "在沙灘上玩。",
+  "phonics": "b-ea-ch",
+  "rhymes": [
+   "peach",
+   "teach"
+  ],
+  "mnemonicZh": "沙滩必吃冰淇淋。",
+  "mnemonicZht": "沙灘必吃冰淇淋。"
+ },
+ {
+  "slug": "fly",
+  "ipa": "/flaɪ/",
+  "zh": "飞",
+  "zht": "飛",
+  "emoji": "🕊️",
+  "scene": "sky",
+  "distractors": [
+   "swim",
+   "climb"
+  ],
+  "exampleEn": "Birds can fly.",
+  "exampleZh": "小鸟会飞。",
+  "exampleZht": "小鳥會飛。",
+  "phonics": "fl-y",
+  "rhymes": [
+   "sky",
+   "high",
+   "bye"
+  ],
+  "mnemonicZh": "福来福来，小鸟飞来。",
+  "mnemonicZht": "福來福來，小鳥飛來。"
+ },
+ {
+  "slug": "wind",
+  "ipa": "/wɪnd/",
+  "zh": "风",
+  "zht": "風",
+  "emoji": "🌬️",
+  "scene": "mountain",
+  "distractors": [
+   "storm",
+   "cloud"
+  ],
+  "exampleEn": "The wind blows.",
+  "exampleZh": "风在吹。",
+  "exampleZht": "風在吹。",
+  "phonics": "w-i-nd",
+  "rhymes": [
+   "pinned",
+   "grinned"
+  ],
+  "mnemonicZh": "温德温德，风儿吹。",
+  "mnemonicZht": "溫德溫德，風兒吹。"
+ },
+ {
+  "slug": "rose",
+  "ipa": "/roʊz/",
+  "zh": "玫瑰",
+  "zht": "玫瑰",
+  "emoji": "🌹",
+  "scene": "garden",
+  "distractors": [
+   "tulip",
+   "flower"
+  ],
+  "exampleEn": "A red rose.",
+  "exampleZh": "一朵红玫瑰。",
+  "exampleZht": "一朵紅玫瑰。",
+  "phonics": "r-o-se",
+  "rhymes": [
+   "nose",
+   "toes"
+  ],
+  "mnemonicZh": "肉丝肉丝，玫瑰香香。",
+  "mnemonicZht": "肉絲肉絲，玫瑰香香。"
+ },
+ {
+  "slug": "sunflower",
+  "ipa": "/ˈsʌnflaʊər/",
+  "zh": "向日葵",
+  "zht": "向日葵",
+  "emoji": "🌻",
+  "scene": "garden",
+  "distractors": [
+   "rose",
+   "tulip"
+  ],
+  "exampleEn": "The sunflower is tall.",
+  "exampleZh": "向日葵高高的。",
+  "exampleZht": "向日葵高高的。",
+  "phonics": "sun-flow-er",
+  "rhymes": [],
+  "mnemonicZh": "桑夫拉沃，向日葵笑。",
+  "mnemonicZht": "桑夫拉沃，向日葵笑。"
+ },
+ {
+  "slug": "tulip",
+  "ipa": "/ˈtuːlɪp/",
+  "zh": "郁金香",
+  "zht": "鬱金香",
+  "emoji": "🌷",
+  "scene": "garden",
+  "distractors": [
+   "rose",
+   "sunflower"
+  ],
+  "exampleEn": "A pink tulip.",
+  "exampleZh": "一朵粉色郁金香。",
+  "exampleZht": "一朵粉色鬱金香。",
+  "phonics": "tu-lip",
+  "rhymes": [],
+  "mnemonicZh": "兔里普，郁金香开。",
+  "mnemonicZht": "兔里普，鬱金香開。"
+ },
+ {
+  "slug": "island",
+  "ipa": "/ˈaɪlənd/",
+  "zh": "小岛",
+  "zht": "小島",
+  "emoji": "🏝️",
+  "scene": "harbor",
+  "distractors": [
+   "beach",
+   "sea"
+  ],
+  "exampleEn": "We sail to the island.",
+  "exampleZh": "我们开船去小岛。",
+  "exampleZht": "我們開船去小島。",
+  "phonics": "is-land",
+  "rhymes": [],
+  "mnemonicZh": "爱兰德，小岛真可爱。",
+  "mnemonicZht": "愛蘭德，小島真可愛。"
+ },
+ {
+  "slug": "shell",
+  "ipa": "/ʃɛl/",
+  "zh": "贝壳",
+  "zht": "貝殼",
+  "emoji": "🐚",
+  "scene": "beach",
+  "distractors": [
+   "rock",
+   "beach"
+  ],
+  "exampleEn": "I find a shell.",
+  "exampleZh": "我找到一个贝壳。",
+  "exampleZht": "我找到一個貝殼。",
+  "phonics": "sh-e-ll",
+  "rhymes": [
+   "bell",
+   "well"
+  ],
+  "mnemonicZh": "筛欧筛欧，捡贝壳。",
+  "mnemonicZht": "篩歐篩歐，撿貝殼。"
+ },
+ {
+  "slug": "climb",
+  "ipa": "/klaɪm/",
+  "zh": "爬",
+  "zht": "爬",
+  "emoji": "🧗",
+  "scene": "mountain",
+  "distractors": [
+   "swim",
+   "fly"
+  ],
+  "exampleEn": "Climb up the hill.",
+  "exampleZh": "爬上小山。",
+  "exampleZht": "爬上小山。",
+  "phonics": "cl-i-mb",
+  "rhymes": [
+   "time",
+   "rhyme"
+  ],
+  "mnemonicZh": "克莱姆，爬上山。",
+  "mnemonicZht": "克萊姆，爬上山。"
+ },
+ {
+  "slug": "storm",
+  "ipa": "/stɔːrm/",
+  "zh": "暴风雨",
+  "zht": "暴風雨",
+  "emoji": "⛈️",
+  "scene": "sky",
+  "distractors": [
+   "rain",
+   "wind"
+  ],
+  "exampleEn": "The storm is loud.",
+  "exampleZh": "暴风雨好响。",
+  "exampleZht": "暴風雨好響。",
+  "phonics": "st-or-m",
+  "rhymes": [
+   "warm",
+   "form"
+  ],
+  "mnemonicZh": "斯道姆，暴风雨来了。",
+  "mnemonicZht": "斯道姆，暴風雨來了。"
+ },
+ {
+  "slug": "cactus",
+  "ipa": "/ˈkæktəs/",
+  "zh": "仙人掌",
+  "zht": "仙人掌",
+  "emoji": "🌵",
+  "scene": "desert",
+  "distractors": [
+   "palm",
+   "tree"
+  ],
+  "exampleEn": "The cactus is spiky.",
+  "exampleZh": "仙人掌有刺。",
+  "exampleZht": "仙人掌有刺。",
+  "phonics": "cac-tus",
+  "rhymes": [],
+  "mnemonicZh": "开克特斯，仙人掌刺刺。",
+  "mnemonicZht": "開克特斯，仙人掌刺刺。"
+ },
+ {
+  "slug": "palm",
+  "ipa": "/pɑːm/",
+  "zh": "棕榈树",
+  "zht": "棕櫚樹",
+  "emoji": "🌴",
+  "scene": "beach",
+  "distractors": [
+   "cactus",
+   "tree"
+  ],
+  "exampleEn": "A palm tree on the beach.",
+  "exampleZh": "沙滩上有棕榈树。",
+  "exampleZht": "沙灘上有棕櫚樹。",
+  "phonics": "p-al-m",
+  "rhymes": [
+   "calm",
+   "mom"
+  ],
+  "mnemonicZh": "怕姆怕姆，棕榈树摇。",
+  "mnemonicZht": "怕姆怕姆，棕櫚樹搖。"
+ },
+ {
+  "slug": "forest",
+  "ipa": "/ˈfɔːrɪst/",
+  "zh": "森林",
+  "zht": "森林",
+  "emoji": "🌲",
+  "scene": "forest",
+  "distractors": [
+   "tree",
+   "mountain"
+  ],
+  "exampleEn": "Walk in the forest.",
+  "exampleZh": "在森林里散步。",
+  "exampleZht": "在森林裡散步。",
+  "phonics": "for-est",
+  "rhymes": [],
+  "mnemonicZh": "佛瑞斯特，森林大大。",
+  "mnemonicZht": "佛瑞斯特，森林大大。"
+ },
+ {
+  "slug": "mountain",
+  "ipa": "/ˈmaʊntən/",
+  "zh": "高山",
+  "zht": "高山",
+  "emoji": "⛰️",
+  "scene": "mountain",
+  "distractors": [
+   "volcano",
+   "rock"
+  ],
+  "exampleEn": "The mountain is high.",
+  "exampleZh": "高山好高。",
+  "exampleZht": "高山好高。",
+  "phonics": "moun-tain",
+  "rhymes": [],
+  "mnemonicZh": "茂腾茂腾，高山云腾腾。",
+  "mnemonicZht": "茂騰茂騰，高山雲騰騰。"
+ },
+ {
+  "slug": "rock",
+  "ipa": "/rɑːk/",
+  "zh": "石头",
+  "zht": "石頭",
+  "emoji": "🪨",
+  "scene": "mountain",
+  "distractors": [
+   "shell",
+   "wood"
+  ],
+  "exampleEn": "A big gray rock.",
+  "exampleZh": "一块大灰石头。",
+  "exampleZht": "一塊大灰石頭。",
+  "phonics": "r-o-ck",
+  "rhymes": [
+   "sock",
+   "clock"
+  ],
+  "mnemonicZh": "洛克洛克，石头硬硬。",
+  "mnemonicZht": "洛克洛克，石頭硬硬。"
+ },
+ {
+  "slug": "picnic",
+  "ipa": "/ˈpɪknɪk/",
+  "zh": "野餐",
+  "zht": "野餐",
+  "emoji": "🧺",
+  "scene": "picnic",
+  "distractors": [
+   "beach",
+   "forest"
+  ],
+  "exampleEn": "Let's have a picnic.",
+  "exampleZh": "我们去野餐吧。",
+  "exampleZht": "我們去野餐吧。",
+  "phonics": "pic-nic",
+  "rhymes": [],
+  "mnemonicZh": "匹克尼克，草地野餐。",
+  "mnemonicZht": "匹克尼克，草地野餐。"
+ },
+ {
+  "slug": "river",
+  "ipa": "/ˈrɪvər/",
+  "zh": "小河",
+  "zht": "小河",
+  "emoji": "🏞️",
+  "scene": "forest",
+  "distractors": [
+   "sea",
+   "mountain"
+  ],
+  "exampleEn": "The river flows.",
+  "exampleZh": "小河流呀流。",
+  "exampleZht": "小河流呀流。",
+  "phonics": "riv-er",
+  "rhymes": [
+   "shiver",
+   "giver"
+  ],
+  "mnemonicZh": "瑞我瑞我，小河流流。",
+  "mnemonicZht": "瑞我瑞我，小河流流。"
+ },
+ {
+  "slug": "desert",
+  "ipa": "/ˈdɛzərt/",
+  "zh": "沙漠",
+  "zht": "沙漠",
+  "emoji": "🏜️",
+  "scene": "desert",
+  "distractors": [
+   "beach",
+   "cactus"
+  ],
+  "exampleEn": "The desert is hot.",
+  "exampleZh": "沙漠很热。",
+  "exampleZht": "沙漠很熱。",
+  "phonics": "des-ert",
+  "rhymes": [],
+  "mnemonicZh": "带热特，沙漠好热。",
+  "mnemonicZht": "帶熱特，沙漠好熱。"
+ },
+ {
+  "slug": "earth",
+  "ipa": "/ɜːrθ/",
+  "zh": "地球",
+  "zht": "地球",
+  "emoji": "🌍",
+  "scene": "space",
+  "distractors": [
+   "planet",
+   "moon"
+  ],
+  "exampleEn": "We live on Earth.",
+  "exampleZh": "我们住在地球上。",
+  "exampleZht": "我們住在地球上。",
+  "phonics": "ear-th",
+  "rhymes": [
+   "birth"
+  ],
+  "mnemonicZh": "额斯额斯，地球圆圆。",
+  "mnemonicZht": "額斯額斯，地球圓圓。"
+ },
+ {
+  "slug": "sky",
+  "ipa": "/skaɪ/",
+  "zh": "天空",
+  "zht": "天空",
+  "emoji": "🌌",
+  "scene": "sky",
+  "distractors": [
+   "cloud",
+   "sun"
+  ],
+  "exampleEn": "The sky is blue.",
+  "exampleZh": "天空是蓝色的。",
+  "exampleZht": "天空是藍色的。",
+  "phonics": "sk-y",
+  "rhymes": [
+   "fly",
+   "high"
+  ],
+  "mnemonicZh": "斯盖斯盖，天空盖住我。",
+  "mnemonicZht": "斯蓋斯蓋，天空蓋住我。"
+ },
+ {
+  "slug": "planet",
+  "ipa": "/ˈplænɪt/",
+  "zh": "星球",
+  "zht": "星球",
+  "emoji": "🪐",
+  "scene": "space",
+  "distractors": [
+   "earth",
+   "comet"
+  ],
+  "exampleEn": "A planet with rings.",
+  "exampleZh": "有光环的星球。",
+  "exampleZht": "有光環的星球。",
+  "phonics": "plan-et",
+  "rhymes": [],
+  "mnemonicZh": "普兰内特，星球转转。",
+  "mnemonicZht": "普蘭內特，星球轉轉。"
+ },
+ {
+  "slug": "night",
+  "ipa": "/naɪt/",
+  "zh": "夜晚",
+  "zht": "夜晚",
+  "emoji": "🌃",
+  "scene": "night",
+  "distractors": [
+   "day",
+   "moon"
+  ],
+  "exampleEn": "The night is quiet.",
+  "exampleZh": "夜晚静悄悄。",
+  "exampleZht": "夜晚靜悄悄。",
+  "phonics": "n-igh-t",
+  "rhymes": [
+   "kite",
+   "light"
+  ],
+  "mnemonicZh": "乃特乃特，晚安夜晚。",
+  "mnemonicZht": "乃特乃特，晚安夜晚。"
+ },
+ {
+  "slug": "comet",
+  "ipa": "/ˈkɑːmɪt/",
+  "zh": "彗星",
+  "zht": "彗星",
+  "emoji": "☄️",
+  "scene": "space",
+  "distractors": [
+   "planet",
+   "earth"
+  ],
+  "exampleEn": "A comet zooms by.",
+  "exampleZh": "彗星飞过去。",
+  "exampleZht": "彗星飛過去。",
+  "phonics": "com-et",
+  "rhymes": [],
+  "mnemonicZh": "卡密特，彗星飞过。",
+  "mnemonicZht": "卡密特，彗星飛過。"
+ },
+ {
+  "slug": "fire",
+  "ipa": "/faɪər/",
+  "zh": "火",
+  "zht": "火",
+  "emoji": "🔥",
+  "scene": "night",
+  "distractors": [
+   "hot",
+   "sun"
+  ],
+  "exampleEn": "The fire is warm.",
+  "exampleZh": "火暖暖的。",
+  "exampleZht": "火暖暖的。",
+  "phonics": "f-i-re",
+  "rhymes": [
+   "tire",
+   "higher"
+  ],
+  "mnemonicZh": "发尔发尔，火暖暖。",
+  "mnemonicZht": "發爾發爾，火暖暖。"
+ },
+ {
+  "slug": "hot",
+  "ipa": "/hɑːt/",
+  "zh": "热",
+  "zht": "熱",
+  "emoji": "🥵",
+  "scene": "desert",
+  "distractors": [
+   "cold",
+   "fire"
+  ],
+  "exampleEn": "It is so hot!",
+  "exampleZh": "好热呀！",
+  "exampleZht": "好熱呀！",
+  "phonics": "h-o-t",
+  "rhymes": [
+   "pot",
+   "dot"
+  ],
+  "mnemonicZh": "好特好特，好热好热！",
+  "mnemonicZht": "好特好特，好熱好熱！"
+ },
+ {
+  "slug": "cold",
+  "ipa": "/koʊld/",
+  "zh": "冷",
+  "zht": "冷",
+  "emoji": "🥶",
+  "scene": "arctic",
+  "distractors": [
+   "hot",
+   "snow"
+  ],
+  "exampleEn": "Brr, it is cold!",
+  "exampleZh": "好冷呀！",
+  "exampleZht": "好冷呀！",
+  "phonics": "c-o-l-d",
+  "rhymes": [
+   "gold",
+   "old"
+  ],
+  "mnemonicZh": "口德口德，冷得发抖。",
+  "mnemonicZht": "口德口德，冷得發抖。"
+ },
+ {
+  "slug": "day",
+  "ipa": "/deɪ/",
+  "zh": "白天",
+  "zht": "白天",
+  "emoji": "🌅",
+  "scene": "garden",
+  "distractors": [
+   "night",
+   "sun"
+  ],
+  "exampleEn": "It is a sunny day.",
+  "exampleZh": "今天是晴天。",
+  "exampleZht": "今天是晴天。",
+  "phonics": "d-ay",
+  "rhymes": [
+   "play",
+   "say"
+  ],
+  "mnemonicZh": "呆呆晒太阳，白天真好。",
+  "mnemonicZht": "呆呆曬太陽，白天真好。"
+ },
+ {
+  "slug": "snowman",
+  "ipa": "/ˈsnoʊmæn/",
+  "zh": "雪人",
+  "zht": "雪人",
+  "emoji": "⛄",
+  "scene": "arctic",
+  "distractors": [
+   "snow",
+   "cold"
+  ],
+  "exampleEn": "Let's build a snowman.",
+  "exampleZh": "我们堆雪人吧。",
+  "exampleZht": "我們堆雪人吧。",
+  "phonics": "snow-man",
+  "rhymes": [],
+  "mnemonicZh": "斯诺曼，雪人胖胖。",
+  "mnemonicZht": "斯諾曼，雪人胖胖。"
+ },
+ {
+  "slug": "volcano",
+  "ipa": "/vɑːlˈkeɪnoʊ/",
+  "zh": "火山",
+  "zht": "火山",
+  "emoji": "🌋",
+  "scene": "mountain",
+  "distractors": [
+   "mountain",
+   "fire"
+  ],
+  "exampleEn": "The volcano goes boom!",
+  "exampleZh": "火山轰隆隆！",
+  "exampleZht": "火山轟隆隆！",
+  "phonics": "vol-ca-no",
+  "rhymes": [],
+  "mnemonicZh": "窝凯诺，火山轰隆。",
+  "mnemonicZht": "窩凱諾，火山轟隆。"
+ },
+ {
+  "slug": "worm",
+  "ipa": "/wɜːrm/",
+  "zh": "蚯蚓",
+  "zht": "蚯蚓",
+  "emoji": "🪱",
+  "scene": "garden",
+  "distractors": [
+   "web",
+   "acorn"
+  ],
+  "exampleEn": "The worm wiggles.",
+  "exampleZh": "蚯蚓扭一扭。",
+  "exampleZht": "蚯蚓扭一扭。",
+  "phonics": "w-or-m",
+  "rhymes": [
+   "germ",
+   "firm"
+  ],
+  "mnemonicZh": "沃姆沃姆，蚯蚓扭扭。",
+  "mnemonicZht": "沃姆沃姆，蚯蚓扭扭。"
+ },
+ {
+  "slug": "feather",
+  "ipa": "/ˈfɛðər/",
+  "zh": "羽毛",
+  "zht": "羽毛",
+  "emoji": "🪶",
+  "scene": "sky",
+  "distractors": [
+   "leaf",
+   "cloud"
+  ],
+  "exampleEn": "The feather is light.",
+  "exampleZh": "羽毛轻轻的。",
+  "exampleZht": "羽毛輕輕的。",
+  "phonics": "feath-er",
+  "rhymes": [
+   "weather"
+  ],
+  "mnemonicZh": "飞热飞热，羽毛飘飘。",
+  "mnemonicZht": "飛熱飛熱，羽毛飄飄。"
+ },
+ {
+  "slug": "wood",
+  "ipa": "/wʊd/",
+  "zh": "木头",
+  "zht": "木頭",
+  "emoji": "🪵",
+  "scene": "forest",
+  "distractors": [
+   "rock",
+   "tree"
+  ],
+  "exampleEn": "Wood comes from trees.",
+  "exampleZh": "木头来自大树。",
+  "exampleZht": "木頭來自大樹。",
+  "phonics": "w-oo-d",
+  "rhymes": [
+   "good",
+   "could"
+  ],
+  "mnemonicZh": "乌德乌德，木头敲敲。",
+  "mnemonicZht": "烏德烏德，木頭敲敲。"
+ },
+ {
+  "slug": "acorn",
+  "ipa": "/ˈeɪkɔːrn/",
+  "zh": "橡果",
+  "zht": "橡果",
+  "emoji": "🌰",
+  "scene": "forest",
+  "distractors": [
+   "leaf",
+   "wood"
+  ],
+  "exampleEn": "The acorn drops.",
+  "exampleZh": "橡果掉下来。",
+  "exampleZht": "橡果掉下來。",
+  "phonics": "a-corn",
+  "rhymes": [],
+  "mnemonicZh": "诶康诶康，松鼠吃橡果。",
+  "mnemonicZht": "誒康誒康，松鼠吃橡果。"
+ },
+ {
+  "slug": "fog",
+  "ipa": "/fɑːɡ/",
+  "zh": "雾",
+  "zht": "霧",
+  "emoji": "🌫️",
+  "scene": "mountain",
+  "distractors": [
+   "cloud",
+   "rain"
+  ],
+  "exampleEn": "I can't see in the fog.",
+  "exampleZh": "雾里看不清。",
+  "exampleZht": "霧裡看不清。",
+  "phonics": "f-o-g",
+  "rhymes": [
+   "dog",
+   "frog"
+  ],
+  "mnemonicZh": "发格发格，大雾茫茫。",
+  "mnemonicZht": "發格發格，大霧茫茫。"
+ },
+ {
+  "slug": "splash",
+  "ipa": "/splæʃ/",
+  "zh": "水花",
+  "zht": "水花",
+  "emoji": "💦",
+  "scene": "pond",
+  "distractors": [
+   "bubble",
+   "rain"
+  ],
+  "exampleEn": "Splash in the water!",
+  "exampleZh": "在水里扑通！",
+  "exampleZht": "在水裡撲通！",
+  "phonics": "spl-a-sh",
+  "rhymes": [
+   "crash",
+   "dash"
+  ],
+  "mnemonicZh": "斯普拉什，水花溅溅。",
+  "mnemonicZht": "斯普拉什，水花濺濺。"
+ },
+ {
+  "slug": "maple",
+  "ipa": "/ˈmeɪpəl/",
+  "zh": "枫叶",
+  "zht": "楓葉",
+  "emoji": "🍁",
+  "scene": "forest",
+  "distractors": [
+   "leaf",
+   "tree"
+  ],
+  "exampleEn": "The maple leaf is red.",
+  "exampleZh": "枫叶是红色的。",
+  "exampleZht": "楓葉是紅色的。",
+  "phonics": "ma-ple",
+  "rhymes": [],
+  "mnemonicZh": "美剖美剖，枫叶红红。",
+  "mnemonicZht": "美剖美剖，楓葉紅紅。"
+ },
+ {
+  "slug": "herb",
+  "ipa": "/hɜːrb/",
+  "zh": "香草",
+  "zht": "香草",
+  "emoji": "🌿",
+  "scene": "garden",
+  "distractors": [
+   "grass",
+   "leaf"
+  ],
+  "exampleEn": "The herb smells nice.",
+  "exampleZh": "香草好香。",
+  "exampleZht": "香草好香。",
+  "phonics": "h-er-b",
+  "rhymes": [
+   "curb",
+   "verb"
+  ],
+  "mnemonicZh": "喝布喝布，香草香香。",
+  "mnemonicZht": "喝布喝布，香草香香。"
+ },
+ {
+  "slug": "web",
+  "ipa": "/wɛb/",
+  "zh": "蜘蛛网",
+  "zht": "蜘蛛網",
+  "emoji": "🕸️",
+  "scene": "forest",
+  "distractors": [
+   "worm",
+   "leaf"
+  ],
+  "exampleEn": "A web in the tree.",
+  "exampleZh": "树上有蜘蛛网。",
+  "exampleZht": "樹上有蜘蛛網。",
+  "phonics": "w-e-b",
+  "rhymes": [
+   "Deb",
+   "celeb"
+  ],
+  "mnemonicZh": "外波外波，蜘蛛网大大。",
+  "mnemonicZht": "外波外波，蜘蛛網大大。"
+ },
+ {
+  "slug": "sunset",
+  "ipa": "/ˈsʌnsɛt/",
+  "zh": "日落",
+  "zht": "日落",
+  "emoji": "🌇",
+  "scene": "beach",
+  "distractors": [
+   "day",
+   "night"
+  ],
+  "exampleEn": "The sunset is pretty.",
+  "exampleZh": "日落真美。",
+  "exampleZht": "日落真美。",
+  "phonics": "sun-set",
+  "rhymes": [],
+  "mnemonicZh": "桑赛特，太阳下山。",
+  "mnemonicZht": "桑賽特，太陽下山。"
+ },
+ {
+  "slug": "bubble",
+  "ipa": "/ˈbʌbəl/",
+  "zh": "泡泡",
+  "zht": "泡泡",
+  "emoji": "🫧",
+  "scene": "pond",
+  "distractors": [
+   "splash",
+   "rain"
+  ],
+  "exampleEn": "Pop the bubble!",
+  "exampleZh": "戳破泡泡！",
+  "exampleZht": "戳破泡泡！",
+  "phonics": "bub-ble",
+  "rhymes": [
+   "double",
+   "trouble"
+  ],
+  "mnemonicZh": "巴波巴波，吹泡泡。",
+  "mnemonicZht": "巴波巴波，吹泡泡。"
+ }
+]

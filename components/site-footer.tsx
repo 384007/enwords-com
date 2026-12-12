@@ -33,6 +33,7 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
   const learnLinks = [
     { href: localePath(locale, '/letters'), label: footer.learnLetters },
     { href: localePath(locale, '/words'), label: footer.learnWords },
+    { href: localePath(locale, '/game'), label: footer.learnGame },
     { href: localePath(locale, '/videos'), label: footer.learnVideos },
     { href: localePath(locale, '/stories'), label: footer.learnStories },
     { href: localePath(locale, '/parents'), label: footer.learnParents },

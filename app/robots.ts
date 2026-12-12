@@ -21,6 +21,9 @@ const SEARCH_AND_ANSWER_CRAWLERS = [
   'Claude-User',
   'PerplexityBot',
   'KimiBot',
+  'GPTBot',
+  'ClaudeBot',
+  'Google-Extended',
 ]
 
 export default function robots(): MetadataRoute.Robots {

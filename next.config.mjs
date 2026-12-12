@@ -63,6 +63,8 @@ const nextConfig = {
       { source: '/printable-flashcards', destination: '/en/printable-flashcards', permanent: true },
       { source: '/printable-worksheets', destination: '/en/printable-worksheets', permanent: true },
       { source: '/free-resources', destination: '/en/free-resources', permanent: true },
+      { source: '/game', destination: '/en/game', permanent: true },
+      { source: '/play/:path*', destination: '/en/play/:path*', permanent: true },
       { source: '/about', destination: '/en/about', permanent: true },
       { source: '/contact', destination: '/en/contact', permanent: true },
       { source: '/privacy', destination: '/en/privacy', permanent: true },
