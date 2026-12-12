@@ -757,6 +757,7 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_EN: GuideContent = {
   relatedHeading: 'Keep reading',
   related: [
     { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+    { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
