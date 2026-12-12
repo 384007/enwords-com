@@ -360,6 +360,7 @@ export const PARENTS_GUIDE: GuideContent = {
     { path: '/children-english-learning', label: '儿童英语学习：阶段、资源与家庭环境' },
     { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
     { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡（免注册）' },
+    { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
     { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
     { path: '/letters', label: '字母 A–Z 发音与例词' },
     { path: '/words', label: '单词视频' },
@@ -794,6 +795,7 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_GUIDE: GuideContent = {
   related: [
     { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
     { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡（免注册）' },
+    { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
     { path: '/children-english-textbooks', label: '儿童英文教材怎么选：类型对比与免费替代' },
     { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看' },
     { path: '/children-english-learning', label: '儿童英语学习：阶段、资源与家庭环境' },

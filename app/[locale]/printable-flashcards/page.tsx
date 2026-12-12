@@ -68,6 +68,7 @@ const COPY = {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '小孩必学基础英文单词总表' },
       { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
@@ -120,6 +121,7 @@ const COPY = {
     ],
     relatedHeading: 'Keep reading',
     related: [
+      { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
       { path: '/letters', label: 'Letters A–Z: sounds and example words' },
       { path: '/english-words-for-kids', label: 'English words for kids, by letter and theme' },
       { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },

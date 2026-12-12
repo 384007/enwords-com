@@ -67,6 +67,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/children-english-cartoons', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/age-guide', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/printable-flashcards', locales: LOCALES, lastModified: '2026-12-12' },
+    { path: '/printable-worksheets', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/early-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/preschool', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/preschool-english', locales: ['en'], lastModified: CONTENT_UPDATED },
