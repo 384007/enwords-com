@@ -109,7 +109,7 @@ export const en: Dictionary = {
     about: {
       title: 'About Us',
       description:
-        'EnWords is a free English early learning site for children aged 2 to 6 and the families who support them.',
+        'EnWords is a free English early-learning site for children aged 2 to 6: hundreds of A–Z letter and word videos, word stories and parent guides. Free, no ads, no sign-up, run by an individual.',
     },
     contact: {
       title: 'Contact',
@@ -127,14 +127,14 @@ export const en: Dictionary = {
   },
   home: {
     hero: {
-      chip: 'Ages 2–6 · Free · No sign-up',
+      chip: 'Ages 2–6 · Free · No ads · No sign-up',
       titleStart: 'Free ',
       titleHighlight: 'ABC English videos',
       titleEnd: ' to start your child with the very first letter',
       lead: 'Each short video teaches one letter, one word and one tiny story. Easy to repeat at home, designed for ages 2 to 6, and simple enough for parents to join in.',
       primaryCta: 'Start with the letter A',
       secondaryCta: 'Browse all letters',
-      trust: ['Completely free', 'Simple, repeatable English', 'Hundreds of videos, still growing'],
+      trust: ['Completely free', 'No ads', 'No sign-up or login', 'Simple, repeatable English', 'Hundreds of videos, still growing'],
       imageAlt: 'Colorful alphabet blocks beside a parent and child reading an English picture book together',
     },
     letters: {
@@ -325,10 +325,18 @@ export const en: Dictionary = {
       eyebrow: 'About',
       title: 'About EnWords',
       paragraphs: [
-        'EnWords is a free English early learning website for children aged 2 to 6. We believe kids do not need an expensive course to start learning English. What helps most is a short, clear, joyful piece of content they can watch and repeat every day.',
-        'Each ABC video on the site teaches one letter, one word and one short story. The English is simple and natural, written so that parents can learn and say it along with their children.',
-        'EnWords is built for families in North America, Australia, Taiwan, Hong Kong, Malaysia and Singapore. The library of videos keeps growing, and we welcome suggestions from parents.',
+        'EnWords (enwords.com) is a free English early-learning site for children aged 2 to 6 who are just starting with English, and for the parents learning alongside them. Young children do not need an expensive course to begin: a short, clear, joyful piece of content they can watch and repeat every day usually fits this age better.',
+        'The site has three kinds of content: hundreds of short A–Z letter and word videos (still growing), each teaching one letter, one word and one tiny story; word stories and word lists by letter and theme, with pronunciation, meanings and simple example sentences; and parent guides on how to start, how long to practise each day, and what to do at each age.',
+        'Everything on EnWords is free, with no ads, no sign-up and no login. Every video, word list, story and guide opens directly — no account, no payment, no paywall.',
+        'The videos are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are also checked by a person. Content stays at the zero-base early stage — listening, recognising, speaking and first letter sounds — and does not promise any specific English level or test result.',
+        'EnWords is run by an individual. It is not a tutoring company and has no institutional backing. The idea is simple: parents should be able to find usable English early-learning content for their child without paying or registering.',
+        'For content suggestions, questions or partnership ideas, please reach us through the contact page.',
       ],
+      linkLabels: {
+        contact: 'Contact us',
+        ageGuide: 'How to use EnWords by age (ages 2 to 6)',
+        letters: 'Letters A–Z: sounds and example words',
+      },
     },
     contact: {
       eyebrow: 'Contact',
@@ -340,12 +348,13 @@ export const en: Dictionary = {
     privacy: {
       eyebrow: 'Privacy',
       title: 'Privacy policy',
-      updated: 'Last updated: December 9, 2026',
+      updated: 'Last updated: December 12, 2026',
       points: [
-        'No sign-up is required. We do not ask for names, phone numbers or any personal information about children.',
-        'We use anonymous, aggregated visit analytics to understand which pages are visited. This data is not used to identify individuals.',
-        'We do not sell personal data, and we do not share information that identifies you with third parties.',
-        'If a video or resource comes from a third-party platform, the privacy policy of that platform also applies.',
+        "Children's privacy: EnWords is made for children aged 2 to 6 and their parents, but it does not collect personal information from children. There is no sign-up and no login, and nowhere on the site asks a child for a name, birthday, photo, location or any other personal detail.",
+        'The site carries no third-party advertising and no advertising tracking aimed at children. We do not show ads and do not build advertising profiles from a child\'s browsing.',
+        'We do not ask for names, phone numbers or email addresses, we do not sell personal data, and we do not share information that identifies you with third parties.',
+        'Pages on this site load no third-party analytics scripts. Our hosting provider may keep standard server access logs (such as visit time and page address) for security and troubleshooting; these are not used to identify children or parents.',
+        'If a video or resource comes from a third-party platform (for example an embedded third-party video player), that platform\'s privacy policy also applies. We recommend parents watch along with their child.',
         'To ask about, correct or delete information related to you, or with any privacy question, contact us through the contact page.',
       ],
     },
@@ -355,7 +364,7 @@ export const en: Dictionary = {
       points: [
         'EnWords currently offers all content for free and does not charge parents.',
         'The site contains no affiliate links, paid promotions or sponsored content.',
-        'Videos and guides are made or curated by the EnWords team. If we add partner content in the future, we will label it clearly.',
+        'EnWords is run by an individual. Videos are made with AI assistance and labelled as such; guides are checked by a person. If we add partner content in the future, we will label it clearly.',
         'Learning results vary by child and family. The site does not promise any specific English level or test result.',
       ],
     },

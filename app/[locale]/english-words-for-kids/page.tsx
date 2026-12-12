@@ -77,6 +77,7 @@ export default async function EnglishWordsForKidsPage({ params }: EnglishWordsFo
             { name: 'English words for kids', path: localePath(locale, PAGE_PATH) },
           ],
           faq: FAQS,
+          learningResourceType: 'Guide',
         })}
       />
       <PageIntro

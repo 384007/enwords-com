@@ -4,7 +4,15 @@ import { SITE, SOCIAL_LINKS } from '@/lib/site'
 const SCHEMA_CONTEXT = 'https://schema.org'
 const ORGANIZATION_ID = `${SITE.url}/#organization`
 const WEBSITE_ID = `${SITE.url}/#website`
-const DEFAULT_IMAGE = `${SITE.url}/images/hero.png`
+const DEFAULT_IMAGE = `${SITE.url}/images/og-enwords.png`
+
+/** The whole site is built for ages 2–6, zero-base early learning, free. */
+const CHILD_AUDIENCE = {
+  '@type': 'EducationalAudience',
+  educationalRole: 'student',
+  suggestedMinAge: 2,
+  suggestedMaxAge: 6,
+}
 
 export type BreadcrumbCrumb = { name: string; path: string }
 export type FaqEntry = { question: string; answer: string }
@@ -22,7 +30,7 @@ export function siteGraph(locale: Locale, description: string) {
     '@context': SCHEMA_CONTEXT,
     '@graph': [
       {
-        '@type': 'Organization',
+        '@type': 'EducationalOrganization',
         '@id': ORGANIZATION_ID,
         name: SITE.name,
         url: SITE.url,
@@ -37,6 +45,8 @@ export function siteGraph(locale: Locale, description: string) {
         url: pageUrl(locale, ''),
         description,
         inLanguage: LOCALE_META[locale].htmlLang,
+        isAccessibleForFree: true,
+        audience: CHILD_AUDIENCE,
         publisher: { '@id': ORGANIZATION_ID },
       },
     ],
@@ -51,10 +61,22 @@ type PageGraphInput = {
   crumbs: BreadcrumbCrumb[]
   faq?: FaqEntry[]
   article?: { headline: string; datePublished: string; image?: string }
+  /** When set, the page also carries a LearningResource node of this type. */
+  learningResourceType?: string
   extraNodes?: Record<string, unknown>[]
 }
 
-export function pageGraph({ locale, path, name, description, crumbs, faq, article, extraNodes }: PageGraphInput) {
+export function pageGraph({
+  locale,
+  path,
+  name,
+  description,
+  crumbs,
+  faq,
+  article,
+  learningResourceType,
+  extraNodes,
+}: PageGraphInput) {
   const url = pageUrl(locale, path)
   const inLanguage = LOCALE_META[locale].htmlLang
   const webPageId = `${url}#webpage`
@@ -112,6 +134,10 @@ export function pageGraph({ locale, path, name, description, crumbs, faq, articl
     })
   }
 
+  if (learningResourceType) {
+    graph.push(learningResourceNode({ locale, path, name, description, learningResourceType }))
+  }
+
   if (extraNodes) graph.push(...extraNodes)
 
   return { '@context': SCHEMA_CONTEXT, '@graph': graph }
@@ -135,7 +161,7 @@ export function learningResourceNode({ locale, path, name, description, learning
     inLanguage: LOCALE_META[locale].htmlLang,
     educationalLevel: 'Preschool',
     typicalAgeRange: '2-6',
-    audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
+    audience: CHILD_AUDIENCE,
     isAccessibleForFree: true,
     publisher: { '@id': ORGANIZATION_ID },
   }

@@ -152,6 +152,7 @@ export default async function TeachEnglishWordsPage({ params }: TeachEnglishWord
             { name: guide.breadcrumbName, path: localePath(locale, PAGE_PATH) },
           ],
           faq: [{ question: guide.h1, answer: guide.summary }, ...guide.faq],
+          learningResourceType: 'Guide',
           article: { headline: guide.h1, datePublished: DATE_PUBLISHED },
         })}
       />

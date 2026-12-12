@@ -59,6 +59,7 @@ const nextConfig = {
       { source: '/children-english-enlightenment', destination: '/en/children-english-enlightenment', permanent: true },
       { source: '/children-english-textbooks', destination: '/en/children-english-textbooks', permanent: true },
       { source: '/children-english-cartoons', destination: '/en/children-english-cartoons', permanent: true },
+      { source: '/age-guide', destination: '/en/age-guide', permanent: true },
       { source: '/about', destination: '/en/about', permanent: true },
       { source: '/contact', destination: '/en/contact', permanent: true },
       { source: '/privacy', destination: '/en/privacy', permanent: true },

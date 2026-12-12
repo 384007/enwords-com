@@ -756,6 +756,7 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
@@ -1042,6 +1043,126 @@ export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/stories', label: 'English stories' },
     { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 12, 2026',
+}
+
+export const AGE_GUIDE_EN: GuideContent = {
+  meta: {
+    title: 'English by Age: What to Do at Ages 2 to 6',
+    description:
+      'What should children do in English at each age? Ages 2 to 3 watch and listen, ages 3 to 5 learn letters and words, ages 5 to 6 start phonics. A free age-by-age guide for parents.',
+  },
+  breadcrumbName: 'English by age',
+  eyebrow: 'Age guide · Ages 2 to 6',
+  h1: 'English by age: what to do from ages 2 to 6',
+  summary:
+    'Short answer: ages 2 to 3 are for watching, listening and copying — songs, actions and picture words. Ages 3 to 5 add letter shapes, letter sounds and common words. Ages 5 to 6 can start early phonics and short-sentence shadowing. EnWords is a free English early-learning site for children aged 2 to 6 — free, no ads, no sign-up — and the plan below uses its videos, word lists and stories directly.',
+  sections: [
+    {
+      heading: 'What ages is EnWords for?',
+      paragraphs: [
+        'EnWords is built for children aged 2 to 6 at the zero-base early stage. Content covers listening, recognising, speaking and first letter sounds. It is not organised around an exam syllabus and does not promise any specific English level. Age bands are a reference, not a test: a child may listen like a 4-year-old and speak like a 3-year-old, which is normal. Follow the pace your child happily joins in with.',
+      ],
+    },
+    {
+      heading: 'Ages 2 to 3: watch, listen and copy',
+      paragraphs: [
+        'At this age the goal is not recognising letters. It is getting used to the sounds of English, copying actions and making sounds back. Five to ten minutes at a time is enough, and watching the same short video again beats new content every day.',
+      ],
+      bullets: [
+        'Listen to English songs and action instructions, and do them together: Stand up, Sit down, Clap your hands.',
+        'Picture words first: animals, fruit and colours — things a child can see and touch. Understanding comes before speaking.',
+        'With EnWords letter videos, do not ask a toddler to name the letter. Watch the picture, hear the word, copy the sound.',
+        'Read one short story at bedtime. Simple, repeated sentences let children start finishing the words themselves.',
+      ],
+    },
+    {
+      heading: 'Ages 3 to 5: letters and words together',
+      paragraphs: [
+        'From age 3, interest in symbols and rules grows quickly, so letter shapes, letter sounds and common words can be learned together. Each EnWords video teaches one letter, one word and one tiny story, which matches this stage: meet the letter, hear the word, then hear it again inside the story.',
+      ],
+      bullets: [
+        'Pick videos in letter order or by a favourite theme (animals, food, transport), one video at a time.',
+        'Keep the letter name and the letter sound separate: the letter B is called "bee" and sounds like /b/.',
+        'Review with the word lists: say the word from the picture, point to the picture you hear. That suits this age better than copying words out.',
+        'Ten to fifteen minutes a day at a fixed time, and stop while your child still wants more.',
+      ],
+    },
+    {
+      heading: 'Ages 5 to 6: early phonics and short sentences',
+      paragraphs: [
+        'Children aged 5 to 6 who know their letters and common sounds can start early phonics: blending letter sounds into simple words, such as c-a-t for cat. Add short-sentence shadowing so words are heard and spoken inside sentences, not only on their own.',
+      ],
+      bullets: [
+        'Practise single letter sounds first, then consonant-plus-vowel blending. Complex rules can wait.',
+        'Shadow short sentences from the stories and copy the tune of the sentence. Do not correct every sound; keeping the willingness to speak matters more.',
+        'Use example sentences from the word lists for swaps: I see a cat becomes I see a dog.',
+        'If reading holds no interest yet, go back to the ages 3 to 5 approach and keep listening and speaking. There is no need to rush.',
+      ],
+    },
+    {
+      heading: 'A simple daily routine',
+      bullets: [
+        'Watch one video for your child\'s age band all the way through, saying the words along together.',
+        'Meet the same word once more with a word list or story: point, repeat, or go and find the object.',
+        'Stay with the same video for a few days. Move on when your child starts finishing words or copying actions unprompted.',
+        'Three to four days a week is enough. A fixed time matters more than a long session.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Asking a 2-year-old to recognise letters and memorise word lists: listening and copying come first at that age.',
+        'Watching without joining in: input rarely becomes a child\'s own language without speaking and actions afterwards.',
+        'Changing content too often: repetition is how young children learn. The same video many times is not wasted time.',
+        'Treating age bands as deadlines: they are a guide, and a slower pace does not mean learning is going badly.',
+      ],
+    },
+  ],
+  faqHeading: 'Common questions',
+  faq: [
+    {
+      question: 'Is age 2 too early to start English?',
+      answer:
+        'No, as long as the approach fits: at ages 2 to 3, keep it to listening and copying — songs, actions and picture words for 5 to 10 minutes, with no letter drills or word memorising.',
+    },
+    {
+      question: 'At ages 3 to 5, letters first or words first?',
+      answer:
+        'Together works better: one letter with one common word, then the same word inside a tiny story. That is how EnWords videos are built, so children meet the letter shape, its sound and the word meaning at once.',
+    },
+    {
+      question: 'Is ages 5 to 6 too late to start phonics?',
+      answer:
+        'No. First check that your child knows the letters and can hear common sounds, then start with simple blending. The more listening vocabulary they have, the smoother phonics goes.',
+    },
+    {
+      question: 'What if my child does not match their age band?',
+      answer:
+        'Use the band your child happily joins in with. Age bands are a reference; going back a stage for more listening and speaking does not harm later learning.',
+    },
+    {
+      question: 'Does EnWords cost anything? Do we need an account?',
+      answer:
+        'No. EnWords is completely free, with no ads, no sign-up and no login. Videos, word lists, stories and parent guides all open directly.',
+    },
+    {
+      question: 'How long should we practise each day?',
+      answer:
+        'Five to ten minutes at ages 2 to 3, ten to fifteen minutes at ages 3 to 6, three to four days a week. A fixed time and repeated content build the habit better than occasional long sessions.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/words', label: 'Word videos' },
+    { path: '/stories', label: 'English stories' },
+    { path: '/parents', label: 'Parent guides' },
+    { path: '/kids-learn-english', label: 'How kids learn English at home' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
   ],
   updatedLabel: 'Last updated: December 12, 2026',
 }

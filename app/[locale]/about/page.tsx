@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
@@ -48,6 +49,23 @@ export default async function AboutPage({ params }: AboutPageProps) {
           <p key={paragraph}>{paragraph}</p>
         ))}
       </div>
+      <ul className="mt-10 space-y-3 text-lg">
+        <li>
+          <Link href={localePath(locale, '/age-guide')} className="font-semibold text-accent underline-offset-4 hover:underline">
+            {pages.about.linkLabels.ageGuide}
+          </Link>
+        </li>
+        <li>
+          <Link href={localePath(locale, '/letters')} className="font-semibold text-accent underline-offset-4 hover:underline">
+            {pages.about.linkLabels.letters}
+          </Link>
+        </li>
+        <li>
+          <Link href={localePath(locale, '/contact')} className="font-semibold text-accent underline-offset-4 hover:underline">
+            {pages.about.linkLabels.contact}
+          </Link>
+        </li>
+      </ul>
     </div>
   )
 }

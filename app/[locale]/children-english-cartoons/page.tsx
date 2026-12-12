@@ -54,6 +54,7 @@ export default async function ChildrenEnglishCartoonsPage({ params }: ChildrenEn
             { name: guide.breadcrumbName, path: localePath(locale, PAGE_PATH) },
           ],
           faq: guide.faq,
+          learningResourceType: 'Guide',
           article: { headline: guide.h1, datePublished: PAGE_UPDATED },
         })}
       />

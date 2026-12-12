@@ -40,6 +40,7 @@ export default async function HomePage({ params }: HomePageProps) {
           name: dict.meta.home.title,
           description: dict.meta.home.description,
           crumbs: [{ name: dict.nav.home, path: localePath(locale) }],
+          learningResourceType: 'LearningResource',
         })}
       />
       <HeroSection locale={locale} dict={dict} />
