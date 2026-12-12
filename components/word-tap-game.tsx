@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 
-export type TapOption = { slug: string; word: string; emoji: string | null; letter: string }
+export type TapOption = { slug: string; word: string; emoji: string | null; image?: string | null; letter: string }
 
 type WordTapGameProps = {
   targetSlug: string
@@ -209,7 +209,10 @@ export function WordTapGame({
                     : 'border-transparent hover:border-primary'
               }`}
             >
-              {option.emoji ? (
+              {option.image ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={option.image} alt="" width={512} height={512} loading="lazy" className="aspect-square w-full max-w-36 rounded-2xl object-cover sm:max-w-44" />
+              ) : option.emoji ? (
                 <span aria-hidden="true" className="text-6xl sm:text-7xl">
                   {option.emoji}
                 </span>

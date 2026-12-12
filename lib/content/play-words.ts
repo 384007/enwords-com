@@ -6,6 +6,7 @@
 // video can link to its matching /play/<word> page. Adding a word =
 // one row in either source + redeploy; pages and sitemap regenerate.
 import gameWords from './game-words.json'
+import wordImages from './word-images.json'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
 import type { Letter } from '@/lib/letters'
 
@@ -19,6 +20,8 @@ export type PlayWord = {
   zht: string
   /** Picture cue for the tap cards; null falls back to a letter tile. */
   emoji: string | null
+  /** Cartoon word-card image (game style); preferred over emoji. */
+  image: string | null
   exampleEn: string
   exampleZh: string | null
   exampleZht: string | null
@@ -49,6 +52,7 @@ for (const row of gameWords as GameWordRow[]) {
     zh: row.zh,
     zht: row.zht,
     emoji: row.emoji || null,
+    image: (wordImages as Record<string, string>)[row.slug] ?? null,
     exampleEn: row.exampleEn,
     exampleZh: row.exampleZh || null,
     exampleZht: row.exampleZht || null,
@@ -80,6 +84,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         zh: row.zh,
         zht: row.zh,
         emoji: null,
+        image: (wordImages as Record<string, string>)[row.word] ?? null,
         exampleEn: row.example,
         exampleZh: null,
         exampleZht: null,
@@ -129,9 +134,9 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
     }
   }
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
-  const pool = target.emoji
+  const pool = target.emoji || target.image
     ? PLAY_WORDS.filter((word) => word.letter === target.letter)
-    : PLAY_WORDS.filter((word) => word.letter !== target.letter && word.emoji)
+    : PLAY_WORDS.filter((word) => word.letter !== target.letter && (word.emoji || word.image))
   // Deterministic stride pick so rebuilds produce identical pages.
   const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
   for (let i = 1; picked.length < 3 && i <= pool.length; i += 1) {

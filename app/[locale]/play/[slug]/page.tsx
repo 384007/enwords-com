@@ -238,6 +238,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
             slug: option.slug,
             word: option.word,
             emoji: option.emoji,
+            image: option.image,
             letter: option.letter,
           }))}
           nextSlug={next.slug}
