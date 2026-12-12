@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { GuideArticle } from '@/components/guide-article'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
@@ -15,6 +16,18 @@ type ParentsPageProps = {
 }
 
 const PAGE_PATH = '/parents'
+
+/** English guide pages linked from the English parents hub. */
+const EN_GUIDE_LINKS = [
+  { path: '/kids-learn-english', label: 'Kids learn English: a starter guide for ages 2–6' },
+  { path: '/kids-english-learning-methods', label: 'Kids English learning methods: 6 ways that work' },
+  { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+  { path: '/age-guide', label: 'English by age: what to do at 2, 3, 4, 5 and 6' },
+  { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
+  { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+  { path: '/free-resources', label: 'Free resources: videos, flashcards, worksheets and stories' },
+  { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+]
 
 /** Question pages exist in English and Traditional Chinese only. */
 function questionLinksFor(locale: Locale) {
@@ -71,6 +84,23 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
         <div className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
           <PageIntro eyebrow={pages.parents.eyebrow} title={pages.parents.title} description={pages.parents.description} />
         </div>
+        <section aria-labelledby="parent-guides-title" className="mx-auto max-w-3xl px-5 pb-16 sm:px-8">
+          <h2 id="parent-guides-title" className="text-2xl font-bold">
+            Guides for parents
+          </h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+            {EN_GUIDE_LINKS.map((guide) => (
+              <li key={guide.path}>
+                <Link
+                  href={localePath(locale, guide.path)}
+                  className="block rounded-2xl border border-border bg-card px-5 py-4 font-semibold leading-7 transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                >
+                  {guide.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
         <QuestionList locale={locale} heading={pages.parents.questionsHeading} questions={questionLinksFor(locale)} />
       </>
     )

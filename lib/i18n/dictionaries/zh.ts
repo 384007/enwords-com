@@ -273,7 +273,7 @@ export const zh = {
     parents: {
       eyebrow: '家长指南 · 小孩学英语',
       title: '家长指南',
-      description: '我们正在整理适合全球家庭的英语启蒙指南，用简单的步骤帮助您在家陪孩子学英语。',
+      description: '给 2–6 岁家长的免费英语启蒙指南：从哪里开始、学法怎么选、分龄步骤与可打印资源，免注册、无广告。',
       questionsHeading: '家长常问的问题',
       comingTitle: '指南正在撰写中',
       comingMessage: '以下是我们计划整理的主题，陆续上线后会在这里阅读。',

@@ -286,7 +286,7 @@ export const en: Dictionary = {
       eyebrow: 'Parent guides · How kids learn English',
       title: 'Parent guides',
       description:
-        'We are preparing practical guides for families helping children learn English at home, with simple steps you can follow.',
+        'Practical, free guides for families helping children aged 2 to 6 learn English at home: where to start, methods that work, age-by-age steps, and printable resources — no sign-up, no ads.',
       questionsHeading: 'Common parent questions',
       comingTitle: 'Guides are being written',
       comingMessage: 'These are the topics we are planning. They will appear here as they are published.',

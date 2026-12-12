@@ -361,6 +361,7 @@ export const PARENTS_GUIDE: GuideContent = {
     { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
     { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡（免注册）' },
     { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
+    { path: '/free-resources', label: '儿童英语免费资源：视频、闪卡、描红与故事' },
     { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
     { path: '/letters', label: '字母 A–Z 发音与例词' },
     { path: '/words', label: '单词视频' },
