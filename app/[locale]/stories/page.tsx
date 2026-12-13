@@ -53,6 +53,11 @@ const ZH_BEDTIME_STORIES = [
     title: '农场过夜，谷仓门半夜自己开了？',
     words: 'hay、hen、egg、cow、mud、dog',
   },
+  {
+    slug: 'train-night-lights-mystery',
+    title: '坐火车去远方，窗外一串小灯是谁在跟着跑？',
+    words: 'bag、taxi、bus、car、van、moon',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {

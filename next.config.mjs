@@ -108,6 +108,7 @@ const nextConfig = {
       { source: '/stories/forest-overnight-shadow', destination: '/zh/stories/forest-overnight-shadow', permanent: true },
       { source: '/stories/rooftop-starlight-mystery', destination: '/zh/stories/rooftop-starlight-mystery', permanent: true },
       { source: '/stories/farm-barn-mystery', destination: '/zh/stories/farm-barn-mystery', permanent: true },
+      { source: '/stories/train-night-lights-mystery', destination: '/zh/stories/train-night-lights-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
