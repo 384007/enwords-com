@@ -76,6 +76,11 @@ const ZH_BEDTIME_STORIES = [
     title: '坐火车去远方，窗外一串小灯是谁在跟着跑？',
     words: 'bag、taxi、bus、car、van、moon',
   },
+  {
+    slug: 'rainy-window-mystery',
+    title: '雨夜窗边传来“滴答”声，是谁在敲阳台？',
+    words: 'drizzle、fog、gale、ivy、gecko、bulb',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
