@@ -208,6 +208,14 @@ export function learningResourceNode({ locale, path, name, description, learning
   }
 }
 
+/** Standalone JSON-LD graph containing a single LearningResource node for shared templates. */
+export function learningResourceGraph(input: LearningResourceInput) {
+  return {
+    '@context': SCHEMA_CONTEXT,
+    '@graph': [learningResourceNode(input)],
+  }
+}
+
 type VideoObjectInput = {
   locale: Locale
   path: string

@@ -44,6 +44,7 @@ export default async function VideosPage({ params }: VideosPageProps) {
             { name: dict.nav.home, path: localePath(locale) },
             { name: dict.meta.videos.title, path: localePath(locale, PAGE_PATH) },
           ],
+          learningResourceType: 'Collection',
         })}
       />
       <PageIntro eyebrow={dict.pages.videos.eyebrow} title={dict.pages.videos.title} description={dict.pages.videos.description} />

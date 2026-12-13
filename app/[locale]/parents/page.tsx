@@ -88,6 +88,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
               { name: nav.home, path: localePath(locale) },
               { name: nav.parents, path: localePath(locale, PAGE_PATH) },
             ],
+            learningResourceType: 'Collection',
           })}
         />
         <div className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
@@ -130,6 +131,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
             { name: guide.breadcrumbName, path: localePath(locale, PAGE_PATH) },
           ],
           faq: guide.faq,
+          learningResourceType: 'Guide',
           article: { headline: guide.h1, datePublished: CONTENT_UPDATED },
         })}
       />

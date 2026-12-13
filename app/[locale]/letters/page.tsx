@@ -62,6 +62,7 @@ export default async function LettersPage({ params }: LettersPageProps) {
             { name: dict.nav.home, path: localePath(locale) },
             { name: dict.nav.letters, path: localePath(locale, PAGE_PATH) },
           ],
+          learningResourceType: 'Collection',
         })}
       />
       <PageIntro

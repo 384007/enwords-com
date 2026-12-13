@@ -26,11 +26,13 @@ const SEARCH_AND_ANSWER_CRAWLERS = [
   'Google-Extended',
 ]
 
+const DEFENSIVE_DISALLOW = ['/admin', '/cms', '/api']
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: SEARCH_AND_ANSWER_CRAWLERS, allow: '/' },
-      { userAgent: '*', allow: '/' },
+      { userAgent: SEARCH_AND_ANSWER_CRAWLERS, allow: '/', disallow: DEFENSIVE_DISALLOW },
+      { userAgent: '*', allow: '/', disallow: DEFENSIVE_DISALLOW },
     ],
     sitemap: [`${SITE.url}/sitemap.xml`, `${SITE.url}/video-sitemap.xml`],
   }

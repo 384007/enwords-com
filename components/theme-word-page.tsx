@@ -96,6 +96,7 @@ export function ThemeWordPage({ theme, locale }: { theme: WordTheme; locale: Loc
             { name: themeLabel(theme, locale), path: localePath(locale, pagePath) },
           ],
           faq: faqs,
+          learningResourceType: 'Collection',
         })}
       />
       <PageIntro eyebrow={eyebrow} title={title} description={description} />

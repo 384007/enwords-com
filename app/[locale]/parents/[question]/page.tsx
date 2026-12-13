@@ -71,6 +71,7 @@ export default async function ParentQuestionPage({ params }: ParentQuestionPageP
             { name: guide.breadcrumbName, path: localePath(locale, pagePath) },
           ],
           faq: [{ question: guide.h1, answer: guide.summary }, ...guide.faq],
+          learningResourceType: 'Guide',
           article: { headline: guide.h1, datePublished: question?.updatedAt ?? CONTENT_UPDATED },
         })}
       />

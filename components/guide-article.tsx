@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
+import { JsonLd } from '@/components/json-ld'
 import { findBedtimeStoryByBreadcrumb } from '@/lib/content/bedtime-stories'
 import { hasWordPage, meaningForWord } from '@/lib/content/letter-words'
 import { findWordVideo } from '@/lib/content/word-videos'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import type { GuideContent } from '@/lib/content/guides'
+import { learningResourceGraph } from '@/lib/seo/schema'
 
 type GuideArticleProps = {
   guide: GuideContent
@@ -65,6 +67,17 @@ export function GuideArticle({ guide, locale }: GuideArticleProps) {
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
+      {bedtimeStory && (
+        <JsonLd
+          data={learningResourceGraph({
+            locale,
+            path: `/stories/${bedtimeStory.slug}`,
+            name: guide.meta.title,
+            description: guide.meta.description,
+            learningResourceType: 'Story',
+          })}
+        />
+      )}
       <header>
         <p className="text-sm font-semibold text-accent">{guide.eyebrow}</p>
         <h1 className="mt-3 text-4xl font-bold text-balance sm:text-5xl">{guide.h1}</h1>

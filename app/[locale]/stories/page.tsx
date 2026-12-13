@@ -119,6 +119,7 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
             { name: dict.nav.home, path: localePath(locale) },
             { name: dict.nav.stories, path: localePath(locale, PAGE_PATH) },
           ],
+          learningResourceType: 'Collection',
         })}
       />
       <PageIntro

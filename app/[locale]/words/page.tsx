@@ -110,6 +110,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
             { name: dict.nav.words, path: localePath(locale, PAGE_PATH) },
           ],
           faq: faqs,
+          learningResourceType: 'Collection',
           extraNodes: [
             {
               '@type': 'ItemList',
