@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { CHINESE_LOCALES, LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { CONTENT_UPDATED } from '@/lib/content/guides'
-import { PARENT_QUESTION_SLUGS } from '@/lib/content/parent-questions'
+import { PARENT_QUESTIONS } from '@/lib/content/parent-questions'
 import { WORD_VIDEO_SLUGS } from '@/lib/content/word-videos'
 import { QUALIFYING_THEMES } from '@/lib/content/word-themes'
 import { PLAY_WORD_SLUGS } from '@/lib/content/play-words'
@@ -59,10 +59,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: ['en'], lastModified: CONTENT_UPDATED },
-    ...PARENT_QUESTION_SLUGS.map((slug) => ({
-      path: `/parents/${slug}`,
+    ...PARENT_QUESTIONS.map((question) => ({
+      path: `/parents/${question.slug}`,
       locales: ['en', 'zh-hant'] as const,
-      lastModified: CONTENT_UPDATED,
+      lastModified: question.updatedAt ?? CONTENT_UPDATED,
     })),
     { path: '/kids-learn-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/kids-learn-english', locales: ['en'], lastModified: CONTENT_UPDATED },

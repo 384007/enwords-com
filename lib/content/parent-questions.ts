@@ -1,7 +1,8 @@
-import type { GuideContent, GuideRelatedLink, GuideSection } from '@/lib/content/guides'
+import type { GuideContent, GuideFaqItem, GuideRelatedLink, GuideSection } from '@/lib/content/guides'
 
 export type ParentQuestion = {
   slug: string
+  updatedAt?: string
   en: GuideContent
   zh: GuideContent
 }
@@ -13,23 +14,28 @@ type QuestionCopy = {
   h1: string
   summary: string
   sections: GuideSection[]
+  faq?: GuideFaqItem[]
   related: GuideRelatedLink[]
+  updatedLabel?: string
 }
 
 const EN_LABELS = {
   eyebrow: 'Parent question',
+  faqHeading: 'Common questions',
   relatedHeading: 'Keep reading',
   updatedLabel: 'Last updated: December 9, 2026',
 }
 
 const ZH_LABELS = {
   eyebrow: '家长问题',
+  faqHeading: '常见问题',
   relatedHeading: '继续阅读',
   updatedLabel: '最后更新：2026 年 12 月 9 日',
 }
 
 /** One question per page: the question is the H1, the direct answer comes first, then detail. */
 function buildGuide(copy: QuestionCopy, labels: typeof EN_LABELS): GuideContent {
+  const faq = copy.faq ?? []
   return {
     meta: { title: copy.title, description: copy.description },
     breadcrumbName: copy.breadcrumbName,
@@ -37,11 +43,11 @@ function buildGuide(copy: QuestionCopy, labels: typeof EN_LABELS): GuideContent 
     h1: copy.h1,
     summary: copy.summary,
     sections: copy.sections,
-    faqHeading: '',
-    faq: [],
+    faqHeading: faq.length > 0 ? labels.faqHeading : '',
+    faq,
     relatedHeading: labels.relatedHeading,
     related: copy.related,
-    updatedLabel: labels.updatedLabel,
+    updatedLabel: copy.updatedLabel ?? labels.updatedLabel,
   }
 }
 
@@ -900,6 +906,318 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'how-many-english-words-per-day',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'How Many English Words Should a Child Learn a Day? (Ages 2–6)',
+        description:
+          'Age-by-age guidance on how many new English words to introduce per day for ages 2 to 6, with a weekly review rhythm and signs you are adding too many.',
+        breadcrumbName: 'How many words per day',
+        h1: 'How many English words should a child learn a day?',
+        summary:
+          'For children aged 2 to 6, aim for 1 to 5 new English words a day depending on age: 1–2 words at ages 2–3, 2–3 at ages 3–4, and 3–5 at ages 4–6. Hearing familiar words again over several days matters far more than hitting a daily quota.',
+        sections: [
+          {
+            heading: 'Daily word guide by age (ages 2 to 6)',
+            paragraphs: [
+              'Every child picks up words at a different pace, and no daily target guarantees a specific speaking timeline or test level. Treat these numbers as a gentle ceiling rather than a daily rule:',
+            ],
+            bullets: [
+              'Ages 2–3: 1 to 2 everyday words a day through songs, pictures and real objects—listening and pointing only, with no pressure to repeat or memorise.',
+              'Ages 3–4: 2 to 3 concrete words per session (animals, food, body parts, toys) during a 10-minute routine, three to five days a week.',
+              'Ages 4–5: 3 to 4 words per session, pairing one letter sound with example words and short spoken phrases.',
+              'Ages 5–6: 3 to 5 words per session, mixing daily theme words with a few early sight words or simple blends inside short sentences.',
+            ],
+          },
+          {
+            heading: 'A review rhythm that helps words stick',
+            paragraphs: [
+              'Hearing a word once rarely helps a young child remember it. Short, playful review spread across the week works much better than rushing through new lists:',
+            ],
+            bullets: [
+              'Day 1 (meet): hear clear pronunciation, look at the picture or real object, and say the word once together.',
+              'Day 2 (quick recap): spend one or two minutes pointing at yesterday’s words before adding anything new.',
+              'Days 3–4 (use in life): spot the same word during meals, bath time or a two-minute listen-and-tap game.',
+              'Day 7 (weekly review): revisit the week’s small group together; if earlier words feel unfamiliar, pause new words for a couple of days.',
+            ],
+          },
+          {
+            heading: 'Signs you are adding too many words',
+            bullets: [
+              'Your child looks away, taps randomly or refuses to point during games.',
+              'Words met earlier in the week disappear as soon as new ones arrive.',
+              'The routine starts feeling like flashcard testing instead of relaxed play.',
+              'Adjustment: keep the next two or three sessions to familiar words only, then resume with fewer new words.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'What if my child forgets yesterday’s words today?',
+            answer:
+              'That is normal. Skip new words for a day or two, revisit the familiar ones in a quick point-and-find game, and add new words again once your child seems comfortable.',
+          },
+          {
+            question: 'Do we have to add new words every single day?',
+            answer:
+              'No. Three to five short sessions of 10 to 15 minutes a week—plus saying familiar words naturally during daily routines—are easier to keep up than forcing a daily quota.',
+          },
+          {
+            question: 'Is there a fixed total number of words kids must reach before school?',
+            answer:
+              'No single total applies to every child. Comfortably understanding a few hundred everyday words by ear across familiar themes gives beginners a solid starting base without chasing a fixed total count.',
+          },
+        ],
+        related: [
+          { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+          { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
+          { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+          { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '小孩一天学几个英文单词合适？（2–6 岁分龄建议与复习节奏）',
+        description:
+          '2–6 岁小孩学英文每天加几个新单词比较合适？按年龄给出 1–5 个词的参考范围、一周复习节奏，以及加词过多的判断信号，不死记硬背。',
+        breadcrumbName: '一天学几个英文单词',
+        h1: '小孩一天学几个英文单词合适？',
+        summary:
+          '2–6 岁小孩学英文，每天认识 1 到 5 个新单词即可：2–3 岁 1–2 个，3–4 岁 2–3 个，4–6 岁 3–5 个。把旧词复习稳，比每天追数量更合适。',
+        sections: [
+          {
+            heading: '2–6 岁每天学几个单词的分龄建议',
+            paragraphs: [
+              '每个孩子的语言吸收节奏不同，没有固定不变的每日指标，也不能保证学到多少词就一定开口或达到特定水平。以下范围只作为轻松的上限参考，不作为每天必须完成的任务：',
+            ],
+            bullets: [
+              '2–3 岁：每天 1–2 个生活常见词，通过儿歌、图片和实物指认来听，不要求跟读或背诵。',
+              '3–4 岁：每次 2–3 个具体实物词（动物、食物、身体部位、玩具），每次 10 分钟左右，每周 3–5 天。',
+              '4–5 岁：每次 3–4 个单词，可以把一个字母发音和对应的例词、短句放在一起认。',
+              '5–6 岁：每次 3–5 个单词，日常主题词搭配少量高频词或简单拼读词，放进短句和短故事里一起看。',
+            ],
+          },
+          {
+            heading: '让单词慢慢记住的复习节奏',
+            paragraphs: [
+              '幼儿认词靠的是在不同日子反复见面，而不是一天之内多背几个。比起每天堆新词，把一周的词穿插复习更轻松有效：',
+            ],
+            bullets: [
+              '第 1 天（初见）：听清标准发音，看图片或身边实物，轻松跟说一次，不强迫重复。',
+              '第 2 天（回看）：开始新内容前，花一两分钟指一指昨天认过的词。',
+              '第 3–4 天（用起来）：在吃饭、洗澡或两分钟听音小游戏里再遇到同样的词。',
+              '第 7 天（周回顾）：把这周学过的几个词放在一起指认一遍；如果前面的词还陌生，就暂停加新词两天。',
+            ],
+          },
+          {
+            heading: '什么时候说明每天加太多词了',
+            bullets: [
+              '孩子开始扭头不看、乱点或者拒绝指认图片。',
+              '前几天刚看过的词，一加新词就马上混在一起或没印象。',
+              '陪学过程变成反复纠正和考试提问，双方都觉得累。',
+              '调整方式：连续 2–3 天只复习 1–2 个熟悉的词，等孩子轻松了、指对了再慢慢往后加。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '昨天的单词今天忘了，还能继续加新词吗？',
+            answer:
+              '建议先停一两天不加新词。忘了非常正常，用听音指图或生活实物再玩一两次，等熟悉感回来再加下一个。',
+          },
+          {
+            question: '需要每天都固定学新单词，一天不落吗？',
+            answer:
+              '不需要。每周安排 3 到 5 次、每次 10–15 分钟的短练习，平时在生活里顺口说一两个旧词，比每天硬凑打卡更容易坚持。',
+          },
+          {
+            question: '学龄前一共要学多少英文单词才够？',
+            answer:
+              '没有统一的固定总数要求。启蒙阶段能通过听音和看图熟悉几百个日常高频词（如动物、食物、颜色、身体部位和生活用品），就已经是很好的基础，站内单词视频与词表也在持续补充中。',
+          },
+        ],
+        related: [
+          { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
+          { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
+          { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+          { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+          { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'english-songs-or-videos-for-kids',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'English Songs or Word Videos for Kids: Which Works Better First?',
+        description:
+          'A neutral side-by-side comparison of English songs and short word videos for ages 2 to 6—how each helps early listening, vocabulary and daily routines, and how to pair both.',
+        breadcrumbName: 'English songs or word videos',
+        h1: 'Are English songs or word videos better for kids starting English?',
+        summary:
+          'Neither is universally better—English songs and word videos play different roles for ages 2 to 6. Songs build rhythm, listening comfort and movement, while short word videos clearly link one spoken word to one picture and meaning. Using songs to warm up and word videos to lock in specific words works well together.',
+        sections: [
+          {
+            heading: 'Side-by-side comparison: English songs vs word videos',
+            paragraphs: [
+              'Both formats help young beginners hear natural English at home, each through different strengths:',
+            ],
+            bullets: [
+              'Core strength — English songs: catchy melody, steady rhythm and body actions make listening feel playful and low-pressure. | Word videos: slow, clear speech isolates one word with a matching picture so meaning is clear right away.',
+              'Age fit — English songs: action rhymes fit from age 2 onward, and phonics songs also support ages 4–6. | Word videos: picture-word clips fit ages 2–3 for listening, and letter-word-story clips work well for ages 3–6.',
+              'How words appear — English songs: words sit inside flowing lines and repeated choruses, great for whole-phrase rhythm. | Word videos: one target word stands out clearly on screen with an example sentence or tiny story.',
+              'Speaking & interaction — English songs: children often clap, act out motions and fill in ending words before singing full lines. | Word videos: parents can pause anytime, point to the picture or real object and echo one word together.',
+              'Parent role — English songs: sing along, do simple hand gestures and point to real things named in the lyrics. | Word videos: co-watch for a few minutes, name the same objects around the house or follow with a quick listening game.',
+              'Best pairing — English songs: follow a familiar theme song with 1–2 matching word videos. | Word videos: warm up with a familiar song first so listening feels relaxed.',
+            ],
+          },
+          {
+            heading: 'When English songs shine most',
+            bullets: [
+              'Your child is aged 2 to 3 or prefers moving around rather than sitting still: action songs let them join in with hands and feet first.',
+              'You want screen-free or low-screen listening during car rides, bath time or morning routines.',
+              'You want repeated exposure to sentence rhythm, greetings, numbers, colours or letter order.',
+            ],
+          },
+          {
+            heading: 'When word videos shine most',
+            bullets: [
+              'Your child already accepts English sounds and is ready to match specific spoken words to animals, food, objects or letters.',
+              'You want slow, clear pronunciation where background music does not cover the word.',
+              'You are guiding a 3 to 6 year old into letter sounds, theme vocabulary and listen-and-tap word games.',
+            ],
+          },
+          {
+            heading: 'How to combine both in a 10–15 minute routine',
+            paragraphs: [
+              'You do not have to pick only one format. Placing them back to back in one short slot keeps both strengths working together:',
+            ],
+            bullets: [
+              'Minutes 1–4 (warm-up with a song): play one familiar action or theme song and move along together.',
+              'Minutes 5–9 (focus with word videos): watch one or two short word videos on the same topic, pausing to echo the word clearly.',
+              'Minutes 10–12 (connect and play): find one matching object in the room or play a two-minute listen-and-tap game before stopping on a happy note.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'If we only have 10 minutes a day, should we start with songs or word videos?',
+            answer:
+              'Follow what draws your child in first. If melody and movement keep them happy, start with one short song; if they enjoy pointing at animals and everyday items, start with a word video and rotate songs in whenever you want variety.',
+          },
+          {
+            question: 'Can listening to English songs replace learning individual words?',
+            answer:
+              'Songs are great for rhythm and comfort, though children sometimes hum a tune without knowing what every word means. Pairing a song with real objects or a short word video turns melody into understood vocabulary.',
+          },
+          {
+            question: 'What should parents look for in a beginner word video?',
+            answer:
+              'Look for slow, clear pronunciation, calm visuals matching one word at a time, and minimal background noise. EnWords offers hundreds of short A–Z letter and word videos (still growing), each built around one letter, one word and one tiny story.',
+          },
+        ],
+        related: [
+          { path: '/kids-english-songs', label: 'Kids English songs: how to choose and use them' },
+          { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+          { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+          { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '英文儿歌和单词视频哪个更适合启蒙？（2–6 岁客观对比）',
+        description:
+          '英文儿歌和单词视频各有什么优势？从适用年龄、输入特点、开口方式与家长陪伴角度做中立对比，并说明如何在每天 10–15 分钟里搭配使用。',
+        breadcrumbName: '英文儿歌还是单词视频',
+        h1: '英文儿歌和单词视频，哪个更适合孩子学英文启蒙？',
+        summary:
+          '英文儿歌和单词视频各有优势：儿歌靠旋律和动作培养语感，单词视频把发音和画面清晰对应。2–6 岁可用儿歌热身，再用单词视频认词。',
+        sections: [
+          {
+            heading: '并排对比：英文儿歌 vs 单词视频',
+            paragraphs: [
+              '两种形式都在帮零基础孩子多听、多认英文，只是侧重点不同，下面按家长最关心的几个维度并排对比：',
+            ],
+            bullets: [
+              '核心优势｜英文儿歌：旋律轻快、句子重复、配合肢体动作，更容易放松进入状态；｜单词视频：语速较慢、发音清楚，一个词对应明确画面，意思一眼就能看懂。',
+              '适合年龄｜英文儿歌：2 岁起就可听动作和韵律儿歌，4–6 岁可接自然拼读歌；｜单词视频：2–3 岁适合看图听词，3–6 岁适合把字母、单词和小故事连起来看。',
+              '语言输入特点｜英文儿歌：词在整句和歌词里流动，擅长积累语感和常用句型；｜单词视频：把目标单词单独拎出来讲清读音和例句，词义更聚焦。',
+              '开口与互动｜英文儿歌：孩子常先跟着拍手做动作，再接歌尾的关键词，最后整句跟唱；｜单词视频：方便家长随时暂停，指着屏幕图片或身边实物，让孩子点一点、说一次。',
+              '家长陪伴方式｜英文儿歌：跟着哼唱并做动作，不用逐句翻译，唱到身体部位或颜色时指一指实物；｜单词视频：陪看几分钟，看完指认生活物品，或接着玩听音点选小游戏巩固。',
+              '适合搭配｜英文儿歌：唱完同主题儿歌后，接 1–2 支相关单词视频；｜单词视频：先用一首熟悉的儿歌热身，再看短视频，整体节奏更自然。',
+            ],
+          },
+          {
+            heading: '什么时候更适合先听英文儿歌',
+            bullets: [
+              '孩子年纪较小（2–3 岁）或还坐不住，动作儿歌能先用身体参与，不强求立刻开口。',
+              '需要减少看屏幕时间：乘车、洗澡前或睡前放音频，就能自然补充听力输入。',
+              '想让孩子先熟悉英语的节奏、常用问候、数字、颜色或字母顺序。',
+            ],
+          },
+          {
+            heading: '什么时候更适合看单词视频',
+            bullets: [
+              '孩子已经不排斥英文声音，准备把动物、食物、日常用品等词和具体画面对应起来。',
+              '希望听到慢速、清晰的单独发音，不被太响的背景伴奏盖过。',
+              '3–6 岁开始接触字母发音、主题词表和听音选图小游戏，需要清楚的一词一例句演示。',
+            ],
+          },
+          {
+            heading: '每天 10–15 分钟怎么把两者搭配起来',
+            paragraphs: [
+              '不用非此即彼，把两种材料接在同一个短时段里，往往就能兼顾兴趣和认词：',
+            ],
+            bullets: [
+              '第 1–4 分钟（儿歌热身）：放一首熟悉的动作或主题儿歌，家长陪着做动作、轻松跟唱。',
+              '第 5–9 分钟（视频认词）：看 1 到 2 支同主题的短单词视频，在关键画面处停顿一下，一起清清楚楚读一遍。',
+              '第 10–12 分钟（游戏或指认）：在家里找找刚才看到的物品，或者打开听音点选小游戏玩一两分钟，愉快结束。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '如果每天只有 10 分钟，先听儿歌还是先看单词视频？',
+            answer:
+              '看孩子当天的兴趣。喜欢动和唱的孩子，可以先用一首短儿歌开场；喜欢指着动物或物品认图的孩子，也可以直接看一两支短单词视频，两种顺序都可以。',
+          },
+          {
+            question: '只听英文儿歌不看单词视频，能记住具体单词吗？',
+            answer:
+              '很多孩子能顺着旋律记住整句节奏，但未必分得清里面每个词的意思。听儿歌时配合动作指认实物，或在听完后接一支短单词视频，更容易把声音和具体词义连起来。',
+          },
+          {
+            question: '给启蒙期孩子选单词视频，主要看哪几点？',
+            answer:
+              '重点看三点：发音是否清楚慢速、画面是否和当前单词一对一匹配、背景音乐是否不会盖过人声。EnWords 站内已有几百支 A–Z 字母与单词短视频（还在不断增加），每支专注一个字母、一个单词和一个小故事，适合和儿歌搭配使用。',
+          },
+        ],
+        related: [
+          { path: '/kids-english-songs', label: '儿童英文歌曲怎么选、怎么听' },
+          { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
+          { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+          { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+          { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
       },
       ZH_LABELS,
     ),

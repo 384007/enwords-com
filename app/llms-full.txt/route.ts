@@ -193,6 +193,12 @@ function formatGuideBody(guide: GuideContent): string[] {
       }
     }
   }
+  if (guide.faq.length > 0) {
+    lines.push('', `#### ${guide.faqHeading || 'FAQ'}`)
+    for (const item of guide.faq) {
+      lines.push(`- **${item.question}** ${item.answer}`)
+    }
+  }
   return lines
 }
 

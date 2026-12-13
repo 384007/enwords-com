@@ -70,8 +70,8 @@ export default async function ParentQuestionPage({ params }: ParentQuestionPageP
             { name: nav.parents, path: localePath(locale, '/parents') },
             { name: guide.breadcrumbName, path: localePath(locale, pagePath) },
           ],
-          faq: [{ question: guide.h1, answer: guide.summary }],
-          article: { headline: guide.h1, datePublished: CONTENT_UPDATED },
+          faq: [{ question: guide.h1, answer: guide.summary }, ...guide.faq],
+          article: { headline: guide.h1, datePublished: question?.updatedAt ?? CONTENT_UPDATED },
         })}
       />
       <GuideArticle guide={guide} locale={locale} />

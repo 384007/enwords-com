@@ -16,7 +16,22 @@ const PAGE_PATH = '/faq'
 const PAGE_UPDATED = '2026-12-13'
 
 function guideFor(locale: Locale): GuideContent {
-  return locale === 'en' ? PARENTS_FAQ_EN : localizeContent(PARENTS_FAQ_GUIDE, locale)
+  if (locale === 'en') return PARENTS_FAQ_EN
+  const localized = localizeContent(PARENTS_FAQ_GUIDE, locale)
+  if (locale !== 'zh-hant') return localized
+  return {
+    ...localized,
+    related: [
+      ...localized.related,
+      ...localizeContent(
+        [
+          { path: '/parents/how-many-english-words-per-day', label: '小孩一天学几个英文单词合适？' },
+          { path: '/parents/english-songs-or-videos-for-kids', label: '英文儿歌和单词视频哪个更适合启蒙？' },
+        ],
+        locale,
+      ),
+    ],
+  }
 }
 
 export function generateStaticParams() {

@@ -2100,6 +2100,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
     { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
     { path: '/parents', label: 'Guides for parents' },
+    { path: '/parents/how-many-english-words-per-day', label: 'How many English words should a child learn a day?' },
+    { path: '/parents/english-songs-or-videos-for-kids', label: 'English songs or word videos: which works better?' },
   ],
   updatedLabel: 'Last updated: December 13, 2026',
 }
