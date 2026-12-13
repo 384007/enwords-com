@@ -76,9 +76,9 @@ export const en: Dictionary = {
         'Free ABC English videos for kids aged 2 to 6. Each video teaches one letter, one word and one short story, with parent guides for learning English at home.',
     },
     letters: {
-      title: 'Letters',
+      title: 'A–Z Alphabet Videos for Kids Learning English',
       description:
-        'Free English videos for every letter from A to Z. Each video teaches one letter, one word and one short story for ages 2 to 6.',
+        'Free A–Z alphabet videos and letter sounds for kids aged 2 to 6 learning English. Each letter teaches one sound, one word and one short story.',
     },
     letter: {
       title: 'How to Say Letter {letter}: Sound, Examples and Videos',
@@ -109,9 +109,9 @@ export const en: Dictionary = {
       description: '{word} word video: one letter, one word and one short English story for kids aged 2 to 6.',
     },
     stories: {
-      title: 'English Stories',
+      title: 'Short Stories for Kids Learning English',
       description:
-        'Short English stories with simple, repeated sentences that children aged 2 to 6 can read along with.',
+        'Short English stories with simple, repeated sentences for kids aged 2 to 6 learning English. Easy to read along with at bedtime or daily practice.',
     },
     parents: {
       title: 'Parent Guides',
@@ -231,10 +231,10 @@ export const en: Dictionary = {
   },
   pages: {
     lettersIndex: {
-      eyebrow: 'Letters',
-      title: 'A–Z letter videos',
+      eyebrow: 'Letters · Learning English',
+      title: 'A–Z alphabet videos for learning English',
       description:
-        'Each letter has its own page with English videos: one letter, one word and one short story. Choose a letter to start.',
+        'Each letter has its own page with English videos: one letter, one word and one short story. Choose a letter to start learning English.',
     },
     letterGuide: {
       title: 'How to say letter {letter}',
@@ -299,9 +299,10 @@ export const en: Dictionary = {
       backToLetter: 'Back to letter {letter}',
     },
     stories: {
-      eyebrow: 'Stories',
-      title: 'Short English stories',
-      description: 'Simple sentences that repeat, easy to read along with. Each story comes from a letter video.',
+      eyebrow: 'Stories · Learning English',
+      title: 'Short English stories for kids',
+      description:
+        'Simple sentences that repeat, easy to read along with as kids learn English. Each story comes from a letter video.',
       emptyTitle: 'Stories coming soon',
       emptyMessage: 'New short English stories are being recorded. Stay tuned.',
     },

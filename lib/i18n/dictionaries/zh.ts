@@ -74,8 +74,9 @@ export const zh = {
         'EnWords 提供免费的 ABC 英语启蒙视频，每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子，服务全球家庭。',
     },
     letters: {
-      title: '字母',
-      description: 'A 到 Z 每个字母的免费英语视频。每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子。',
+      title: 'A–Z 字母发音与学英语视频',
+      description:
+        '适合 2–6 岁儿童学英语的 A–Z 字母表：每个字母配发音讲解、常见单词、例句与免费英语启蒙视频，从第一个字母开始学。',
     },
     letter: {
       title: '字母 {letter} 怎么读：发音、例词与英语视频',
@@ -106,8 +107,9 @@ export const zh = {
       description: '{word} 单词视频：一个字母、一个单词和一个英文小故事，适合 2–6 岁孩子。',
     },
     stories: {
-      title: '英文故事',
-      description: '句子简单、反复出现的短篇英文故事，方便 2–6 岁孩子跟读、记忆和睡前阅读。',
+      title: '短篇英文故事：2–6 岁小孩学英语共读',
+      description:
+        '适合 2–6 岁小孩学英语的短篇英文故事，句子简单、重复出现，方便孩子跟读记忆，睡前亲子共读也能轻松学。',
     },
     parents: {
       title: '家长指南',
@@ -222,9 +224,10 @@ export const zh = {
   },
   pages: {
     lettersIndex: {
-      eyebrow: '字母',
-      title: 'A–Z 字母视频',
-      description: '每个字母一页，页面里是该字母的英语视频：一个字母、一个单词、一个小故事。点击字母开始学习。',
+      eyebrow: '英文字母 · 学英语',
+      title: 'A–Z 字母学英语视频',
+      description:
+        '每个字母一页，页面里是该字母的英语视频：一个字母、一个单词、一个小故事。点击字母开始学英语。',
     },
     letterGuide: {
       title: '字母 {letter} 怎么读',
@@ -287,9 +290,10 @@ export const zh = {
       backToLetter: '返回字母 {letter}',
     },
     stories: {
-      eyebrow: '故事',
-      title: '短篇英文故事',
-      description: '句子简单、反复出现，方便孩子跟读和记忆。每个故事都来自一个字母视频。',
+      eyebrow: '英文故事 · 学英语',
+      title: '短篇英文故事：小孩学英语共读',
+      description:
+        '句子简单、反复出现，方便孩子跟读和记忆，在听故事中自然学英语。每个故事都来自一个字母视频。',
       emptyTitle: '故事即将上线',
       emptyMessage: '新的英文小故事正在录制中，敬请期待。',
     },

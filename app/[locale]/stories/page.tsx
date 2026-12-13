@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
 import { StoryCard } from '@/components/story-card'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
-import { localePath } from '@/lib/i18n/config'
+import { localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { pageGraph } from '@/lib/seo/schema'
 import { getPublishedVideos } from '@/lib/videos'
@@ -15,6 +15,24 @@ type StoriesPageProps = {
 }
 
 const PAGE_PATH = '/stories'
+
+const ZH_HANT_META = {
+  title: '兒童學英文短篇故事：2–6 歲親子英文共讀',
+  description:
+    '適合 2–6 歲兒童學英文的短篇英文故事，句子簡單重複、好跟讀，陪孩子在聽故事與親子共讀中自然學英文。',
+}
+
+const ZH_HANT_INTRO = {
+  eyebrow: '英文故事 · 學英文',
+  title: '兒童學英文短篇故事：親子英文共讀',
+  description:
+    '句子簡單、反覆出現，方便孩子跟讀與記憶，陪孩子在聽故事中自然學英文。每個故事都來自一支字母影片。',
+}
+
+function storiesMeta(locale: Locale) {
+  const { meta } = getDictionary(locale)
+  return locale === 'zh-hant' ? ZH_HANT_META : meta.stories
+}
 
 /** Simplified-Chinese-only bedtime mystery stories, each teaching 6 English words. */
 const ZH_BEDTIME_STORIES = [
@@ -62,19 +80,21 @@ const ZH_BEDTIME_STORIES = [
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
   const locale = await resolveLocale(params)
-  const { meta } = getDictionary(locale)
+  const meta = storiesMeta(locale)
 
   return buildPageMetadata({
     locale,
     path: PAGE_PATH,
-    title: meta.stories.title,
-    description: meta.stories.description,
+    title: meta.title,
+    description: meta.description,
   })
 }
 
 export default async function StoriesPage({ params }: StoriesPageProps) {
   const locale = await resolveLocale(params)
   const dict = getDictionary(locale)
+  const meta = storiesMeta(locale)
+  const intro = locale === 'zh-hant' ? ZH_HANT_INTRO : dict.pages.stories
   const videos = await getPublishedVideos()
 
   return (
@@ -83,8 +103,8 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
         data={pageGraph({
           locale,
           path: PAGE_PATH,
-          name: dict.meta.stories.title,
-          description: dict.meta.stories.description,
+          name: meta.title,
+          description: meta.description,
           crumbs: [
             { name: dict.nav.home, path: localePath(locale) },
             { name: dict.nav.stories, path: localePath(locale, PAGE_PATH) },
@@ -92,9 +112,9 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
         })}
       />
       <PageIntro
-        eyebrow={dict.pages.stories.eyebrow}
-        title={dict.pages.stories.title}
-        description={dict.pages.stories.description}
+        eyebrow={intro.eyebrow}
+        title={intro.title}
+        description={intro.description}
       />
 
       {locale === 'zh' && (
