@@ -7,6 +7,7 @@
 // one row in either source + redeploy; pages and sitemap regenerate.
 import gameWords from './game-words.json'
 import wordEmoji from './word-emoji.json'
+import wordImages from './word-images.json'
 import wordPinyin from './word-pinyin.json'
 import wordHomophones from './word-homophones.json'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
@@ -27,9 +28,11 @@ export type PlayWord = {
   pinyinPlain: string
   /** Pinyin initial letter, e.g. 'P' (sorting baskets). */
   pinyinInitial: string
-  /** Emoji picture cue for the tap cards (owner rule: emoji only, no
-   * word images); null falls back to a letter tile. */
+  /** Emoji picture cue for the tap cards; null falls back to a letter tile. */
   emoji: string | null
+  /** Emoji-style word image (clean, no background; Flow-produced for
+   * words without a Unicode emoji); preferred over emoji. */
+  image: string | null
   exampleEn: string
   exampleZh: string | null
   exampleZht: string | null
@@ -78,6 +81,7 @@ for (const row of gameWords as GameWordRow[]) {
     pinyinPlain: pinyinFor(row.slug).plain,
     pinyinInitial: pinyinFor(row.slug).initial,
     emoji: row.emoji || (wordEmoji as Record<string, string>)[row.slug] || null,
+    image: (wordImages as Record<string, string>)[row.slug] ?? null,
     exampleEn: row.exampleEn,
     exampleZh: row.exampleZh || null,
     exampleZht: row.exampleZht || null,
@@ -115,6 +119,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         pinyinPlain: pinyinFor(row.word).plain,
         pinyinInitial: pinyinFor(row.word).initial,
         emoji: (wordEmoji as Record<string, string>)[row.word] ?? null,
+        image: (wordImages as Record<string, string>)[row.word] ?? null,
         exampleEn: row.example,
         exampleZh: null,
         exampleZht: null,
