@@ -16,14 +16,14 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#240049',
     categories: ['education', 'kids'],
     icons: [
-      { src: '/icons/favicon-48x48.png?v=20261214', sizes: '48x48', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-96x96.png?v=20261214', sizes: '96x96', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-144x144.png?v=20261214', sizes: '144x144', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-192x192.png?v=20261214', sizes: '192x192', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-384x384.png?v=20261214', sizes: '384x384', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-512x512.png?v=20261214', sizes: '512x512', type: 'image/png', purpose: 'any' },
-      { src: '/icons/icon-maskable-192x192.png?v=20261214', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
-      { src: '/icons/icon-maskable-512x512.png?v=20261214', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      { src: '/icons/favicon-48x48.png?v=20261214b', sizes: '48x48', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-96x96.png?v=20261214b', sizes: '96x96', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-144x144.png?v=20261214b', sizes: '144x144', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-192x192.png?v=20261214b', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-384x384.png?v=20261214b', sizes: '384x384', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-512x512.png?v=20261214b', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: '/icons/icon-maskable-192x192.png?v=20261214b', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
+      { src: '/icons/icon-maskable-512x512.png?v=20261214b', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
     ],
   }
 }

@@ -31,7 +31,7 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
           className="flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
           <Image
-            src="/icons/icon-96x96.png?v=20261214"
+            src="/icons/icon-96x96.png?v=20261214b"
             alt=""
             width={40}
             height={40}
