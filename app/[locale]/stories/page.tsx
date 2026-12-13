@@ -86,6 +86,11 @@ const ZH_BEDTIME_STORIES = [
     title: '清晨厨房，早餐桌上少了一样东西，到底去哪了？',
     words: 'dish、cup、fork、juice、jelly、egg',
   },
+  {
+    slug: 'snow-cabin-footprints-mystery',
+    title: '雪地小木屋过夜，门口一串小脚印是谁的？',
+    words: 'boot、sled、fox、deer、yak、moon',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
