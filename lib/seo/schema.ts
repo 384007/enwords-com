@@ -72,7 +72,7 @@ export function siteGraph(locale: Locale, description: string) {
         '@id': ORGANIZATION_ID,
         name: SITE.name,
         url: SITE.url,
-        logo: absoluteUrl('/icon.png'),
+        logo: absoluteUrl('/icon.png?v=20261214'),
         description,
         email: CONTACT_EMAIL,
         sameAs: SOCIAL_LINKS.map((link) => link.url),
