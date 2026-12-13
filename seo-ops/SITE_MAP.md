@@ -6,7 +6,7 @@
 ## 1. 三语 URL
 - 路由 `app/[locale]/`，`LOCALES=['zh','zh-hant','en']`(`lib/i18n/config.ts`)：`/en`(`en`)、`/zh`(`zh-Hans`)、`/zh-hant`(`zh-Hant`, OpenCC 台湾「學英文/單字/影片」)。
 - `next.config.mjs`：`/`→`/en`；无前缀→`/en/...`(中文独占→`/zh/...`)；`/en/early-english`→`/en/preschool-english`；`/zh|zh-hant/toddler-english|preschool-english`→`early-english`。`app/[locale]/preschool/page.tsx` 跳 `earlyEnglishPath`。
-- 独占：仅 `en` 含 `preschool-english`/`toddler-english`/`english-words-for-kids`/8 学中文页；仅 `zh` 含 `parents/teach-english-words`/10 篇 `stories/*-mystery`；仅 `zh+zh-hant` 含 `early-english`；仅 `en+zh-hant` 含 `parents/[question]`。
+- 独占：仅 `en` 含 `preschool-english`/`toddler-english`/`english-words-for-kids`/8 学中文页；仅 `zh` 含 `parents/teach-english-words`；仅 `zh+zh-hant` 含 `early-english` 与 10 篇 `stories/*-mystery`；三语含 `parents/[question]`。
 
 ## 2. hreflang / canonical
 - `lib/i18n/metadata.ts` `buildPageMetadata`：canonical=`localePath(locale,path)`；`locales.length>1` 输出 `zh-Hans`/`zh-Hant`/`en` 与 `x-default`(优先 `en`)；单语页无 `hreflang`。`app/sitemap.ts` 同口径。

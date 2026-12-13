@@ -1,5 +1,6 @@
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { absoluteUrl } from '@/lib/seo/schema'
+import { CONTACT_EMAIL, SOCIAL_LINKS } from '@/lib/site'
 
 export const dynamic = 'force-static'
 
@@ -161,6 +162,16 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '在家怎麼教孩子 26 個英文字母？', path: '/parents/teach-english-alphabet-at-home', note: '字母名＋字母音＋例詞三件套、每次一小批 2–3 個字母，按唱跳、看聽、描紅、生活找字母順序陪學。' },
   { label: '小孩學英文選美式還是英式？混著聽會有影響嗎？', path: '/parents/american-or-british-english-for-kids', note: '2–6 歲美式與英式差異對比，何時先固定一種口音練拼讀，以及平時兒歌或動畫混著聽不會混亂。' },
   { label: '小孩學英文需要一句一句翻譯成中文嗎？', path: '/parents/should-parents-translate-english', note: '優先用圖片、動作與實物直接理解詞義，不用逐句翻譯，只在抽象詞或卡住時用一兩個中文詞輕搭橋。' },
+  { label: '花園裡的鳥巢不見了：睡前推理故事學 6 個英文單字', path: '/stories/garden-nest-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 nest、note、web、fox、acorn、bag。' },
+  { label: '凌晨小廚房的餅乾失蹤案：睡前推理故事學 6 個英文單字', path: '/stories/kitchen-cookie-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 jar、cup、apron、dip、eat、judge。' },
+  { label: '動物園過夜，半夜裡的吼叫是誰？睡前推理故事學 6 個英文單字', path: '/stories/zoo-overnight-roar', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 lion、goat、duck、pig、deer、zoo。' },
+  { label: '海邊過夜，沙灘上的腳印是誰的？睡前推理故事學 6 個英文單字', path: '/stories/seaside-overnight-footprints', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 tent、sea、surf、seal、octopus、dolphin。' },
+  { label: '森林裡過夜，半夜的影子是誰的？睡前推理故事學 6 個英文單字', path: '/stories/forest-overnight-shadow', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 oak、log、badger、bat、moon、cave。' },
+  { label: '屋頂上看星星，拖著尾巴的光是誰？睡前推理故事學 6 個英文單字', path: '/stories/rooftop-starlight-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 kite、sky、rainbow、comet、rocket、sun。' },
+  { label: '農場過夜，穀倉門半夜自己開了？睡前推理故事學 6 個英文單字', path: '/stories/farm-barn-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 hay、hen、egg、cow、mud、dog。' },
+  { label: '坐火車去遠方，窗外一串小燈是誰在跟著跑？睡前推理故事學 6 個英文單字', path: '/stories/train-night-lights-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 bag、taxi、bus、car、van、moon。' },
+  { label: '雨夜窗邊傳來「滴答」聲，是誰在敲陽臺？睡前推理故事學 6 個英文單字', path: '/stories/rainy-window-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 drizzle、fog、gale、ivy、gecko、bulb。' },
+  { label: '清晨廚房，早餐桌上少了一樣東西，到底去哪了？睡前推理故事學 6 個英文單字', path: '/stories/breakfast-table-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 dish、cup、fork、juice、jelly、egg。' },
   { label: '小孩學英文常見問題', path: '/faq', note: '幾歲開始學英文、每天學多久、選什麼教材、家長英文不好怎麼辦：10 個家長最高頻問題一次說清，適合 2–6 歲家庭。' },
   { label: '兒童英文 300 單字清單', path: '/first-300-english-words', note: '2–6 歲先學哪些單字：300 個基礎英文單字按主題分組、按順序學，每個單字連到發音和影片。' },
   { label: '兒童必學基礎英文單字總表', path: '/words', note: '單字總表：按字母和主題列出幾百個基礎英文單字，配音標、中文意思和例句。' },
@@ -195,7 +206,7 @@ export function GET() {
     '',
     'EnWords is run by an individual; it is not a tutoring company and has no institutional backing. Videos are made with AI assistance and labelled as AI-generated where platforms provide that label. Content covers listening, recognising, speaking and first letter sounds for ages 2 to 6, and does not promise any specific English level or test result. The site does not collect personal information from children and carries no third-party advertising or advertising tracking aimed at children.',
     '',
-    'Contact email: hello@enwords.com.',
+    `Contact email: ${CONTACT_EMAIL}.`,
     '',
     'EnWords is available in three languages: English, Simplified Chinese and Traditional Chinese. Pages in each language link to the matching page in the other language where the content is a translation.',
     '',
@@ -206,10 +217,13 @@ export function GET() {
     ]),
     '## Optional',
     `- [About](${absoluteUrl(localePath('en', '/about'))}): what EnWords is, who it is for (ages 2 to 6), free/no ads/no sign-up, AI-assisted videos, run by an individual.`,
-    `- [Privacy](${absoluteUrl(localePath('en', '/privacy'))}): no personal information collected from children, no third-party ads or ad tracking aimed at children.`, 
+    `- [Privacy](${absoluteUrl(localePath('en', '/privacy'))}): no personal information collected from children, no third-party ads or ad tracking aimed at children.`,
     `- [Sitemap](${absoluteUrl('/sitemap.xml')}): all pages in every language.`,
     `- [Video sitemap](${absoluteUrl('/video-sitemap.xml')}): video pages that have a playable source.`,
-    `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions; contact email hello@enwords.com.`,
+    `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions; contact email ${CONTACT_EMAIL}.`,
+    '',
+    '## Official social profiles',
+    ...SOCIAL_LINKS.map((link) => `- [${link.label}](${link.url})`),
     '',
   ].join('\n')
 

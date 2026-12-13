@@ -1,3 +1,7 @@
+import type { GuideContent } from '@/lib/content/guides'
+import { localizeContent } from '@/lib/i18n'
+import type { Locale } from '@/lib/i18n/config'
+
 export type BedtimeStoryEntry = {
   slug: string
   breadcrumbName: string
@@ -6,7 +10,7 @@ export type BedtimeStoryEntry = {
 }
 
 /**
- * Metadata and 6-word lists for the 10 Simplified-Chinese bedtime mystery stories.
+ * Metadata and 6-word lists for the 10 Chinese bedtime mystery stories (zh + zh-hant).
  * Used at the template layer (GuideArticle and word pages) to maintain
  * bidirectional story <-> word internal links without hand-editing each page.
  */
@@ -73,8 +77,57 @@ export const BEDTIME_STORIES: readonly BedtimeStoryEntry[] = [
   },
 ]
 
+const STORY_ZH_HANT_FIXES: readonly [RegExp, string][] = [
+  [/https:\/\/enwords\.com\/zh\/words\//g, 'https://enwords.com/zh-hant/words/'],
+  [/夜空里/g, '夜空裡'],
+  [/大海里/g, '大海裡'],
+  [/干巴巴/g, '乾巴巴'],
+  [/幹著吃/g, '乾著吃'],
+  [/出租車/g, '計程車'],
+  [/出租黃黃/g, '計程黃黃'],
+  [/公交長長/g, '公車長長'],
+  [/英文詞/g, '英文單字'],
+]
+
+function applyStoryTraditionalFixes(text: string): string {
+  let result = text
+  for (const [pattern, replacement] of STORY_ZH_HANT_FIXES) {
+    result = result.replace(pattern, replacement)
+  }
+  return result
+}
+
+function mapStringsDeep<T>(value: T, transform: (text: string) => string): T {
+  if (typeof value === 'string') return transform(value) as T
+  if (Array.isArray(value)) return value.map((item) => mapStringsDeep(item, transform)) as T
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value).map(([key, item]) => [key, mapStringsDeep(item, transform)]),
+    ) as T
+  }
+  return value
+}
+
+export function localizeBedtimeStoryText(text: string, locale: Locale): string {
+  const localized = localizeContent(text, locale)
+  return locale === 'zh-hant' ? applyStoryTraditionalFixes(localized) : localized
+}
+
+/**
+ * Converts a Simplified-Chinese bedtime story GuideContent to zh-hant using the
+ * shared OpenCC pipeline plus story-specific Taiwan wording/link adjustments.
+ */
+export function localizeBedtimeStory(guide: GuideContent, locale: Locale): GuideContent {
+  const localized = localizeContent(guide, locale)
+  if (locale !== 'zh-hant') return localized
+  return mapStringsDeep(localized, applyStoryTraditionalFixes)
+}
+
 const STORY_BY_BREADCRUMB = new Map(
-  BEDTIME_STORIES.map((story) => [story.breadcrumbName, story]),
+  BEDTIME_STORIES.flatMap((story) => [
+    [story.breadcrumbName, story] as const,
+    [localizeBedtimeStoryText(story.breadcrumbName, 'zh-hant'), story] as const,
+  ]),
 )
 
 const STORIES_BY_WORD = (() => {

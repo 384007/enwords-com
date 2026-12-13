@@ -12,6 +12,7 @@ function mapPathForLocale(pathWithinSite: string, targetLocale: Locale): string 
 
   if (targetLocale === 'en') {
     if (cleanPath === '/early-english') return '/preschool-english'
+    if (cleanPath.startsWith('/stories/')) return '/stories'
     return cleanPath
   }
 

@@ -2,9 +2,10 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { GuideArticle } from '@/components/guide-article'
 import { JsonLd } from '@/components/json-ld'
+import { localizeBedtimeStory } from '@/lib/content/bedtime-stories'
 import type { GuideContent } from '@/lib/content/guides'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
-import { localePath } from '@/lib/i18n/config'
+import { CHINESE_LOCALES, localePath } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { pageGraph } from '@/lib/seo/schema'
 
@@ -15,7 +16,7 @@ type ZooOvernightRoarPageProps = {
 const PAGE_PATH = '/stories/zoo-overnight-roar'
 const DATE_PUBLISHED = '2026-12-11'
 
-/** Simplified Chinese only: the other locales have no version of this story. */
+/** Simplified Chinese source; zh-hant is converted via localizeBedtimeStory. */
 function guideContent(): GuideContent {
   return {
     meta: {
@@ -216,24 +217,28 @@ function guideContent(): GuideContent {
   }
 }
 
+export function generateStaticParams() {
+  return CHINESE_LOCALES.map((locale) => ({ locale }))
+}
+
 export async function generateMetadata({ params }: ZooOvernightRoarPageProps): Promise<Metadata> {
   const locale = await resolveLocale(params)
-  if (locale !== 'zh') notFound()
-  const guide = guideContent()
+  if (!CHINESE_LOCALES.includes(locale)) notFound()
+  const guide = localizeBedtimeStory(guideContent(), locale)
 
   return buildPageMetadata({
     locale,
     path: PAGE_PATH,
     title: guide.meta.title,
     description: guide.meta.description,
-    locales: ['zh'],
+    locales: CHINESE_LOCALES,
   })
 }
 
 export default async function ZooOvernightRoarPage({ params }: ZooOvernightRoarPageProps) {
   const locale = await resolveLocale(params)
-  if (locale !== 'zh') notFound()
-  const guide = guideContent()
+  if (!CHINESE_LOCALES.includes(locale)) notFound()
+  const guide = localizeBedtimeStory(guideContent(), locale)
   const { nav } = getDictionary(locale)
 
   return (

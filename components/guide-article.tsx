@@ -4,7 +4,8 @@ import { JsonLd } from '@/components/json-ld'
 import { findBedtimeStoryByBreadcrumb } from '@/lib/content/bedtime-stories'
 import { hasWordPage, meaningForWord } from '@/lib/content/letter-words'
 import { findWordVideo } from '@/lib/content/word-videos'
-import { localePath, type Locale } from '@/lib/i18n/config'
+import { localizeContent } from '@/lib/i18n'
+import { CHINESE_LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import type { GuideContent } from '@/lib/content/guides'
 import { learningResourceGraph } from '@/lib/seo/schema'
 
@@ -57,12 +58,17 @@ function renderParagraph(paragraph: string, locale: Locale): ReactNode {
 }
 
 export function GuideArticle({ guide, locale }: GuideArticleProps) {
-  const bedtimeStory = locale === 'zh' ? findBedtimeStoryByBreadcrumb(guide.breadcrumbName) : undefined
+  const bedtimeStory = CHINESE_LOCALES.includes(locale)
+    ? findBedtimeStoryByBreadcrumb(guide.breadcrumbName)
+    : undefined
   const storyWordLinks = bedtimeStory
-    ? bedtimeStory.words.filter((word) => hasWordPage(word)).map((word) => ({
-        word,
-        meaning: findWordVideo(word)?.meaning ?? meaningForWord(word),
-      }))
+    ? bedtimeStory.words.filter((word) => hasWordPage(word)).map((word) => {
+        const rawMeaning = findWordVideo(word)?.meaning ?? meaningForWord(word)
+        return {
+          word,
+          meaning: rawMeaning ? localizeContent(rawMeaning, locale) : null,
+        }
+      })
     : []
 
   return (
@@ -112,7 +118,9 @@ export function GuideArticle({ guide, locale }: GuideArticleProps) {
       {storyWordLinks.length > 0 && (
         <nav aria-labelledby="guide-story-words" className="mt-16 border-t border-border pt-10">
           <h2 id="guide-story-words" className="text-xl font-bold">
-            本篇故事 {storyWordLinks.length} 个英文词的免费发音视频页
+            {locale === 'zh-hant'
+              ? `本篇故事 ${storyWordLinks.length} 個英文單字的免費發音影片頁`
+              : `本篇故事 ${storyWordLinks.length} 个英文词的免费发音视频页`}
           </h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {storyWordLinks.map((item) => (

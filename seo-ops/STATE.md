@@ -1,14 +1,13 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> 本轮记录：日期 `2026-12-13`（新 5 小时窗口），完成线上 `89a38ba` 巡检（T-02/T-03/T-05/T-06）、`seo-audit.mjs` 重试加固、**T-11 落地家长问答 `/parents/[question]` 补全 `zh` 简体版**，以及再新增 **2 篇**家长单题问答（`american-or-british-english-for-kids`、`should-parents-translate-english`，`en`+`zh`+`zh-hant`），未提交未部署待工人审查。
+> 本轮记录：日期 `2026-12-13`（第二批），在已上线 `f66bd0b` + `082fd54` 基线上完成：**10 篇中文睡前推理故事开放 `zh-hant`（繁体中文）页面**（复用 `OpenCC` 繁化管线 + 故事层台湾用词/链接对齐，含 `sitemap` / `llms*.txt` / `hreflang` / 双向内链 / `LearningResource`），以及 **T-07 站内可做部分**（核对并补齐 `sameAs` / 页脚 / 联系页 / `llms*.txt` 6 条官方社媒链接一致性），未提交未部署待人工复核。
 > 更新日期：`2026-12-13`
-> 线上基线：已合入 `origin/main`（`HEAD -> main` 为 `89a38ba`，含 T-08 `LearningResource`/`robots.ts`、`when-to-start-phonics`、`teach-english-alphabet-at-home` 等）并已部署上线（`sitemap.xml` 共 **3,856** 条 URL）。
-> 索引提交：IndexNow 已提交 **12 条** URL（`89a38ba` 及本轮新增 URL 待部署后增量推送）。
+> 线上基线：已合入 `origin/main` 并部署上线（`f66bd0b` 含 T-11 `/zh/parents/[question]` 扩展与新 2 篇家长问答；`082fd54` 同步构建词库生成文件）。
+> 索引提交：IndexNow 已提交 **12 条** URL（`f66bd0b` 及本批新增 10 条 `/zh-hant/stories/*-mystery` 待部署后增量推送）。
 > 工作区状态：当前工作区未提交/未部署改动包括：
-> - 审计脚本重试退避加固（[scripts/seo-audit.mjs](../scripts/seo-audit.mjs)）
-> - T-11 家长问答 `/parents/[question]` 扩展至 `zh` 简体中文（[app/[locale]/parents/[question]/page.tsx](../app/[locale]/parents/[question]/page.tsx)、[app/[locale]/parents/page.tsx](../app/[locale]/parents/page.tsx)、[app/[locale]/faq/page.tsx](../app/[locale]/faq/page.tsx)、[components/language-switcher.tsx](../components/language-switcher.tsx)、[app/sitemap.ts](../app/sitemap.ts)、[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)、[evidence-capsules.json](./evidence-capsules.json)、[keyword-map.csv](./keyword-map.csv)）
-> - 再新增 2 篇家长单题问答 `american-or-british-english-for-kids` 与 `should-parents-translate-english`（[lib/content/parent-questions.ts](../lib/content/parent-questions.ts)、[lib/content/english-guides.ts](../lib/content/english-guides.ts)、[app/[locale]/faq/page.tsx](../app/[locale]/faq/page.tsx)、[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[keyword-map.csv](./keyword-map.csv)）
-> - 状态与队列文档更新（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**。
+> - 10 篇睡前推理故事开放 `zh-hant` 页面与模板/内链/语言切换同步（[lib/content/bedtime-stories.ts](../lib/content/bedtime-stories.ts)、[components/guide-article.tsx](../components/guide-article.tsx)、[components/language-switcher.tsx](../components/language-switcher.tsx)、[app/[locale]/stories/page.tsx](../app/[locale]/stories/page.tsx)、[app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)、10 篇 [app/[locale]/stories/*/page.tsx](../app/[locale]/stories/)、[app/sitemap.ts](../app/sitemap.ts)）
+> - T-07 站内社媒链接对齐 + 故事 `zh-hant` 清单同步至机器可读入口（[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)）
+> - 运营文档同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)、[SITE_MAP.md](./SITE_MAP.md)、[brand-facts.md](./brand-facts.md)、[evidence-capsules.json](./evidence-capsules.json)、[keyword-map.csv](./keyword-map.csv)）；**未执行 `git commit` / `git push` / 部署**。
 
 ---
 
@@ -61,10 +60,10 @@
 
 | 模块 | 当前状态 | 备注与核实机制 |
 | :--- | :--- | :--- |
-| 家长单题问答（`/parents/[question]`） | **共 16 篇（`en` + `zh` + `zh-hant`；`zh` 扩展与新 2 篇未提交未部署）** | 原 10 篇 + 第 8 批 2 篇 + `89a38ba` 2 篇（线上已返回 200）+ 本轮 T-11 补齐 `zh` 路由并新增 `american-or-british-english-for-kids` 与 `should-parents-translate-english`（未提交待审查）；`zh` 另保留静态专属页 `/zh/parents/teach-english-words`（语言切换器对非 `zh` 跳回 `/parents`）。 |
-| 中文睡前推理故事（`/stories/*-mystery`） | **共 10 篇（`zh`）** | 覆盖 `garden-nest-mystery` 至第 7 批 `breakfast-table-mystery`，已在 `stories/page.tsx`、`sitemap.ts`、`llms.txt`、`llms-full.txt`、`next.config.mjs` 同步上线。 |
+| 家长单题问答（`/parents/[question]`） | **共 16 篇（`en` + `zh` + `zh-hant`，已上线 `f66bd0b`）** | 原 10 篇 + 第 8 批 2 篇 + `89a38ba` 2 篇 + `f66bd0b` 补齐 `zh` 路由并新增 `american-or-british-english-for-kids` 与 `should-parents-translate-english`；`zh` 另保留静态专属页 `/zh/parents/teach-english-words`（语言切换器对非 `zh` 跳回 `/parents`）。 |
+| 中文睡前推理故事（`/stories/*-mystery`） | **共 10 篇（`zh` 已上线；`zh-hant` 本批开放待部署）** | 覆盖 `garden-nest-mystery` 至第 7 批 `breakfast-table-mystery`；本批复用 `OpenCC` 繁化管线与 `localizeBedtimeStory` 开放 `zh-hant`（`學英文`/`單字`/`影片`、无简体泄漏、词页双向内链与 `Story` schema），并同步 `stories/page.tsx`、`words/[word]/page.tsx`、`language-switcher.tsx`（切 `en` 回 `/stories`）、`sitemap.ts`（`zh-Hans`/`zh-Hant`/`x-default`）、`llms.txt` 与 `llms-full.txt`。 |
 | 英文端学中文专题枢纽（`/kids-learn-chinese` 等） | **已上线 8 页（`en`）** | 配合 `/en/play/[slug]` 双向学中文模式，均已覆盖进 [geo-prompts.csv](./geo-prompts.csv) 的 10 条 `en` Prompt。 |
-| 关键词映射与蚕食排查 | **152 条映射（[keyword-map.csv](./keyword-map.csv)）** | 含表头共 153 行（补齐 `zh,/parents/*` 16 行及新 2 篇的 `en`/`zh-hant` 行）；严格执行“不删 `preschool-english`”。 |
+| 关键词映射与蚕食排查 | **172 条映射（[keyword-map.csv](./keyword-map.csv)）** | 含表头共 173 行（补齐 `zh` 与 `zh-hant` 各 10 行 `/stories/*-mystery` 并更新 `/stories` 描述）；严格执行“不删 `preschool-english`”。 |
 | GEO 监测 Prompt 与审计制度 | **40 条 Prompt + 两周 SOP** | [geo-prompts.csv](./geo-prompts.csv)（含表头 41 行）+ [citation-audit-template.md](./citation-audit-template.md)。 |
 | AI 引用历史初测记录（2026-12-12） | **仅整体口径，逐题 `unknown`** | ChatGPT 自有账号 `5/5` 带链接（可能有偏）、Claude `0/5`、Gemini `0/5`、Grok 出错；正式基线须待主人当次点头后做无痕去偏首测。 |
 
@@ -78,16 +77,15 @@
   - `/en`、`/zh`、`/zh-hant` 首页 `EducationalOrganization.sameAs`（6 条）与页脚链接 100% 一致；`when-to-start-phonics` 与 `teach-english-alphabet-at-home` 含 `FAQPage`（5 问，含 H1 直答+4 FAQ）；`llms.txt`（29,725B）与 `llms-full.txt`（109,762B）口径与 [evidence-capsules.json](./evidence-capsules.json) 一致。
 
 1. **P0 · 工作区评审、构建部署与增量 IndexNow**：
-   - 人工复核本轮工作区改动（T-11 `/zh/parents/[question]` 扩展、新 2 篇家长问答、`scripts/seo-audit.mjs`、`seo-ops/*`），确认后执行 `pnpm run build`、`git commit`、`git push` 与 `pnpm run deploy`，部署后对新上线 URL 做 `200` / `hreflang` / `FAQPage` 复验并按需推送 IndexNow。
+   - 人工复核本批工作区改动（10 篇睡前推理故事开放 `zh-hant`、`llms*.txt` 补齐 6 条官方社媒链接与繁体故事清单、`seo-ops/*`），确认后执行 `pnpm run build`、`git commit`、`git push` 与 `pnpm run deploy`，部署后对新上线 `/zh-hant/stories/*-mystery` 与 `/zh/parents/*` 等 URL 做 `200` / `hreflang` / `LearningResource` 复验并按需推送 IndexNow。
 2. **P0 · T-04 视频播放、VideoObject 与全量复检**：
    - 抽检含 B2 与 YouTube 链接的单词/视频页与 `/video-sitemap.xml`，必要时跑 `--full` 巡检。
 3. **P1/P2 · 首轮无痕去偏 AI 引用基线实测（须主人当次点头）**：
    - 在获得主人当次确认后，严格按 [citation-audit-template.md](./citation-audit-template.md) 对 [geo-prompts.csv](./geo-prompts.csv)（40 条或固定分层抽样）在无痕去偏环境下实测 ChatGPT / Claude / Gemini / Grok，落地首份 `seo-ops/citation-audit-YYYY-MM-DD.csv` 并判定是否触发 T1–T5 改版条件。
-4. **P2 · 站外实体对齐与合规事实卡片分发（T-07 / T-09）**：
-   - 核对 [lib/site.ts](../lib/site.ts) 中 6 个官方社媒主页简介与 `https://enwords.com` 双向对齐；
+4. **P2 · 站外实体对齐与合规事实卡片分发（T-07 站外部分 / T-09）**：
+   - T-07 站内部分已核对并修复（`lib/site.ts` `SOCIAL_LINKS`、`EducationalOrganization.sameAs`、页脚、联系页与 `llms.txt`/`llms-full.txt` 6 条社媒链接 100% 一致）；待人工登录核对 6 个外部社媒主页简介指向 `https://enwords.com`；
    - 基于 [offpage-fact-sheets/README.md](./offpage-fact-sheets/README.md) 分线审校并发布 `sui1`（知乎）、`sui2`（百家号/公众号）、`sui3`（英文平台）合规内容，严禁买链、换链、索要 `dofollow` 与编造经历。
-5. **P3 · 持续运营（T-10 / T-12 / 故事跨语种后续）**：
+5. **P3 · 持续运营（T-10 / T-12）**：
    - 结合 Search Console 数据追踪 [keyword-map.csv](./keyword-map.csv) 蚕食对（只通过内链锚文本汇聚，不删 `preschool-english`）；
-   - 评估后续是否将 10 篇 `zh` 睡前故事模板化并补充 `zh-hant`/`en` 版本；
    - 单词视频与游戏词库增量维护（对外统一保持“几百支、还在不断增加”）。
 - 细化排期与通用验收标准详见 [TASKS.md](./TASKS.md)。

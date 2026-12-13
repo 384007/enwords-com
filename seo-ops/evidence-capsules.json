@@ -58,7 +58,7 @@
       "id": "cap-04-trilingual-zh-zhhant-en",
       "subject": "EnWords (enwords.com)",
       "fact": "EnWords 提供简体中文（zh）、繁体中文（zh-hant）与英文（en）三语页面版本。",
-      "scope": "全站语言覆盖口径：对应路径 /zh（zh-Hans）、/zh-hant（zh-Hant，台湾常见教学用词）与 /en（en）；核心枢纽页与 /parents/[question] 问答页三语齐全并配 hreflang，部分专项页按受众设单语或双语（如 /early-english 为 zh/zh-hant，/preschool-english、/toddler-english 及 8 个学中文专题页为 en，/parents/teach-english-words 与睡前推理故事为 zh）。",
+      "scope": "全站语言覆盖口径：对应路径 /zh（zh-Hans）、/zh-hant（zh-Hant，台湾常见教学用词）与 /en（en）；核心枢纽页与 /parents/[question] 问答页三语齐全并配 hreflang，部分专项页按受众设单语或双语（如 /early-english 与 10 篇睡前推理故事 /stories/*-mystery 为 zh/zh-hant，/preschool-english、/toddler-english 及 8 个学中文专题页为 en，/parents/teach-english-words 为 zh）。",
       "date": "2026-12-13",
       "sources": [
         "lib/i18n/config.ts",
@@ -157,13 +157,15 @@
       "id": "cap-11-social-sameas-alignment",
       "subject": "EnWords 官方社媒账号实体对齐",
       "fact": "EnWords 在站内已确认并公开展示 6 个官方社媒主页：YouTube (https://www.youtube.com/@dytsui-b9i)、Instagram (https://www.instagram.com/suitsui72)、TikTok (https://www.tiktok.com/@bitcoinlion)、X (https://x.com/bitetf)、Facebook (https://www.facebook.com/fang.tsui.165)、Pinterest (https://www.pinterest.com/abclearningkids)。",
-      "scope": "社媒实体对齐口径：由 lib/site.ts 的 SOCIAL_LINKS 单一数据源导出，同步渲染于全站页脚（components/site-footer.tsx）、联系页（app/[locale]/contact/page.tsx）及 EducationalOrganization.sameAs 结构化数据（lib/seo/schema.ts），未新增或编造其他社媒链接。",
+      "scope": "社媒实体对齐口径：由 lib/site.ts 的 SOCIAL_LINKS 单一数据源导出，同步渲染于全站页脚（components/site-footer.tsx）、联系页（app/[locale]/contact/page.tsx）、EducationalOrganization.sameAs 结构化数据（lib/seo/schema.ts）以及 app/llms.txt/route.ts、app/llms-full.txt/route.ts，未新增或编造其他社媒链接。",
       "date": "2026-12-13",
       "sources": [
         "lib/site.ts",
         "lib/seo/schema.ts",
         "components/site-footer.tsx",
         "app/[locale]/contact/page.tsx",
+        "app/llms.txt/route.ts",
+        "app/llms-full.txt/route.ts",
         "README.md"
       ]
     },

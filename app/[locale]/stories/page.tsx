@@ -4,8 +4,8 @@ import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
 import { StoryCard } from '@/components/story-card'
-import { getDictionary, resolveLocale } from '@/lib/i18n'
-import { localePath, type Locale } from '@/lib/i18n/config'
+import { getDictionary, localizeContent, resolveLocale } from '@/lib/i18n'
+import { CHINESE_LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { pageGraph } from '@/lib/seo/schema'
 import { getPublishedVideos } from '@/lib/videos'
@@ -34,7 +34,7 @@ function storiesMeta(locale: Locale) {
   return locale === 'zh-hant' ? ZH_HANT_META : meta.stories
 }
 
-/** Simplified-Chinese-only bedtime mystery stories, each teaching 6 English words. */
+/** Chinese-only bedtime mystery stories (zh + zh-hant), each teaching 6 English words. */
 const ZH_BEDTIME_STORIES = [
   {
     slug: 'garden-nest-mystery',
@@ -128,12 +128,17 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
         description={intro.description}
       />
 
-      {locale === 'zh' && (
+      {CHINESE_LOCALES.includes(locale) && (
         <section className="mt-14">
-          <h2 className="text-2xl font-semibold">睡前推理故事：小孩学英语，每篇记住 6 个英文词</h2>
+          <h2 className="text-2xl font-semibold">
+            {locale === 'zh-hant'
+              ? '睡前推理故事：小孩學英文，每篇記住 6 個英文單字'
+              : '睡前推理故事：小孩学英语，每篇记住 6 个英文词'}
+          </h2>
           <p className="mt-3 max-w-3xl leading-relaxed">
-            给 3–6 岁孩子的亲子共读推理故事，家长照着念 12–15 分钟，孩子一边破案一边记住 6
-            个英文词。故事为虚构文本，由人工智能辅助生成、经人工整理后发布。
+            {locale === 'zh-hant'
+              ? '給 3–6 歲孩子的親子共讀推理故事，家長照著唸 12–15 分鐘，孩子一邊破案一邊記住 6 個英文單字。故事為虛構文本，由人工智慧輔助生成、經人工整理後發佈。'
+              : '给 3–6 岁孩子的亲子共读推理故事，家长照着念 12–15 分钟，孩子一边破案一边记住 6 个英文词。故事为虚构文本，由人工智能辅助生成、经人工整理后发布。'}
           </p>
           <ul className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {ZH_BEDTIME_STORIES.map((story) => (
@@ -142,8 +147,10 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
                   href={localePath(locale, `/stories/${story.slug}`)}
                   className="block rounded-2xl border p-5 transition hover:shadow-md"
                 >
-                  <span className="font-semibold">{story.title}</span>
-                  <span className="mt-2 block text-sm opacity-80">学 6 个词：{story.words}</span>
+                  <span className="font-semibold">{localizeContent(story.title, locale)}</span>
+                  <span className="mt-2 block text-sm opacity-80">
+                    {locale === 'zh-hant' ? '學 6 個單字' : '学 6 个词'}：{story.words}
+                  </span>
                 </Link>
               </li>
             ))}

@@ -35,7 +35,17 @@ zh,/sight-words-for-kids,儿童英文高频词,Informational,support,4–6岁首
 zh,/words,小孩基础英文单词表,Informational,hub,简体核心词表枢纽（按字母与主题汇总，视频与词量仅表述为几百支且还在增加，不写固定总数）
 zh,/first-300-english-words,儿童英文300词清单,Informational,support,按7个日常主题拆解的300词启蒙清单（特指该精选清单名，非全站词汇总量），配套 /zh/words
 zh,/videos,ABC英语启蒙视频,Informational,hub,全站已发布ABC短视频索引页
-zh,/stories,儿童短篇英文故事,Informational,hub,英文短篇故事枢纽，集中导流至9篇zh睡前推理故事与字母故事
+zh,/stories,儿童短篇英文故事,Informational,hub,英文短篇故事枢纽，集中导流至10篇zh睡前推理故事与字母故事
+zh,/stories/garden-nest-mystery,花园里的鸟巢不见了睡前故事,Informational,support,睡前推理故事第1篇（nest/note/web/fox/acorn/bag），与单词页双向互通
+zh,/stories/kitchen-cookie-mystery,凌晨小厨房的饼干失踪案睡前故事,Informational,support,睡前推理故事第2篇（jar/cup/apron/dip/eat/judge），与单词页双向互通
+zh,/stories/zoo-overnight-roar,动物园过夜睡前故事,Informational,support,睡前推理故事第3篇（lion/goat/duck/pig/deer/zoo），与单词页双向互通
+zh,/stories/seaside-overnight-footprints,海边过夜睡前故事,Informational,support,睡前推理故事第4篇（tent/sea/surf/seal/octopus/dolphin），与单词页双向互通
+zh,/stories/forest-overnight-shadow,森林里过夜睡前故事,Informational,support,睡前推理故事第5篇（oak/log/badger/bat/moon/cave），与单词页双向互通
+zh,/stories/rooftop-starlight-mystery,屋顶上看星星睡前故事,Informational,support,睡前推理故事第6篇（kite/sky/rainbow/comet/rocket/sun），与单词页双向互通
+zh,/stories/farm-barn-mystery,农场过夜睡前故事,Informational,support,睡前推理故事第7篇（hay/hen/egg/cow/mud/dog），与单词页双向互通
+zh,/stories/train-night-lights-mystery,坐火车去远方睡前故事,Informational,support,睡前推理故事第8篇（bag/taxi/bus/car/van/moon），与单词页双向互通
+zh,/stories/rainy-window-mystery,雨夜窗边滴答声睡前故事,Informational,support,睡前推理故事第9篇（drizzle/fog/gale/ivy/gecko/bulb），与单词页双向互通
+zh,/stories/breakfast-table-mystery,清晨厨房早餐桌睡前故事,Informational,support,睡前推理故事第10篇（dish/cup/fork/juice/jelly/egg），与单词页双向互通
 zh,/game,儿童英语单词小游戏,Transactional,hub,9模式免费听音点选单词游戏枢纽，导流至各 /play/[slug] 页
 zh,/free-resources,儿童英语免费资源,Transactional,hub,站内全部免费资源（视频/闪卡/描红/词表/故事/游戏）汇总枢纽
 zh,/printable-flashcards,免费可打印英文闪卡,Transactional,support,/free-resources 下A–Z可打印单词闪卡工具页
@@ -66,7 +76,17 @@ zh-hant,/sight-words-for-kids,兒童英文高頻詞,Informational,support,4–6�
 zh-hant,/words,兒童基礎英文單字總表,Informational,hub,繁體基礎英文單字總表樞紐（單字與影片總量統一表述為幾百支且持續增加）
 zh-hant,/first-300-english-words,兒童英文300單字清單,Informational,support,7大主題300基礎英文單字清單（特指該清單頁名）
 zh-hant,/videos,ABC英文啟蒙影片,Informational,hub,繁體全部已發佈影片總頁
-zh-hant,/stories,兒童學英文短篇故事,Informational,hub,繁體親子英文共讀短篇故事總入口
+zh-hant,/stories,兒童學英文短篇故事,Informational,hub,繁體親子英文共讀短篇故事總入口（含10篇繁體睡前推理故事與字母故事）
+zh-hant,/stories/garden-nest-mystery,花園裡的鳥巢不見了睡前故事,Informational,support,繁體睡前推理故事第1篇（nest/note/web/fox/acorn/bag），與單字影片頁雙向互通
+zh-hant,/stories/kitchen-cookie-mystery,凌晨小廚房的餅乾失蹤案睡前故事,Informational,support,繁體睡前推理故事第2篇（jar/cup/apron/dip/eat/judge），與單字影片頁雙向互通
+zh-hant,/stories/zoo-overnight-roar,動物園過夜睡前故事,Informational,support,繁體睡前推理故事第3篇（lion/goat/duck/pig/deer/zoo），與單字影片頁雙向互通
+zh-hant,/stories/seaside-overnight-footprints,海邊過夜睡前故事,Informational,support,繁體睡前推理故事第4篇（tent/sea/surf/seal/octopus/dolphin），與單字影片頁雙向互通
+zh-hant,/stories/forest-overnight-shadow,森林裡過夜睡前故事,Informational,support,繁體睡前推理故事第5篇（oak/log/badger/bat/moon/cave），與單字影片頁雙向互通
+zh-hant,/stories/rooftop-starlight-mystery,屋頂上看星星睡前故事,Informational,support,繁體睡前推理故事第6篇（kite/sky/rainbow/comet/rocket/sun），與單字影片頁雙向互通
+zh-hant,/stories/farm-barn-mystery,農場過夜睡前故事,Informational,support,繁體睡前推理故事第7篇（hay/hen/egg/cow/mud/dog），與單字影片頁雙向互通
+zh-hant,/stories/train-night-lights-mystery,坐火車去遠方睡前故事,Informational,support,繁體睡前推理故事第8篇（bag/taxi/bus/car/van/moon），與單字影片頁雙向互通
+zh-hant,/stories/rainy-window-mystery,雨夜窗邊滴答聲睡前故事,Informational,support,繁體睡前推理故事第9篇（drizzle/fog/gale/ivy/gecko/bulb），與單字影片頁雙向互通
+zh-hant,/stories/breakfast-table-mystery,清晨廚房早餐桌睡前故事,Informational,support,繁體睡前推理故事第10篇（dish/cup/fork/juice/jelly/egg），與單字影片頁雙向互通
 zh-hant,/game,兒童英語單字小遊戲,Transactional,hub,繁體免費9模式單字遊戲總樞紐
 zh-hant,/free-resources,兒童英語免費資源,Transactional,hub,繁體站內全部免費學英文資源總匯
 zh-hant,/printable-flashcards,免費可列印英文閃卡,Transactional,support,A–Z 可列印單字閃卡工具頁

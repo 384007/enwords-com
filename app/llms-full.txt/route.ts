@@ -15,6 +15,7 @@ import {
 } from '@/lib/content/english-guides'
 import { AGE_6_PLUS_GUIDE } from '@/lib/content/compare-guides'
 import { AGE_6_PLUS_EN } from '@/lib/content/compare-guides-en'
+import { localizeBedtimeStoryText } from '@/lib/content/bedtime-stories'
 import { FIRST_300_GROUPS, type First300Group } from '@/lib/content/first-300-words'
 import { getLetterGuide } from '@/lib/content/letters'
 import type { WordTheme } from '@/lib/content/letter-words'
@@ -24,7 +25,7 @@ import { localePath, type Locale } from '@/lib/i18n/config'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, letterToSlug, type Letter } from '@/lib/letters'
 import { absoluteUrl } from '@/lib/seo/schema'
-import { CONTACT_EMAIL } from '@/lib/site'
+import { CONTACT_EMAIL, SOCIAL_LINKS } from '@/lib/site'
 
 export const dynamic = 'force-static'
 
@@ -150,7 +151,7 @@ const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
 ]
 
-/** Simplified-Chinese-only bedtime mystery stories (6 English words each). */
+/** Chinese bedtime mystery stories (zh + zh-hant, 6 English words each). */
 const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
   { label: '花园里的鸟巢不见了：睡前推理故事学 6 个英文词', path: '/stories/garden-nest-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 nest、note、web、fox、acorn、bag。' },
   { label: '凌晨小厨房的饼干失踪案：睡前推理故事学 6 个英文词', path: '/stories/kitchen-cookie-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 jar、cup、apron、dip、eat、judge。' },
@@ -168,6 +169,12 @@ const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((i
   label: toTraditional(item.label),
   path: item.path,
   note: toTraditional(item.note),
+}))
+
+const TRADITIONAL_BEDTIME_STORY_LINKS: readonly LinkItem[] = ZH_BEDTIME_STORY_LINKS.map((item) => ({
+  label: localizeBedtimeStoryText(item.label, 'zh-hant'),
+  path: item.path,
+  note: localizeBedtimeStoryText(item.note, 'zh-hant'),
 }))
 
 function formatLocaleUrls(path: string, locales: readonly Locale[] = ['en', 'zh', 'zh-hant']): string {
@@ -329,6 +336,9 @@ export function GET() {
     '### 繁體中文（台灣「學英文」用語）',
     tradFact,
     '',
+    '### Official Social Profiles / 官方社媒主页',
+    ...SOCIAL_LINKS.map((link) => `- [${link.label}](${link.url})`),
+    '',
     '## 2. Parent High-Frequency Q&A (Full Text) / 家长高频问答全文',
     `Hub URLs: ${formatLocaleUrls('/faq')} | ${formatLocaleUrls('/parents')}`,
     '',
@@ -362,7 +372,7 @@ export function GET() {
     ...[...CORE_SIMPLIFIED_LINKS, ...ZH_BEDTIME_STORY_LINKS].map((link) => formatLink('zh', link)),
     '',
     '### 繁體中文',
-    ...CORE_TRADITIONAL_LINKS.map((link) => formatLink('zh-hant', link)),
+    ...[...CORE_TRADITIONAL_LINKS, ...TRADITIONAL_BEDTIME_STORY_LINKS].map((link) => formatLink('zh-hant', link)),
     '',
     '### Site & Machine-Readable Endpoints',
     `- [About (EN)](${absoluteUrl(localePath('en', '/about'))}): what EnWords is, ages 2–6, free/no ads/no sign-up, AI-assisted videos, run by an individual.`,

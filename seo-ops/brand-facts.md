@@ -37,7 +37,7 @@
   - 英文：`en`（路径前缀 `/en`，`htmlLang: en`）
 - **语种分发口径**（[app/sitemap.ts](../app/sitemap.ts), [next.config.mjs](../next.config.mjs), [app/llms.txt/route.ts](../app/llms.txt/route.ts)）：
   - 核心页（首页、`A–Z` 字母、单词总表与主题词表、单词视频页、小游戏 `/game` 与 `/play/[slug]`、分龄指南、3–4 / 4–5 / 5–6 岁指南、6+ 衔接、学习方法、儿歌、自然拼读、高频词、可打印闪卡与描红、家长 FAQ、首批 300 词清单、平台/分级读物/工具对比、关于/联系/隐私/披露）均提供 `zh` / `zh-hant` / `en` 三语版本并配 `hreflang` 互链。
-  - 部分专项页面按受众设置语言范围：`/early-english` 仅提供 `zh` / `zh-hant`；`/preschool-english`（保留不删）、`/toddler-english` 与学中文专题页（`/kids-learn-chinese` 等 8 页）仅提供 `en`；睡前推理故事（`/stories/*-mystery`）与 `/parents/teach-english-words` 目前仅提供 `zh`；`/parents/[question]` 家长问答页提供 `en` 与 `zh-hant`。
+  - 部分专项页面按受众设置语言范围：`/early-english` 与 10 篇睡前推理故事（`/stories/*-mystery`）提供 `zh` / `zh-hant`；`/preschool-english`（保留不删）、`/toddler-english` 与学中文专题页（`/kids-learn-chinese` 等 8 页）仅提供 `en`；`/parents/teach-english-words` 仅提供 `zh`；`/parents/[question]` 家长问答页提供 `en` / `zh` / `zh-hant` 三语。
 
 ---
 
@@ -78,9 +78,9 @@
 
 ---
 
-## 7. 官方社媒账号（与 `sameAs` / 页脚可见链接 1:1 对齐）
+## 7. 官方社媒账号（与 `sameAs` / 页脚可见链接 / `llms*.txt` 1:1 对齐）
 
-以下 6 个官方社媒主页全部来源于 [lib/site.ts](../lib/site.ts)（`SOCIAL_LINKS`），与站点页脚 [components/site-footer.tsx](../components/site-footer.tsx)、联系页 [app/[locale]/contact/page.tsx](../app/[locale]/contact/page.tsx) 及 `EducationalOrganization.sameAs`（[lib/seo/schema.ts](../lib/seo/schema.ts)）保持完全一致：
+以下 6 个官方社媒主页全部来源于 [lib/site.ts](../lib/site.ts)（`SOCIAL_LINKS`），与站点页脚 [components/site-footer.tsx](../components/site-footer.tsx)、联系页 [app/[locale]/contact/page.tsx](../app/[locale]/contact/page.tsx)、`EducationalOrganization.sameAs`（[lib/seo/schema.ts](../lib/seo/schema.ts)）以及 [app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts) 保持完全一致：
 
 | 平台 | 已确认官方 URL | 出处文件 |
 | :--- | :--- | :--- |
