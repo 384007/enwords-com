@@ -2,12 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
-import { storiesForWord } from '@/lib/content/bedtime-stories'
+import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
 import { meaningForWord } from '@/lib/content/letter-words'
 import { WORD_VIDEO_SLUGS, findWordVideo } from '@/lib/content/word-videos'
+import wordImages from '@/lib/content/word-images.json'
 import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
-import { localePath } from '@/lib/i18n/config'
+import { CHINESE_LOCALES, localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
@@ -82,7 +83,7 @@ export default async function WordPage({ params }: WordPageProps) {
     entry.tiktokUrl ? { label: 'TikTok', url: entry.tiktokUrl } : null,
   ].filter((link): link is { label: string; url: string } => link !== null)
   const cmsVideo = await getPublishedVideoBySlug(`${entry.letter.toLowerCase()}-${entry.word}`)
-  const relatedStories = locale === 'zh' ? storiesForWord(entry.word) : []
+  const relatedStories = CHINESE_LOCALES.includes(locale) ? storiesForWord(entry.word) : []
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
@@ -140,12 +141,23 @@ export default async function WordPage({ params }: WordPageProps) {
       </nav>
 
       <header className="mt-8 flex items-center gap-6">
-        <span
-          aria-hidden="true"
-          className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground"
-        >
-          {entry.letter}
-        </span>
+        {(wordImages as Record<string, string>)[entry.word] ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={(wordImages as Record<string, string>)[entry.word]}
+            alt={displayWord}
+            width={512}
+            height={512}
+            className="size-24 shrink-0 rounded-3xl border border-border object-cover sm:size-32"
+          />
+        ) : (
+          <span
+            aria-hidden="true"
+            className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground"
+          >
+            {entry.letter}
+          </span>
+        )}
         <div>
           <p className="text-sm font-semibold text-accent">
             {pages.word.eyebrow} · {entry.letter}
@@ -246,16 +258,18 @@ export default async function WordPage({ params }: WordPageProps) {
       {relatedStories.length > 0 ? (
         <section aria-labelledby="word-stories-title" className="mt-12">
           <h2 id="word-stories-title" className="text-xl font-bold">
-            睡前推理故事里学 {displayWord}
+            {locale === 'zh-hant'
+              ? `睡前推理故事裡學 ${displayWord}`
+              : `睡前推理故事里学 ${displayWord}`}
           </h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {relatedStories.map((s) => (
               <li key={s.slug}>
                 <Link
-                  href={localePath('zh', `/stories/${s.slug}`)}
+                  href={localePath(locale, `/stories/${s.slug}`)}
                   className="block rounded-2xl border border-border bg-card px-5 py-4 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
-                  {s.title} →
+                  {localizeBedtimeStoryText(s.title, locale)} →
                 </Link>
               </li>
             ))}
