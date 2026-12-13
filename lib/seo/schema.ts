@@ -1,10 +1,48 @@
-import { LOCALE_META, localePath, type Locale } from '@/lib/i18n/config'
+import { LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { CONTACT_EMAIL, SITE, SOCIAL_LINKS } from '@/lib/site'
 
 const SCHEMA_CONTEXT = 'https://schema.org'
 const ORGANIZATION_ID = `${SITE.url}/#organization`
 const WEBSITE_ID = `${SITE.url}/#website`
 const DEFAULT_IMAGE = `${SITE.url}/images/og-enwords.png`
+
+/** Supported site languages as BCP 47 tags, aligned with LOCALE_META. */
+const SITE_LANGUAGES = LOCALES.map((item) => LOCALE_META[item].htmlLang)
+
+/** Verified site topics for EducationalOrganization.knowsAbout per locale. */
+const KNOWS_ABOUT: Record<Locale, readonly string[]> = {
+  zh: [
+    '儿童英语启蒙',
+    'A–Z 英文字母发音',
+    '自然拼读入门',
+    '儿童基础英文单词与高频词',
+    '幼儿英语单词短视频',
+    '儿童英语单词小游戏',
+    '儿童英文短篇故事与亲子共读',
+    '2–6 岁家庭英语启蒙指南',
+  ],
+  'zh-hant': [
+    '兒童英語啟蒙',
+    'A–Z 英文字母發音',
+    '自然拼讀入門',
+    '兒童基礎英文單字與高頻詞',
+    '幼兒英語單字短影片',
+    '兒童英語單字小遊戲',
+    '兒童英文短篇故事與親子共讀',
+    '2–6 歲家庭英語啟蒙指南',
+  ],
+  en: [
+    'Early English learning for children',
+    'A–Z alphabet and letter sounds',
+    'Phonics for kids',
+    'Beginner English vocabulary and sight words',
+    'Short ABC English word videos',
+    'Interactive English word games for kids',
+    'Short English stories for kids',
+    'Home English learning guides for ages 2–6',
+    'Mandarin Chinese and pinyin for kids',
+  ],
+}
 
 /** The whole site is built for ages 2–6, zero-base early learning, free. */
 const CHILD_AUDIENCE = {
@@ -38,6 +76,8 @@ export function siteGraph(locale: Locale, description: string) {
         description,
         email: CONTACT_EMAIL,
         sameAs: SOCIAL_LINKS.map((link) => link.url),
+        knowsAbout: KNOWS_ABOUT[locale],
+        knowsLanguage: SITE_LANGUAGES,
       },
       {
         '@type': 'WebSite',

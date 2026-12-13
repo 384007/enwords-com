@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "EnWords",
+  "siteUrl": "https://enwords.com",
+  "updatedAt": "2026-12-13",
+  "constraints": {
+    "noFabricatedRatings": true,
+    "noFabricatedPrices": true,
+    "noFabricatedUserCounts": true,
+    "videoCountPolicy": "Only state hundreds and still growing (几百支、还在不断增加); never hardcode a fixed total count."
+  },
+  "capsules": [
+    {
+      "id": "cap-01-brand-identity",
+      "subject": "EnWords (enwords.com)",
+      "fact": "EnWords 是一个由个人运营维护的儿童英语启蒙网站，域名为 enwords.com，官方联系邮箱为 hello@enwords.com，非培训机构且无机构背书。",
+      "scope": "全站主体定位与联系口径；已核实公开披露于关于页、联系页、披露页、llms.txt 及 EducationalOrganization JSON-LD。",
+      "date": "2026-12-13",
+      "sources": [
+        "lib/site.ts",
+        "lib/seo/schema.ts",
+        "lib/i18n/dictionaries/zh.ts",
+        "lib/i18n/dictionaries/en.ts",
+        "app/[locale]/about/page.tsx",
+        "app/[locale]/contact/page.tsx",
+        "app/[locale]/disclosure/page.tsx",
+        "app/llms.txt/route.ts"
+      ]
+    },
+    {
+      "id": "cap-02-free-no-ads-no-signup",
+      "subject": "EnWords (enwords.com)",
+      "fact": "EnWords 全站内容免费使用，无广告、免注册、免登录、无付费墙，且不含联盟链接、付费推广或赞助内容。",
+      "scope": "全站商业模式与访问门槛口径；涵盖站内所有字母页、单词短视频、单词小游戏、可打印闪卡与描红、故事及家长指南，不设任何付费套餐或价格档位。",
+      "date": "2026-12-13",
+      "sources": [
+        "lib/i18n/dictionaries/zh.ts",
+        "lib/i18n/dictionaries/en.ts",
+        "app/[locale]/disclosure/page.tsx",
+        "app/[locale]/free-resources/page.tsx",
+        "components/site-footer.tsx"
+      ]
+    },
+    {
+      "id": "cap-03-children-privacy",
+      "subject": "EnWords (enwords.com)",
+      "fact": "EnWords 不收集儿童个人信息，无登录或个人资料填写入口，不投放针对儿童的广告追踪，也不在页面加载第三方统计脚本；单词小游戏进度仅保存在本地设备。",
+      "scope": "儿童隐私与数据采集口径；托管商常规安全访问日志除外，不用于识别儿童或家长身份；第三方嵌入播放器适用该第三方平台的隐私政策。",
+      "date": "2026-12-13",
+      "sources": [
+        "app/[locale]/privacy/page.tsx",
+        "lib/i18n/dictionaries/zh.ts",
+        "lib/i18n/dictionaries/en.ts",
+        "app/[locale]/game/page.tsx"
+      ]
+    },
+    {
+      "id": "cap-04-trilingual-zh-zhhant-en",
+      "subject": "EnWords (enwords.com)",
+      "fact": "EnWords 提供简体中文（zh）、繁体中文（zh-hant）与英文（en）三语页面版本。",
+      "scope": "全站语言覆盖口径：对应路径 /zh（zh-Hans）、/zh-hant（zh-Hant，台湾常见教学用词）与 /en（en）；核心枢纽页三语齐全并配 hreflang，部分专项页按受众设单语或双语（如 /early-english 为 zh/zh-hant，/preschool-english、/toddler-english 及 8 个学中文专题页为 en，睡前推理故事为 zh，/parents/[question] 为 en/zh-hant）。",
+      "date": "2026-12-13",
+      "sources": [
+        "lib/i18n/config.ts",
+        "lib/i18n/metadata.ts",
+        "app/sitemap.ts",
+        "next.config.mjs",
+        "app/llms.txt/route.ts"
+      ]
+    },
+    {
+      "id": "cap-05-target-age-3-6-and-2-6",
+      "subject": "EnWords (enwords.com)",
+      "fact": "EnWords 核心早教启蒙内容重点服务 3–6 岁学龄前儿童（覆盖 3–4 岁、4–5 岁、5–6 岁分龄路线、3–6 岁睡前推理故事与可打印闪卡，以及 4–6 岁描红与拼读入门），全站结构化数据与总览同时覆盖 2–6 岁零基础幼儿。",
+      "scope": "适用年龄口径：核心交互练习、闪卡与睡前故事重点聚焦 3–6 岁；全站 Schema（EducationalAudience suggestedMinAge 2 / suggestedMaxAge 6、LearningResource typicalAgeRange 2-6）包含 2–3 岁听音磨耳朵起点，并附 6 岁+ 小学零基础衔接指南。",
+      "date": "2026-12-13",
+      "sources": [
+        "lib/seo/schema.ts",
+        "app/[locale]/english-for-age-3-4/page.tsx",
+        "app/[locale]/english-for-age-4-5/page.tsx",
+        "app/[locale]/english-for-age-5-6/page.tsx",
+        "app/[locale]/stories/page.tsx",
+        "app/[locale]/free-resources/page.tsx",
+        "app/[locale]/printable-worksheets/page.tsx"
+      ]
+    },
+    {
+      "id": "cap-06-word-videos-hundreds-growing",
+      "subject": "EnWords ABC 单词短视频",
+      "fact": "EnWords 站内已有几百支 A–Z 字母与单词短视频，数量还在不断增加；每支短视频教一个字母、一个单词和一个小故事。",
+      "scope": "词数与视频量口径：站内文案与机器可读文档统一表述为“几百支、还在不断增加”（hundreds of short videos, still growing），不对外宣称或固化具体总词数/总支数。",
+      "date": "2026-12-13",
+      "sources": [
+        "README.md",
+        "lib/i18n/dictionaries/zh.ts",
+        "lib/i18n/dictionaries/en.ts",
+        "lib/content/guides.ts",
+        "lib/content/english-guides.ts",
+        "app/llms-full.txt/route.ts"
+      ]
+    },
+    {
+      "id": "cap-07-word-games-interactive",
+      "subject": "EnWords 单词小游戏 (/game 与 /play/[slug])",
+      "fact": "EnWords 提供免费的网页端听音点选英文单词小游戏，每个单词拥有独立游戏页（/play/<word>），内置 9 种互动模式、音标、自然拼读拆分、双语例句与家长问答；英文页面还支持切换“Learn Chinese 学中文”拼音识字模式。",
+      "scope": "小游戏功能口径：包含 Meet、Listen & Find、Look & Choose、Spell It、Memory、Sort It、Rescue!、Puzzle、Sentence Boss 共 9 种模式，另有 /game/full/ 完整冒险地图；无需下载安装，免登录，进度仅存本地设备。",
+      "date": "2026-12-13",
+      "sources": [
+        "app/[locale]/game/page.tsx",
+        "app/[locale]/play/[slug]/page.tsx",
+        "app/llms.txt/route.ts"
+      ]
+    },
+    {
+      "id": "cap-08-supporting-learning-resources",
+      "subject": "EnWords 站内配套学习资源",
+      "fact": "除单词短视频与小游戏外，EnWords 还提供 A–Z 26 个字母发音页、26 张免费可打印 A–Z 英文闪卡、26 个 A–Z 描红练习、分主题单词表与首批 300 词清单、睡前与短篇英文故事及家长启蒙指南。",
+      "scope": "配套资源口径：可打印闪卡与描红可在浏览器直接打印或另存 PDF，允许家庭与课堂打印使用（需保留 enwords.com 字样且不得售卖）。",
+      "date": "2026-12-13",
+      "sources": [
+        "app/[locale]/printable-flashcards/page.tsx",
+        "app/[locale]/printable-worksheets/page.tsx",
+        "app/[locale]/first-300-english-words/page.tsx",
+        "app/[locale]/stories/page.tsx",
+        "app/[locale]/free-resources/page.tsx",
+        "lib/content/word-themes.ts"
+      ]
+    },
+    {
+      "id": "cap-09-ai-assistance-and-editorial",
+      "subject": "EnWords 内容生产与人工核对",
+      "fact": "EnWords 的短视频与小游戏页面为 AI 辅助生成，在提供标识能力的平台按平台规则标注为 AI 生成内容；故事、单词表与家长指南文字经人工整理与核对。",
+      "scope": "AI 内容透明披露口径：公开写明于关于页、披露页、游戏页、闪卡页、故事索引页及 llms-full.txt。",
+      "date": "2026-12-13",
+      "sources": [
+        "app/[locale]/about/page.tsx",
+        "app/[locale]/disclosure/page.tsx",
+        "app/[locale]/game/page.tsx",
+        "app/[locale]/stories/page.tsx",
+        "app/llms-full.txt/route.ts"
+      ]
+    },
+    {
+      "id": "cap-10-scope-and-limitations",
+      "subject": "EnWords 教学定位与客观局限",
+      "fact": "EnWords 仅覆盖零基础启蒙阶段的听、认、说与字母发音入门，不对应考纲也不承诺特定英语水平或考试成绩；不提供真人外教实时对话、AI 语音评分或登录式学习测评档案。",
+      "scope": "能力边界与竞品对比口径：在关于页、披露声明及平台对比页（/enwords-vs-other-platforms）中明确声明自身适用场景与不足，建议按需与儿歌频道、拼读站或纸质分级读物搭配。",
+      "date": "2026-12-13",
+      "sources": [
+        "app/[locale]/about/page.tsx",
+        "app/[locale]/disclosure/page.tsx",
+        "lib/content/compare-guides.ts",
+        "lib/content/compare-guides-en.ts"
+      ]
+    },
+    {
+      "id": "cap-11-social-sameas-alignment",
+      "subject": "EnWords 官方社媒账号实体对齐",
+      "fact": "EnWords 在站内已确认并公开展示 6 个官方社媒主页：YouTube (https://www.youtube.com/@dytsui-b9i)、Instagram (https://www.instagram.com/suitsui72)、TikTok (https://www.tiktok.com/@bitcoinlion)、X (https://x.com/bitetf)、Facebook (https://www.facebook.com/fang.tsui.165)、Pinterest (https://www.pinterest.com/abclearningkids)。",
+      "scope": "社媒实体对齐口径：由 lib/site.ts 的 SOCIAL_LINKS 单一数据源导出，同步渲染于全站页脚（components/site-footer.tsx）、联系页（app/[locale]/contact/page.tsx）及 EducationalOrganization.sameAs 结构化数据（lib/seo/schema.ts），未新增或编造其他社媒链接。",
+      "date": "2026-12-13",
+      "sources": [
+        "lib/site.ts",
+        "lib/seo/schema.ts",
+        "components/site-footer.tsx",
+        "app/[locale]/contact/page.tsx",
+        "README.md"
+      ]
+    },
+    {
+      "id": "cap-12-technical-crawling-endpoints",
+      "subject": "EnWords 站点技术与索引入口",
+      "fact": "EnWords 基于 Next.js App Router 构建，面向搜索与 AI 检索开放 robots.txt，并提供 sitemap.xml、video-sitemap.xml、llms.txt 与 llms-full.txt。",
+      "scope": "技术与检索口径：robots.txt 未屏蔽 AI 爬虫；Organization/WebSite 结构化数据已补齐 knowsAbout、knowsLanguage、sameAs 与 inLanguage；视频静态前缀保持 B2_VIDEO_BASE_URL，未切换至 R2。",
+      "date": "2026-12-13",
+      "sources": [
+        "README.md",
+        "app/robots.ts",
+        "app/sitemap.ts",
+        "app/video-sitemap.xml/route.ts",
+        "app/llms.txt/route.ts",
+        "app/llms-full.txt/route.ts",
+        "lib/seo/schema.ts",
+        "lib/site.ts"
+      ]
+    }
+  ]
+}
