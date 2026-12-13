@@ -1,15 +1,15 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> 本轮记录：日期 `2026-12-13`（Batch 2 视频 GEO），在 `origin/main`（`212ce89`，含此前已合入的 `16f4b8f` `zh-hant` 睡前故事与 `llms*.txt` 社媒对齐、`1acd76e`、`212ce89` 词图等）基线上完成：**T-04 站内模板层 VideoObject / video-sitemap / 视频页与词页一致性修复**，以及 **T-12 视频增量维护的模板与机器可读入口加固**，未提交未部署待审查者复核。
-> 更新日期：`2026-12-13`
-> 线上基线：已合入 `origin/main`（`212ce89`）。
-> 索引提交：IndexNow 此前已提交 **12 条** URL；待审查并部署本批改动后按需执行 `node scripts/submit-indexnow.mjs` 提交新增/更新 URL。
-> 工作区状态：当前工作区未提交/未部署改动包括：
+> 本轮记录：日期 `2026-12-14`（Batch 2 视频 GEO 线上闭环），Batch 2 commit `e298eeb` 已合入并 push 至 `origin/main` 且完成线上部署（基线 `212ce89`），完成 **T-04 闭环** 与 **T-12 模板层及机器可读入口加固**。`2026-12-14` 线上实测：`video-sitemap.xml` 返回 `200`（`1434` urls，`player_loc==loc` 为 `0`，含 `a-apple`）；`/en/words/apple`、`/zh/words/apple`、`/en/videos`、`/llms.txt` 均返回 `200`，且 `apple` 页含 `VideoObject`。
+> 更新日期：`2026-12-14`
+> 线上基线：已合入 `origin/main` 并部署（Batch 2 commit `e298eeb`）。
+> 索引提交：IndexNow 此前已提交 **12 条** URL；可按需执行 `node scripts/submit-indexnow.mjs` 提交 Batch 2 新增/更新 URL。
+> 已上线改动摘要（Batch 2 commit `e298eeb`）：
 > - Schema 与视频共享解析层（[lib/seo/schema.ts](../lib/seo/schema.ts) 为 `videoObjectNode` 补全 `url`、`mainEntityOfPage`、`isAccessibleForFree`、`publisher` 及可选 `duration` 字段与空 `transcript` 守卫，未编造任何时长；[lib/content/letter-words/index.ts](../lib/content/letter-words/index.ts) 新增 `findLetterWord`；[lib/videos.ts](../lib/videos.ts) 新增 `cleanVideoTranscript`、`resolveWordVideoMedia`、`resolveWordVideoMeta`、`wordVideoSitemapDescription`、`resolveCmsVideoMedia` 单一数据源解析）
 > - Video Sitemap 一致性修复（[app/video-sitemap.xml/route.ts](../app/video-sitemap.xml/route.ts) 对齐词页三语标题/本地化摘要、纳入有 B2 兜底的 5 支 CMS 视频页、统一使用 `youtube-nocookie.com/embed` 作为 `player_loc` 并严守 `player_loc != loc` 且保留 `+08:00` 时区）
 > - 词页 / 播放页 / 视频页内链与可引用文本补强（[app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)、[app/[locale]/videos/[slug]/page.tsx](../app/[locale]/videos/[slug]/page.tsx)、[app/[locale]/videos/page.tsx](../app/[locale]/videos/page.tsx)、[app/[locale]/play/[slug]/page.tsx](../app/[locale]/play/[slug]/page.tsx)、[app/[locale]/words/page.tsx](../app/[locale]/words/page.tsx)）：补全音标/自然拼读/例句/主题内链/同字母邻词互链/文字稿去 `#` 标签与 `zh-hant` 术语对齐，文案坚持“几百支、还在不断增加”
 > - 机器可读视频入口一致性同步（[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)）
-> - 运营文档同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**，`npx tsc --noEmit` 0 错误。
+> - 运营台账同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）：`2026-12-14` 仅更新 T-04 闭环状态与实测证据，本次台账更新未执行 `git commit` / `git push` / 部署。
 
 ---
 
@@ -78,10 +78,13 @@
   - `/en/preschool-english`、`89a38ba` 4 条新家长问答页与第 9–10 篇故事全部 `200`，无前缀 `/preschool-english`、`/parents/how-many-english-words-per-day`、`/parents/teach-english-words` 均 `308` 到位；`/zh/faq` 全部 `43` 条站内链接 `200`。
   - `/en`、`/zh`、`/zh-hant` 首页 `EducationalOrganization.sameAs`（6 条）与页脚链接 100% 一致；`when-to-start-phonics` 与 `teach-english-alphabet-at-home` 含 `FAQPage`（5 问，含 H1 直答+4 FAQ）；`llms.txt`（29,725B）与 `llms-full.txt`（109,762B）口径与 [evidence-capsules.json](./evidence-capsules.json) 一致。
 
-1. **P0 · 工作区评审、构建部署与增量 IndexNow**：
-   - 审查者复核 Batch 2 视频 GEO 工作区改动（`lib/seo/schema.ts`、`lib/videos.ts`、`lib/content/letter-words/index.ts`、`app/video-sitemap.xml/route.ts`、`words/[word]`、`videos/[slug]`、`videos`、`play/[slug]`、`words`、`llms*.txt`、`seo-ops/*`），确认后执行 `pnpm run build`、`git commit`、`git push` 与 `pnpm run deploy`，部署后对新上线与改动 URL 做 `200` / `VideoObject` / `/video-sitemap.xml` 复验并按需执行 `node scripts/submit-indexnow.mjs`。
-2. **P0 · T-04 视频播放、VideoObject 与全量复检（站内代码已完成，待部署后复验与 IndexNow）**：
-   - 站内已补齐 `VideoObject`（`publisher`、`isAccessibleForFree`、`url`、`mainEntityOfPage`、真实可用 `embedUrl`/`contentUrl` 及清洗后的完整 `transcript`）、`video-sitemap.xml` 与词页/CMS 视频页一致性及 B2 兜底入库；部署后抽检含 B2 与 YouTube 链接的单词/视频页与 `/video-sitemap.xml`（含 `--full` 巡检）并推送 IndexNow。
+- **Batch 2（`e298eeb`）线上实测闭环（2026-12-14）**：
+  - Batch 2 commit `e298eeb` 已 push 至 `origin/main` 并部署上线；
+  - `video-sitemap.xml`：`200`，共 `1434` urls，`player_loc==loc` 为 `0`，含 `a-apple`；
+  - `/en/words/apple`、`/zh/words/apple`、`/en/videos`、`/llms.txt` 均 `200`，且 `apple` 页含 `VideoObject`；T-04 已转 `done`。
+
+1. **P0 · T-04 已闭环（`e298eeb` 已上线并完成 `2026-12-14` 抽检）**：
+   - 站内 `VideoObject`、`video-sitemap.xml`、词页/CMS 视频页一致性及 `llms*.txt` 视频入口已随 `e298eeb` 部署并实测通过；后续可按需执行 `node scripts/submit-indexnow.mjs` 或 `node scripts/seo-audit.mjs --full`。
 3. **P1/P2 · 首轮无痕去偏 AI 引用基线实测（须主人当次点头）**：
    - 在获得主人当次确认后，严格按 [citation-audit-template.md](./citation-audit-template.md) 对 [geo-prompts.csv](./geo-prompts.csv)（40 条或固定分层抽样）在无痕去偏环境下实测 ChatGPT / Claude / Gemini / Grok，落地首份 `seo-ops/citation-audit-YYYY-MM-DD.csv` 并判定是否触发 T1–T5 改版条件。
 4. **P2 · 站外实体对齐与合规事实卡片分发（T-07 站外部分 / T-09）**：
