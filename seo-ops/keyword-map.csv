@@ -29,6 +29,8 @@ zh,/parents/when-to-start-phonics,孩子几岁开始学自然拼读,Informationa
 zh,/parents/teach-english-alphabet-at-home,在家怎么教26个英文字母,Informational,support,单题问答支援页（字母名＋字母音＋例词三件套与唱跳描红找字母顺序），支援 /zh/letters、/zh/printable-flashcards 与 /zh/printable-worksheets
 zh,/parents/american-or-british-english-for-kids,小孩学英文选美式还是英式,Informational,support,单题问答支援页（2–6岁美式vs英式口音/用词/拼写差异与混听影响），支援 /zh/letters 与 /zh/phonics-for-kids
 zh,/parents/should-parents-translate-english,小孩学英文需要翻译成中文吗,Informational,support,单题问答支援页（看图做动作直接理解与简短中文搭桥时机），支援 /zh/kids-english-learning-methods 与 /zh/parent-child-english-phrases
+zh,/parents/how-to-teach-english-vocabulary-to-kids,孩子英文单词怎么记牢,Informational,support,单题问答支援页（少量多次＋一周间隔复习＋实物动作游戏用词），支援 /zh/first-300-english-words、/zh/words 与 /zh/game
+zh,/parents/english-picture-books-for-beginners,零基础英文绘本怎么选怎么读,Informational,support,单题问答支援页（重复句型＋图能猜意＋亲子共读三步法），支援 /zh/stories、/zh/kids-learn-english 与 /zh/age-guide
 zh,/letters,英文字母发音视频,Informational,hub,A–Z 26个字母发音、例词与视频总入口枢纽
 zh,/phonics-for-kids,儿童自然拼读,Informational,hub,自然拼读概念、与音标区别及26个字母发音入门枢纽
 zh,/sight-words-for-kids,儿童英文高频词,Informational,support,4–6岁首批40个高频词认读指南，承接 /phonics-for-kids 延伸阅读
@@ -114,6 +116,8 @@ zh-hant,/parents/when-to-start-phonics,孩子幾歲開始學自然拼讀,Informa
 zh-hant,/parents/teach-english-alphabet-at-home,在家怎麼教26個英文字母,Informational,support,單題問答支援頁（字母名＋字母音＋例詞三件套與唱跳描紅找字母順序），支援 /zh-hant/letters、/zh-hant/printable-flashcards 與 /zh-hant/printable-worksheets
 zh-hant,/parents/american-or-british-english-for-kids,小孩學英文選美式還是英式,Informational,support,單題問答支援頁（2–6歲美式vs英式口音/用詞/拼寫差異與混聽影響），支援 /zh-hant/letters 與 /zh-hant/phonics-for-kids
 zh-hant,/parents/should-parents-translate-english,小孩學英文需要翻譯成中文嗎,Informational,support,單題問答支援頁（看圖做動作直接理解與簡短中文搭橋時機），支援 /zh-hant/kids-english-learning-methods 與 /zh-hant/parent-child-english-phrases
+zh-hant,/parents/how-to-teach-english-vocabulary-to-kids,孩子英文單字怎麼記牢,Informational,support,單題問答支援頁（少量多次＋一週間隔複習＋實物動作遊戲用詞），支援 /zh-hant/first-300-english-words、/zh-hant/words 與 /zh-hant/game
+zh-hant,/parents/english-picture-books-for-beginners,零基礎英文繪本怎麼選怎麼讀,Informational,support,單題問答支援頁（重複句型＋圖能猜意＋親子共讀三步法），支援 /zh-hant/stories、/zh-hant/kids-learn-english 與 /zh-hant/age-guide
 en,/,free ABC English videos for kids,Informational / Navigational,hub,Global English homepage hub for ages 2–6 free ABC videos and bilingual families
 en,/kids-learn-english,kids learn english at home,Informational,hub,Primary English-learning starter hub; [疑似蚕食对] overlaps with /en/children-english-learning and /en/children-english-enlightenment on ages 2–6 zero-base guidance (title edit alone cannot separate; recommend keeping this page as primary hub; do not delete)
 en,/children-english-learning,children english learning,Informational,support,[疑似蚕食对] overlaps with /en/kids-learn-english and /en/children-english-enlightenment (same ages 2–6 stages and home routine intent); recommend keeping /en/kids-learn-english as primary hub; do not delete
@@ -171,3 +175,5 @@ en,/parents/when-to-start-phonics,when to start phonics for kids,Informational,s
 en,/parents/teach-english-alphabet-at-home,teach english alphabet at home,Informational,support,Single-question Q&A support page (name-sound-word trio and sing-watch-trace-spot routine) supporting /en/letters and /en/printable-flashcards
 en,/parents/american-or-british-english-for-kids,american or british english for kids,Informational,support,Single-question Q&A support page (US vs UK pronunciation/vocabulary/spelling differences for ages 2–6 and mixing accents) supporting /en/letters and /en/phonics-for-kids
 en,/parents/should-parents-translate-english,should parents translate english for kids,Informational,support,Single-question Q&A support page (picture-and-action comprehension before line-by-line translation) supporting /en/kids-english-learning-methods and /en/parent-child-english-phrases
+en,/parents/how-to-teach-english-vocabulary-to-kids,how to teach english vocabulary to kids,Informational,support,Single-question Q&A support page (small daily batches + spaced review + real objects/actions/games) supporting /en/first-300-english-words / /en/words / /en/game
+en,/parents/english-picture-books-for-beginners,english picture books for beginners,Informational,support,Single-question Q&A support page (repeated sentence patterns + picture context + shared reading routine) supporting /en/stories / /en/kids-learn-english / /en/age-guide

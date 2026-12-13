@@ -28,6 +28,8 @@ function guideFor(locale: Locale): GuideContent {
         { path: '/parents/teach-english-alphabet-at-home', label: '在家怎么教孩子 26 个英文字母？' },
         { path: '/parents/american-or-british-english-for-kids', label: '小孩学英文选美式还是英式？混着听会有影响吗？' },
         { path: '/parents/should-parents-translate-english', label: '小孩学英文，需要家长一句一句翻译成中文吗？' },
+        { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: '孩子英文单词怎么记牢？怎样不用死记硬背就记住？' },
+        { path: '/parents/english-picture-books-for-beginners', label: '零基础孩子英文绘本怎么选、怎么读？' },
       ],
     },
     locale,

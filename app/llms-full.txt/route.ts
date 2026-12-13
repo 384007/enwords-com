@@ -357,7 +357,7 @@ export function GET() {
     '',
     'Note: Theme titles and sample words from the starter list are shown below (visit the page URLs above for the full themed word lists and per-word audio/games; total videos and words across EnWords number in the hundreds and are still growing).',
     '说明：以下仅列主题名称与代表例词（完整词表、发音与小游戏请访问上方页面；站内视频与单词总数为几百支、还在不断增加）。',
-    `Per-word video & transcript pattern: https://enwords.com/<locale>/words/<word> (e.g. ${absoluteUrl('/en/words/apple')}, ${absoluteUrl('/zh/words/apple')}, ${absoluteUrl('/zh-hant/words/apple')}) | Per-word games: https://enwords.com/<locale>/play/<word> | Video sitemap: ${absoluteUrl('/video-sitemap.xml')}`,
+    `Per-word video & transcript pattern: /{locale}/words/{word} (e.g. ${absoluteUrl('/en/words/apple')}, ${absoluteUrl('/zh/words/apple')}, ${absoluteUrl('/zh-hant/words/apple')}) | Per-word games: /{locale}/play/{word} | Video sitemap: ${absoluteUrl('/video-sitemap.xml')}`,
     '',
     ...FIRST_300_GROUPS.flatMap(formatThemeGroup),
     '## 5. Letters A–Z: Names, Sounds and Example Words / 字母 A–Z 发音与例词表',

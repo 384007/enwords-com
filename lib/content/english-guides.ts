@@ -2106,6 +2106,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents/teach-english-alphabet-at-home', label: 'How to teach the 26 English letters at home?' },
     { path: '/parents/american-or-british-english-for-kids', label: 'American or British English for kids: which first?' },
     { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
+    { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: 'How can kids remember English words without rote drills?' },
+    { path: '/parents/english-picture-books-for-beginners', label: 'How to choose and read English picture books for beginners?' },
   ],
-  updatedLabel: 'Last updated: December 13, 2026',
+  updatedLabel: 'Last updated: December 14, 2026',
 }

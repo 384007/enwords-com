@@ -1880,6 +1880,314 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
       ZH_LABELS,
     ),
   },
+  {
+    slug: 'how-to-teach-english-vocabulary-to-kids',
+    updatedAt: '2026-12-14',
+    en: buildGuide(
+      {
+        title: 'How to Help Kids Remember English Words (Ages 2–6)',
+        description:
+          'Practical ways for ages 2 to 6 to remember English words without rote drills: small daily batches, spaced review across a week, and using words with real objects, actions and games.',
+        breadcrumbName: 'Remember English words',
+        h1: 'How can kids actually remember English words without rote memorisation?',
+        summary:
+          'Children aged 2 to 6 remember English words best through small daily sets, spaced review across several days, and using each word with real objects, body actions and short games. Introduce two to five concrete words a day, bring old words back on day two, day four and the weekend, and turn listening into tapping, pointing and acting out instead of translation drills.',
+        sections: [
+          {
+            heading: 'Keep new words small and concrete',
+            bullets: [
+              'Pick 2 to 5 concrete everyday words per day—food, animals, body parts or household items your child already knows in their home language—instead of pushing long lists.',
+              'Keep each session short (5 to 10 minutes); stopping while your child is still curious makes coming back tomorrow much easier.',
+              'Pair each new word with clear beginner audio and one simple visual, such as a short word video or printable flashcard, before moving to the next word.',
+            ],
+          },
+          {
+            heading: 'Use a simple spaced review rhythm across the week',
+            bullets: [
+              'Day 1 (first look): hear the word clearly, point to the picture and say it aloud once or twice without testing.',
+              'Day 2 (quick recall): spend two minutes revisiting yesterday’s words before introducing today’s new words.',
+              'Day 4 and the weekend (mix and recycle): mix the week’s words together during snack time, story time or a short word game so older words stay fresh alongside new ones.',
+            ],
+          },
+          {
+            heading: 'Use words through real objects, actions and games',
+            bullets: [
+              'Connect to real things at home: hand over a cup while saying “cup”, point to an apple on the table, or spot a dog outside.',
+              'Act words out together: jump for “jump”, clap for “clap” or pretend to sleep for “sleep” so meaning sticks through movement rather than translation.',
+              'Swap paper quizzes for short games: let your child hear a word and tap the matching picture, pair cards or play a quick memory round.',
+            ],
+          },
+          {
+            heading: 'Free word lists, videos, games and content note',
+            paragraphs: [
+              'You can pick starter words by theme from EnWords’ First 300 English Words list, watch hundreds of free A–Z word videos (still growing) on individual word pages, and practise listening and matching in our ad-free, no-sign-up word games. Videos and game visuals are made with AI assistance and labelled as such; written word lists and guides are checked by a person, and we do not promise test scores or fixed memorisation speeds.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Why does my child forget yesterday’s English words today?',
+            answer:
+              'That is completely normal. Hearing a word once rarely stores it in long-term memory; bringing the same word back two or three times across the week in real life or a quick game is how recognition turns into steady recall.',
+          },
+          {
+            question: 'Should kids write or spell new English words to remember them?',
+            answer:
+              'Not at ages 2 to 5. Focus on hearing the word, matching it to a picture or object, and saying it naturally first. Light letter tracing or simple spelling games can wait until ages 5 to 6 when letter sounds are familiar.',
+          },
+          {
+            question: 'What if my child knows a word on a flashcard, but forgets it in daily life?',
+            answer:
+              'Move away from a single flat card: ask your child to point to the real object in the kitchen, spot a different dog in a storybook, or act the word out so the word links to the real world.',
+          },
+          {
+            question: 'How do we review old words without making it feel like a quiz?',
+            answer:
+              'Avoid asking “What is this in English?” over and over. Give a playful task instead—such as “Find the apple!”—or play a one-minute listen-and-tap game round together.',
+          },
+        ],
+        related: [
+          { path: '/first-300-english-words', label: 'First 300 English words for kids by theme' },
+          { path: '/words', label: 'Word videos and A–Z word index' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+          { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+          { path: '/parents/how-many-english-words-per-day', label: 'How many English words should a child learn a day?' },
+          { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
+        ],
+        updatedLabel: 'Last updated: December 14, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '孩子英文单词怎么记牢？2–6 岁不死记硬背的记词方法',
+        description:
+          '2–6 岁孩子英文单词怎么记牢？按少量多次、一周间隔复习，并在实物、动作与小游戏中把学过的词用出来，不用抄写背默。',
+        breadcrumbName: '英文单词怎么记牢',
+        h1: '孩子英文单词怎么记牢？怎样不用死记硬背就记住？',
+        summary:
+          '2–6 岁孩子把英文单词记牢，关键是「少量多次、间隔复习、在生活和游戏里用出来」。每次只新学 2 到 5 个看得到、摸得着的具体词，隔天、第 4 天和周末分别带回来复习一遍，再配合实物指认、身体动作和听音小游戏，比一次塞十几个词或反复考中文意思更稳。',
+        sections: [
+          {
+            heading: '一、少量多次：每次少加新词，留出重复空间',
+            bullets: [
+              '每次只学 2–5 个具体生活词：优先选孩子用中文已经认识的动物、食物、身体部位和日常用品，不一次贪多。',
+              '单次时间控制在 5–10 分钟：宁可每天短时间听一两次，也不要平时不听、周末集中学半小时。',
+              '先用清晰发音和单一画面建立印象：每个词先看一支短片或一张图卡听清读音，再换下一个词。',
+            ],
+          },
+          {
+            heading: '二、间隔复习：用一周节奏把旧词带回来',
+            bullets: [
+              '第 1 天（初见）：听清读音、指着图片跟读一两遍，先听个耳熟就行。',
+              '第 2 天（快回顾）：学新词前先花 2 分钟回放昨天的词，听见词能指对图就过。',
+              '第 4 天与周末（混着玩）：把这周学过的词混在一起听一轮或玩一局小游戏，让旧词和新词一起重复出现。',
+            ],
+          },
+          {
+            heading: '三、在实物、动作与游戏里用出来',
+            bullets: [
+              '对应身边实物：端水杯时顺口说 cup，吃水果时指着桌上的 apple，出门看到小狗说 dog。',
+              '加上身体动作：说到 jump 一起跳一下，说到 wash 做出搓手动作，用动作把词义锁住，不用逐词翻译。',
+              '用小游戏代替抽考：少问“这个英文怎么说”，改用听音点图、配对或翻牌小游戏，让孩子在找图和点选里反复听到旧词。',
+            ],
+          },
+          {
+            heading: '免费词表、视频游戏与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供按 7 大日常主题编排的儿童英文 300 词清单、几百支 A–Z 单词短视频（还在不断增加），以及免费、无广告、免注册的单词小游戏，方便家长按主题挑词并随时复习。站内视频与游戏配图由 AI 辅助生成并已标注，词表与文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺考级或固定记忆数量。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '昨天明明会说的单词，今天又忘了怎么办？',
+            answer:
+              '这很正常。幼儿听一两遍通常只是短时记住，把同一个词隔天、隔三天在不同场景或小游戏里再遇到两三次，才会慢慢变成稳固记忆。',
+          },
+          {
+            question: '需要让 3–5 岁孩子抄写或默写英文单词来记牢吗？',
+            answer:
+              '不需要。学龄前孩子手部精细动作还在发展，强迫抄写容易抗拒。先把“听懂、认图、能说出来”做稳，到 5–6 岁熟悉字母发音后再接触简单拼写。',
+          },
+          {
+            question: '看闪卡认得出来，放到生活里却反应不过来怎么办？',
+            answer:
+              '把卡片换成真东西和真动作：在厨房找真正的 cup，在绘本另一页找不同的 dog，帮孩子把词义从“特定那一张卡”拓展到真实生活。',
+          },
+          {
+            question: '复习旧词时怎样避免变成“家长考孩子”？',
+            answer:
+              '把提问改成动作任务，比如“帮我把 apple 拿过来”或者一起玩一分钟听音点选游戏，孩子觉得自己在帮忙或闯关，就不会有被考试的压力。',
+          },
+        ],
+        related: [
+          { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题学）' },
+          { path: '/words', label: '小孩必学基础英文单词总表与短视频' },
+          { path: '/game', label: '免费儿童英语单词小游戏（2–6 岁）' },
+          { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡' },
+          { path: '/parents/how-many-english-words-per-day', label: '小孩一天学几个英文单词合适？' },
+          { path: '/parents/should-parents-translate-english', label: '小孩学英文需要一句一句翻译成中文吗？' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'english-picture-books-for-beginners',
+    updatedAt: '2026-12-14',
+    en: buildGuide(
+      {
+        title: 'How to Choose and Read English Picture Books for Beginners (Ages 2–6)',
+        description:
+          'How to pick first English picture books for ages 2 to 6 and read them aloud at home: look for repeated sentence patterns and clear illustrations, and follow a simple three-step shared reading routine.',
+        breadcrumbName: 'English picture books',
+        h1: 'How do I choose and read English picture books with a complete beginner?',
+        summary:
+          'For complete beginners aged 2 to 6, choose English picture books with one repeated sentence pattern per book, big clear illustrations that show meaning on their own, and only one or two short lines per page. During shared reading, point to the picture as you read aloud or play the audio, keep the main repeated phrase steady, and skip line-by-line Chinese translation.',
+        sections: [
+          {
+            heading: 'What to look for when choosing beginner picture books',
+            bullets: [
+              'Repeated sentence patterns: pick books where the same short frame returns on every page with just one new word swapped in, so your child can soon predict what comes next.',
+              'Illustrations that explain the story: a child should be able to guess what is happening from the pictures alone; save tiny busy pages or abstract jokes for later.',
+              'Light text per spread: one short phrase or one to two simple lines per page keeps ages 2 to 6 listening comfortably.',
+              'Everyday topics and audio support: start with animals, food, bedtime and daily routines, and choose editions with clear read-aloud audio if you prefer not to read every line yourself.',
+            ],
+          },
+          {
+            heading: 'How to read an English picture book together step by step',
+            bullets: [
+              'Before reading (20 seconds): look at the cover together, point to the main character and guess in your home language what might happen.',
+              'While reading: read slowly or play the audio, point to the matching object or act out simple verbs with your hands instead of pausing to translate line by line.',
+              'After reading: linger on one favourite page for half a minute, point to one or two core words, and reread the same favourite book across several days rather than rushing to a new title every night.',
+            ],
+          },
+          {
+            heading: 'What if your own English feels rusty',
+            bullets: [
+              'Preview three to five key words from the story with clear beginner audio before opening the book together.',
+              'Read only the repeated main line in English and chat warmly about the pictures in your home language—calm shared time matters far more than perfect accent.',
+            ],
+          },
+          {
+            heading: 'Free beginner stories, guides and content note',
+            paragraphs: [
+              'EnWords offers short read-along stories, hundreds of free A–Z letter and word videos (still growing) to preview vocabulary before reading, plus age-by-age home English roadmaps—all free, ad-free and with no sign-up. Videos and story visuals are made with AI assistance and labelled as such; written stories and parent guides are checked by a person, and we do not promise specific reading levels.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'How many times should we read the same English picture book?',
+            answer:
+              'As many times as your child enjoys it—often 5 to 10 times across a week or two. Repetition is what turns unfamiliar sounds into familiar patterns.',
+          },
+          {
+            question: 'Should I translate every page into Chinese while reading?',
+            answer:
+              'No. Let the pictures, your finger pointing and your facial expressions carry the meaning. Only give a quick one-word hint in your home language if an abstract line leaves your child stuck.',
+          },
+          {
+            question: 'What if my child flips pages quickly or only looks at the pictures?',
+            answer:
+              'That is very common for ages 2 to 4. Follow their pace and simply say one clear English word for whatever catches their eye on the page instead of forcing them through every line.',
+          },
+          {
+            question: 'Should complete beginners start with picture books or graded readers?',
+            answer:
+              'For ages 2 to 4, expressive picture books with bold art and rhythm usually hold attention best. Around ages 4 to 6, you can add level-one graded readers with one repeated sentence per page alongside picture books.',
+          },
+        ],
+        related: [
+          { path: '/stories', label: 'Short English stories for kids' },
+          { path: '/kids-learn-english', label: 'Kids learn English at home: starter guide' },
+          { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+          { path: '/graded-readers-comparison', label: 'Graded readers compared: ORT, Raz-Kids, Heinemann, Red Rocket' },
+          { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
+          { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English to teach my child?' },
+        ],
+        updatedLabel: 'Last updated: December 14, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '零基础英文绘本怎么选怎么读？2–6 岁亲子共读方法',
+        description:
+          '零基础孩子英文绘本怎么选、怎么读？挑重复句型多、看图就能猜懂意思的绘本，配合指图带读与反复共读三步法，家长英文不流利也能带读。',
+        breadcrumbName: '零基础英文绘本共读',
+        h1: '零基础孩子英文绘本怎么选、怎么读？',
+        summary:
+          '零基础 2–6 岁孩子选英文绘本，优先挑「同一句型反复出现、看图就能猜出意思、每页只有一两句短话」的书。亲子共读时先用 20 秒看封面猜剧情，再边指图边慢速朗读或播放音频，不用逐句翻译成中文，同一本喜欢的绘本连读几天比每晚换新书更有效。',
+        sections: [
+          {
+            heading: '一、零基础英文绘本怎么选：看这 4 个标准',
+            bullets: [
+              '有明显重复句型：整本书反复用同一个短句框架，每页只换一个关键词（例如动物或颜色词），孩子听几页就能预测下一句。',
+              '画面能直接讲清意思：不看文字、只看图画也能看懂故事在讲什么；先避开画面太小太杂、需要绕弯解释的绘本。',
+              '每页字数少、排版干净：2–6 岁启蒙适合每页 1 个短语或 1–2 句短句，大段文字留到以后再读。',
+              '贴近生活主题且最好配音频：先选动物、食物、穿衣、睡觉等日常主题，家长不想自己朗读时可直接放配套清晰音频。',
+            ],
+          },
+          {
+            heading: '二、亲子共读怎么读：简单三步就够了',
+            bullets: [
+              '读前 20 秒看封面：一起指一指封面主角，用中文轻松聊一句“猜猜小熊在做什么”，帮孩子先进入情境。',
+              '读时指图＋配合动作：手指跟着关键词或图画走，遇到动作或声音就演出来，不每读一句就停下来翻成中文。',
+              '读后停在喜欢的那一页：多指认一两个核心词，第二天接着读同一本。一本好绘本反复读 5–10 遍，比每天换新书更能记住句型。',
+            ],
+          },
+          {
+            heading: '三、家长英文不够熟练时怎么带读',
+            bullets: [
+              '先用音频或预习关键词：翻开绘本前，先花一两分钟把书里最常出现的几个动物或物品词看一遍、听清读音。',
+              '只读好重复的那一句，其余看图聊中文：家长不用追求整本流利朗读，稳定带出主句型，其余时间陪孩子看图互动就很好。',
+            ],
+          },
+          {
+            heading: '站内免费故事、指南与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供免费短篇故事、几百支 A–Z 字母与单词短视频（还在不断增加），以及 2–6 岁在家学英文路线与分龄指南，全免费、无广告、免注册。站内视频与配图由 AI 辅助生成并已标注，文字故事与指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺特定阅读水平或效果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '同一本英文绘本要反复读很多遍吗？',
+            answer:
+              '要。孩子喜欢同一本书时，连续一周读上 5 到 10 遍非常正常；正是靠一次次重复，陌生的英文声音才会变成听得懂的句子。',
+          },
+          {
+            question: '共读英文绘本时，要不要翻一句中文读一句英文？',
+            answer:
+              '不需要。优先让图画、手势和表情帮孩子直接猜懂；只有遇到画不出来的抽象意思且孩子实在卡住时，才用一两个中文词轻点一下。',
+          },
+          {
+            question: '孩子翻页太快、只看图不听我读怎么办？',
+            answer:
+              '2–4 岁很常见。不用强迫孩子一字一句听完，顺着孩子停下来的那一页，指着图用一两个简单英文词顺口说出来就好。',
+          },
+          {
+            question: '零基础该先买普通绘本，还是分级读物？',
+            answer:
+              '2–4 岁通常先选图画有趣、节奏感强的普通绘本更容易爱上翻书；4–6 岁想系统认句型和常见词时，再搭配句型重复度高的一级分级读物一起听读。',
+          },
+        ],
+        related: [
+          { path: '/stories', label: '儿童英文短篇故事与睡前推理故事' },
+          { path: '/kids-learn-english', label: '小孩学英语入门指南（2–6 岁）' },
+          { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
+          { path: '/graded-readers-comparison', label: '牛津阅读树、RAZ、海尼曼、红火箭分级读物怎么选' },
+          { path: '/parents/should-parents-translate-english', label: '小孩学英文需要一句一句翻译成中文吗？' },
+          { path: '/parents/parent-english-not-perfect', label: '家长英文不好还能教孩子吗？' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
+      },
+      ZH_LABELS,
+    ),
+  },
 ]
 
 export const PARENT_QUESTION_SLUGS = PARENT_QUESTIONS.map((question) => question.slug)
