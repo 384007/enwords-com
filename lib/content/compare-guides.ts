@@ -118,6 +118,8 @@ export const TOOLS_COMPARISON_GUIDE: GuideContent = {
     { path: '/children-english-textbooks', label: '儿童英语教材与分级读物怎么选' },
     { path: '/parents', label: '家长指南：常见困惑与实操方法' },
     { path: '/faq', label: '家长常见问题解答' },
+    { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+    { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',
 }
@@ -232,6 +234,8 @@ export const GRADED_READERS_GUIDE: GuideContent = {
     { path: '/phonics-for-kids', label: '自然拼读怎么学：幼儿入门方法' },
     { path: '/sight-words-for-kids', label: '常见高频词 Sight Words 入门' },
     { path: '/faq', label: '家长常见问题：启蒙路线与选材' },
+    { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
+    { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',
 }
@@ -368,6 +372,8 @@ export const PARENT_PHRASES_GUIDE: GuideContent = {
     { path: '/kids-english-songs', label: '儿童英文儿歌精选与听法' },
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
     { path: '/faq', label: '家长常见问题解答' },
+    { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
+    { path: '/game', label: '单词小游戏：听音选图' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',
 }
@@ -477,6 +483,8 @@ export const AGE_6_PLUS_GUIDE: GuideContent = {
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
     { path: '/sight-words-for-kids', label: '常见高频词 Sight Words 入门' },
     { path: '/children-english-textbooks', label: '儿童英语教材与分级读物选择' },
+    { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+    { path: '/faq', label: '家长常见问题解答' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',
 }
@@ -586,6 +594,8 @@ export const ENWORDS_COMPARISON_GUIDE: GuideContent = {
     { path: '/kids-english-songs', label: '儿童英文儿歌怎么选、怎么听' },
     { path: '/phonics-for-kids', label: '自然拼读怎么学：幼儿入门方法' },
     { path: '/parents', label: '家长指南：常见问题与实操方法' },
+    { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+    { path: '/faq', label: '家长常见问题解答' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',
 }

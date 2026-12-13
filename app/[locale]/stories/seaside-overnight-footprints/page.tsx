@@ -209,6 +209,8 @@ function guideContent(): GuideContent {
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '单词总表' },
       { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+      { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+      { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
     ],
     updatedLabel: '最后更新：2026 年 12 月 12 日',
   }

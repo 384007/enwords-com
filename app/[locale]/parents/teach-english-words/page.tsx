@@ -113,6 +113,8 @@ function guideContent(): GuideContent {
       { path: '/words', label: '单词总表' },
       { path: '/letters', label: '字母 A–Z' },
       { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+      { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+      { path: '/game', label: '单词小游戏：听音选图' },
     ],
     updatedLabel: '最后更新：2026 年 12 月 11 日',
   }

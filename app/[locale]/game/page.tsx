@@ -49,6 +49,8 @@ const COPY = {
       ['/printable-flashcards', 'Free printable A–Z flashcards'],
       ['/age-guide', 'English by age: what to do at ages 2 to 6'],
       ['/kids-learn-english', 'How kids learn English at home'],
+      ['/first-300-english-words', 'First 300 English words for kids, by theme'],
+      ['/faq', 'Parent FAQ: when to start, how long, which materials'],
     ],
   },
   zh: {
@@ -85,6 +87,8 @@ const COPY = {
       ['/printable-flashcards', '免费可打印 A–Z 英文闪卡'],
       ['/age-guide', '按年龄学英语：2–6 岁分龄指南'],
       ['/kids-learn-english', '小孩学英语：零基础怎么开始'],
+      ['/first-300-english-words', '儿童英文 300 词清单（按主题）'],
+      ['/faq', '家长常见问题：几岁开始、每天多久、选什么教材'],
     ],
   },
 } as const
