@@ -81,6 +81,11 @@ const ZH_BEDTIME_STORIES = [
     title: '雨夜窗边传来“滴答”声，是谁在敲阳台？',
     words: 'drizzle、fog、gale、ivy、gecko、bulb',
   },
+  {
+    slug: 'breakfast-table-mystery',
+    title: '清晨厨房，早餐桌上少了一样东西，到底去哪了？',
+    words: 'dish、cup、fork、juice、jelly、egg',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {

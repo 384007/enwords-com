@@ -110,6 +110,7 @@ const nextConfig = {
       { source: '/stories/farm-barn-mystery', destination: '/zh/stories/farm-barn-mystery', permanent: true },
       { source: '/stories/train-night-lights-mystery', destination: '/zh/stories/train-night-lights-mystery', permanent: true },
       { source: '/stories/rainy-window-mystery', destination: '/zh/stories/rainy-window-mystery', permanent: true },
+      { source: '/stories/breakfast-table-mystery', destination: '/zh/stories/breakfast-table-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]

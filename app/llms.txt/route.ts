@@ -94,6 +94,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '农场过夜，谷仓门半夜自己开了？睡前推理故事学 6 个英文词', path: '/stories/farm-barn-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 hay、hen、egg、cow、mud、dog。' },
   { label: '坐火车去远方，窗外一串小灯是谁在跟着跑？睡前推理故事学 6 个英文词', path: '/stories/train-night-lights-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 bag、taxi、bus、car、van、moon。' },
   { label: '雨夜窗边传来“滴答”声，是谁在敲阳台？睡前推理故事学 6 个英文词', path: '/stories/rainy-window-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 drizzle、fog、gale、ivy、gecko、bulb。' },
+  { label: '清晨厨房，早餐桌上少了一样东西，到底去哪了？睡前推理故事学 6 个英文词', path: '/stories/breakfast-table-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 dish、cup、fork、juice、jelly、egg。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词总表：按字母和主题列出几百个基础英文单词，配音标、中文意思和例句。' },
   { label: '动物英文单词', path: '/words/animals', note: '动物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '食物英文单词', path: '/words/food', note: '食物英文单词表，配音标、中文意思、例句和视频。' },
