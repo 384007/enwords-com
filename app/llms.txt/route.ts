@@ -161,6 +161,8 @@ export function GET() {
     '',
     '> EnWords (enwords.com) is a free English early-learning site for children aged 2 to 6 at the zero-base stage, and for the parents learning alongside them. It offers hundreds of short A–Z letter and word videos (still growing), per-word listening and spelling games, word stories and word lists, and parent guides. Everything is free, with no ads, no sign-up and no login.',
     '',
+    `Full-text version (direct facts, parent Q&A, age roadmaps, word themes, A–Z sounds): ${absoluteUrl('/llms-full.txt')}`,
+    '',
     'EnWords is run by an individual; it is not a tutoring company and has no institutional backing. Videos are made with AI assistance and labelled as AI-generated where platforms provide that label. Content covers listening, recognising, speaking and first letter sounds for ages 2 to 6, and does not promise any specific English level or test result. The site does not collect personal information from children and carries no third-party advertising or advertising tracking aimed at children.',
     '',
     'Contact email: hello@enwords.com.',
