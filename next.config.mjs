@@ -86,6 +86,8 @@ const nextConfig = {
       { source: '/stories/zoo-overnight-roar', destination: '/zh/stories/zoo-overnight-roar', permanent: true },
       { source: '/stories/seaside-overnight-footprints', destination: '/zh/stories/seaside-overnight-footprints', permanent: true },
       { source: '/stories/forest-overnight-shadow', destination: '/zh/stories/forest-overnight-shadow', permanent: true },
+      { source: '/stories/rooftop-starlight-mystery', destination: '/zh/stories/rooftop-starlight-mystery', permanent: true },
+      { source: '/stories/farm-barn-mystery', destination: '/zh/stories/farm-barn-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]

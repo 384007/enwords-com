@@ -84,7 +84,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: '2026-12-12',
     })),
     { path: '/early-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
-    { path: '/preschool', locales: LOCALES, lastModified: CONTENT_UPDATED },
+    // /preschool is redirect-only (next.config.mjs); sitemaps must list
+    // canonical 200 URLs only, never redirecting ones.
     { path: '/preschool-english', locales: ['en'], lastModified: CONTENT_UPDATED },
     { path: '/toddler-english', locales: ['en'], lastModified: CONTENT_UPDATED },
     { path: '/about', locales: LOCALES, lastModified: '2026-12-12' },
