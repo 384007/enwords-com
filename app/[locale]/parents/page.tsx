@@ -31,6 +31,11 @@ const EN_GUIDE_LINKS = [
   { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
   { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
   { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
+  { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
+  { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
+  { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics and echo-reading' },
+  { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
+  { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
 ]
 
 /** Question pages exist in English and Traditional Chinese only. */

@@ -51,6 +51,11 @@ export const zh = {
     learnSongs: '儿童英文歌曲',
     learnPhonics: '自然拼读',
     learnSightWords: '儿童英文高频词',
+    learnAge34: '3–4 岁学英文方法',
+    learnAge45: '4–5 岁学英文方法',
+    learnAge56: '5–6 岁学英文方法',
+    learnFaq: '家长常见问题',
+    learnFirst300: '儿童英文 300 词清单',
     about: '关于我们',
     contact: '联系我们',
     privacy: '隐私政策',
@@ -168,6 +173,14 @@ export const zh = {
       title: '小孩学英语，家长先学会怎么陪',
       description: '从零基础到日常习惯，我们会陆续整理适合全球家庭的英语启蒙指南。',
       cta: '前往家长指南',
+      moreTitle: '按年龄与清单继续看',
+      moreLabels: [
+        '3–4 岁学英文方法',
+        '4–5 岁学英文方法',
+        '5–6 岁学英文方法',
+        '家长常见问题',
+        '儿童英文 300 词清单',
+      ],
       cards: [
         {
           title: '小孩学英语从哪里开始',

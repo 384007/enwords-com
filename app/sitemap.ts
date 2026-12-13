@@ -75,6 +75,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/kids-english-songs', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/phonics-for-kids', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/sight-words-for-kids', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/english-for-age-3-4', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/english-for-age-4-5', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/english-for-age-5-6', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/faq', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/first-300-english-words', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/game', locales: LOCALES, lastModified: '2026-12-12' },
     // Per-word listen-and-tap game pages (GEO, Dec 2026): one indexable
     // page per word in the merged game + ABC word bank.

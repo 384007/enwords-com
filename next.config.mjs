@@ -26,6 +26,11 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  experimental: {
+    // Static generation is the build bottleneck (3800+ pages); the
+    // default leaves one core idle. Use all cores on this 4-CPU box.
+    cpus: 4,
+  },
   outputFileTracingIncludes: {
     '/**': ['./.v0-cms/**/*.md'],
   },
@@ -66,6 +71,11 @@ const nextConfig = {
       { source: '/kids-english-songs', destination: '/en/kids-english-songs', permanent: true },
       { source: '/phonics-for-kids', destination: '/en/phonics-for-kids', permanent: true },
       { source: '/sight-words-for-kids', destination: '/en/sight-words-for-kids', permanent: true },
+      { source: '/english-for-age-3-4', destination: '/en/english-for-age-3-4', permanent: true },
+      { source: '/english-for-age-4-5', destination: '/en/english-for-age-4-5', permanent: true },
+      { source: '/english-for-age-5-6', destination: '/en/english-for-age-5-6', permanent: true },
+      { source: '/faq', destination: '/en/faq', permanent: true },
+      { source: '/first-300-english-words', destination: '/en/first-300-english-words', permanent: true },
       { source: '/game', destination: '/en/game', permanent: true },
       { source: '/play/:path*', destination: '/en/play/:path*', permanent: true },
       { source: '/about', destination: '/en/about', permanent: true },

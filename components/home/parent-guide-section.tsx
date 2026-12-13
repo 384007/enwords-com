@@ -10,6 +10,15 @@ const GUIDE_ICONS: readonly LucideIcon[] = [BookOpen, Clock3, Languages]
 // dict.home.parentGuides.cards), not the generic /parents index.
 const GUIDE_HREFS = ['/kids-learn-english', '/kids-english-learning-methods', '/children-english-enlightenment'] as const
 
+// Hub pages linked under the cards (same order as dict moreLabels).
+const MORE_HREFS = [
+  '/english-for-age-3-4',
+  '/english-for-age-4-5',
+  '/english-for-age-5-6',
+  '/faq',
+  '/first-300-english-words',
+] as const
+
 type ParentGuideSectionProps = {
   locale: Locale
   dict: Dictionary
@@ -50,6 +59,22 @@ export function ParentGuideSection({ locale, dict }: ParentGuideSectionProps) {
             )
           })}
         </ul>
+
+        <nav aria-label={parentGuides.moreTitle} className="mt-10">
+          <p className="text-sm font-semibold text-muted-foreground">{parentGuides.moreTitle}</p>
+          <ul className="mt-4 flex flex-wrap gap-3">
+            {parentGuides.moreLabels.map((label, index) => (
+              <li key={label}>
+                <Link
+                  href={localePath(locale, MORE_HREFS[index] ?? '/parents')}
+                  className="block rounded-full border border-border bg-card px-5 py-2.5 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
     </section>
   )

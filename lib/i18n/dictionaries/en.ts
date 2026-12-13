@@ -53,6 +53,11 @@ export const en: Dictionary = {
     learnSongs: 'Kids English songs',
     learnPhonics: 'Phonics for kids',
     learnSightWords: 'Sight words for kids',
+    learnAge34: 'English for ages 3–4',
+    learnAge45: 'English for ages 4–5',
+    learnAge56: 'English for ages 5–6',
+    learnFaq: 'Parent FAQ',
+    learnFirst300: 'First 300 English words',
     about: 'About us',
     contact: 'Contact',
     privacy: 'Privacy policy',
@@ -175,6 +180,14 @@ export const en: Dictionary = {
       description:
         'From first letters to daily routines, we are putting together practical guides for families learning English at home.',
       cta: 'Go to parent guides',
+      moreTitle: 'More by age, plus the word list',
+      moreLabels: [
+        'English for ages 3–4',
+        'English for ages 4–5',
+        'English for ages 5–6',
+        'Parent FAQ',
+        'First 300 English words',
+      ],
       cards: [
         {
           title: 'Where to start with English at home',
