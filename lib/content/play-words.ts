@@ -6,7 +6,7 @@
 // video can link to its matching /play/<word> page. Adding a word =
 // one row in either source + redeploy; pages and sitemap regenerate.
 import gameWords from './game-words.json'
-import wordImages from './word-images.json'
+import wordEmoji from './word-emoji.json'
 import wordPinyin from './word-pinyin.json'
 import wordHomophones from './word-homophones.json'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
@@ -27,10 +27,9 @@ export type PlayWord = {
   pinyinPlain: string
   /** Pinyin initial letter, e.g. 'P' (sorting baskets). */
   pinyinInitial: string
-  /** Picture cue for the tap cards; null falls back to a letter tile. */
+  /** Emoji picture cue for the tap cards (owner rule: emoji only, no
+   * word images); null falls back to a letter tile. */
   emoji: string | null
-  /** Cartoon word-card image (game style); preferred over emoji. */
-  image: string | null
   exampleEn: string
   exampleZh: string | null
   exampleZht: string | null
@@ -78,8 +77,7 @@ for (const row of gameWords as GameWordRow[]) {
     pinyin: pinyinFor(row.slug).pinyin,
     pinyinPlain: pinyinFor(row.slug).plain,
     pinyinInitial: pinyinFor(row.slug).initial,
-    emoji: row.emoji || null,
-    image: (wordImages as Record<string, string>)[row.slug] ?? null,
+    emoji: row.emoji || (wordEmoji as Record<string, string>)[row.slug] || null,
     exampleEn: row.exampleEn,
     exampleZh: row.exampleZh || null,
     exampleZht: row.exampleZht || null,
@@ -116,8 +114,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         pinyin: pinyinFor(row.word).pinyin,
         pinyinPlain: pinyinFor(row.word).plain,
         pinyinInitial: pinyinFor(row.word).initial,
-        emoji: null,
-        image: (wordImages as Record<string, string>)[row.word] ?? null,
+        emoji: (wordEmoji as Record<string, string>)[row.word] ?? null,
         exampleEn: row.example,
         exampleZh: null,
         exampleZht: null,
@@ -179,9 +176,9 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
     }
   }
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
-  const pool = target.emoji || target.image
+  const pool = target.emoji
     ? PLAY_WORDS.filter((word) => word.letter === target.letter)
-    : PLAY_WORDS.filter((word) => word.letter !== target.letter && (word.emoji || word.image))
+    : PLAY_WORDS.filter((word) => word.letter !== target.letter && word.emoji)
   // Deterministic stride pick so rebuilds produce identical pages.
   const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
   for (let i = 1; picked.length < 3 && i <= pool.length; i += 1) {
@@ -201,7 +198,7 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
 /**
  * Word pool for the full adventure game modes (memory, sorting, rescue):
  * the target first, then its listen-and-tap options, then deterministic
- * neighbours — picture-cued words (emoji or cartoon image) preferred so
+ * neighbours — emoji-cued words preferred so
  * cards are recognisable. Stable across rebuilds.
  */
 export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
@@ -216,7 +213,7 @@ export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
   for (const option of gameOptionsFor(target)) tryAdd(option)
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
   const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
-  const pictured = PLAY_WORDS.filter((word) => word.emoji || word.image)
+  const pictured = PLAY_WORDS.filter((word) => word.emoji)
   for (let i = 1; picked.length < count && i <= pictured.length; i += 1) {
     tryAdd(pictured[(start + i * 13) % pictured.length])
   }

@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/json-ld'
 import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
 import { meaningForWord } from '@/lib/content/letter-words'
 import { WORD_VIDEO_SLUGS, findWordVideo } from '@/lib/content/word-videos'
-import wordImages from '@/lib/content/word-images.json'
+import { findPlayWord } from '@/lib/content/play-words'
 import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { CHINESE_LOCALES, localePath } from '@/lib/i18n/config'
@@ -141,23 +141,12 @@ export default async function WordPage({ params }: WordPageProps) {
       </nav>
 
       <header className="mt-8 flex items-center gap-6">
-        {(wordImages as Record<string, string>)[entry.word] ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={(wordImages as Record<string, string>)[entry.word]}
-            alt={displayWord}
-            width={512}
-            height={512}
-            className="size-24 shrink-0 rounded-3xl border border-border object-cover sm:size-32"
-          />
-        ) : (
-          <span
-            aria-hidden="true"
-            className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground"
-          >
-            {entry.letter}
-          </span>
-        )}
+        <span
+          aria-hidden="true"
+          className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
+        >
+          {findPlayWord(entry.word)?.emoji ?? entry.letter}
+        </span>
         <div>
           <p className="text-sm font-semibold text-accent">
             {pages.word.eyebrow} · {entry.letter}

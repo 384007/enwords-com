@@ -15,7 +15,6 @@ export type GameWord = {
   word: string
   zh: string
   emoji: string | null
-  image: string | null
   letter: string
   exampleEn: string
   /** Learn Chinese mode data (en locale only). */
@@ -213,22 +212,6 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
 }
 
 function Picture({ word, size = 'lg' }: { word: GameWord; size?: 'lg' | 'md' | 'sm' }) {
-  if (word.image) {
-    return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={word.image}
-        alt=""
-        width={512}
-        height={512}
-        loading="lazy"
-        draggable={false}
-        className={`aspect-square rounded-2xl object-cover ${
-          size === 'lg' ? 'w-full max-w-44' : size === 'md' ? 'w-full max-w-28' : 'w-full max-w-16'
-        }`}
-      />
-    )
-  }
   if (word.emoji) {
     return (
       <span aria-hidden="true" className={size === 'lg' ? 'text-7xl sm:text-8xl' : size === 'md' ? 'text-6xl' : 'text-5xl'}>
