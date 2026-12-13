@@ -56,6 +56,19 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/parent-child-english-phrases'), label: footer.learnParentPhrases },
     { href: localePath(locale, '/english-for-age-6-plus'), label: footer.learnAge6Plus },
     { href: localePath(locale, '/enwords-vs-other-platforms'), label: footer.learnEnwordsComparison },
+    // Learn-Chinese hub pages exist in English only.
+    ...(locale === 'en'
+      ? [
+          { href: localePath(locale, '/kids-learn-chinese'), label: 'Kids learn Chinese' },
+          { href: localePath(locale, '/chinese-words-for-kids'), label: 'Chinese words for kids' },
+          { href: localePath(locale, '/pinyin-for-kids'), label: 'Pinyin for kids' },
+          { href: localePath(locale, '/chinese-flashcards-for-kids'), label: 'Chinese flashcards for kids' },
+          { href: localePath(locale, '/mandarin-for-kids'), label: 'Mandarin for kids' },
+          { href: localePath(locale, '/chinese-songs-for-kids'), label: 'Chinese songs for kids' },
+          { href: localePath(locale, '/chinese-numbers-for-kids'), label: 'Chinese numbers for kids' },
+          { href: localePath(locale, '/chinese-animals-for-kids'), label: 'Chinese animals for kids' },
+        ]
+      : []),
   ]
 
   const siteLinks = [

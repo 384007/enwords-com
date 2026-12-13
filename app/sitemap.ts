@@ -85,6 +85,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/parent-child-english-phrases', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/english-for-age-6-plus', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/enwords-vs-other-platforms', locales: LOCALES, lastModified: '2026-12-13' },
+    // Learn-Chinese hub pages for the English audience (Dec 2026).
+    { path: '/kids-learn-chinese', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/chinese-words-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/pinyin-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/chinese-flashcards-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/mandarin-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/chinese-songs-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/chinese-numbers-for-kids', locales: ['en'], lastModified: '2026-12-13' },
+    { path: '/chinese-animals-for-kids', locales: ['en'], lastModified: '2026-12-13' },
     { path: '/game', locales: LOCALES, lastModified: '2026-12-12' },
     // Per-word listen-and-tap game pages (GEO, Dec 2026): one indexable
     // page per word in the merged game + ABC word bank.
