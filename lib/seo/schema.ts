@@ -173,7 +173,7 @@ type VideoObjectInput = {
   path: string
   name: string
   description: string
-  embedUrl: string
+  embedUrl?: string
   transcript: string
   thumbnailUrl: string
   /** Direct media file URL (B2 mp4), when the video is served as a file. */
@@ -201,7 +201,7 @@ export function videoObjectNode({
     '@id': `${pageUrl(locale, path)}#video${idSuffix ?? ''}`,
     name,
     description,
-    embedUrl,
+    ...(embedUrl ? { embedUrl } : {}),
     ...(contentUrl ? { contentUrl } : {}),
     transcript,
     thumbnailUrl,

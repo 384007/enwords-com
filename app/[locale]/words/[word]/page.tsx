@@ -9,7 +9,7 @@ import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
-import { learningResourceNode, pageGraph, pageUrl, videoObjectNode } from '@/lib/seo/schema'
+import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
 import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
@@ -107,7 +107,6 @@ export default async function WordPage({ params }: WordPageProps) {
                     path: pagePath,
                     name: locale === 'en' ? displayWord : meaning ? `${displayWord}（${meaning}）` : displayWord,
                     description,
-                    embedUrl: pageUrl(locale, pagePath),
                     contentUrl: b2Url,
                     transcript: firstParagraph,
                     thumbnailUrl: posterUrl,

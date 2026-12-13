@@ -54,8 +54,9 @@ export async function GET() {
 
   // Word pages whose video is a real B2 file with a poster (content_loc),
   // or a real public YouTube video with a verified thumbnail (player_loc).
-  // B2 entries get both: content_loc is the mp4, player_loc is the word
-  // page that embeds the player. Publication date is the day the B2 word
+  // B2 entries use content_loc only (the mp4). player_loc must not equal
+  // the page <loc> — Google flagged all 1,419 entries for that
+  // (GSC 2026-12-13). Publication date is the day the B2 word
   // videos went live on this site (2026-12-11).
   const wordEntries = WORD_VIDEO_ENTRIES.flatMap((entry) => {
     const b2Url = b2VideoUrl(entry.b2File)
@@ -71,7 +72,7 @@ export async function GET() {
         ? entry.story.slice(0, 400)
         : format(meta.word.description, { word, letter: entry.letter })
       const mediaTag = hasB2
-        ? `      <video:content_loc>${escapeXml(b2Url as string)}</video:content_loc>\n      <video:player_loc>${escapeXml(absoluteUrl(localePath(locale, `/words/${entry.word}`)))}</video:player_loc>`
+        ? `      <video:content_loc>${escapeXml(b2Url as string)}</video:content_loc>`
         : `      <video:player_loc>${escapeXml(entry.youtubeUrl as string)}</video:player_loc>`
       return [
         '  <url>',
