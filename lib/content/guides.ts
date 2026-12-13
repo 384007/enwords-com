@@ -251,7 +251,7 @@ export const EARLY_ENGLISH_GUIDE: GuideContent = {
 
 export const PARENTS_GUIDE: GuideContent = {
   meta: {
-    title: '家长指南｜小孩学英语的常见问题与做法',
+    title: '家长指南｜2–6 岁小孩学英语陪学路线与资源导航',
     description:
       '小孩学英语指南：什么时候开始、零基础怎么陪、要学多久、要不要学自然拼读、孩子不愿意学怎么办，一篇讲清。',
   },

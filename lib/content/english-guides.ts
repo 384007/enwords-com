@@ -1786,7 +1786,7 @@ export const AGE_3_4_EN: GuideContent = {
 
 export const AGE_4_5_EN: GuideContent = {
   meta: {
-    title: 'English for 4–5 Year Olds: Letters, Words and a Daily Routine',
+    title: 'English for 4–5 Year Olds: Letters, Sounds & Weekly Plan',
     description:
       'How to teach English to a 4 or 5 year old: letters and words together, letter names vs sounds, theme words and short phrases in 15 minutes a day, with a weekly plan.',
   },

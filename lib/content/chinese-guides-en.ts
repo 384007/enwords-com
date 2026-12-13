@@ -2,7 +2,7 @@ import type { GuideContent } from '@/lib/content/guides'
 
 export const KIDS_LEARN_CHINESE_EN: GuideContent = {
   meta: {
-    title: 'Kids Learn Chinese: Learn Mandarin for Kids at Home (Ages 2–6)',
+    title: 'Kids Learn Chinese at Home: Ages 2–6 Roadmap & Free Games',
     description:
       'Chinese for kids guide: age to start, daily time, listen-speak-character order, pinyin timing, Simplified vs Traditional, and free Mandarin games.',
   },
@@ -439,7 +439,7 @@ export const CHINESE_FLASHCARDS_FOR_KIDS_EN: GuideContent = {
 
 export const MANDARIN_FOR_KIDS_EN: GuideContent = {
   meta: {
-    title: 'Mandarin for Kids: Learn Mandarin for Kids Even If Parents Are Beginners',
+    title: 'Mandarin for Kids: Tones, Cantonese vs Mandarin & Parent Tips',
     description:
       'Mandarin for kids guide: Mandarin vs Cantonese, what Putonghua means, how tones work, and how parents who do not speak Chinese can help.',
   },

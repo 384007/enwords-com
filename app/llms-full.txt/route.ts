@@ -150,6 +150,19 @@ const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
 ]
 
+/** Simplified-Chinese-only bedtime mystery stories (6 English words each). */
+const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
+  { label: '花园里的鸟巢不见了：睡前推理故事学 6 个英文词', path: '/stories/garden-nest-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 nest、note、web、fox、acorn、bag。' },
+  { label: '凌晨小厨房的饼干失踪案：睡前推理故事学 6 个英文词', path: '/stories/kitchen-cookie-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 jar、cup、apron、dip、eat、judge。' },
+  { label: '动物园过夜，半夜里的吼叫是谁？睡前推理故事学 6 个英文词', path: '/stories/zoo-overnight-roar', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 lion、goat、duck、pig、deer、zoo。' },
+  { label: '海边过夜，沙滩上的脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/seaside-overnight-footprints', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 tent、sea、surf、seal、octopus、dolphin。' },
+  { label: '森林里过夜，半夜的影子是谁的？睡前推理故事学 6 个英文词', path: '/stories/forest-overnight-shadow', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 oak、log、badger、bat、moon、cave。' },
+  { label: '屋顶上看星星，拖着尾巴的光是谁？睡前推理故事学 6 个英文词', path: '/stories/rooftop-starlight-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 kite、sky、rainbow、comet、rocket、sun。' },
+  { label: '农场过夜，谷仓门半夜自己开了？睡前推理故事学 6 个英文词', path: '/stories/farm-barn-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 hay、hen、egg、cow、mud、dog。' },
+  { label: '坐火车去远方，窗外一串小灯是谁在跟着跑？睡前推理故事学 6 个英文词', path: '/stories/train-night-lights-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 bag、taxi、bus、car、van、moon。' },
+  { label: '雨夜窗边传来“滴答”声，是谁在敲阳台？睡前推理故事学 6 个英文词', path: '/stories/rainy-window-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 drizzle、fog、gale、ivy、gecko、bulb。' },
+]
+
 const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((item) => ({
   label: toTraditional(item.label),
   path: item.path,
@@ -339,7 +352,7 @@ export function GET() {
     ...CORE_ENGLISH_LINKS.map((link) => formatLink('en', link)),
     '',
     '### 简体中文',
-    ...CORE_SIMPLIFIED_LINKS.map((link) => formatLink('zh', link)),
+    ...[...CORE_SIMPLIFIED_LINKS, ...ZH_BEDTIME_STORY_LINKS].map((link) => formatLink('zh', link)),
     '',
     '### 繁體中文',
     ...CORE_TRADITIONAL_LINKS.map((link) => formatLink('zh-hant', link)),

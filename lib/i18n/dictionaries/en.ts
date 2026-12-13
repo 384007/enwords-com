@@ -86,7 +86,7 @@ export const en: Dictionary = {
         'Letter {letter} is named {name} and usually sounds {sound}. Example words: {examples}. Free ABC videos for kids aged 2 to 6.',
     },
     words: {
-      title: 'Words',
+      title: 'Word Videos A–Z Index for Kids',
       description: 'Browse word video pages in alphabetical order. Each word links to its public video; most include a Chinese meaning and a short story, for ages 2 to 6.',
     },
     englishWordsForKids: {
