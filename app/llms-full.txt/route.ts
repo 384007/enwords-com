@@ -164,6 +164,7 @@ const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
   { label: '雨夜窗边传来“滴答”声，是谁在敲阳台？睡前推理故事学 6 个英文词', path: '/stories/rainy-window-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 drizzle、fog、gale、ivy、gecko、bulb。' },
   { label: '清晨厨房，早餐桌上少了一样东西，到底去哪了？睡前推理故事学 6 个英文词', path: '/stories/breakfast-table-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 dish、cup、fork、juice、jelly、egg。' },
   { label: '雪地小木屋过夜，门口一串小脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/snow-cabin-footprints-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 boot、sled、fox、deer、yak、moon。' },
+  { label: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/morning-market-footprints-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 apple、fish、melon、box、kiwi、onion。' },
 ]
 
 const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((item) => ({

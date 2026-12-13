@@ -91,6 +91,11 @@ const ZH_BEDTIME_STORIES = [
     title: '雪地小木屋过夜，门口一串小脚印是谁的？',
     words: 'boot、sled、fox、deer、yak、moon',
   },
+  {
+    slug: 'morning-market-footprints-mystery',
+    title: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？',
+    words: 'apple、fish、melon、box、kiwi、onion',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
