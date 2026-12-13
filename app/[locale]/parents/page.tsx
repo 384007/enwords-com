@@ -28,6 +28,9 @@ const EN_GUIDE_LINKS = [
   { path: '/free-resources', label: 'Free resources: videos, flashcards, worksheets and stories' },
   { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
   { path: '/game', label: 'Free English word games: listen, tap, match and spell (ages 2–6)' },
+  { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
+  { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+  { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
 ]
 
 /** Question pages exist in English and Traditional Chinese only. */

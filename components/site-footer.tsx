@@ -43,6 +43,9 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/age-guide'), label: footer.learnAgeGuide },
     { href: localePath(locale, '/printable-flashcards'), label: footer.learnFlashcards },
     { href: localePath(locale, '/free-resources'), label: footer.learnFreeResources },
+    { href: localePath(locale, '/kids-english-songs'), label: footer.learnSongs },
+    { href: localePath(locale, '/phonics-for-kids'), label: footer.learnPhonics },
+    { href: localePath(locale, '/sight-words-for-kids'), label: footer.learnSightWords },
   ]
 
   const siteLinks = [
