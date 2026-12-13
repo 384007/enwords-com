@@ -51,6 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/stories/seaside-overnight-footprints', locales: ['zh'], lastModified: '2026-12-12' },
     { path: '/stories/forest-overnight-shadow', locales: ['zh'], lastModified: '2026-12-12' },
     { path: '/stories/rooftop-starlight-mystery', locales: ['zh'], lastModified: '2026-12-12' },
+    { path: '/stories/farm-barn-mystery', locales: ['zh'], lastModified: '2026-12-13' },
     { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },

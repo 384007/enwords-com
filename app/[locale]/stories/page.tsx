@@ -48,6 +48,11 @@ const ZH_BEDTIME_STORIES = [
     title: '森林里过夜，半夜的影子是谁的？',
     words: 'oak、log、badger、bat、moon、cave',
   },
+  {
+    slug: 'farm-barn-mystery',
+    title: '农场过夜，谷仓门半夜自己开了？',
+    words: 'hay、hen、egg、cow、mud、dog',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
