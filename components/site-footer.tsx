@@ -51,6 +51,11 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/english-for-age-5-6'), label: footer.learnAge56 },
     { href: localePath(locale, '/faq'), label: footer.learnFaq },
     { href: localePath(locale, '/first-300-english-words'), label: footer.learnFirst300 },
+    { href: localePath(locale, '/english-learning-tools-comparison'), label: footer.learnToolsComparison },
+    { href: localePath(locale, '/graded-readers-comparison'), label: footer.learnGradedReaders },
+    { href: localePath(locale, '/parent-child-english-phrases'), label: footer.learnParentPhrases },
+    { href: localePath(locale, '/english-for-age-6-plus'), label: footer.learnAge6Plus },
+    { href: localePath(locale, '/enwords-vs-other-platforms'), label: footer.learnEnwordsComparison },
   ]
 
   const siteLinks = [
