@@ -50,7 +50,7 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Should parents translate English into Chinese for kids?', path: '/parents/should-parents-translate-english', note: 'Use pictures, actions and real objects before translating line by line, with brief one-word bridges only for abstract words.' },
   { label: 'Parent FAQ: when to start, how long each day, which materials', path: '/faq', note: 'Ten most-asked parent questions answered: what age to start English, how many minutes a day, which materials, and what if the parent English is weak.' },
   { label: 'First 300 English words for kids by theme', path: '/first-300-english-words', note: 'The first 300 English words for ages 2 to 6 grouped by theme, in the order to learn them, each linking to pronunciation and video.' },
-  { label: 'Word videos', path: '/words', note: 'Word index with transcripts and word lists by letter and theme.' },
+  { label: 'Word videos', path: '/words', note: 'Word video index by letter and theme: hundreds of per-word video pages at /words/<word> (e.g. /words/apple, still growing) with IPA, example sentences, transcripts and word stories.' },
   { label: 'English words for kids', path: '/english-words-for-kids', note: 'First English words for kids, by letter and by theme, with pronunciation and examples.' },
   { label: 'Animal words', path: '/words/animals', note: 'Animal words for kids with pronunciation, examples and videos.' },
   { label: 'Food words', path: '/words/food', note: 'Food words for kids with pronunciation, examples and videos.' },
@@ -58,7 +58,7 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Everyday object words', path: '/words/everyday-objects', note: 'Everyday object words for kids with pronunciation, examples and videos.' },
   { label: 'Nature words', path: '/words/nature', note: 'Nature words for kids with pronunciation, examples and videos.' },
   { label: 'Vehicle words', path: '/words/transport', note: 'Vehicle words for kids with pronunciation, examples and videos.' },
-  { label: 'All videos', path: '/videos', note: 'Every published ABC video, one letter, one word and one story each.' },
+  { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), plus links to hundreds of short A–Z word videos at /words/<word> (still growing).' },
   { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
 ]
 
@@ -118,14 +118,14 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '坐火车去远方，窗外一串小灯是谁在跟着跑？睡前推理故事学 6 个英文词', path: '/stories/train-night-lights-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 bag、taxi、bus、car、van、moon。' },
   { label: '雨夜窗边传来“滴答”声，是谁在敲阳台？睡前推理故事学 6 个英文词', path: '/stories/rainy-window-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 drizzle、fog、gale、ivy、gecko、bulb。' },
   { label: '清晨厨房，早餐桌上少了一样东西，到底去哪了？睡前推理故事学 6 个英文词', path: '/stories/breakfast-table-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 dish、cup、fork、juice、jelly、egg。' },
-  { label: '小孩必学基础英文单词总表', path: '/words', note: '单词总表：按字母和主题列出几百个基础英文单词，配音标、中文意思和例句。' },
+  { label: '小孩必学基础英文单词总表', path: '/words', note: '单词视频与单词总表：按字母和主题列出几百个基础英文单词（还在不断增加），每词独立页 /words/<word>（如 /words/apple）配短视频、音标、中文意思、例句和文字稿。' },
   { label: '动物英文单词', path: '/words/animals', note: '动物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '食物英文单词', path: '/words/food', note: '食物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '身体部位英文单词', path: '/words/body-parts', note: '身体部位英文单词表，配音标、中文意思、例句和视频。' },
   { label: '日常用品英文单词', path: '/words/everyday-objects', note: '日常用品英文单词表，配音标、中文意思、例句和视频。' },
   { label: '自然英文单词', path: '/words/nature', note: '自然英文单词表，配音标、中文意思、例句和视频。' },
   { label: '交通工具英文单词', path: '/words/transport', note: '交通工具英文单词表，配音标、中文意思、例句和视频。' },
-  { label: '全部视频', path: '/videos', note: '全部已发布视频：每个视频教一个字母、一个单词和一个小故事。' },
+  { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
   { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
 ]
 
@@ -174,14 +174,14 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '清晨廚房，早餐桌上少了一樣東西，到底去哪了？睡前推理故事學 6 個英文單字', path: '/stories/breakfast-table-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 dish、cup、fork、juice、jelly、egg。' },
   { label: '小孩學英文常見問題', path: '/faq', note: '幾歲開始學英文、每天學多久、選什麼教材、家長英文不好怎麼辦：10 個家長最高頻問題一次說清，適合 2–6 歲家庭。' },
   { label: '兒童英文 300 單字清單', path: '/first-300-english-words', note: '2–6 歲先學哪些單字：300 個基礎英文單字按主題分組、按順序學，每個單字連到發音和影片。' },
-  { label: '兒童必學基礎英文單字總表', path: '/words', note: '單字總表：按字母和主題列出幾百個基礎英文單字，配音標、中文意思和例句。' },
+  { label: '兒童必學基礎英文單字總表', path: '/words', note: '單字影片與單字總表：按字母和主題列出幾百個基礎英文單字（還在不斷增加），每個單字獨立頁 /words/<word>（如 /words/apple）配短影片、音標、中文意思、例句和文字稿。' },
   { label: '動物英文單字', path: '/words/animals', note: '動物英文單字表，配音標、中文意思、例句和影片。' },
   { label: '食物英文單字', path: '/words/food', note: '食物英文單字表，配音標、中文意思、例句和影片。' },
   { label: '身體部位英文單字', path: '/words/body-parts', note: '身體部位英文單字表，配音標、中文意思、例句和影片。' },
   { label: '日常用品英文單字', path: '/words/everyday-objects', note: '日常用品英文單字表，配音標、中文意思、例句和影片。' },
   { label: '自然英文單字', path: '/words/nature', note: '自然英文單字表，配音標、中文意思、例句和影片。' },
   { label: '交通工具英文單字', path: '/words/transport', note: '交通工具英文單字表，配音標、中文意思、例句和影片。' },
-  { label: '全部影片', path: '/videos', note: '全部已發佈影片：每支影片教一個字母、一個單字和一個小故事。' },
+  { label: '全部影片', path: '/videos', note: '精選 ABC 字母故事影片頁（/videos/<slug>），並串聯站內幾百支 A–Z 單字短影片（/words/<word>，還在不斷增加）。' },
   { label: '英文故事', path: '/stories', note: '句子簡單、反覆出現的短篇英文故事。' },
 ]
 

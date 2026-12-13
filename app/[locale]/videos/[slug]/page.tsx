@@ -4,15 +4,17 @@ import { notFound } from 'next/navigation'
 import { Content } from 'v0-cms/react'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
-import { findWordVideo } from '@/lib/content/word-videos'
-import { ZH_TRANSCRIPT, zhForLocale } from '@/lib/content/zh-translations'
+import { findLetterWord } from '@/lib/content/letter-words'
+import { findPlayWord } from '@/lib/content/play-words'
+import { ZH_EXAMPLE, ZH_TRANSCRIPT, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
+import { toTraditional } from '@/lib/i18n/traditional'
 import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
+import { getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, resolveCmsVideoMedia } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -64,23 +66,19 @@ export default async function VideoPage({ params }: VideoPageProps) {
 
   const dict = getDictionary(locale)
   const { pages, meta, nav, common } = dict
-  const { letter, videoUrl, thumbnail } = video.data
-  const copy = getVideoCopy(video, locale)
-  // YouTube Shorts/watch links embed through the privacy-enhanced player;
-  // other allowlisted hosts embed directly. When there is no embeddable
-  // platform link, fall back to the B2 video for this word (same file the
-  // word page plays) instead of showing "coming soon".
-  const embedUrl = youtubeEmbedUrl(videoUrl) ?? getEmbedUrl(videoUrl)
-  const wordVideo = findWordVideo(video.data.word)
-  const b2Url = b2VideoUrl(wordVideo?.b2File)
-  const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
-  const thumbnailUrl = thumbnail ?? b2Poster
-  const uploadDate = getVideoDate(video)
+  const { letter } = video.data
+  const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
+  const media = resolveCmsVideoMedia(video, locale)
+  const { copy, wordVideo, embedUrl, b2Url, b2Poster, thumbnailUrl } = media
+  const wordRow = findLetterWord(video.data.word)
+  const playWord = findPlayWord(video.data.word)
+  const exampleZh = zhForLocale(ZH_EXAMPLE[video.data.word], locale)
   const pagePath = `/videos/${video.slug}`
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }
   const description = copy.summary ?? format(meta.video.description, vars)
   const transcript = toPlainTranscript(video.body)
   const transcriptZh = zhForLocale(ZH_TRANSCRIPT[video.slug], locale)
+  const hasPlayableVideo = Boolean((media.contentUrl || media.playerEmbedUrl) && thumbnailUrl)
 
   const extraNodes = [
     learningResourceNode({
@@ -90,22 +88,25 @@ export default async function VideoPage({ params }: VideoPageProps) {
       description,
       learningResourceType: 'Video',
     }),
-    ...((embedUrl || b2Url) && thumbnailUrl
+    ...(hasPlayableVideo
       ? [
           videoObjectNode({
             locale,
             path: pagePath,
-            name: copy.word,
+            name: media.videoName,
             description,
-            embedUrl: embedUrl ?? undefined,
-            contentUrl: b2Url ?? undefined,
+            embedUrl: media.playerEmbedUrl,
+            contentUrl: media.contentUrl,
             transcript,
-            thumbnailUrl,
-            uploadDate: uploadDate ?? WORD_VIDEO_UPLOAD_DATE,
+            thumbnailUrl: thumbnailUrl as string,
+            uploadDate: media.uploadDate,
           }),
         ]
       : []),
   ]
+
+  const chipClass =
+    'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
@@ -125,12 +126,18 @@ export default async function VideoPage({ params }: VideoPageProps) {
         })}
       />
 
-      <nav aria-label={common.breadcrumb} className="text-sm text-muted-foreground">
+      <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
         <Link
           href={localePath(locale, `/letters/${letterToSlug(letter)}`)}
           className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           {format(pages.video.backToLetter, { letter })}
+        </Link>
+        <Link
+          href={localePath(locale, '/videos')}
+          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          {locale === 'en' ? 'All videos' : t('全部视频')}
         </Link>
       </nav>
 
@@ -142,7 +149,10 @@ export default async function VideoPage({ params }: VideoPageProps) {
           {letter}
         </span>
         <div>
-          <p className="text-sm font-semibold text-accent">{format(pages.video.wordEyebrow, { letter })}</p>
+          <p className="text-sm font-semibold text-accent">
+            {format(pages.video.wordEyebrow, { letter })}
+            {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
+          </p>
           <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{copy.word}</h1>
           {copy.meaning && <p className="mt-2 text-lg text-muted-foreground">{copy.meaning}</p>}
           {copy.summary && <p className="mt-3 text-base leading-7 text-muted-foreground text-pretty">{copy.summary}</p>}
@@ -163,6 +173,11 @@ export default async function VideoPage({ params }: VideoPageProps) {
                 <th scope="col" className="px-5 py-3 font-semibold">
                   {pages.video.letterColumn}
                 </th>
+                {wordRow?.ipa && (
+                  <th scope="col" className="px-5 py-3 font-semibold">
+                    {locale === 'en' ? 'Phonetic' : t('音标')}
+                  </th>
+                )}
                 {copy.meaning && (
                   <th scope="col" className="px-5 py-3 font-semibold">
                     {pages.video.meaningColumn}
@@ -174,11 +189,19 @@ export default async function VideoPage({ params }: VideoPageProps) {
               <tr>
                 <td className="px-5 py-4 text-lg font-bold">{copy.word}</td>
                 <td className="px-5 py-4">{letter}</td>
+                {wordRow?.ipa && <td className="px-5 py-4 whitespace-nowrap">{wordRow.ipa}</td>}
                 {copy.meaning && <td className="px-5 py-4 text-muted-foreground">{copy.meaning}</td>}
               </tr>
             </tbody>
           </table>
         </div>
+        {wordRow?.example ? (
+          <div className="mt-4 rounded-3xl border border-border bg-card p-5">
+            <p className="text-sm font-semibold text-muted-foreground">{locale === 'en' ? 'Example sentence' : t('例句')}</p>
+            <p className="mt-1 text-lg font-semibold">{wordRow.example}</p>
+            {exampleZh ? <p className="mt-1 text-muted-foreground">{exampleZh}</p> : null}
+          </div>
+        ) : null}
       </section>
 
       <section aria-labelledby="video-title" className="mt-12">
@@ -211,12 +234,24 @@ export default async function VideoPage({ params }: VideoPageProps) {
             <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
           )}
         </div>
+        {hasPlayableVideo && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            {locale === 'en'
+              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
+          </p>
+        )}
       </section>
 
       <section aria-labelledby="transcript-title" className="mt-12">
         <h2 id="transcript-title" className="text-xl font-bold">
           {pages.video.transcriptHeading}
         </h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          {locale === 'en'
+            ? 'Read-along lines for the story video above — repeat line by line together.'
+            : t('以下为小故事跟读台词，家长可以和孩子一句一句指着念。')}
+        </p>
         <p className="mt-4 font-semibold">{copy.storyTitle}</p>
         <Content
           markdown={video.body}
@@ -229,6 +264,43 @@ export default async function VideoPage({ params }: VideoPageProps) {
           />
         ) : null}
       </section>
+
+      <nav aria-labelledby="video-keep-title" className="mt-12 border-t border-border pt-8">
+        <h2 id="video-keep-title" className="text-xl font-bold">
+          {locale === 'en' ? 'Keep learning on EnWords' : t('继续学习')}
+        </h2>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {wordVideo ? (
+            <li>
+              <Link href={localePath(locale, `/words/${wordVideo.word}`)} className={chipClass}>
+                {locale === 'en' ? `"${copy.word}" word & story page` : t(`查看 ${copy.word} 单词与故事页`)}
+              </Link>
+            </li>
+          ) : null}
+          {playWord ? (
+            <li>
+              <Link href={localePath(locale, `/play/${playWord.slug}`)} className={chipClass}>
+                🎮 {locale === 'en' ? `Play "${copy.word}" word game` : t(`玩 ${copy.word} 单词小游戏`)}
+              </Link>
+            </li>
+          ) : null}
+          <li>
+            <Link href={localePath(locale, `/letters/${letterToSlug(letter)}`)} className={chipClass}>
+              {format(pages.video.backToLetter, { letter }).replace(/^←\s*/, '')}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/words')} className={chipClass}>
+              {locale === 'en' ? 'All word videos' : t('单词总表')}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/videos')} className={chipClass}>
+              {locale === 'en' ? 'All videos' : t('全部视频')}
+            </Link>
+          </li>
+        </ul>
+      </nav>
     </article>
   )
 }

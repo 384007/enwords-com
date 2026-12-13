@@ -1,6 +1,11 @@
 import { cache } from 'react'
 import { CMS_VIDEO_ENTRIES, type CmsVideoEntry } from '@/lib/content/cms-videos'
+import { meaningForWord } from '@/lib/content/letter-words'
+import { findWordVideo, type WordVideoEntry } from '@/lib/content/word-videos'
+import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
+import { getDictionary } from '@/lib/i18n'
 import type { Locale } from '@/lib/i18n/config'
+import { format } from '@/lib/i18n/format'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, type Letter } from '@/lib/letters'
 import { B2_VIDEO_BASE_URL } from '@/lib/site'
@@ -10,6 +15,9 @@ const ALLOWED_EMBED_HOSTS = new Set([
   'www.youtube.com',
   'player.vimeo.com',
 ])
+
+const DIRECT_VIDEO_FILE = /\.(mp4|webm|m3u8|mov)(\?.*)?$/i
+const TRAILING_HASHTAGS = /(?:\s*#[A-Za-z0-9_]+)+\s*$/
 
 export type VideoEntry = CmsVideoEntry
 
@@ -137,4 +145,95 @@ export function b2VideoUrl(b2File: string | null | undefined): string | null {
 export function b2PosterUrl(b2Poster: string | null | undefined): string | null {
   if (!b2Poster) return null
   return `${B2_VIDEO_BASE_URL}/${b2Poster}`
+}
+
+/** Strip trailing social hashtags and extra whitespace from story/caption text. */
+export function cleanVideoTranscript(text: string): string {
+  return text.replace(TRAILING_HASHTAGS, '').trim()
+}
+
+function trimExcerpt(text: string, maxLength: number): string {
+  const normalized = text.replace(/\s+/g, ' ').trim()
+  if (normalized.length <= maxLength) return normalized
+  const slice = normalized.slice(0, maxLength)
+  const lastBreak = Math.max(
+    slice.lastIndexOf('。'),
+    slice.lastIndexOf('. '),
+    slice.lastIndexOf(' '),
+  )
+  const cut = lastBreak > maxLength * 0.5 ? slice.slice(0, lastBreak).trim() : slice.trim()
+  return `${cut.replace(/[，、,;:\s]+$/, '')}…`
+}
+
+/** Resolve playable media & thumbnail URLs for a word entry, matching the word page player. */
+export function resolveWordVideoMedia(entry: WordVideoEntry) {
+  const b2Url = b2VideoUrl(entry.b2File)
+  const posterUrl = b2PosterUrl(entry.b2Poster)
+  const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined)
+  const hasB2 = Boolean(b2Url && posterUrl)
+  const hasYt = Boolean(embedUrl && entry.thumbnailUrl)
+  return {
+    b2Url,
+    posterUrl,
+    embedUrl,
+    hasB2,
+    hasYt,
+    contentUrl: hasB2 ? (b2Url as string) : undefined,
+    playerEmbedUrl: !hasB2 && hasYt ? (embedUrl as string) : undefined,
+    thumbnailUrl: hasB2 ? (posterUrl as string) : (entry.thumbnailUrl ?? null),
+  }
+}
+
+/** Resolve localized word title, meaning and base description shared by word pages and video-sitemap. */
+export function resolveWordVideoMeta(entry: WordVideoEntry, locale: Locale) {
+  const { meta } = getDictionary(locale)
+  const displayWord = entry.word.charAt(0).toUpperCase() + entry.word.slice(1)
+  const rawMeaning = entry.meaning ?? meaningForWord(entry.word)
+  const meaning = rawMeaning && locale === 'zh-hant' ? toTraditional(rawMeaning) : rawMeaning
+  const vars = { word: displayWord, meaning: meaning ?? '', letter: entry.letter }
+  const title = meaning ? format(meta.word.title, vars) : format(meta.word.titleNoMeaning, vars)
+  const description = format(meta.word.description, vars)
+  return { displayWord, meaning, title, description }
+}
+
+/** Localized video-sitemap description aligned with the word page language and cleaned story excerpt. */
+export function wordVideoSitemapDescription(entry: WordVideoEntry, locale: Locale): string {
+  const { description } = resolveWordVideoMeta(entry, locale)
+  const localizedStory =
+    locale === 'en'
+      ? cleanVideoTranscript(entry.story)
+      : cleanVideoTranscript(zhForLocale(ZH_STORY[entry.word], locale) ?? '')
+  if (!localizedStory) return description
+  return trimExcerpt(`${description} ${localizedStory}`, 360)
+}
+
+/** Resolve playable media, thumbnail, uploadDate and localized title for a CMS video page & video-sitemap. */
+export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
+  const { videoUrl, thumbnail } = video.data
+  const copy = getVideoCopy(video, locale)
+  const embedUrl = youtubeEmbedUrl(videoUrl) ?? getEmbedUrl(videoUrl)
+  const directFileUrl = videoUrl && DIRECT_VIDEO_FILE.test(videoUrl) ? videoUrl : null
+  const wordVideo = findWordVideo(video.data.word)
+  const b2Url = b2VideoUrl(wordVideo?.b2File)
+  const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
+  const contentUrl = directFileUrl ?? b2Url ?? undefined
+  const playerEmbedUrl = embedUrl ?? undefined
+  const thumbnailUrl = thumbnail ?? b2Poster ?? wordVideo?.thumbnailUrl ?? null
+  const uploadDate = getVideoDate(video) ?? WORD_VIDEO_UPLOAD_DATE
+  const videoName = copy.meaning
+    ? `${copy.word}（${copy.meaning}）· ${copy.storyTitle}`
+    : `${copy.word} · ${copy.storyTitle}`
+  return {
+    copy,
+    wordVideo,
+    embedUrl,
+    b2Url,
+    b2Poster,
+    contentUrl,
+    playerEmbedUrl,
+    thumbnailUrl,
+    uploadDate,
+    videoName,
+    description: copy.summary ?? copy.storyTitle,
+  }
 }

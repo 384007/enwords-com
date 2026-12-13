@@ -170,6 +170,20 @@ export default async function WordsPage({ params }: WordsPageProps) {
           >
             {dict.pages.words.lettersLinkLabel}
           </Link>
+          {' · '}
+          <Link
+            href={localePath(locale, '/videos')}
+            className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {dict.nav.videos}
+          </Link>
+          {' · '}
+          <Link
+            href={localePath(locale, '/game')}
+            className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {dict.nav.game}
+          </Link>
         </p>
       </section>
 
@@ -242,7 +256,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
                               <span className="text-sm text-muted-foreground">{meaning}</span>
                             ) : null}
                             <span className="mt-1 text-sm font-semibold text-muted-foreground">
-                              {locale === 'en' ? 'Video coming soon' : '视频制作中'}
+                              {locale === 'en' ? 'Video coming soon' : locale === 'zh-hant' ? '影片製作中' : '视频制作中'}
                             </span>
                           </div>
                         )}

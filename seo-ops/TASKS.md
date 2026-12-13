@@ -1,7 +1,7 @@
 # EnWords GEO/SEO 下轮任务队列（TASKS）
 
 > 维护日期：`2026-12-13`
-> 轮次状态：`f66bd0b` + `082fd54` 已合入 `origin/main` 并上线；第二批工作区已完成 **I-07（10 篇睡前推理故事开放 `zh-hant`）** 与 **T-07 站内社媒链接对齐**（`sameAs`/页脚/联系页/`llms.txt`/`llms-full.txt` 100% 一致），未提交未部署待人工复核后统一构建、提交并部署。
+> 轮次状态：`212ce89` 已合入 `origin/main`；Batch 2 视频 GEO 工作区已完成 **T-04 站内部分（VideoObject 补全、video-sitemap 与词页/CMS 视频页一致性修复、词/播/视频页内链与可引用文本补强、`llms*.txt` 视频入口对齐）** 与 **T-12 模板层增量维护加固**，未提交未部署待审查者复核后统一构建、提交、部署并跑线下/线上验证与 IndexNow。
 > 分级标准：
 > - **优先级**：`P0`（阻塞/上线必验）→ `P1`（高价值枢纽与机器可读对齐）→ `P2`（实体、站外物料与证据胶囊深化）→ `P3`（长尾扩展与持续运营）
 > - **规模（SML）**：`S`（单点检查或小改 ≤3 文件）、`M`（跨模块联动或专项页）、`L`（批量生成/全站构建与多端验收）
@@ -23,7 +23,7 @@
 | T-01 | **P0** | **S** | **pending** | 人工评审与发布第二批工作区改动 | 检查工作区 `git diff`（10 篇睡前故事开放 `zh-hant`、`llms*.txt` 补齐 6 条官方社媒链接与繁体故事清单、`seo-ops/*`），确认后执行 `pnpm run build`、commit、push 与 Workers 部署 | `npx tsc --noEmit` 0 错误；`pnpm run build` 成功生成静态页且无路由冲突 |
 | T-02 | **P0** | **M** | **done** | 线上全量/核心页 SEO-GEO 巡检（`89a38ba`） | 已运行 `node scripts/seo-audit.mjs --limit 400 --concurrency 4`（加固 `MAX_RETRIES=2` 后）：抓取 `400/3,856`，`399` 页 `200`（1 条 `/zh-hant/letters/d` 冷缓存突发 `503`，单测 `200`） | `missingTitle=0`、`canonicalMismatch=0`、`hreflangNonReciprocal=0`、`videoSitemapIssues=0`、`llmsRedirectedLinks=0`；部署本轮改动后需再复验新 URL |
 | T-03 | **P0** | **S** | **done** | `preschool-english` 与 `/parents/*` 跳转护栏复核（`89a38ba`） | 复验 `/en/preschool-english`（200）、`how-many-english-words-per-day` / `english-songs-or-videos-for-kids` / `when-to-start-phonics` / `teach-english-alphabet-at-home`（均 200）、无前缀 308 及 `/zh/faq` 43 条站内链接（全部 200） | 全部 200 与 308 跳转符合预期；另顺手修复 `language-switcher.tsx` 对 `/zh/parents/teach-english-words` 切非 `zh` 时跳 404 的隐患 |
-| T-04 | **P0** | **S** | **pending** | 视频播放、`VideoObject` 与 IndexNow 推送 | 抽检含 B2 与 YouTube 链接的单词/视频页与 `/video-sitemap.xml`；部署本轮改动后按需执行 `scripts/submit-indexnow.mjs` 提交新增 URL | 页面无控制台/结构化数据错误；`video-sitemap.xml` 无 `player_loc == loc`；未触碰 R2 迁移 |
+| T-04 | **P0** | **S** | **pending** | 视频播放、`VideoObject` 与 IndexNow 推送 | 站内已完成：`lib/seo/schema.ts` `videoObjectNode` 补全 `url`/`mainEntityOfPage`/`isAccessibleForFree`/`publisher` 与可选 `duration`；`lib/videos.ts` 统一词/CMS 视频媒体与三语标题/摘要解析；`app/video-sitemap.xml/route.ts` 补齐 5 个 B2 兜底 CMS 视频页、三语词页标题/描述对齐并严守 `player_loc != loc`；`words/[word]`、`videos/[slug]`、`videos`、`play/[slug]`、`words` 补强内链与可引用文本；`llms*.txt` 同步视频入口。待部署后抽检线上与执行 `scripts/submit-indexnow.mjs` | `npx tsc --noEmit` 0 错误；页面无控制台/结构化数据错误；`video-sitemap.xml` 无 `player_loc == loc` 且与词/视频页一致；未触碰 R2 迁移 |
 | T-05 | **P1** | **M** | **done** | 组织 Schema 与新增问答 `FAQPage` 线上验证（`89a38ba`） | 抓取 `/en`、`/zh`、`/zh-hant` 首页及 `89a38ba` 新上线家长问答页内联 JSON-LD | 三语首页 `EducationalOrganization` 含 `sameAs`（与页脚 6 链接 100% 一致）、`knowsAbout` 与 `knowsLanguage`；4 条新家长问答页含 `FAQPage`（5 问） |
 | T-06 | **P1** | **M** | **done** | `llms.txt` / `llms-full.txt` 与证据胶囊一致性复核（`89a38ba`） | 对照 `seo-ops/evidence-capsules.json` 复查线上 `llms.txt`（29,725B）与 `llms-full.txt`（109,762B） | 口径一致（免费、无广告、免注册、三语、3–6/2–6 岁、单词视频“几百支还在增加”、AI 披露）；胶囊 `cap-04` 已同步本轮 `/parents/[question]` 三语扩展 |
 | T-07 | **P2** | **S** | **pending** | 官方社媒实体对齐（站内已对齐，站外简介待核） | 站内已完成：核对 `lib/site.ts` `SOCIAL_LINKS`、`EducationalOrganization.sameAs`（`lib/seo/schema.ts`）、页脚（`site-footer.tsx`）与联系页（`contact/page.tsx`）6 条链接一致，并在 `app/llms.txt/route.ts` 与 `app/llms-full.txt/route.ts` 补齐全部 6 条官方社媒链接；站外部分待核对 6 个平台公开简介是否指向 `https://enwords.com` | 站内 `sameAs`/页脚/联系页/`llms*.txt` 100% 一致；各外部平台可见简介指向 `https://enwords.com` 后可转 `done` |
@@ -31,7 +31,7 @@
 | T-09 | **P2** | **M** | **pending** | 站外事实卡片分发执行（`sui1`/`sui2`/`sui3`） | 基于 `seo-ops/offpage-fact-sheets/` 人工改写并分线发布 | 严格遵守不买链、不换链、不索要 `dofollow`、不编造“我家孩子”与研究数据、保留 `AI-assisted` 披露 |
 | T-10 | **P3** | **S** | **pending** | `keyword-map.csv` 蚕食对追踪（只观察不删页） | 上线后结合 Search Console 数据复盘 `[疑似蚕食对]` 与 `/words/` vs `/play/` 表现 | 若同意图词互抢展示，仅通过内链锚文本与定位分化汇聚，不删 `preschool-english` 或已有支援页 |
 | T-11 | **P3** | **L** | **done** | 家长问答跨语种扩展落地（补齐 `/zh/parents/[question]`） | 评估后优先落地家长问答 `zh` 版（保留 `/zh/parents/teach-english-words` 静态路由不变）：更新 `parents/[question]/page.tsx`、`parents/page.tsx`、`faq/page.tsx`、`language-switcher.tsx`、`sitemap.ts`、`llms.txt`、`llms-full.txt`、`evidence-capsules.json` 与 `keyword-map.csv`；10 篇 `zh` 睡前故事后续已由 `I-07` 落地开放 `zh-hant` | `npx tsc --noEmit` 0 错误；三语 URL 与 hreflang 不破坏已有结构；繁中固定「學英文」「單字」「影片」 |
-| T-12 | **P3** | **M** | **pending** | 单词视频与游戏词库增量发布维护 | 后续新增单词视频或小游戏词条时，按现有脚本重新生成数据并更新胶囊日期 | 对外文案保持“几百支、还在不断增加”；`evidence-capsules.json` 与 `STATE.md` 更新核验日期 |
+| T-12 | **P3** | **M** | **pending** | 单词视频与游戏词库增量发布维护 | 模板与机器可读层已加固（`lib/videos.ts` 统一复用生成模块自动映射词页/视频页/video-sitemap，`llms*.txt` 同步 `/words/<word>` 入口，未手改生成文件）；后续新增单词视频或小游戏词条时，按现有脚本重新生成数据并更新胶囊日期 | 对外文案保持“几百支、还在不断增加”；`evidence-capsules.json` 与 `STATE.md` 更新核验日期 |
 
 ---
 

@@ -77,15 +77,20 @@ export function hasWordPage(word: string): boolean {
   return findWordVideo(word) !== undefined
 }
 
-const ZH_BY_WORD = new Map<string, string>(
+const ROW_BY_WORD = new Map<string, LetterWordRow>(
   Object.values(WORDS_BY_LETTER)
     .flat()
-    .map((row) => [row.word.toLowerCase(), row.zh]),
+    .map((row) => [row.word.toLowerCase(), row]),
 )
+
+/** Look up a word row (IPA, Simplified Chinese gloss, example, theme) by slug. */
+export function findLetterWord(word: string): LetterWordRow | undefined {
+  return ROW_BY_WORD.get(word.toLowerCase())
+}
 
 /** Simplified Chinese gloss from the letter-word bank, or null when missing. */
 export function meaningForWord(word: string): string | null {
-  return ZH_BY_WORD.get(word.toLowerCase()) ?? null
+  return findLetterWord(word)?.zh ?? null
 }
 
 /**

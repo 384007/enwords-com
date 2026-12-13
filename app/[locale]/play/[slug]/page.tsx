@@ -148,8 +148,10 @@ const COPY = {
     letterPage: (w: PlayWord) => `All letter ${w.letter} words`,
     nextGame: (w: PlayWord) => `Next word game: ${w.word}`,
     allGames: 'All word games',
+    allVideos: 'All word videos',
     moreLetter: (w: PlayWord) => `More letter ${w.letter} word games`,
     watchTitle: (w: PlayWord) => `Watch the "${w.word}" ABC video`,
+    videoPageCta: (w: PlayWord) => `Watch the "${w.word}" short video & read the story on EnWords`,
     aiNote:
       'This game page is AI-assisted content, labelled as AI-generated where platforms provide that label, and checked by a person. No ads, no sign-up, no tracking; progress stays on your device.',
   },
@@ -236,8 +238,10 @@ const COPY = {
     letterPage: (w: PlayWord) => `字母 ${w.letter} 的全部单词`,
     nextGame: (w: PlayWord) => `下一个单词游戏：${w.word}`,
     allGames: '全部单词游戏',
+    allVideos: '全部单词视频',
     moreLetter: (w: PlayWord) => `更多字母 ${w.letter} 的单词游戏`,
     watchTitle: (w: PlayWord) => `看 ${w.word} 的 ABC 视频`,
+    videoPageCta: (w: PlayWord) => `在 EnWords 观看 ${w.word} 单词短视频与文字稿`,
     aiNote:
       '本游戏页为 AI 辅助生成内容，发布时按平台规则标注 AI 生成内容，并经人工核对。没有广告、不用注册、没有追踪；进度只存在你的设备上。',
   },
@@ -418,10 +422,17 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
         {word.rhymes.length > 0 ? (
           <p className="mt-3 leading-8 text-muted-foreground">{t(copy.rhymes(displayWord))}</p>
         ) : null}
-        {watchLinks.length > 0 ? (
+        {word.hasVideoPage || watchLinks.length > 0 ? (
           <>
             <h3 className="mt-8 text-lg font-bold">{t(copy.watchTitle(displayWord))}</h3>
             <ul className="mt-3 flex flex-wrap gap-2">
+              {word.hasVideoPage ? (
+                <li>
+                  <Link href={localePath(locale, `/words/${word.slug}`)} className={chipClass}>
+                    ▶ {t(copy.videoPageCta(displayWord))}
+                  </Link>
+                </li>
+              ) : null}
               {watchLinks.map((link) => (
                 <li key={link.label}>
                   <a href={link.url} target="_blank" rel="noopener noreferrer" className={chipClass}>
@@ -473,6 +484,11 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           <li>
             <Link href={localePath(locale, '/game')} className={chipClass}>
               🗺️ {t(copy.allGames)}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/words')} className={chipClass}>
+              🎬 {t(copy.allVideos)}
             </Link>
           </li>
         </ul>

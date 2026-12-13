@@ -112,8 +112,8 @@ const CORE_ENGLISH_LINKS: readonly LinkItem[] = [
   { label: 'Parent guides', path: '/parents', note: 'Answers to common parent questions about learning English.' },
   { label: 'Parent FAQ', path: '/faq', note: 'Ten most-asked parent questions answered for ages 2 to 6.' },
   { label: 'First 300 English words for kids by theme', path: '/first-300-english-words', note: 'The first 300 English words for ages 2 to 6 grouped by theme, each linking to pronunciation and video.' },
-  { label: 'Word videos', path: '/words', note: 'Word index with transcripts and word lists by letter and theme.' },
-  { label: 'All videos', path: '/videos', note: 'Every published ABC video, one letter, one word and one story each.' },
+  { label: 'Word videos', path: '/words', note: 'Word video index by letter and theme: hundreds of per-word video pages at /words/<word> (e.g. /words/apple, still growing) with IPA, examples, transcripts and word stories.' },
+  { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), linking to hundreds of short A–Z word videos at /words/<word> (still growing).' },
   { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
 ]
 
@@ -146,8 +146,8 @@ const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '家长指南', path: '/parents', note: '家长常问的英语启蒙问题。' },
   { label: '小孩学英文常见问题', path: '/faq', note: '10 个家长最高频问题一次说清，适合 2–6 岁家庭。' },
   { label: '儿童英文 300 词清单', path: '/first-300-english-words', note: '2–6 岁首批高频词按主题分组、按顺序学。' },
-  { label: '小孩必学基础英文单词总表', path: '/words', note: '按字母和主题列出的基础英文单词总表，配音标、中文意思和例句。' },
-  { label: '全部视频', path: '/videos', note: '全部已发布视频：每支教一个字母、一个单词和一个小故事。' },
+  { label: '小孩必学基础英文单词总表', path: '/words', note: '单词视频与总表：按字母和主题列出几百个基础英文单词（还在不断增加），每词独立页 /words/<word>（如 /words/apple）配短视频、音标、中文意思、例句和文字稿。' },
+  { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
   { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
 ]
 
@@ -356,6 +356,7 @@ export function GET() {
     '',
     'Note: Theme titles and sample words from the starter list are shown below (visit the page URLs above for the full themed word lists and per-word audio/games; total videos and words across EnWords number in the hundreds and are still growing).',
     '说明：以下仅列主题名称与代表例词（完整词表、发音与小游戏请访问上方页面；站内视频与单词总数为几百支、还在不断增加）。',
+    `Per-word video & transcript pattern: https://enwords.com/<locale>/words/<word> (e.g. ${absoluteUrl('/en/words/apple')}, ${absoluteUrl('/zh/words/apple')}, ${absoluteUrl('/zh-hant/words/apple')}) | Per-word games: https://enwords.com/<locale>/play/<word> | Video sitemap: ${absoluteUrl('/video-sitemap.xml')}`,
     '',
     ...FIRST_300_GROUPS.flatMap(formatThemeGroup),
     '## 5. Letters A–Z: Names, Sounds and Example Words / 字母 A–Z 发音与例词表',

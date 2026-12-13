@@ -228,6 +228,8 @@ type VideoObjectInput = {
   contentUrl?: string
   /** Real publication date only; omitted when unknown, never guessed. */
   uploadDate?: string
+  /** Real ISO 8601 duration (e.g. PT15S) only; omitted when unknown, never guessed. */
+  duration?: string
   /** Appended to the node id so a page can carry several VideoObjects. */
   idSuffix?: string
 }
@@ -242,18 +244,25 @@ export function videoObjectNode({
   thumbnailUrl,
   contentUrl,
   uploadDate,
+  duration,
   idSuffix,
 }: VideoObjectInput) {
+  const url = pageUrl(locale, path)
   return {
     '@type': 'VideoObject',
-    '@id': `${pageUrl(locale, path)}#video${idSuffix ?? ''}`,
+    '@id': `${url}#video${idSuffix ?? ''}`,
+    url,
     name,
     description,
     ...(embedUrl ? { embedUrl } : {}),
     ...(contentUrl ? { contentUrl } : {}),
-    transcript,
+    ...(transcript ? { transcript } : {}),
     thumbnailUrl,
     ...(uploadDate ? { uploadDate } : {}),
+    ...(duration ? { duration } : {}),
     inLanguage: LOCALE_META[locale].htmlLang,
+    isAccessibleForFree: true,
+    publisher: { '@id': ORGANIZATION_ID },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
   }
 }

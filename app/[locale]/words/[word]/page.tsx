@@ -3,18 +3,25 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
 import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
-import { meaningForWord } from '@/lib/content/letter-words'
-import { WORD_VIDEO_SLUGS, findWordVideo } from '@/lib/content/word-videos'
+import { findLetterWord } from '@/lib/content/letter-words'
+import { WORD_VIDEO_SLUGS, findWordVideo, wordVideosByLetter } from '@/lib/content/word-videos'
 import { findPlayWord } from '@/lib/content/play-words'
+import { QUALIFYING_THEMES, themeLabel } from '@/lib/content/word-themes'
 import wordImages from '@/lib/content/word-images.json'
-import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
+import { ZH_EXAMPLE, ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { CHINESE_LOCALES, localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getPublishedVideoBySlug, youtubeEmbedUrl } from '@/lib/videos'
+import {
+  WORD_VIDEO_UPLOAD_DATE,
+  cleanVideoTranscript,
+  getPublishedVideoBySlug,
+  resolveWordVideoMedia,
+  resolveWordVideoMeta,
+} from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -35,6 +42,14 @@ function localizeText(text: string | null, locale: string) {
   return toTraditional(text)
 }
 
+function neighborWords(letter: string, currentWord: string, limit = 6) {
+  const list = wordVideosByLetter(letter)
+  if (list.length <= 1) return []
+  const idx = list.findIndex((item) => item.word === currentWord)
+  const ordered = idx >= 0 ? [...list.slice(idx + 1), ...list.slice(0, idx)] : list
+  return ordered.filter((item) => item.word !== currentWord).slice(0, limit)
+}
+
 async function loadWord(params: WordPageProps['params']) {
   const locale = await resolveLocale(params)
   const { word } = await params
@@ -45,39 +60,41 @@ async function loadWord(params: WordPageProps['params']) {
 
 export async function generateMetadata({ params }: WordPageProps): Promise<Metadata> {
   const { locale, entry } = await loadWord(params)
-  const { meta } = getDictionary(locale)
-  const rawMeaning = entry.meaning ?? meaningForWord(entry.word)
-  const meaning = localizeText(rawMeaning, locale)
-  const vars = { word: capitalize(entry.word), meaning: meaning ?? '', letter: entry.letter }
-  const title = meaning ? format(meta.word.title, vars) : format(meta.word.titleNoMeaning, vars)
+  const { title, description } = resolveWordVideoMeta(entry, locale)
 
   return buildPageMetadata({
     locale,
     path: `/words/${entry.word}`,
     title,
-    description: format(meta.word.description, vars),
+    description,
   })
 }
 
 export default async function WordPage({ params }: WordPageProps) {
   const { locale, entry } = await loadWord(params)
   const dict = getDictionary(locale)
-  const { pages, meta, nav, common } = dict
-  const rawMeaning = entry.meaning ?? meaningForWord(entry.word)
-  const meaning = localizeText(rawMeaning, locale)
-  const story = localizeText(entry.story, locale)
-  const displayWord = capitalize(entry.word)
-  const vars = { word: displayWord, meaning: meaning ?? '', letter: entry.letter }
-  const title = meaning ? format(meta.word.title, vars) : format(meta.word.titleNoMeaning, vars)
-  const description = format(meta.word.description, vars)
-  const b2Url = b2VideoUrl(entry.b2File)
-  const posterUrl = b2PosterUrl(entry.b2Poster)
-  const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined)
+  const { pages, nav, common } = dict
+  const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
+  const { displayWord, meaning, title, description } = resolveWordVideoMeta(entry, locale)
+  const media = resolveWordVideoMedia(entry)
+  const wordRow = findLetterWord(entry.word)
+  const playWord = findPlayWord(entry.word)
+  const ipa = wordRow?.ipa ?? playWord?.ipa ?? null
+  const exampleEn = wordRow?.example ?? playWord?.exampleEn ?? null
+  const exampleZh = zhForLocale(ZH_EXAMPLE[entry.word], locale)
+  const phonics = playWord?.phonics ?? null
+  const rhymes = playWord?.rhymes ?? []
+  const theme =
+    wordRow?.theme && (QUALIFYING_THEMES as readonly string[]).includes(wordRow.theme)
+      ? wordRow.theme
+      : null
+
+  const cleanedEnglishStory = cleanVideoTranscript(entry.story)
+  const story = localizeText(cleanedEnglishStory, locale)
   const pagePath = `/words/${entry.word}`
   const storyParas = story ? story.split(/\n\s*\n/).filter(Boolean) : []
-  const firstParagraph = storyParas[0] ?? ''
   const storyZh = zhForLocale(ZH_STORY[entry.word], locale)
-  const storyZhParas = storyZh ? storyZh.split(/\n\s*\n/).filter(Boolean) : []
+  const storyZhParas = storyZh ? cleanVideoTranscript(storyZh).split(/\n\s*\n/).filter(Boolean) : []
   const watchLinks = [
     entry.youtubeUrl ? { label: 'YouTube', url: entry.youtubeUrl } : null,
     entry.instagramUrl ? { label: 'Instagram', url: entry.instagramUrl } : null,
@@ -85,6 +102,18 @@ export default async function WordPage({ params }: WordPageProps) {
   ].filter((link): link is { label: string; url: string } => link !== null)
   const cmsVideo = await getPublishedVideoBySlug(`${entry.letter.toLowerCase()}-${entry.word}`)
   const relatedStories = CHINESE_LOCALES.includes(locale) ? storiesForWord(entry.word) : []
+  const siblingWords = neighborWords(entry.letter, entry.word)
+  const hasVideoNode = (media.hasB2 || media.hasYt) && Boolean(media.thumbnailUrl)
+
+  const summaryLine =
+    locale === 'en'
+      ? `"${displayWord}"${ipa ? ` (${ipa})` : ''} is a letter ${entry.letter} English word for ages 2–6.${exampleEn ? ` Example: "${exampleEn}"` : ''} Watch the free short ABC story video below, read along with the transcript, or practise in the listening game.`
+      : t(
+          `「${displayWord}」${ipa ? `（${ipa}）` : ''}是字母 ${entry.letter} 的幼儿英语启蒙单词${meaning ? `，中文意思是「${meaning}」` : ''}，适合 2–6 岁家庭共学。${exampleEn ? `例句：「${exampleEn}」${exampleZh ? `（${exampleZh}）` : ''}` : ''}可在下方免费观看单词短视频、跟读文字稿或进入听音小游戏。`,
+        )
+
+  const chipClass =
+    'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
@@ -107,16 +136,17 @@ export default async function WordPage({ params }: WordPageProps) {
               description,
               learningResourceType: 'Video',
             }),
-            ...(b2Url && posterUrl
+            ...(hasVideoNode
               ? [
                   videoObjectNode({
                     locale,
                     path: pagePath,
-                    name: locale === 'en' ? displayWord : meaning ? `${displayWord}（${meaning}）` : displayWord,
+                    name: title,
                     description,
-                    contentUrl: b2Url,
-                    transcript: firstParagraph,
-                    thumbnailUrl: posterUrl,
+                    contentUrl: media.contentUrl,
+                    embedUrl: media.playerEmbedUrl,
+                    transcript: cleanedEnglishStory,
+                    thumbnailUrl: media.thumbnailUrl as string,
                     uploadDate: WORD_VIDEO_UPLOAD_DATE,
                     idSuffix: `-${entry.word}`,
                   }),
@@ -139,33 +169,45 @@ export default async function WordPage({ params }: WordPageProps) {
         >
           {format(pages.word.backToLetter, { letter: entry.letter })}
         </Link>
+        {theme ? (
+          <Link
+            href={localePath(locale, `/words/${theme}`)}
+            className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {themeLabel(theme, locale)}
+          </Link>
+        ) : null}
       </nav>
 
-      <header className="mt-8 flex items-center gap-6">
-        {(wordImages as Record<string, string>)[entry.word] ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={(wordImages as Record<string, string>)[entry.word]}
-            alt={displayWord}
-            width={512}
-            height={512}
-            className="size-24 shrink-0 object-contain sm:size-32"
-          />
-        ) : (
-          <span
-            aria-hidden="true"
-            className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
-          >
-            {findPlayWord(entry.word)?.emoji ?? entry.letter}
-          </span>
-        )}
-        <div>
-          <p className="text-sm font-semibold text-accent">
-            {pages.word.eyebrow} · {entry.letter}
-          </p>
-          <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
-          {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
+      <header className="mt-8">
+        <div className="flex items-center gap-6">
+          {(wordImages as Record<string, string>)[entry.word] ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={(wordImages as Record<string, string>)[entry.word]}
+              alt={displayWord}
+              width={512}
+              height={512}
+              className="size-24 shrink-0 object-contain sm:size-32"
+            />
+          ) : (
+            <span
+              aria-hidden="true"
+              className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
+            >
+              {playWord?.emoji ?? entry.letter}
+            </span>
+          )}
+          <div>
+            <p className="text-sm font-semibold text-accent">
+              {pages.word.eyebrow} · {entry.letter}
+              {ipa ? ` · ${ipa}` : ''}
+            </p>
+            <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
+            {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
+          </div>
         </div>
+        <p className="mt-6 text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
       </header>
 
       <section aria-labelledby="word-video-title" className="mt-12">
@@ -173,19 +215,19 @@ export default async function WordPage({ params }: WordPageProps) {
           {pages.word.videoHeading}
         </h2>
         <div className="mt-4">
-          {b2Url ? (
+          {media.b2Url ? (
             <video
-              src={b2Url}
-              poster={posterUrl ?? undefined}
+              src={media.b2Url}
+              poster={media.posterUrl ?? undefined}
               title={format(pages.video.iframeTitle, { word: displayWord })}
               className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
               controls
               playsInline
               preload="metadata"
             />
-          ) : embedUrl ? (
+          ) : media.embedUrl ? (
             <iframe
-              src={embedUrl}
+              src={media.embedUrl}
               title={format(pages.video.iframeTitle, { word: displayWord })}
               className="aspect-video w-full rounded-3xl border border-border"
               sandbox="allow-scripts allow-same-origin allow-presentation"
@@ -196,29 +238,38 @@ export default async function WordPage({ params }: WordPageProps) {
             />
           ) : null}
         </div>
-        <div className="mt-4">
-          <h3 className="text-base font-semibold">{pages.word.watchHeading}</h3>
-          <ul className="mt-3 flex flex-col gap-2">
-            {watchLinks.map((link) => (
-              <li key={link.label}>
-                <a
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block rounded-xl border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                >
-                  {link.label} ↗
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
+        {(media.b2Url || media.embedUrl) && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            {locale === 'en'
+              ? 'Free short ABC word video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+              : t('免费 ABC 单词短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
+          </p>
+        )}
+        {watchLinks.length > 0 ? (
+          <div className="mt-4">
+            <h3 className="text-base font-semibold">{pages.word.watchHeading}</h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {watchLinks.map((link) => (
+                <li key={link.label}>
+                  <a
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block rounded-xl border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  >
+                    {link.label} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
         <p className="mt-6">
           <Link
             href={localePath(locale, `/play/${entry.word}`)}
             className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : locale === 'zh-hant' ? `玩 ${displayWord} 聽音點選小遊戲` : `玩 ${displayWord} 听音点选小游戏`}
+            🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : t(`玩 ${displayWord} 听音点选小游戏`)}
           </Link>
         </p>
         {cmsVideo ? (
@@ -233,24 +284,71 @@ export default async function WordPage({ params }: WordPageProps) {
         ) : null}
       </section>
 
+      {ipa || exampleEn || phonics || rhymes.length > 0 ? (
+        <section aria-labelledby="word-facts-title" className="mt-12">
+          <h2 id="word-facts-title" className="text-xl font-bold">
+            {locale === 'en' ? `Pronunciation & example for "${displayWord}"` : t(`${displayWord} 发音与例句`)}
+          </h2>
+          <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+            {ipa ? (
+              <div className="rounded-3xl border border-border bg-card p-5">
+                <dt className="text-sm font-semibold text-muted-foreground">
+                  {locale === 'en' ? 'Pronunciation (IPA)' : t('发音（音标）')}
+                </dt>
+                <dd className="mt-1 text-xl font-bold">{ipa}</dd>
+              </div>
+            ) : null}
+            {phonics ? (
+              <div className="rounded-3xl border border-border bg-card p-5">
+                <dt className="text-sm font-semibold text-muted-foreground">
+                  {locale === 'en' ? 'Phonics chunks' : t('自然拼读拆分')}
+                </dt>
+                <dd className="mt-1 text-xl font-bold">{phonics}</dd>
+              </div>
+            ) : null}
+          </dl>
+          {exampleEn ? (
+            <div className="mt-4 rounded-3xl border border-border bg-card p-6">
+              <p className="text-sm font-semibold text-muted-foreground">
+                {locale === 'en' ? 'Example sentence' : t('例句')}
+              </p>
+              <p className="mt-2 text-xl font-semibold">{exampleEn}</p>
+              {exampleZh ? <p className="mt-2 text-muted-foreground">{exampleZh}</p> : null}
+            </div>
+          ) : null}
+          {rhymes.length > 0 ? (
+            <p className="mt-4 text-sm text-muted-foreground">
+              {locale === 'en' ? `Rhyming words: ${rhymes.join(', ')}` : t(`押韵词：${rhymes.join('、')}`)}
+            </p>
+          ) : null}
+        </section>
+      ) : null}
+
       <section aria-labelledby="word-story-title" className="mt-12">
         <h2 id="word-story-title" className="text-xl font-bold">
           {pages.word.storyHeading}
         </h2>
         {storyParas.length > 0 ? (
-          <div className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground">
-            {storyParas.map((para) => (
-              <p key={para.slice(0, 32)}>{para}</p>
-            ))}
-            {storyZhParas.length > 0 ? (
-              <>
-                <hr className="border-border" />
-                {storyZhParas.map((para, i) => (
-                  <p key={`zh-${i}`}>{para}</p>
-                ))}
-              </>
-            ) : null}
-          </div>
+          <>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {locale === 'en'
+                ? 'Spoken story transcript for the short video above — read along out loud with your child.'
+                : t('以下为上方单词短视频配音文字稿，家长可陪孩子一边看视频一边指认跟读。')}
+            </p>
+            <div className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground">
+              {storyParas.map((para) => (
+                <p key={para.slice(0, 32)}>{para}</p>
+              ))}
+              {storyZhParas.length > 0 ? (
+                <>
+                  <hr className="border-border" />
+                  {storyZhParas.map((para, i) => (
+                    <p key={`zh-${i}`}>{para}</p>
+                  ))}
+                </>
+              ) : null}
+            </div>
+          </>
         ) : (
           <p className="mt-4 leading-7 text-muted-foreground">{pages.word.noStory}</p>
         )}
@@ -277,6 +375,63 @@ export default async function WordPage({ params }: WordPageProps) {
           </ul>
         </section>
       ) : null}
+
+      <nav aria-labelledby="word-keep-title" className="mt-12 border-t border-border pt-8">
+        <h2 id="word-keep-title" className="text-xl font-bold">
+          {locale === 'en' ? 'Keep learning on EnWords' : t('继续学习')}
+        </h2>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          <li>
+            <Link href={localePath(locale, `/letters/${entry.letter.toLowerCase()}`)} className={chipClass}>
+              {format(pages.word.backToLetter, { letter: entry.letter })}
+            </Link>
+          </li>
+          {theme ? (
+            <li>
+              <Link href={localePath(locale, `/words/${theme}`)} className={chipClass}>
+                {themeLabel(theme, locale)}
+              </Link>
+            </li>
+          ) : null}
+          <li>
+            <Link href={localePath(locale, '/words')} className={chipClass}>
+              {pages.word.backToWords}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/videos')} className={chipClass}>
+              {locale === 'en' ? 'All ABC videos' : t('全部视频')}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/game')} className={chipClass}>
+              {locale === 'en' ? 'All word games' : t('全部单词小游戏')}
+            </Link>
+          </li>
+        </ul>
+        {siblingWords.length > 0 ? (
+          <>
+            <h3 className="mt-6 text-base font-bold">
+              {locale === 'en'
+                ? `More letter ${entry.letter} word videos`
+                : t(`更多字母 ${entry.letter} 单词视频`)}
+            </h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {siblingWords.map((item) => {
+                const itemMeaning = localizeText(item.meaning ?? findLetterWord(item.word)?.zh ?? null, locale)
+                return (
+                  <li key={item.word}>
+                    <Link href={localePath(locale, `/words/${item.word}`)} className={chipClass}>
+                      {capitalize(item.word)}
+                      {locale !== 'en' && itemMeaning ? `（${itemMeaning}）` : ''}
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </>
+        ) : null}
+      </nav>
     </article>
   )
 }

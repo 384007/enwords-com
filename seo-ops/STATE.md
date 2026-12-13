@@ -1,13 +1,15 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> 本轮记录：日期 `2026-12-13`（第二批），在已上线 `f66bd0b` + `082fd54` 基线上完成：**10 篇中文睡前推理故事开放 `zh-hant`（繁体中文）页面**（复用 `OpenCC` 繁化管线 + 故事层台湾用词/链接对齐，含 `sitemap` / `llms*.txt` / `hreflang` / 双向内链 / `LearningResource`），以及 **T-07 站内可做部分**（核对并补齐 `sameAs` / 页脚 / 联系页 / `llms*.txt` 6 条官方社媒链接一致性），未提交未部署待人工复核。
+> 本轮记录：日期 `2026-12-13`（Batch 2 视频 GEO），在 `origin/main`（`212ce89`，含此前已合入的 `16f4b8f` `zh-hant` 睡前故事与 `llms*.txt` 社媒对齐、`1acd76e`、`212ce89` 词图等）基线上完成：**T-04 站内模板层 VideoObject / video-sitemap / 视频页与词页一致性修复**，以及 **T-12 视频增量维护的模板与机器可读入口加固**，未提交未部署待审查者复核。
 > 更新日期：`2026-12-13`
-> 线上基线：已合入 `origin/main` 并部署上线（`f66bd0b` 含 T-11 `/zh/parents/[question]` 扩展与新 2 篇家长问答；`082fd54` 同步构建词库生成文件）。
-> 索引提交：IndexNow 已提交 **12 条** URL（`f66bd0b` 及本批新增 10 条 `/zh-hant/stories/*-mystery` 待部署后增量推送）。
+> 线上基线：已合入 `origin/main`（`212ce89`）。
+> 索引提交：IndexNow 此前已提交 **12 条** URL；待审查并部署本批改动后按需执行 `node scripts/submit-indexnow.mjs` 提交新增/更新 URL。
 > 工作区状态：当前工作区未提交/未部署改动包括：
-> - 10 篇睡前推理故事开放 `zh-hant` 页面与模板/内链/语言切换同步（[lib/content/bedtime-stories.ts](../lib/content/bedtime-stories.ts)、[components/guide-article.tsx](../components/guide-article.tsx)、[components/language-switcher.tsx](../components/language-switcher.tsx)、[app/[locale]/stories/page.tsx](../app/[locale]/stories/page.tsx)、[app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)、10 篇 [app/[locale]/stories/*/page.tsx](../app/[locale]/stories/)、[app/sitemap.ts](../app/sitemap.ts)）
-> - T-07 站内社媒链接对齐 + 故事 `zh-hant` 清单同步至机器可读入口（[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)）
-> - 运营文档同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)、[SITE_MAP.md](./SITE_MAP.md)、[brand-facts.md](./brand-facts.md)、[evidence-capsules.json](./evidence-capsules.json)、[keyword-map.csv](./keyword-map.csv)）；**未执行 `git commit` / `git push` / 部署**。
+> - Schema 与视频共享解析层（[lib/seo/schema.ts](../lib/seo/schema.ts) 为 `videoObjectNode` 补全 `url`、`mainEntityOfPage`、`isAccessibleForFree`、`publisher` 及可选 `duration` 字段与空 `transcript` 守卫，未编造任何时长；[lib/content/letter-words/index.ts](../lib/content/letter-words/index.ts) 新增 `findLetterWord`；[lib/videos.ts](../lib/videos.ts) 新增 `cleanVideoTranscript`、`resolveWordVideoMedia`、`resolveWordVideoMeta`、`wordVideoSitemapDescription`、`resolveCmsVideoMedia` 单一数据源解析）
+> - Video Sitemap 一致性修复（[app/video-sitemap.xml/route.ts](../app/video-sitemap.xml/route.ts) 对齐词页三语标题/本地化摘要、纳入有 B2 兜底的 5 支 CMS 视频页、统一使用 `youtube-nocookie.com/embed` 作为 `player_loc` 并严守 `player_loc != loc` 且保留 `+08:00` 时区）
+> - 词页 / 播放页 / 视频页内链与可引用文本补强（[app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)、[app/[locale]/videos/[slug]/page.tsx](../app/[locale]/videos/[slug]/page.tsx)、[app/[locale]/videos/page.tsx](../app/[locale]/videos/page.tsx)、[app/[locale]/play/[slug]/page.tsx](../app/[locale]/play/[slug]/page.tsx)、[app/[locale]/words/page.tsx](../app/[locale]/words/page.tsx)）：补全音标/自然拼读/例句/主题内链/同字母邻词互链/文字稿去 `#` 标签与 `zh-hant` 术语对齐，文案坚持“几百支、还在不断增加”
+> - 机器可读视频入口一致性同步（[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)）
+> - 运营文档同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**，`npx tsc --noEmit` 0 错误。
 
 ---
 
@@ -77,9 +79,9 @@
   - `/en`、`/zh`、`/zh-hant` 首页 `EducationalOrganization.sameAs`（6 条）与页脚链接 100% 一致；`when-to-start-phonics` 与 `teach-english-alphabet-at-home` 含 `FAQPage`（5 问，含 H1 直答+4 FAQ）；`llms.txt`（29,725B）与 `llms-full.txt`（109,762B）口径与 [evidence-capsules.json](./evidence-capsules.json) 一致。
 
 1. **P0 · 工作区评审、构建部署与增量 IndexNow**：
-   - 人工复核本批工作区改动（10 篇睡前推理故事开放 `zh-hant`、`llms*.txt` 补齐 6 条官方社媒链接与繁体故事清单、`seo-ops/*`），确认后执行 `pnpm run build`、`git commit`、`git push` 与 `pnpm run deploy`，部署后对新上线 `/zh-hant/stories/*-mystery` 与 `/zh/parents/*` 等 URL 做 `200` / `hreflang` / `LearningResource` 复验并按需推送 IndexNow。
-2. **P0 · T-04 视频播放、VideoObject 与全量复检**：
-   - 抽检含 B2 与 YouTube 链接的单词/视频页与 `/video-sitemap.xml`，必要时跑 `--full` 巡检。
+   - 审查者复核 Batch 2 视频 GEO 工作区改动（`lib/seo/schema.ts`、`lib/videos.ts`、`lib/content/letter-words/index.ts`、`app/video-sitemap.xml/route.ts`、`words/[word]`、`videos/[slug]`、`videos`、`play/[slug]`、`words`、`llms*.txt`、`seo-ops/*`），确认后执行 `pnpm run build`、`git commit`、`git push` 与 `pnpm run deploy`，部署后对新上线与改动 URL 做 `200` / `VideoObject` / `/video-sitemap.xml` 复验并按需执行 `node scripts/submit-indexnow.mjs`。
+2. **P0 · T-04 视频播放、VideoObject 与全量复检（站内代码已完成，待部署后复验与 IndexNow）**：
+   - 站内已补齐 `VideoObject`（`publisher`、`isAccessibleForFree`、`url`、`mainEntityOfPage`、真实可用 `embedUrl`/`contentUrl` 及清洗后的完整 `transcript`）、`video-sitemap.xml` 与词页/CMS 视频页一致性及 B2 兜底入库；部署后抽检含 B2 与 YouTube 链接的单词/视频页与 `/video-sitemap.xml`（含 `--full` 巡检）并推送 IndexNow。
 3. **P1/P2 · 首轮无痕去偏 AI 引用基线实测（须主人当次点头）**：
    - 在获得主人当次确认后，严格按 [citation-audit-template.md](./citation-audit-template.md) 对 [geo-prompts.csv](./geo-prompts.csv)（40 条或固定分层抽样）在无痕去偏环境下实测 ChatGPT / Claude / Gemini / Grok，落地首份 `seo-ops/citation-audit-YYYY-MM-DD.csv` 并判定是否触发 T1–T5 改版条件。
 4. **P2 · 站外实体对齐与合规事实卡片分发（T-07 站外部分 / T-09）**：
