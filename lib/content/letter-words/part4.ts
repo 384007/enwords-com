@@ -58,6 +58,7 @@ export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
     { word: 'veg', ipa: '/vɛdʒ/', zh: '蔬菜', example: 'Eat your veg to grow big and strong.', theme: 'food' },
     { word: 'velcro', ipa: '/ˈvɛlkroʊ/', zh: '魔术贴', example: 'My shoes close with soft velcro straps.', theme: 'everyday-objects' },
     { word: 'veld', ipa: '/vɛlt/', zh: '南非草原', example: 'Lions roam the wide veld at dawn.', theme: 'nature' },
+    { word: 'venice', ipa: '/ˈvɛnɪs/', zh: '威尼斯', example: 'Venice has boats on its blue canals.', theme: null },
     { word: 'vent', ipa: '/ˈvɛnt/', zh: '通风口', example: 'Warm air comes out of the vent.', theme: 'everyday-objects' },
     { word: 'vest', ipa: '/ˈvɛst/', zh: '背心', example: 'I wear a warm vest in winter.', theme: 'everyday-objects' },
     { word: 'vet', ipa: '/ˈvɛt/', zh: '兽医', example: 'The vet helps my sick little dog.', theme: null },

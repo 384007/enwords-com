@@ -9,6 +9,7 @@ export const LETTER_WORDS_PART2: Record<string, LetterWordRow[]> = {
     { word: 'gear', ipa: '/ˈɡɪr/', zh: '齿轮', example: 'This little gear turns round and round.', theme: null },
     { word: 'gecko', ipa: '/ˈɡɛkoʊ/', zh: '壁虎', example: 'A tiny gecko climbs up the warm wall.', theme: 'animals' },
     { word: 'gem', ipa: '/ˈdʒɛm/', zh: '宝石', example: 'The red gem shines in the morning sun.', theme: null },
+    { word: 'ghost', ipa: '/ɡoʊst/', zh: '幽灵', example: 'The friendly ghost waves and says hello.', theme: null },
     { word: 'gift', ipa: '/ˈɡɪft/', zh: '礼物', example: 'Mom wraps a gift with a red bow.', theme: null },
     { word: 'glade', ipa: '/ˈɡleɪd/', zh: '林间空地', example: 'Deer rest in the quiet forest glade.', theme: 'nature' },
     { word: 'globe', ipa: '/ˈɡloʊb/', zh: '地球仪', example: 'The globe shows oceans, lands, and seas.', theme: null },
@@ -106,6 +107,7 @@ export const LETTER_WORDS_PART2: Record<string, LetterWordRow[]> = {
   ],
   L: [
     { word: 'lake', ipa: '/ˈleɪk/', zh: '湖', example: 'Ducks swim on the calm blue lake.', theme: 'nature' },
+    { word: 'lantern', ipa: '/ˈlæntɚn/', zh: '灯笼', example: 'I carry a red lantern at night.', theme: 'everyday-objects' },
     { word: 'lap', ipa: '/ˈlæp/', zh: '大腿', example: 'The cat sleeps on Grandma\'s warm lap.', theme: 'body-parts' },
     { word: 'lark', ipa: '/ˈlɑrk/', zh: '云雀', example: 'A lark sings sweetly at the break of dawn.', theme: 'animals' },
     { word: 'lazy', ipa: '/ˈleɪzi/', zh: '懒惰', example: 'A lazy cat sleeps all afternoon long.', theme: null },
@@ -120,6 +122,7 @@ export const LETTER_WORDS_PART2: Record<string, LetterWordRow[]> = {
     { word: 'lynx', ipa: '/ˈlɪŋks/', zh: '猞猁', example: 'A lynx hunts quietly in the snowy woods.', theme: 'animals' },
   ],
   M: [
+    { word: 'manor', ipa: '/ˈmænɚ/', zh: '庄园', example: 'The big manor has a green garden.', theme: null },
     { word: 'mat', ipa: '/ˈmæt/', zh: '垫子', example: 'Wipe your feet on the door mat.', theme: 'everyday-objects' },
     { word: 'melon', ipa: '/ˈmɛlən/', zh: '甜瓜', example: 'A sweet melon grows in the summer garden.', theme: 'food' },
     { word: 'mix', ipa: '/ˈmɪks/', zh: '混合', example: 'Mix the flour and eggs in a bowl.', theme: null },
@@ -130,6 +133,7 @@ export const LETTER_WORDS_PART2: Record<string, LetterWordRow[]> = {
     { word: 'mow', ipa: '/ˈmoʊ/', zh: '割草', example: 'Dad will mow the grass on Sunday.', theme: null },
     { word: 'mud', ipa: '/ˈmʌd/', zh: '泥', example: 'Pigs love to roll in the soft mud.', theme: 'nature' },
     { word: 'mug', ipa: '/ˈmʌɡ/', zh: '马克杯', example: 'Hot milk fills my blue mug each morning.', theme: 'everyday-objects' },
+    { word: 'museum', ipa: '/mjuˈziəm/', zh: '博物馆', example: 'We see old bones at the museum.', theme: null },
     { word: 'myna', ipa: '/ˈmaɪnə/', zh: '八哥', example: 'A black myna sings from the tall tree.', theme: 'animals' },
   ],
 }

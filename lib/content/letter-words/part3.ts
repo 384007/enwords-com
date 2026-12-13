@@ -65,6 +65,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'quoll', ipa: '/kwɒl/', zh: '袋鼬', example: 'The spotted quoll hunts at night.', theme: 'animals' },
   ],
   R: [
+    { word: 'race', ipa: '/reɪs/', zh: '比赛', example: 'We run a fun race in the park.', theme: null },
     { word: 'radio', ipa: '/ˈreɪdioʊ/', zh: '收音机', example: 'Dad turns on the radio for music.', theme: 'everyday-objects' },
     { word: 'raft', ipa: '/ˈræft/', zh: '木筏', example: 'We float down the river on a raft.', theme: 'transport' },
     { word: 'rag', ipa: '/ˈræɡ/', zh: '抹布', example: 'Mom wipes the table with a rag.', theme: 'everyday-objects' },
@@ -109,6 +110,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'snowman', ipa: '/ˈsnoʊmæn/', zh: '雪人', example: 'We build a snowman with a carrot nose.', theme: null },
     { word: 'sock', ipa: '/ˈsɑk/', zh: '袜子', example: 'I pull a warm sock onto my foot.', theme: 'everyday-objects' },
     { word: 'soy', ipa: '/ˈsɔɪ/', zh: '大豆', example: 'Farmers grow soy in the big fields.', theme: 'food' },
+    { word: 'station', ipa: '/ˈsteɪʃən/', zh: '车站', example: 'The train stops at the station.', theme: 'transport' },
     { word: 'sun', ipa: '/ˈsʌn/', zh: '太阳', example: 'The warm sun shines in the blue sky.', theme: 'nature' },
     { word: 'surf', ipa: '/ˈsɝf/', zh: '冲浪', example: 'We surf on the big rolling waves.', theme: null },
     { word: 'swan', ipa: '/ˈswɑn/', zh: '天鹅', example: 'The white swan glides across the calm lake.', theme: 'animals' },
