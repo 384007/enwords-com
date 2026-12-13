@@ -20,8 +20,8 @@ const LLMS_FULL_TXT_URL = `${SITE_URL}/llms-full.txt`
 const DEFAULT_LIMIT = 400
 const DEFAULT_CONCURRENCY = 4
 const DEFAULT_TIMEOUT_MS = 15_000
-const MAX_RETRIES = 1
-const RETRY_DELAY_MS = 300
+const MAX_RETRIES = 2
+const RETRY_DELAY_MS = 500
 const USER_AGENT = 'enwords-seo-audit/1.0'
 
 const NAMED_ENTITIES = {
@@ -151,7 +151,7 @@ async function fetchWithRetry(url, timeoutMs, maxRetries = MAX_RETRIES) {
       const shouldRetryStatus = response.status >= 500 || response.status === 429
       if (shouldRetryStatus && attempt < maxRetries) {
         await response.body?.cancel().catch(() => {})
-        await sleep(RETRY_DELAY_MS)
+        await sleep(RETRY_DELAY_MS * (attempt + 1))
         continue
       }
 
@@ -159,7 +159,7 @@ async function fetchWithRetry(url, timeoutMs, maxRetries = MAX_RETRIES) {
     } catch (error) {
       lastError = error
       if (attempt < maxRetries) {
-        await sleep(RETRY_DELAY_MS)
+        await sleep(RETRY_DELAY_MS * (attempt + 1))
       }
     }
   }

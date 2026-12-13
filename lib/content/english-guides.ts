@@ -2104,6 +2104,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents/english-songs-or-videos-for-kids', label: 'English songs or word videos: which works better?' },
     { path: '/parents/when-to-start-phonics', label: 'When should kids start phonics? Letters or phonics first?' },
     { path: '/parents/teach-english-alphabet-at-home', label: 'How to teach the 26 English letters at home?' },
+    { path: '/parents/american-or-british-english-for-kids', label: 'American or British English for kids: which first?' },
+    { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
   ],
   updatedLabel: 'Last updated: December 13, 2026',
 }

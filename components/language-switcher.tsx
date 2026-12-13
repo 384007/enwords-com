@@ -19,7 +19,7 @@ function mapPathForLocale(pathWithinSite: string, targetLocale: Locale): string 
     return '/early-english'
   }
 
-  if (targetLocale === 'zh' && cleanPath.startsWith('/parents/')) {
+  if (targetLocale !== 'zh' && cleanPath === '/parents/teach-english-words') {
     return '/parents'
   }
 

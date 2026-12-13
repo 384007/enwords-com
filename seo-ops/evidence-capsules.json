@@ -58,7 +58,7 @@
       "id": "cap-04-trilingual-zh-zhhant-en",
       "subject": "EnWords (enwords.com)",
       "fact": "EnWords 提供简体中文（zh）、繁体中文（zh-hant）与英文（en）三语页面版本。",
-      "scope": "全站语言覆盖口径：对应路径 /zh（zh-Hans）、/zh-hant（zh-Hant，台湾常见教学用词）与 /en（en）；核心枢纽页三语齐全并配 hreflang，部分专项页按受众设单语或双语（如 /early-english 为 zh/zh-hant，/preschool-english、/toddler-english 及 8 个学中文专题页为 en，睡前推理故事为 zh，/parents/[question] 为 en/zh-hant）。",
+      "scope": "全站语言覆盖口径：对应路径 /zh（zh-Hans）、/zh-hant（zh-Hant，台湾常见教学用词）与 /en（en）；核心枢纽页与 /parents/[question] 问答页三语齐全并配 hreflang，部分专项页按受众设单语或双语（如 /early-english 为 zh/zh-hant，/preschool-english、/toddler-english 及 8 个学中文专题页为 en，/parents/teach-english-words 与睡前推理故事为 zh）。",
       "date": "2026-12-13",
       "sources": [
         "lib/i18n/config.ts",

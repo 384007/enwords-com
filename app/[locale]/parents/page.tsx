@@ -38,12 +38,16 @@ const EN_GUIDE_LINKS = [
   { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
 ]
 
-/** Question pages exist in English and Traditional Chinese only. */
+/** Question pages exist in all three locales; zh also has the dedicated teach-english-words guide. */
 function questionLinksFor(locale: Locale) {
-  return PARENT_QUESTIONS.map((question) => ({
+  const shared = PARENT_QUESTIONS.map((question) => ({
     slug: question.slug,
     title: locale === 'en' ? question.en.h1 : localizeContent(question.zh.h1, locale),
   }))
+  if (locale === 'zh') {
+    return [{ slug: 'teach-english-words', title: '小孩如何学英文单词' }, ...shared]
+  }
+  return shared
 }
 
 export async function generateMetadata({ params }: ParentsPageProps): Promise<Metadata> {
@@ -136,9 +140,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
         })}
       />
       <GuideArticle guide={guide} locale={locale} />
-      {locale === 'zh-hant' && (
-        <QuestionList locale={locale} heading={dict.pages.parents.questionsHeading} questions={questionLinksFor(locale)} />
-      )}
+      <QuestionList locale={locale} heading={dict.pages.parents.questionsHeading} questions={questionLinksFor(locale)} />
     </>
   )
 }

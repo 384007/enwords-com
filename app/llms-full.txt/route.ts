@@ -206,7 +206,7 @@ function formatParentQuestion(question: ParentQuestion): string[] {
   const slugPath = `/parents/${question.slug}`
   return [
     `### ${question.en.h1} / ${question.zh.h1}`,
-    `Page URLs: ${formatLocaleUrls(slugPath, ['en', 'zh-hant'])}`,
+    `Page URLs: ${formatLocaleUrls(slugPath, ['en', 'zh', 'zh-hant'])}`,
     '',
     '#### English',
     ...formatGuideBody(question.en),

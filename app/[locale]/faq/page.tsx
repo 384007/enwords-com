@@ -17,23 +17,21 @@ const PAGE_UPDATED = '2026-12-13'
 
 function guideFor(locale: Locale): GuideContent {
   if (locale === 'en') return PARENTS_FAQ_EN
-  const localized = localizeContent(PARENTS_FAQ_GUIDE, locale)
-  if (locale !== 'zh-hant') return localized
-  return {
-    ...localized,
-    related: [
-      ...localized.related,
-      ...localizeContent(
-        [
-          { path: '/parents/how-many-english-words-per-day', label: '小孩一天学几个英文单词合适？' },
-          { path: '/parents/english-songs-or-videos-for-kids', label: '英文儿歌和单词视频哪个更适合启蒙？' },
-          { path: '/parents/when-to-start-phonics', label: '孩子几岁开始学自然拼读？先认字母还是先拼读？' },
-          { path: '/parents/teach-english-alphabet-at-home', label: '在家怎么教孩子 26 个英文字母？' },
-        ],
-        locale,
-      ),
-    ],
-  }
+  return localizeContent(
+    {
+      ...PARENTS_FAQ_GUIDE,
+      related: [
+        ...PARENTS_FAQ_GUIDE.related,
+        { path: '/parents/how-many-english-words-per-day', label: '小孩一天学几个英文单词合适？' },
+        { path: '/parents/english-songs-or-videos-for-kids', label: '英文儿歌和单词视频哪个更适合启蒙？' },
+        { path: '/parents/when-to-start-phonics', label: '孩子几岁开始学自然拼读？先认字母还是先拼读？' },
+        { path: '/parents/teach-english-alphabet-at-home', label: '在家怎么教孩子 26 个英文字母？' },
+        { path: '/parents/american-or-british-english-for-kids', label: '小孩学英文选美式还是英式？混着听会有影响吗？' },
+        { path: '/parents/should-parents-translate-english', label: '小孩学英文，需要家长一句一句翻译成中文吗？' },
+      ],
+    },
+    locale,
+  )
 }
 
 export function generateStaticParams() {

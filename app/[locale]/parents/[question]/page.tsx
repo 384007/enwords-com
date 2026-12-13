@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/json-ld'
 import { CONTENT_UPDATED, type GuideContent } from '@/lib/content/guides'
 import { PARENT_QUESTION_SLUGS, findParentQuestion, type ParentQuestion } from '@/lib/content/parent-questions'
 import { getDictionary, localizeContent, resolveLocale } from '@/lib/i18n'
-import { localePath, type Locale } from '@/lib/i18n/config'
+import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { pageGraph } from '@/lib/seo/schema'
 
@@ -13,19 +13,20 @@ type ParentQuestionPageProps = {
   params: Promise<{ locale: string; question: string }>
 }
 
-const QUESTION_LOCALES: readonly Locale[] = ['en', 'zh-hant']
+const QUESTION_LOCALES: readonly Locale[] = LOCALES
 
-/** English and Traditional Chinese are translation pairs; Simplified Chinese has no question pages. */
-function guideFor(question: ParentQuestion, locale: Locale): GuideContent | null {
+/**
+ * All three locales share PARENT_QUESTIONS; Simplified Chinese uses question.zh
+ * directly while Traditional Chinese converts it via localizeContent.
+ * Note: /zh/parents/teach-english-words is a separate static zh-only route
+ * that takes precedence over [question].
+ */
+function guideFor(question: ParentQuestion, locale: Locale): GuideContent {
   if (locale === 'en') return question.en
-  if (locale === 'zh-hant') return localizeContent(question.zh, locale)
-  return null
+  return localizeContent(question.zh, locale)
 }
 
 export function generateStaticParams() {
-  // Return the full param set for every locale that has question pages
-  // (en + zh-hant; Simplified Chinese has none). The parent [locale]
-  // values are listed explicitly here so the cross-product is unambiguous.
   return QUESTION_LOCALES.flatMap((locale) =>
     PARENT_QUESTION_SLUGS.map((slug) => ({ locale, question: slug })),
   )

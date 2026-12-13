@@ -61,7 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/parents', locales: ['en'], lastModified: CONTENT_UPDATED },
     ...PARENT_QUESTIONS.map((question) => ({
       path: `/parents/${question.slug}`,
-      locales: ['en', 'zh-hant'] as const,
+      locales: LOCALES,
       lastModified: question.updatedAt ?? CONTENT_UPDATED,
     })),
     { path: '/kids-learn-english', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },

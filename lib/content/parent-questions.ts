@@ -1556,6 +1556,330 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
       ZH_LABELS,
     ),
   },
+  {
+    slug: 'american-or-british-english-for-kids',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'American or British English for Kids: Which Should Beginners Start With?',
+        description:
+          'Should children aged 2 to 6 learn American or British English first? How pronunciation, vocabulary and spelling differ, when consistency helps, and why hearing both is fine.',
+        breadcrumbName: 'American or British English',
+        h1: 'Should kids start with American or British English—and does mixing them hurt?',
+        summary:
+          'Either American or British English is a solid starting point for ages 2 to 6—pick whichever clear, slow audio you can access consistently and stick with one main accent for early letter-sound practice. Hearing both accents in songs or stories will not confuse beginners; steady daily listening matters far more than choosing one variety.',
+        sections: [
+          {
+            heading: 'What actually differs at ages 2 to 6',
+            paragraphs: [
+              'For young beginners who are still learning by ear, the shared core of English is much larger than the differences:',
+            ],
+            bullets: [
+              'Pronunciation: differences mainly affect how “r” is spoken at the end of words (car, water) and a handful of vowel sounds (bath, tomato, hot).',
+              'Everyday words: a few daily objects have different common names (cookie vs biscuit, truck vs lorry, elevator vs lift, autumn vs fall).',
+              'Spelling: differences such as color/colour only matter later when children begin reading and writing longer words around age 6 and above.',
+            ],
+          },
+          {
+            heading: 'When sticking to one main accent helps',
+            bullets: [
+              'During early letter-sound and phonics practice (ages 4–6), using one consistent audio set prevents kids from guessing why the same vowel letter sounds different across clips.',
+              'If your child’s kindergarten or future primary school already follows American or British materials, matching that main accent makes home review feel familiar.',
+              'Choose whichever variety gives you clear, slow, natural audio without needing you to invent pronunciations yourself.',
+            ],
+          },
+          {
+            heading: 'Why hearing both accents naturally is fine',
+            paragraphs: [
+              'Children who hear British nursery rhymes alongside American cartoons rarely get confused—they simply learn that different speakers sound slightly different, just as speakers do in their home language. Do not interrupt your child to “correct” a valid British or American word or accent; just model one consistent version gently.',
+            ],
+          },
+          {
+            heading: 'Free beginner videos and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), each teaching one letter, one word and one tiny story with clear beginner audio, along with themed word lists and listen-and-tap word games—all free, ad-free and with no sign-up. Videos and game assets are made with AI assistance and labelled as such; written guides and word lists are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Will mixing American and British English songs confuse a 2 or 3 year old?',
+            answer:
+              'No. At ages 2 to 3, children are tuning their ears to English rhythm and common words. Hearing clear voices in both accents builds flexible listening rather than confusion.',
+          },
+          {
+            question: 'Is American or British English easier for beginner families?',
+            answer:
+              'Neither is inherently harder. Pick the one with clear, slower beginner audio and materials your family enjoys repeating every day.',
+          },
+          {
+            question: 'What if our home videos use one accent and primary school uses another?',
+            answer:
+              'That is very common and easy for children to adapt to. A child who already understands everyday spoken words adjusts to a teacher’s accent within weeks.',
+          },
+          {
+            question: 'Should parents correct words like “cookie” vs “biscuit” or “zebra” pronunciation?',
+            answer:
+              'No need to mark either one wrong. Both are standard English—if needed later, simply mention that people in different places say the word both ways.',
+          },
+        ],
+        related: [
+          { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
+          { path: '/words', label: 'Word videos and A–Z word index' },
+          { path: '/phonics-for-kids', label: 'What is phonics? Phonics guide for ages 4–6' },
+          { path: '/kids-english-songs', label: 'Kids English songs: how to choose and use them' },
+          { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+          { path: '/parents/english-songs-or-videos-for-kids', label: 'English songs or word videos: which works better?' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '小孩学英文选美式还是英式？混着听会有影响吗？',
+        description:
+          '2–6 岁小孩学英文启蒙选美式还是英式发音好？说清发音、用词与拼写差异，何时保持一种口音更顺，以及平时听儿歌、看动画混着听会不会混乱。',
+        breadcrumbName: '美式还是英式英文',
+        h1: '小孩学英文选美式还是英式？混着听会有影响吗？',
+        summary:
+          '2–6 岁小孩学英文起步，美式或英式都可以，选家里最容易找到清晰慢速音频的一种当主力就好。平时在儿歌或故事里听到另一种口音不会混乱；启蒙阶段最重要的是发音清楚、每天持续听，而不是先纠结选哪一种。',
+        sections: [
+          {
+            heading: '2–6 岁启蒙阶段，美式和英式差在哪里',
+            paragraphs: [
+              '在还没开始大量拼写的幼儿阶段，美式和英式共用的基础词与表达占绝大多数，差异主要在下面三点：',
+            ],
+            bullets: [
+              '发音差异：主要是词尾 r 音（如 car、water）的卷舌轻重，以及少数元音读法（如 tomato、dance、hot）。',
+              '日常用词：少数生活物品叫法不同，例如饼干（cookie / biscuit）、大卡车（truck / lorry）、电梯（elevator / lift）。',
+              '拼写差异：例如 color 和 colour 这类拼写差别，一般要到 6 岁以后开始写单词时才会碰到，2–6 岁听说阶段几乎没有影响。',
+            ],
+          },
+          {
+            heading: '什么时候建议先固定一种口音当主力',
+            bullets: [
+              '4–6 岁练字母发音和自然拼读入门时，同一套练习尽量用同一种口音的清晰音频，孩子比较容易把字母和固定读音对上。',
+              '如果已经确定孩子之后幼儿园或小学主要用美式或英式教材，家里主材料顺着选同一种会更省心。',
+              '优先看材料本身是不是语速慢、咬字清、能反复听，而不是先追口音标签。',
+            ],
+          },
+          {
+            heading: '平时儿歌或动画混着听，孩子会学乱吗',
+            paragraphs: [
+              '不会。孩子听中文时也会遇到不同地区的口音，大脑本来就能慢慢分辨和听懂不同声音。启蒙期多听两种标准口音，反而有助于以后听懂不同国家的人说话。孩子说出合理的美式或英式词汇时，不需要当场打断纠正，家长平时保持自己选定的音频材料一致即可。',
+            ],
+          },
+          {
+            heading: '免费发音视频与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），每支教一个字母、一个单词和一个小故事，搭配单词表和听音点选小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南与词表经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '2–3 岁同时听美式儿歌和英式儿歌，会混淆发音吗？',
+            answer:
+              '不会。2–3 岁主要在熟悉英文的节奏和常见生活词，只要声音清晰、不嘈杂，听不同口音的儿歌能帮耳朵更灵活，不会造成混乱。',
+          },
+          {
+            question: '零基础中文家庭起步，美式还是英式更容易学？',
+            answer:
+              '两种难度差不多。家里手边哪种清晰慢速的音频、绘本配套资源更容易拿到，就先用哪一种当主力。',
+          },
+          {
+            question: '如果家里看的视频口音和以后学校不一样怎么办？',
+            answer:
+              '不用担心。只要孩子启蒙期听懂了日常高频词和基础句子，进学校后几周内就能自然听懂老师的口音。',
+          },
+          {
+            question: '孩子把 cookie 说成 biscuit，或读音偏英式/美式要纠正吗？',
+            answer:
+              '不用判错，两种都是标准用法。等孩子再大一点，顺便告诉他不同地方的人都可以这样说就好。',
+          },
+        ],
+        related: [
+          { path: '/letters', label: '字母 A–Z 发音、例词与免费视频' },
+          { path: '/words', label: '小孩必学基础英文单词总表' },
+          { path: '/phonics-for-kids', label: '自然拼读是什么：26 个字母发音与入门' },
+          { path: '/kids-english-songs', label: '儿童英文歌曲怎么选、怎么听' },
+          { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
+          { path: '/parents/english-songs-or-videos-for-kids', label: '英文儿歌和单词视频哪个更适合启蒙？' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'should-parents-translate-english',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'Should Parents Translate English Into Chinese for Kids? (Ages 2–6)',
+        description:
+          'Should you translate every English word and sentence into Chinese when teaching ages 2 to 6? Use pictures, actions and real objects first, with brief one-word bridges only when needed.',
+        breadcrumbName: 'Should parents translate?',
+        h1: 'Should I translate English words and stories into Chinese for my child?',
+        summary:
+          'Avoid translating English line by line for ages 2 to 6. Help your child understand through pictures, gestures, facial expressions and real objects first so English connects directly to meaning; if a word is abstract or your child feels stuck, give one short home-language hint and return to English right away.',
+        sections: [
+          {
+            heading: 'Why word-for-word translation slows listening down',
+            paragraphs: [
+              'When parents translate every English sentence right after saying it, children quickly learn a habit: wait for the Chinese explanation instead of listening to the English:',
+            ],
+            bullets: [
+              'It breaks the flow of songs, short videos and picture books.',
+              'Children end up matching “apple = 苹果” instead of linking the spoken word /ˈæpəl/ directly to the fruit in front of them.',
+              'Asking “What does that mean in Chinese?” turns relaxed listening into a memory quiz.',
+            ],
+          },
+          {
+            heading: 'Four ways to show meaning without translating',
+            bullets: [
+              'Point to the picture or real object: hold up a cup while saying “cup”, or point to the dog on the page.',
+              'Act out verbs with your body: jump when hearing “jump”, wave when saying “bye-bye”, open the door as you say “open”.',
+              'Use tone and facial expressions: smile, look surprised or whisper to carry feelings without Chinese narration.',
+              'Repeat the same short phrase in the same daily moment so the routine itself explains the words.',
+            ],
+          },
+          {
+            heading: 'When a quick one-word Chinese bridge helps',
+            paragraphs: [
+              'Not translating line by line does not mean banning your home language. A brief two-second bridge is helpful when:',
+            ],
+            bullets: [
+              'A word is hard to act out or draw clearly (such as “tomorrow”, “because” or “careful”).',
+              'Your child looks frustrated or asks directly what something means—answer in one short phrase, then point back to the picture and say the English word once more.',
+              'You are explaining a new word-game rule for the first time so play stays relaxed.',
+            ],
+          },
+          {
+            heading: 'Picture-first free resources and AI disclosure',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), 26 printable A–Z flashcards and listen-and-tap word games built around clear images and real-life examples—free, ad-free and with no sign-up. Videos and game assets are made with AI assistance and labelled as such; written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'What if my child asks “What does that mean?” during a story?',
+            answer:
+              'Answer calmly! First try pointing to the picture or acting it out; if they still want to know, give a brief one-word meaning in your home language and keep reading without turning it into a quiz.',
+          },
+          {
+            question: 'Should we turn on Chinese subtitles on English videos or cartoons?',
+            answer:
+              'For ages 2 to 6, avoid Chinese subtitles. Young children either cannot read subtitles yet or end up reading Chinese instead of watching the action and listening to English.',
+          },
+          {
+            question: 'Can I explain a word-game rule in Chinese first?',
+            answer:
+              'Yes. Explaining how to tap or match in a few Chinese words saves time and prevents frustration—once play starts, let the English audio and pictures lead.',
+          },
+          {
+            question: 'Does avoiding translation mean we cannot speak Chinese during English time?',
+            answer:
+              'Not at all. Warm chat in your home language keeps your child relaxed; simply avoid repeating every English word with a fixed Chinese translation right behind it.',
+          },
+        ],
+        related: [
+          { path: '/kids-english-learning-methods', label: 'Kids English learning methods: 6 ways that work' },
+          { path: '/parent-child-english-phrases', label: 'Daily English phrases for parents and kids' },
+          { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+          { path: '/parents/bilingual-home-balance', label: 'Balancing English and a home language' },
+          { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English to teach my child?' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '小孩学英文需要一句一句翻译成中文吗？（2–6 岁陪学做法）',
+        description:
+          '2–6 岁带孩子看英文绘本、听儿歌或看单词视频，家长要不要逐句翻译成中文？说清看图做动作直接理解的做法，以及什么时候用简短中文搭桥最有效。',
+        breadcrumbName: '学英文要不要翻译',
+        h1: '小孩学英文，需要家长一句一句翻译成中文吗？',
+        summary:
+          '2–6 岁小孩学英文不需要一句一句翻译成中文。优先用图片、动作、表情和身边实物让孩子直接猜懂意思，英文声音才能和画面直接连起来；遇到抽象词或孩子实在卡住时，用一两个中文词轻点一下意思，再顺回英文即可。',
+        sections: [
+          {
+            heading: '为什么逐句翻译反而拖慢听懂的速度',
+            paragraphs: [
+              '很多家长读完一句英文就马上翻译成中文，久了孩子会养成“等着听中文”的习惯，英文声音反而左耳进右耳出：',
+            ],
+            bullets: [
+              '打断儿歌、短视频和绘本原本连贯的节奏。',
+              '孩子脑子里记住的是“apple 等于苹果两个中文字”，而不是听到 /ˈæpəl/ 直接想到红苹果的画面。',
+              '经常反问“这个用中文怎么说”，容易把轻松陪玩变成小测验，孩子容易抗拒。',
+            ],
+          },
+          {
+            heading: '不靠逐句翻译，就能帮孩子听懂的 4 个小动作',
+            bullets: [
+              '指图片或拿实物：说到 cup 时拿起桌上的杯子，看到绘本上的小狗就指一指狗。',
+              '用动作演出来：听到 jump 就一起跳一下，说 open 时顺手把门或盒子打开。',
+              '靠语气和表情：开心、惊讶、轻声提示都能帮孩子猜出大概意思，不用全翻出来。',
+              '固定日常场景反复用：每天洗手、吃饭、睡前在同一个动作里重复同一句简单英文，生活画面本身就是最好的解释。',
+            ],
+          },
+          {
+            heading: '什么时候可以简短用中文「搭一下桥」',
+            paragraphs: [
+              '不逐句翻译，不代表完全不能说中文。下面几种情况，用一两秒钟中文轻点一下反而更顺：',
+            ],
+            bullets: [
+              '碰到画不出来、演不出来的抽象词（例如 tomorrow、because 或情绪词），直接用中文说一句意思就过。',
+              '孩子卡住或主动发问时，简单答一次意思，再指回画面念一次英文，不讲长篇解释。',
+              '第一次玩英文听音小游戏时，先用中文说清楚“听到哪个词就点哪张图”，开始玩后再交给英文音频。',
+            ],
+          },
+          {
+            heading: '看图学词资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），另有 26 张可打印 A–Z 闪卡和听音点选小游戏，用清楚画面和生活例句帮孩子直接对应词义，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '孩子看绘本或视频时一直问“这是什么意思”，怎么办？',
+            answer:
+              '先指指画面或做个动作让他猜；如果孩子还是想知道，就用一两个中文词轻松回答，然后指着图再带读一遍英文，不要板着脸说“不准用中文”。',
+          },
+          {
+            question: '给 2–6 岁小孩看英文动画或视频，要开中文字幕吗？',
+            answer:
+              '不建议开中文字幕。学龄前孩子还没认全中文字，开中文字幕不仅帮不上忙，反而会分散对画面、动作和英文声音的注意力。',
+          },
+          {
+            question: '玩英文小游戏前，可以用中文先讲规则吗？',
+            answer:
+              '可以。花几秒用中文讲清怎么玩能让孩子更安心，等真正听音指图时再把重点放在英文声音和图片对应上。',
+          },
+          {
+            question: '不逐句翻译，是不是学英文的时候家长完全不能说中文？',
+            answer:
+              '不是。平时用中文和孩子暖场、聊天、安抚情绪都很自然；需要避开的是“读一句英文、紧接着固定翻译一句中文”的习惯。',
+          },
+        ],
+        related: [
+          { path: '/kids-english-learning-methods', label: '小孩学英文方法：6 种学法与每天流程' },
+          { path: '/parent-child-english-phrases', label: '亲子日常英语口语句库（7 大场景）' },
+          { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡' },
+          { path: '/parents/bilingual-home-balance', label: '双语家庭英文和家里语言怎么平衡？' },
+          { path: '/parents/parent-english-not-perfect', label: '家长英文不好还能教孩子吗？' },
+          { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
+      },
+      ZH_LABELS,
+    ),
+  },
 ]
 
 export const PARENT_QUESTION_SLUGS = PARENT_QUESTIONS.map((question) => question.slug)
