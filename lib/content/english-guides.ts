@@ -102,6 +102,8 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
@@ -1037,6 +1039,7 @@ export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
@@ -1157,6 +1160,8 @@ export const AGE_GUIDE_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/words', label: 'Word videos' },
@@ -1262,6 +1267,9 @@ export const FREE_RESOURCES_EN: GuideContent = {
   ],
   relatedHeading: 'Open the resources',
   related: [
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
     { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
     { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
     { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
@@ -1274,4 +1282,370 @@ export const FREE_RESOURCES_EN: GuideContent = {
     { path: '/parents', label: 'Parent guides' },
   ],
   updatedLabel: 'Last updated: December 12, 2026',
+}
+
+export const KIDS_ENGLISH_SONGS_EN: GuideContent = {
+  meta: {
+    title: 'Kids English Songs: How to Choose and Use Them (Ages 2–6)',
+    description:
+      'Kids English songs and nursery rhymes by age: action songs, the ABC song and phonics songs, how long to listen each day, and what to do after the song ends.',
+  },
+  breadcrumbName: 'Kids English songs',
+  eyebrow: 'Kids English songs · Nursery rhymes',
+  h1: 'Kids English songs: how to choose and use them at home',
+  summary:
+    'Short answer: English songs work best as a daily warm-up and review, not as the only material. Ages 2 to 3 do best with action songs they can copy; ages 3 to 5 add the ABC song for letter names and order; ages 4 to 6 add phonics songs that connect letters to sounds. One or two songs a day, repeated for several days, beats a new song every day.',
+  sections: [
+    {
+      heading: 'Five kinds of English songs for kids',
+      bullets: [
+        'Action songs: the lyrics are instructions — touch your head, clap, turn around. Best for ages 2 to 4; children can join in before they understand every word.',
+        'The ABC song: sings the 26 letter names in order. Best for ages 3 to 5; it teaches letter names, not letter sounds.',
+        'Phonics songs: each letter sings its sound and an example word, like B says /b/, ball. Best for ages 4 to 6; this is the bridge from naming letters to reading words.',
+        'Theme songs: one topic per song — colors, numbers, animals, body parts. Works at every age and pairs well with word practice on the same theme.',
+        'Slow bedtime songs: gentle tempo, lots of repetition. No need to sing along; listening is the point.',
+      ],
+    },
+    {
+      heading: 'Choosing songs by age',
+      bullets: [
+        'Ages 2 to 3: action and theme songs only, 5 to 10 minutes. The goal is moving and making sounds, not singing the lyrics correctly.',
+        'Ages 3 to 5: keep action songs and add the ABC song a few times a week. Point at letter cards or on-screen letters so sound and shape connect.',
+        'Ages 5 to 6: add phonics songs. After a song, pick 2 or 3 letters and watch the matching word videos to hear the sound and word again.',
+      ],
+      paragraphs: [
+        'Age is only a guide. If a child shows no interest in letters yet, the ABC song can wait; if a 4-year-old keeps asking what sound a letter makes, phonics songs can start early.',
+      ],
+    },
+    {
+      heading: 'How many times should a song repeat?',
+      paragraphs: [
+        'Young children learn through repetition, not novelty. The same song for 3 to 5 days moves a child from just listening, to copying actions, to filling in the last word, to singing whole lines. A new song every day keeps them at the first listen forever.',
+      ],
+      bullets: [
+        'Day 1: just listen; the parent does the actions.',
+        'Days 2 to 3: actions together; pause before key words and let the child fill them in.',
+        'Days 4 to 5: the child leads the singing or actions. Leading means it is learned.',
+        'Once a song is familiar, move on and revisit old songs weekly.',
+      ],
+    },
+    {
+      heading: 'What parents should do while songs play',
+      bullets: [
+        'Sing and move along, even imperfectly. Children learn that English is something you open your mouth for.',
+        'Point at real things when the song names body parts, colors or animals. Word plus real object sticks best.',
+        'Do not translate line by line. Actions and pictures already carry the meaning.',
+        'Do not correct pronunciation. Just sing the line correctly again with the melody; children drift toward it.',
+      ],
+    },
+    {
+      heading: 'What to do after the song: pair it with EnWords',
+      paragraphs: [
+        'EnWords has hundreds of A–Z letter and word videos, still growing, each teaching one letter, one word and one tiny story. Songs build interest in sound and rhythm; the videos then make single letters and words clear.',
+      ],
+      bullets: [
+        'After the ABC song: open the Letters A–Z page and tap the letter your child liked most.',
+        'After a phonics song: watch one matching word video, then play that word game for listening practice.',
+        'After a theme song: find the same theme in the word list (animals, food, body parts) and name the pictures.',
+        'After a bedtime song: read a short story with simple, repeated sentences.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Songs as all-day background music: without a parent joining in, children barely hear them. Ten focused minutes beat hours of background.',
+        'Thinking the ABC song teaches reading: it teaches names and order; sounds come from phonics songs and the letter pages.',
+        'Songs that are too fast or wordy: if children cannot keep up, they tune out. Start with one repeated line.',
+        'Making children perform or record for check-ins: pressure kills the fun, and fun is why songs work.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'How long should kids listen to English songs each day?',
+      answer:
+        'For ages 2 to 6, 10 to 15 minutes is enough — one or two songs repeated. A fixed time (after breakfast, bath time, bedtime) builds the habit better than random play.',
+    },
+    {
+      question: 'My child listens but never sings. Is that normal?',
+      answer:
+        'Yes. Many children listen and copy actions for a long time before filling in words. Willing listening and moving is already learning; do not push singing.',
+    },
+    {
+      question: 'What is the difference between the ABC song and a phonics song?',
+      answer:
+        'The ABC song sings letter names in order. A phonics song sings each letter sound with an example word, like A says /æ/, apple. One teaches names, the other sounds; from age 4 children need both.',
+    },
+    {
+      question: 'Can I sing along if my English is not good?',
+      answer:
+        'Yes. Sing with the recording and do the actions. Children mainly hear the recording; your joining in is what makes them willing to open their mouths.',
+    },
+    {
+      question: 'Should English songs have subtitles?',
+      answer:
+        'Ages 2 to 4 do not need them; actions and pictures are enough. At 5 to 6, English lyric subtitles can connect sound to print. Avoid translated subtitles.',
+    },
+    {
+      question: 'Can songs replace word videos and stories?',
+      answer:
+        'Not fully. Songs are best for rhythm, repetition and willingness to speak. Word videos make single words clear, and stories give whole sentences. A little of each daily works best.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/children-english-cartoons', label: 'English cartoons for kids: choosing and co-watching' },
+    { path: '/stories', label: 'English stories for bedtime' },
+    { path: '/words', label: 'Word videos and word lists' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/age-guide', label: 'English by age: ages 2 to 6' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 13, 2026',
+}
+
+export const PHONICS_FOR_KIDS_EN: GuideContent = {
+  meta: {
+    title: 'What Is Phonics? Phonics for Kids Ages 4–6, Explained',
+    description:
+      'What is phonics, how it differs from IPA, when to start, the 26 letter sounds with example words, and a 10-minute daily routine using free letter pages and word games.',
+  },
+  breadcrumbName: 'Phonics for kids',
+  eyebrow: 'Phonics for kids · Letter sounds',
+  h1: 'What is phonics? When to start and how to practise letter sounds',
+  summary:
+    'Short answer: phonics teaches the link between letters and sounds, so children can read a word by blending its sounds — c-a-t becomes cat. Most children start around age 4, after plenty of listening: first each letter most common sound, then letter names, then blending simple words. Ten minutes a day with letter pages and word videos is enough to begin; no textbook needed.',
+  sections: [
+    {
+      heading: 'What does phonics actually teach?',
+      paragraphs: [
+        'English is written with letters that stand for sounds. Phonics teaches three skills: what sound a letter usually makes, how to blend sounds into a word, and how to write the letters for sounds you hear. With those, children can try reading simple words they have never seen instead of memorizing every word.',
+      ],
+      bullets: [
+        'Letter sounds: B usually says /b/ as in ball; A commonly says /æ/ as in apple.',
+        'Blending: /k/ + /æ/ + /t/ becomes cat.',
+        'Hearing and writing: hear /d/ + /ɑ/ + /g/, write d-o-g.',
+      ],
+    },
+    {
+      heading: 'Phonics vs IPA: what is the difference?',
+      bullets: [
+        'Phonics is a reading method for children: look at letters and read, no symbol system to learn first.',
+        'IPA is a notation tool — symbols like /æ/ and /b/ that dictionaries use to show pronunciation. It suits older children and adults.',
+        'Ages 2 to 6 only need phonics. Parents can check IPA to confirm a sound, but children should not memorize IPA charts.',
+        'EnWords letter pages show each letter sound with example words, so parents can read along while children listen.',
+      ],
+    },
+    {
+      heading: 'When should children start phonics?',
+      paragraphs: [
+        'There is no fixed age. Look for two signs: the child has heard plenty of English (songs, stories, word videos) and shows interest in letter shapes, asking what a letter is. For most children that is around age 4; ages 5 to 6 can move systematically. Ages 2 to 3 should just listen and recognize pictures.',
+      ],
+      bullets: [
+        'Ages 2 to 3: songs, picture words, no phonics rules.',
+        'Around age 4: letter shapes plus each letter most common sound, one letter at a time.',
+        'Ages 5 to 6: blend three-letter words (cat, dog, pig) and start short sentences.',
+      ],
+    },
+    {
+      heading: 'The 26 letter sounds to learn first',
+      paragraphs: [
+        'Letters can make several sounds; beginners learn only the most common one and meet exceptions later. C starts as /k/ in cat; the /s/ in city comes later. These are the sounds and example words used on the EnWords letter pages.',
+      ],
+      bullets: [
+        'A /æ/ apple, B /b/ ball, C /k/ cat, D /d/ dog, E /ɛ/ egg, F /f/ fish, G /g/ goat',
+        'H /h/ hat, I /ɪ/ insect, J /dʒ/ jam, K /k/ kite, L /l/ lion, M /m/ moon, N /n/ nest',
+        'O /ɑ/ octopus, P /p/ pig, Q /kw/ queen, R /r/ rabbit, S /s/ sun, T /t/ turtle, U /ʌ/ umbrella',
+        'V /v/ van, W /w/ water, X /ks/ box, Y /j/ yellow, Z /z/ zebra',
+        'Practise like this: point at the letter, say the sound, then the word — “B, /b/, ball”. Do not add a vowel after the sound; /b/ is not “buh”.',
+      ],
+    },
+    {
+      heading: 'From letter sounds to reading words: three steps',
+      bullets: [
+        'Step 1, hear the first sound: hear ball, say it starts with /b/. The listen-and-tap word games practise exactly this.',
+        'Step 2, blend three-letter words: c-a-t, slow then faster. Use regular words only: cat, dog, pig, sun, bus.',
+        'Step 3, read in sentences: I see a cat. In stories, let the child blend the simple words while you read the rest.',
+      ],
+      paragraphs: [
+        'Stalling is normal; go back to listening. Forcing blending makes children fear reading, and no rule is worth losing interest.',
+      ],
+    },
+    {
+      heading: 'A 10-minute daily phonics routine',
+      bullets: [
+        'Minutes 0 to 2: sing a phonics song and point at the letters.',
+        'Minutes 2 to 6: one new letter or three review letters, with the letter page and word video.',
+        'Minutes 6 to 9: play that word game — listen, tap, match.',
+        'Minutes 9 to 10: blend 2 or 3 simple words and stop on a success.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Teaching letter names before sounds: names (bee) and sounds (/b/) get mixed, and blending breaks. Sounds first, names after.',
+        'All 26 letters at once: too much to hold and easy to confuse. One at a time, repeated over days.',
+        'Rules without listening: phonics maps sounds children already know onto letters. Without listening first, rules are empty.',
+        'Sounding out with home-language approximations: they distort pronunciation over time. Listen to the real sound and repeat the example word.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What is phonics in one sentence?',
+      answer:
+        'Phonics teaches the link between letters and sounds so children can read words by blending sounds, like c-a-t becoming cat.',
+    },
+    {
+      question: 'What age should kids start phonics?',
+      answer:
+        'Usually around age 4, after songs, stories and word videos, once they show interest in letters. Ages 5 to 6 can learn sounds and blending systematically; ages 2 to 3 just listen.',
+    },
+    {
+      question: 'Should children learn phonics and IPA together?',
+      answer:
+        'No. Ages 2 to 6 only need phonics. IPA is a dictionary notation tool for older learners; parents can use it to check sounds.',
+    },
+    {
+      question: 'Letter names or letter sounds first?',
+      answer:
+        'Sounds first. B starts as /b/ and ball; the name bee comes after. Blending uses sounds, so names first cause confusion.',
+    },
+    {
+      question: 'Do we need to buy a phonics textbook?',
+      answer:
+        'Not at this stage. The free EnWords letter pages cover all 26 sounds with example words, hundreds of word videos are still growing, and word games give daily practice.',
+    },
+    {
+      question: 'My child keeps getting stuck blending. What helps?',
+      answer:
+        'Go back to listening: more songs, stories and word videos, and practise hearing first sounds. Blending builds on familiar sounds; forcing it early makes children fear reading.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
+    { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+    { path: '/words', label: 'Word videos and word lists' },
+    { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
+    { path: '/age-guide', label: 'English by age: ages 2 to 6' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 13, 2026',
+}
+
+export const SIGHT_WORDS_EN: GuideContent = {
+  meta: {
+    title: 'Sight Words for Kids: The First 40 to Learn (Ages 4–6)',
+    description:
+      'What sight words are, why phonics alone cannot read them, the first 40 sight words in four groups, and how to practise with flashcards, short sentences and stories.',
+  },
+  breadcrumbName: 'Sight words for kids',
+  eyebrow: 'Sight words · First reading',
+  h1: 'Sight words for kids: the first 40, and how to practise them',
+  summary:
+    'Short answer: sight words are the most common words in English sentences, and many do not follow phonics rules — the, and, you, see. Children learn to recognize them on sight so reading does not stop at every word. Ages 4 to 6 can start with the 40 words below, in four groups of ten, practised inside short sentences rather than as a bare list.',
+  sections: [
+    {
+      heading: 'What are sight words, and why learn them separately?',
+      paragraphs: [
+        'A small set of words appears again and again in children books: the, and, I, you, is, in, it, on. They make up a large share of every sentence, but many break phonics rules — the does not sound out letter by letter, and said is not read as it looks. These words must be recognized as whole shapes, hence sight words.',
+      ],
+      bullets: [
+        'Sight words stop sentence reading from stalling: half a sentence is sight words, so knowing them frees attention for new words.',
+        'Phonics reads new regular words; sight words cover the irregular frequent ones. Children need both.',
+        'Ages 2 to 3 do not need sight words yet; listening and speaking come first. Start around age 4 with early reading.',
+      ],
+    },
+    {
+      heading: 'The first 40 sight words, in four groups',
+      bullets: [
+        'Group 1, most common: the, and, I, you, is, in, it, on, we, my',
+        'Group 2, actions: see, look, go, can, play, run, jump, come, like, want',
+        'Group 3, position and pointing: here, there, this, that, up, down, out, over, under, where',
+        'Group 4, describing: big, little, red, blue, good, happy, hot, cold, fast, slow',
+        'Exact order matters less than small groups: one group of ten at a time, mastered before adding the next.',
+      ],
+    },
+    {
+      heading: 'How to practise: inside sentences, not bare lists',
+      bullets: [
+        'Flashcard recognition: big cards, read on sight within about 3 seconds to count as known.',
+        'Short sentences: I see the cat. Look at me. We can run. Only 1 or 2 new sight words per sentence; the rest is known words and pictures.',
+        'Find-the-word games: while reading a story, hunt for the and and; tap or circle each find. Finding beats reciting.',
+        'Action words with movement: run, jump, go, come — do the action while reading the word.',
+      ],
+    },
+    {
+      heading: 'Pairing sight words with EnWords',
+      paragraphs: [
+        'EnWords has hundreds of A–Z word videos, still growing, word lists by letter and theme, and stories with simple repeated sentences. Treat sight words as the sentence glue: nouns and verbs come from word videos and stories, sight words hold the sentence together.',
+      ],
+      bullets: [
+        'After each group, read a short story and hunt for that group words.',
+        'Combine printable flashcards for nouns (apple, cat, dog) with sight word cards: I see a cat.',
+        'Play listen-and-tap word games so ears know the words; eyes then recognize them faster.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Sounding out the, said or was with phonics: it fails and dents confidence. These are whole-word recognition.',
+        'Handing over a list of hundreds: too many to hold. Forty words in four groups, then expand.',
+        'Recognizing words only on cards: if a word is not found inside sentences, it is not really known yet.',
+        'Starting at age 2 or 3: listening and speaking first; early drilling turns English into homework.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What are sight words?',
+      answer:
+        'Sight words are the most frequent words in English sentences, many of which break phonics rules, like the, and, you and see. Children recognize them as whole words on sight so sentence reading flows.',
+    },
+    {
+      question: 'What age should kids start sight words?',
+      answer:
+        'Usually around age 4, alongside letter sounds and early reading interest. Ages 2 to 3 should listen to songs and learn picture words first.',
+    },
+    {
+      question: 'How many sight words are enough to start?',
+      answer:
+        'The first 40 most common words, in four groups of ten, one group a week. That covers simple sentences; expand gradually instead of drilling hundreds at once.',
+    },
+    {
+      question: 'Do sight words conflict with phonics?',
+      answer:
+        'No, they complement each other: phonics reads regular new words, sight recognition covers irregular frequent words. Together children can handle both sentences and new words.',
+    },
+    {
+      question: 'How do I know a sight word is really learned?',
+      answer:
+        'Two tests: read it on a flashcard within about 3 seconds, and find and read it inside stories and sentences. Card-only recognition is not enough.',
+    },
+    {
+      question: 'Do we need a special sight words textbook?',
+      answer:
+        'No. Handwritten cards plus free EnWords stories, word videos and printable flashcards for sentence building, 10 minutes a day, are enough at this stage.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/stories', label: 'English stories: hunt for sight words' },
+    { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+    { path: '/words', label: 'Word videos and word lists' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+    { path: '/age-guide', label: 'English by age: ages 2 to 6' },
+    { path: '/parents', label: 'Parent guides' },
+  ],
+  updatedLabel: 'Last updated: December 13, 2026',
 }

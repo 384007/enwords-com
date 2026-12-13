@@ -72,6 +72,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/printable-flashcards', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/printable-worksheets', locales: LOCALES, lastModified: '2026-12-12' },
     { path: '/free-resources', locales: LOCALES, lastModified: '2026-12-12' },
+    { path: '/kids-english-songs', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/phonics-for-kids', locales: LOCALES, lastModified: '2026-12-13' },
+    { path: '/sight-words-for-kids', locales: LOCALES, lastModified: '2026-12-13' },
     { path: '/game', locales: LOCALES, lastModified: '2026-12-12' },
     // Per-word listen-and-tap game pages (GEO, Dec 2026): one indexable
     // page per word in the merged game + ABC word bank.
