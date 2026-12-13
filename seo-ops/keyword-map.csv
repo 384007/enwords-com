@@ -74,6 +74,8 @@ zh-hant,/parents/screen-time-toddler-english,寶寶看英文影片可以嗎,Info
 zh-hant,/parents/prepare-primary-1-english-singapore,新加坡升小一英文準備,Informational,support,新加坡區域長尾單題支援頁，支援 /zh-hant/english-for-age-5-6
 zh-hant,/parents/how-many-english-words-per-day,小孩一天學幾個英文單字合適,Informational,support,單題問答支援頁（2–6歲分齡每日單字量與一週複習節奏），支援 /zh-hant/first-300-english-words 與 /zh-hant/age-guide
 zh-hant,/parents/english-songs-or-videos-for-kids,英文兒歌和單字影片哪個更適合啟蒙,Informational,support,單題中立對比問答支援頁（兒歌vs單字影片並排對比與搭配節奏），支援 /zh-hant/kids-english-songs 與 /zh-hant/videos
+zh-hant,/parents/when-to-start-phonics,孩子幾歲開始學自然拼讀,Informational,support,單題問答支援頁（看字母音與首音訊號不死卡年齡＋3–6歲分齡拼讀步驟），支援 /zh-hant/phonics-for-kids 與 /zh-hant/letters
+zh-hant,/parents/teach-english-alphabet-at-home,在家怎麼教26個英文字母,Informational,support,單題問答支援頁（字母名＋字母音＋例詞三件套與唱跳描紅找字母順序），支援 /zh-hant/letters、/zh-hant/printable-flashcards 與 /zh-hant/printable-worksheets
 en,/,free ABC English videos for kids,Informational / Navigational,hub,Global English homepage hub for ages 2–6 free ABC videos and bilingual families
 en,/kids-learn-english,kids learn english at home,Informational,hub,Primary English-learning starter hub; [疑似蚕食对] overlaps with /en/children-english-learning and /en/children-english-enlightenment on ages 2–6 zero-base guidance (title edit alone cannot separate; recommend keeping this page as primary hub; do not delete)
 en,/children-english-learning,children english learning,Informational,support,[疑似蚕食对] overlaps with /en/kids-learn-english and /en/children-english-enlightenment (same ages 2–6 stages and home routine intent); recommend keeping /en/kids-learn-english as primary hub; do not delete
@@ -127,3 +129,5 @@ en,/parents/screen-time-toddler-english,are english videos okay for toddlers,Inf
 en,/parents/prepare-primary-1-english-singapore,prepare primary 1 english singapore,Informational,support,Singapore-specific P1 readiness Q&A support page under /en/preschool-english
 en,/parents/how-many-english-words-per-day,how many english words per day for kids,Informational,support,Single-question Q&A support page (ages 2–6 daily word targets and review cadence) under /en/first-300-english-words and /en/age-guide
 en,/parents/english-songs-or-videos-for-kids,english songs or word videos for kids,Informational,support,Single-question neutral comparison Q&A support page (songs vs word videos) supporting /en/kids-english-songs and /en/videos
+en,/parents/when-to-start-phonics,when to start phonics for kids,Informational,support,Single-question Q&A support page (readiness signals over strict age plus ages 3–6 steps) supporting /en/phonics-for-kids and /en/letters
+en,/parents/teach-english-alphabet-at-home,teach english alphabet at home,Informational,support,Single-question Q&A support page (name-sound-word trio and sing-watch-trace-spot routine) supporting /en/letters and /en/printable-flashcards

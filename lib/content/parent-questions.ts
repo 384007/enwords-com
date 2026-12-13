@@ -1222,6 +1222,340 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
       ZH_LABELS,
     ),
   },
+  {
+    slug: 'when-to-start-phonics',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'When Should Kids Start Phonics? Letters or Phonics First? (Ages 3–6)',
+        description:
+          'How to tell when your child is ready for phonics—looking for letter-sound recognition and first-sound listening rather than a fixed age—with steps for ages 3–4, 4–5 and 5–6.',
+        breadcrumbName: 'When to start phonics',
+        h1: 'When should kids start phonics—and should letters or phonics come first?',
+        summary:
+          'Start phonics when your child knows most letter sounds and can hear the first sound in familiar words—usually around ages 4 to 5—rather than following a strict age rule. Learn letter sounds and everyday listening before blending; children aged 3–4 listen and play with sounds, while ages 5–6 begin blending simple three-letter words.',
+        sections: [
+          {
+            heading: 'Look for readiness signals, not a strict birthday',
+            paragraphs: [
+              'Age alone does not decide when phonics works. Children are usually ready to move from single letters into simple blending when they show three everyday signals:',
+            ],
+            bullets: [
+              'They already understand dozens of spoken everyday words by ear (animals, food, toys, body parts) so sounded-out words mean something right away.',
+              'They recognise most common single letter sounds (such as /b/ for ball or /s/ for sun) without needing to recite the whole ABC song first.',
+              'They can hear and spot a word’s beginning sound during play—for instance, noticing that cat and cow start with the same /k/ sound.',
+            ],
+          },
+          {
+            heading: 'Letters first or phonics first? Follow this order',
+            paragraphs: [
+              'Do not treat letter learning and phonics as an all-or-nothing choice. Letter sounds are the bridge between knowing letters and reading words:',
+            ],
+            bullets: [
+              '1. Spoken listening first: hear songs, stories and everyday picture words so English sounds feel familiar.',
+              '2. Letter sounds alongside shapes: pair each letter shape with its main sound and one known word (letter names can come alongside or slightly after, since reading uses sounds).',
+              '3. Early phonics blending: put two or three familiar letter sounds together smoothly, such as /c/-/a/-/t/ into cat, only after single sounds feel relaxed.',
+            ],
+          },
+          {
+            heading: 'What to do at ages 3–4, 4–5 and 5–6',
+            bullets: [
+              'Ages 3–4 (listening and ear play): skip formal phonics rules. Sing action songs, watch short picture-word videos, and play casual first-sound games (“B-b-ball!”) for about 10 minutes a day.',
+              'Ages 4–5 (letter sounds and shapes): introduce one or two letter sounds a week with matching example words, clear mouth-shape audio and simple letter spotting—about 10–15 minutes a day.',
+              'Ages 5–6 (simple blending and sight words): practise blending short vowel–consonant words (cat, dog, sun) inside words your child already knows by ear, paired with a few common sight words in short sentences.',
+            ],
+          },
+          {
+            heading: 'Free practice tools at home',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), each covering one letter sound, one word and one tiny story, plus letter guides and listen-and-tap word games with no ads or sign-up. Videos and game assets are made with AI assistance and labelled as such; guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Is age 3 too early to start phonics?',
+            answer:
+              'Formal blending rules are usually too abstract at age 3. At three, focus on songs, listening to everyday words and noticing beginning sounds playfully—leave sounding out words until letter sounds feel familiar.',
+          },
+          {
+            question: 'What if my child already knows the ABC song but cannot blend words?',
+            answer:
+              'That is very common. The ABC song teaches letter names (“bee”, “see”), whereas blending needs letter sounds (/b/, /k/). Spend a few weeks linking each letter to its sound and one picture word before trying c-a-t blending again.',
+          },
+          {
+            question: 'Is age 5 or 6 too late to begin phonics?',
+            answer:
+              'No. Many children start phonics smoothly at age 5 or 6 and often pick up sound patterns quickly once they already know everyday spoken words and can focus for 15 minutes at a time.',
+          },
+          {
+            question: 'How long should each home phonics session last?',
+            answer:
+              'Keep practice to 10–15 minutes, three to five days a week. Stopping while your child is still curious works better than drilling long lists of rules.',
+          },
+        ],
+        related: [
+          { path: '/phonics-for-kids', label: 'What is phonics? Phonics guide for ages 4–6' },
+          { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
+          { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
+          { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
+          { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and sounds' },
+          { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '孩子几岁开始学自然拼读？先认字母还是先拼读？（3–6 岁分龄指南）',
+        description:
+          '自然拼读几岁开始最合适？不死卡年龄，看能否认出大部分字母音与听辨首音两大信号，说明先字母音再拼读的顺序，以及 3–4、4–5、5–6 岁具体做法。',
+        breadcrumbName: '自然拼读几岁开始',
+        h1: '孩子几岁开始学自然拼读？先认字母还是先拼读？',
+        summary:
+          '自然拼读看信号不死卡年龄：孩子能认大部分字母音、听得出单词首音（多在 4–5 岁），就能开始。先字母音后拼读，3–4 岁先听辨，5–6 岁再拼读。',
+        sections: [
+          {
+            heading: '先看准备信号，不死卡固定几岁',
+            paragraphs: [
+              '每个孩子的语言节奏不同，是否适合进自然拼读，主要看下面三个日常信号，而不是单纯看满几岁：',
+            ],
+            bullets: [
+              '听得懂几十个生活常见英文单词（动物、食物、玩具、身体部位），拼出来的词孩子本来就知道意思，才会有成就感。',
+              '认得大部分常见单个字母的发音（例如看到 b 想到 /b/、看到 s 想到 /s/），而不只是会顺着唱完 ABC 字母歌。',
+              '听得出单词的开头音：比如陪玩时发现 cat 和 cow 开头声音一样，或者听到 /b/ 能指着 ball。',
+            ],
+          },
+          {
+            heading: '先认字母还是先拼读？按这个顺序走',
+            paragraphs: [
+              '认字母和自然拼读不是二选一，关键是把「字母发音」放在中间当桥梁：',
+            ],
+            bullets: [
+              '第一步（先大量听）：先听儿歌、短故事和看图认词，让孩子对英文声音不陌生。',
+              '第二步（认字母形＋字母音）：把字母形状、常见发音和 1 个熟词绑在一起认；字母名称可以稍后或搭配唱，拼读真正用到的是字母音。',
+              '第三步（再进简单拼读）：等单个字母音稳了，再练习把 2 到 3 个声音连起来读（例如 /k/-/æ/-/t/ 连成 cat），不急着背规则。',
+            ],
+          },
+          {
+            heading: '3–4 岁、4–5 岁、5–6 岁分龄怎么学',
+            bullets: [
+              '3–4 岁（耳朵暖身期）：先不教拼读规则。每天花约 10 分钟听动作儿歌、看字母单词短视频，在游戏里带一句开头音（例如「b-b-ball」），重在喜欢听。',
+              '4–5 岁（字母音累积期）：每周认识 1–2 个字母音和对应例词，搭配清楚的慢速发音和指认小游戏，每天 10–15 分钟，把字母名和字母音慢慢分清楚。',
+              '5–6 岁（拼读入门期）：挑孩子已经听得懂的短词（cat、dog、sun 等）练简单拼读，同时在短句和短故事里认几个高频词，每天 15 分钟左右。',
+            ],
+          },
+          {
+            heading: '在家免费怎么配合练习',
+            paragraphs: [
+              'EnWords 站内有几百支 A–Z 字母与单词短视频（还在不断增加），每支教一个字母、一个单词和一个小故事，另有 26 个字母发音页和听音小游戏，全免费、无广告、免注册。站内视频与互动配图由 AI 辅助生成并已标注，文字指南经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '3 岁开始学自然拼读会不会太早？',
+            answer:
+              '3 岁通常还不适合讲拼读规则或练拆音拼字。这个阶段用儿歌、看图听词和轻松念出开头音就够了，等 4 岁以后能认字母音再往拼读走会更顺。',
+          },
+          {
+            question: '孩子已经会唱 ABC 字母歌，可以直接学拼读吗？',
+            answer:
+              '建议先补字母发音。字母歌唱的是字母名（A 念 /eɪ/、B 念 /biː/），但拼读要靠字母音（/æ/、/b/）。先把字母形状、字母音和熟词对应稳，再练拼读就不会卡住。',
+          },
+          {
+            question: '5 岁或 6 岁才开始接触自然拼读来得及吗？',
+            answer:
+              '完全来得及。5–6 岁专注力和听音分辨能力更稳，只要先累积一些常见生活词，跟着认识字母音后再练简单三字母词拼读，往往推进得很快。',
+          },
+          {
+            question: '每次在家练自然拼读要多久？',
+            answer:
+              '每次 10–15 分钟、每周 3–5 天就够了。练 2–3 个熟悉音和 1–2 个小词，在孩子还觉得有趣时停下来，比一次硬练半小时更容易坚持。',
+          },
+        ],
+        related: [
+          { path: '/phonics-for-kids', label: '自然拼读是什么：26 个字母发音与入门流程' },
+          { path: '/letters', label: '字母 A–Z 发音、例词与免费视频' },
+          { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
+          { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
+          { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母与发音' },
+          { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'teach-english-alphabet-at-home',
+    updatedAt: '2026-12-13',
+    en: buildGuide(
+      {
+        title: 'How to Teach the 26 English Letters at Home (Kids Ages 3–6)',
+        description:
+          'A simple home routine to teach all 26 English letters using the letter-name, letter-sound and example-word trio in small weekly groups—sing, watch, trace and spot letters in daily life.',
+        breadcrumbName: 'Teach the 26 English letters',
+        h1: 'How do I teach my child the 26 English letters at home?',
+        summary:
+          'Teach the 26 English letters at home in small groups of two or three using a three-piece set: letter name, letter sound, and one familiar example word. Follow a playful four-step order—sing and move, watch and point, trace the shape, then spot the letter in daily life—without drilling all 26 at once.',
+        sections: [
+          {
+            heading: 'Use the three-piece set for every letter',
+            paragraphs: [
+              'Knowing a letter means more than reciting A to Z in order. Each time you introduce a letter, keep three pieces together:',
+            ],
+            bullets: [
+              'Letter name: what the letter is called (“bee”, “ess”) for alphabet songs and talking about letters.',
+              'Letter sound: the main sound it makes inside words (/b/, /s/), which children need later for reading.',
+              'One familiar example word: a concrete word your child can picture right away, such as ball for B or sun for S.',
+            ],
+          },
+          {
+            heading: 'Teach one small group at a time, not all 26 at once',
+            paragraphs: [
+              'Trying to cover A to Z in a few days usually makes look-alike letters blur together. A slow, steady pace helps each shape stick:',
+            ],
+            bullets: [
+              'Pick 2 to 3 letters a week (or one letter every two to three days), mixing uppercase and lowercase only after the big shape is clear.',
+              'Separate easy-to-confuse pairs such as b and d, or p and q, by at least a few weeks.',
+              'Review earlier letters briefly for one minute before starting a new group.',
+            ],
+          },
+          {
+            heading: 'Follow a playful four-step order at home',
+            bullets: [
+              '1. Sing and move (2–3 minutes): sing the ABC song slowly while pointing to a big letter chart, or clap to a letter-sound chant.',
+              '2. Watch, hear and point (3–4 minutes): watch one short A–Z video so your child hears clear audio and links one letter to one word and picture.',
+              '3. Trace with fingers or printables (3–5 minutes): trace giant letters in the air, on a sand tray, or on printable tracing worksheets and flashcards—starting with big arm motions before pencil lines.',
+              '4. Spot the letter in real life (1–2 minutes): find today’s letter on cereal boxes, street signs, books or toy blocks during the day.',
+            ],
+          },
+          {
+            heading: 'Free A–Z videos, flashcards and tracing sheets',
+            paragraphs: [
+              'EnWords provides free A–Z letter pages, hundreds of short letter-and-word videos (still growing), 26 printable flashcards and 26 alphabet tracing worksheets—all free, ad-free and with no sign-up. Videos and card illustrations are AI-assisted and labelled as such, and written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Should we teach A to Z strictly in alphabetical order?',
+            answer:
+              'You do not have to. Alphabetical order helps with the ABC song, while many children find it easier to start with letters in their own name or high-contrast sounds like s, a, t, p, m and b.',
+          },
+          {
+            question: 'Should kids learn uppercase or lowercase letters first?',
+            answer:
+              'Uppercase letters are simpler for small hands to recognise and trace at ages 3–4, while lowercase letters appear most often in books. Introduce uppercase clearly first, then pair each uppercase letter with its lowercase partner around ages 4–5.',
+          },
+          {
+            question: 'What if my child mixes up b and d, or p and q?',
+            answer:
+              'That is very normal for ages 4 to 6. Teach one well before introducing the other, use big air-tracing or tactile shapes, and gently remind with the picture word (“b for ball”) instead of quizzing.',
+          },
+          {
+            question: 'When should we start pencil tracing?',
+            answer:
+              'Around ages 4 to 6, once your child enjoys holding a crayon. Before pencil worksheets, finger tracing on large cards, playdough letters and air writing build shape memory without hand fatigue.',
+          },
+        ],
+        related: [
+          { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
+          { path: '/words', label: 'Word videos and A–Z word index' },
+          { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
+          { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
+          { path: '/printable-worksheets', label: 'Free printable A–Z tracing worksheets' },
+          { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
+        ],
+        updatedLabel: 'Last updated: December 13, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '在家怎么教孩子 26 个英文字母？（三件套与四步顺序）',
+        description:
+          '在家教 3–6 岁孩子 26 个英文字母不用死背 A–Z：用字母名＋字母音＋例词三件套、每周一小批，按唱跳、看听、描红、生活找字母的顺序轻松学完。',
+        breadcrumbName: '在家教 26 个英文字母',
+        h1: '在家怎么教孩子 26 个英文字母？',
+        summary:
+          '在家教 26 个英文字母，用「字母名＋字母音＋例词」三件套，每次认一小组 2–3 个字母，按「唱跳、看听、描红、找字母」顺序玩最轻松。',
+        sections: [
+          {
+            heading: '每个字母都用「字母名＋字母音＋例词」三件套',
+            paragraphs: [
+              '学字母不只是能从 A 背到 Z。每次带孩子认一个新字母时，把这三件事连在一起认，之后接单词和自然拼读才顺：',
+            ],
+            bullets: [
+              '字母名：字母本身的名字（例如 B 念 bee），用来唱字母歌和认字母表。',
+              '字母音：字母在单词里的常见发音（例如 B 在 ball 里发 /b/），是以后听音认词和拼读的关键。',
+              '一个常见例词：选孩子听得懂、看得见的词，比如 A 对应 apple、B 对应 ball、S 对应 sun。',
+            ],
+          },
+          {
+            heading: '每次一小批，不要一口气硬背 26 个',
+            paragraphs: [
+              '一次塞太多字母，孩子很容易把长相接近的字母全部混在一起。放慢节奏反而记得稳：',
+            ],
+            bullets: [
+              '每周学 2 到 3 个字母（或每两三天认识 1 个新字母），每次开始前先花 1 分钟复习旧字母。',
+              '把容易搞混的字母拆开教，比如 b 和 d、p 和 q 不要排在同一星期。',
+              '3–4 岁先认大写、4–5 岁大小写配对：先把形状差异大的大写认熟，再慢慢带入书本中常见的小写。',
+            ],
+          },
+          {
+            heading: '在家按「唱跳 → 看听 → 描红 → 找字母」四步玩',
+            bullets: [
+              '第一步・唱跳暖身（2–3 分钟）：放慢速度唱字母歌并指着字母表，或跟着字母发音歌拍手做动作。',
+              '第二步・看视频听发音（3–4 分钟）：看一支短字母单词视频，听清发音，把字母、单词和画面对应起来。',
+              '第三步・动手描红或指认（3–5 分钟）：先用手指在空中比画、在桌面写大字母，4 岁以后再搭配可打印字母描红和单词闪卡一起玩。',
+              '第四步・生活里找字母（1–2 分钟）：逛超市、看绘本、坐公车或拿牛奶盒时，请孩子帮忙找出今天认过的那个字母。',
+            ],
+          },
+          {
+            heading: '免费站内字母、闪卡与描红资源',
+            paragraphs: [
+              'EnWords 站内有 A–Z 字母发音页、几百支字母单词短视频（还在不断增加），以及全套 26 张免费可打印字母闪卡和 26 页字母描红练习，免注册、无广告。视频与闪卡配图为 AI 辅助生成并已标注，文字指南经人工核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '一定要从 A 到 Z 按顺序教吗？',
+            answer:
+              '不一定。唱字母歌时可以按 A–Z 顺序熟悉次序；平时认字形和发音，也可以从孩子自己名字里的字母，或 s、a、t、p、m、b 这类容易拼出小词的字母开始。',
+          },
+          {
+            question: '先教大写字母还是先教小写字母？',
+            answer:
+              '3–4 岁可以先从笔画较清楚的大写字母认起；4–5 岁以后因为英文绘本和单词里绝大多数是小写，建议用大小写配对卡片一起认，不要只认大写。',
+          },
+          {
+            question: '孩子老是把 b 和 d、p 和 q 认反怎么办？',
+            answer:
+              '4–6 岁认反非常常见，不用急着责备。把两个字母隔几周分开练习，平时用大手势画字母或配合例词提示（例如「b—ball」）慢慢巩固就好。',
+          },
+          {
+            question: '几岁可以开始做字母描红练习？',
+            answer:
+              '一般 4–6 岁孩子愿意握蜡笔或铅笔后就可以开始。3–4 岁手部力气还小，先用手指空中画字母、翻闪卡或玩积木，不强迫握笔描线。',
+          },
+        ],
+        related: [
+          { path: '/letters', label: '字母 A–Z 发音、例词与免费视频' },
+          { path: '/words', label: '小孩必学基础英文单词总表' },
+          { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+          { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡' },
+          { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
+          { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 13 日',
+      },
+      ZH_LABELS,
+    ),
+  },
 ]
 
 export const PARENT_QUESTION_SLUGS = PARENT_QUESTIONS.map((question) => question.slug)

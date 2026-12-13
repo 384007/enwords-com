@@ -1,9 +1,10 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
+> 本轮记录：日期 `2026-12-13 夜`，T-08 与新增 2 篇家长问答页（`when-to-start-phonics`、`teach-english-alphabet-at-home`）完成，未提交未部署待工人审查。
 > 更新日期：`2026-12-13`
 > 线上基线：已合入 `origin/main`（`HEAD -> main` 为 `163ad46`，含前 8 批、`geo-prompts.csv`、`citation-audit-template.md`、`SITE_MAP.md`、`seo-audit.mjs`）并已部署（Cloudflare Workers Version ID：`48ce652e`；`163ad46` 中 `SITE_MAP.md` 与 `seo-audit.mjs` 已入库）。
 > 索引提交：IndexNow 已提交 **12 条** URL。
-> 工作区状态：当前工作区未提交/未部署三家整合其余改动（[docs/seo-geo-gap-report.md](../docs/seo-geo-gap-report.md)、模板层故事↔单词双向内链、三语英文/简体回退修复、[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**。
+> 工作区状态：当前工作区未提交/未部署 T-08（`LearningResource`、`app/robots.ts`）、三家整合其余改动（[docs/seo-geo-gap-report.md](../docs/seo-geo-gap-report.md)、模板层故事↔单词双向内链、三语英文/简体回退修复）及本轮新增 2 篇家长问答页（[lib/content/parent-questions.ts](../lib/content/parent-questions.ts)、[lib/content/english-guides.ts](../lib/content/english-guides.ts)、[app/[locale]/faq/page.tsx](../app/[locale]/faq/page.tsx)、[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[keyword-map.csv](./keyword-map.csv)、[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**。
 
 ---
 
@@ -48,6 +49,7 @@
 | [STATE.md](./STATE.md) · [TASKS.md](./TASKS.md) | **本轮更新（未提交）** | 同步 `163ad46` 已入库及三家整合执行清单全部落实状态。 |
 | 故事↔单词双向内链（模板层） | **本轮新建/修改（未提交）** | 新建 [lib/content/bedtime-stories.ts](../lib/content/bedtime-stories.ts)，升级 [components/guide-article.tsx](../components/guide-article.tsx)（URL 自动转链、`视频待补` 替换为单词视频链接、6 词视频栏）与 [app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)（`zh` 反向故事链接）。 |
 | 三语英文/简体回退修复（≤5 文件） | **本轮修改（未提交）** | [lib/content/letter-words/index.ts](../lib/content/letter-words/index.ts) 新增 `meaningForWord` 兜底 225 词；[lib/content/play-words.ts](../lib/content/play-words.ts) 补全 411 词 `zht`/`mnemonicZht` 繁中转换；[lib/content/word-themes.ts](../lib/content/word-themes.ts)、[components/theme-word-page.tsx](../components/theme-word-page.tsx)、[app/[locale]/words/page.tsx](../app/[locale]/words/page.tsx) 繁中化；`npx tsc --noEmit` 0 错误。 |
+| 新增 2 篇家长单题问答（`en` + `zh-hant`） | **本轮新增（未提交未部署，待工人审查）** | 在 [lib/content/parent-questions.ts](../lib/content/parent-questions.ts) 新增 `when-to-start-phonics` 与 `teach-english-alphabet-at-home`（各含直答首段、分龄/步骤正文、4 条 FAQ 进 `FAQPage`、AI 辅助生成披露及已核实站内内链），同步 [lib/content/english-guides.ts](../lib/content/english-guides.ts)、[app/[locale]/faq/page.tsx](../app/[locale]/faq/page.tsx)、[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[keyword-map.csv](./keyword-map.csv)；`sitemap.ts`、`llms-full.txt`、`parents/[question]` 与 `next.config.mjs` 无前缀 301 自动复用现有动态通道。 |
 
 ---
 
@@ -55,10 +57,10 @@
 
 | 模块 | 当前状态 | 备注与核实机制 |
 | :--- | :--- | :--- |
-| 家长单题问答（`/parents/[question]`） | **共 12 篇（`en` + `zh-hant`）** | 原 10 篇 + 第 8 批新增 2 篇；`zh` 另设专属页 `/zh/parents/teach-english-words`，`zh` 不设 `/parents/[question]` 路由。 |
+| 家长单题问答（`/parents/[question]`） | **共 14 篇（`en` + `zh-hant`；其中 2 篇未提交未部署）** | 原 10 篇 + 第 8 批 2 篇 + 本轮新增 2 篇（`when-to-start-phonics`、`teach-english-alphabet-at-home`，未提交待审查）；`zh` 另设专属页 `/zh/parents/teach-english-words`，`zh` 不设 `/parents/[question]` 路由。 |
 | 中文睡前推理故事（`/stories/*-mystery`） | **共 10 篇（`zh`）** | 覆盖 `garden-nest-mystery` 至第 7 批 `breakfast-table-mystery`，已在 `stories/page.tsx`、`sitemap.ts`、`llms.txt`、`llms-full.txt`、`next.config.mjs` 同步上线。 |
 | 英文端学中文专题枢纽（`/kids-learn-chinese` 等） | **已上线 8 页（`en`）** | 配合 `/en/play/[slug]` 双向学中文模式，均已覆盖进 [geo-prompts.csv](./geo-prompts.csv) 的 10 条 `en` Prompt。 |
-| 关键词映射与蚕食排查 | **128 条映射（[keyword-map.csv](./keyword-map.csv)）** | 含表头共 129 行；严格执行“不删 `preschool-english`”。 |
+| 关键词映射与蚕食排查 | **132 条映射（[keyword-map.csv](./keyword-map.csv)）** | 含表头共 133 行（含本轮新增 4 条未提交行）；严格执行“不删 `preschool-english`”。 |
 | GEO 监测 Prompt 与审计制度 | **40 条 Prompt + 两周 SOP** | [geo-prompts.csv](./geo-prompts.csv)（含表头 41 行）+ [citation-audit-template.md](./citation-audit-template.md)。 |
 | AI 引用历史初测记录（2026-12-12） | **仅整体口径，逐题 `unknown`** | ChatGPT 自有账号 `5/5` 带链接（可能有偏）、Claude `0/5`、Gemini `0/5`、Grok 出错；正式基线须待主人当次点头后做无痕去偏首测。 |
 

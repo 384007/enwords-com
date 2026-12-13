@@ -2102,6 +2102,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents', label: 'Guides for parents' },
     { path: '/parents/how-many-english-words-per-day', label: 'How many English words should a child learn a day?' },
     { path: '/parents/english-songs-or-videos-for-kids', label: 'English songs or word videos: which works better?' },
+    { path: '/parents/when-to-start-phonics', label: 'When should kids start phonics? Letters or phonics first?' },
+    { path: '/parents/teach-english-alphabet-at-home', label: 'How to teach the 26 English letters at home?' },
   ],
   updatedLabel: 'Last updated: December 13, 2026',
 }

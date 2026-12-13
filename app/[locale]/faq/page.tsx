@@ -27,6 +27,8 @@ function guideFor(locale: Locale): GuideContent {
         [
           { path: '/parents/how-many-english-words-per-day', label: '小孩一天学几个英文单词合适？' },
           { path: '/parents/english-songs-or-videos-for-kids', label: '英文儿歌和单词视频哪个更适合启蒙？' },
+          { path: '/parents/when-to-start-phonics', label: '孩子几岁开始学自然拼读？先认字母还是先拼读？' },
+          { path: '/parents/teach-english-alphabet-at-home', label: '在家怎么教孩子 26 个英文字母？' },
         ],
         locale,
       ),

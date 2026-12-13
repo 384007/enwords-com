@@ -1,7 +1,7 @@
 # EnWords GEO/SEO 下轮任务队列（TASKS｜剩余额度约 30%）
 
 > 维护日期：`2026-12-13`
-> 轮次状态：本轮已完成 **8 批**（第 1–7 批已提交本地 `main`，第 8 批三家整合执行清单改动处于工作区未提交状态），已通过 `npx tsc --noEmit`（0 错误），待人工复核后统一构建、提交并部署。
+> 轮次状态：本轮已完成 **8 批**，工作区另含 T-08（`LearningResource`/`robots.ts`）、三家整合其余改动及新增 2 篇家长问答页（`when-to-start-phonics`、`teach-english-alphabet-at-home`，未提交未部署待工人审查），待人工复核后统一构建、提交并部署。
 > 分级标准：
 > - **优先级**：`P0`（阻塞/上线必验）→ `P1`（高价值枢纽与机器可读对齐）→ `P2`（实体、站外物料与证据胶囊深化）→ `P3`（长尾扩展与持续运营）
 > - **规模（SML）**：`S`（单点检查或小改 ≤3 文件）、`M`（跨模块联动或专项页）、`L`（批量生成/全站构建与多端验收）
@@ -17,6 +17,7 @@
 | I-02 | **P0** | **M** | **done** | 升级 `scripts/seo-audit.mjs` 并出具 gap 报告 | 新增 hreflang 三语互指/自指向/`x-default`、video-sitemap 必填与时区、`llms*.txt` 链接可达与体积、`BreadcrumbList`/`LearningResource`/`VideoObject` 检查；本地审计后写 `docs/seo-geo-gap-report.md` | 审计脚本实测跑通；gap 报告 ≤150 行且含全部精确计数与路径 |
 | I-03 | **P1** | **M** | **done** | 模板层打通故事↔单词双向内链 | 新建 `lib/content/bedtime-stories.ts`，升级 `components/guide-article.tsx`（URL 自动转链+视频待补替换+6 词视频栏）与 `app/[locale]/words/[word]/page.tsx`（`zh` 反向故事链接） | 10 篇睡前故事与 52 个关联词页模板级双向可点互通，未手改生成文件 |
 | I-04 | **P1** | **S** | **done** | 三语英文/简体回退抽查修复 | `letter-words/index.ts` `meaningForWord` 兜底 225 词、`play-words.ts` 411 词 `zht`/`mnemonicZht` 繁化、`word-themes.ts` + `theme-word-page.tsx` + `words/page.tsx` 繁中化 | `npx tsc --noEmit` 全绿；`zh-hant` 主题与词页无简体/无释义回退 |
+| I-05 | **P1** | **M** | **done** | 新增 2 篇家长单题问答页（未提交未部署待工人审查） | 在 `lib/content/parent-questions.ts` 新增 `when-to-start-phonics` 与 `teach-english-alphabet-at-home`（`en` + `zh-hant`，各含直答段、分龄/步骤、4 条 FAQ 与 AI 辅助生成披露），同步 `lib/content/english-guides.ts`、`app/[locale]/faq/page.tsx`、`app/llms.txt/route.ts`、`seo-ops/keyword-map.csv`；复用 `sitemap.ts`、`llms-full.txt`、`parents/[question]` 与 `next.config.mjs` 301 | `npx tsc --noEmit` 0 错误；`zh-hant` 使用「學英文」「單字」「影片」无简体泄漏；全部内链路径核实存在 |
 | T-01 | **P0** | **S** | **pending** | 人工评审与发布本轮 8 批改动 | 检查第 8 批工作区 `git diff`（`seo-ops/*`、`scripts/seo-audit.mjs`、`docs/seo-geo-gap-report.md`、模板层与三语修复）及待推送的 7 个本地提交，确认后按需执行 build、commit、push 与 Workers 部署 | `npx tsc --noEmit` 0 错误；`pnpm run build` 成功生成静态页且无路由冲突 |
 | T-02 | **P0** | **M** | **pending** | 线上全量/核心页 SEO-GEO 巡检 | 部署生效后运行 `node scripts/seo-audit.mjs --limit 400 --concurrency 4`（必要时 `--full`），复验第 9–10 篇睡前故事、2 篇新问答、故事↔单词双向内链与繁中页 | `statusAnomalies = 0`、`missingTitle = 0`、`canonicalMismatch = 0`、`hreflangNonReciprocal = 0`、`videoSitemapIssues = 0`、`llmsBrokenLinks = 0` |
 | T-03 | **P0** | **S** | **pending** | `preschool-english` 与 `/parents/*` 跳转护栏复核 | 抽检 `/en/preschool-english`、`/en/parents/how-many-english-words-per-day`、`/zh-hant/parents/english-songs-or-videos-for-kids` 与无前缀 301 | `/en/preschool-english` 及新增 4 个家长问答 URL 返回 `200` 且在 `sitemap.xml`；无前缀路径 301 到 `/en/`；`/zh/faq` 与 `/zh/parents` 不含 404 内链 |
@@ -24,7 +25,7 @@
 | T-05 | **P1** | **M** | **pending** | 组织 Schema 与新增问答 `FAQPage` 线上验证 | 抓取 `/en`、`/zh`、`/zh-hant` 首页及新增 2 篇家长问答页内联 JSON-LD | 首页 `EducationalOrganization` 含 `sameAs`（与页脚 6 链接 100% 一致）、`knowsAbout` 与 `knowsLanguage`；新增问答页含 `FAQPage` 且解析无误 |
 | T-06 | **P1** | **M** | **pending** | `llms.txt` / `llms-full.txt` 与证据胶囊一致性复核 | 对照 `seo-ops/evidence-capsules.json` 复查 `llms.txt` 与 `llms-full.txt`（含第 7 批新增 2 篇问答全文及第 10 篇睡前故事） | 口径 100% 一致（免费、三语、3–6 岁重点与 2–6 岁总览、单词视频“几百支还在增加”、小游戏、无固定总词数） |
 | T-07 | **P2** | **S** | **pending** | 外部社媒主页反向实体对齐 | 核对 `lib/site.ts` 中 6 个官方社媒主页简介是否标注 `enwords.com` | 各平台可见简介指向 `https://enwords.com`，与站点页脚和 `sameAs` 形成双向对齐 |
-| T-08 | **P2** | **M** | **pending** | 核心着陆页证据胶囊化、`LearningResource` 补全与 `robots.ts` 防护 | 为 `theme-word-page.tsx` 等学习页模板补 `LearningResource`、`app/robots.ts` 补 `/admin`/`/cms`/`/api` disallow，并复核核心着陆页首段摘要 | 实体字段全覆盖、无夸大数字、`sameAs` 与页脚社媒链接差异为 `0` |
+| T-08 | **P2** | **M** | **done** | 核心着陆页证据胶囊化、`LearningResource` 补全与 `robots.ts` 防护 | 为 `theme-word-page.tsx` 等学习页模板补 `LearningResource`、`app/robots.ts` 补 `/admin`/`/cms`/`/api` disallow，并复核核心着陆页首段摘要 | 覆盖 `app/robots.ts`（全部规则补 `/admin`、`/cms`、`/api` disallow，保留全部 AI/搜索爬虫 allow 及 sitemap）、`components/theme-word-page.tsx`（6 个主题页，`Collection`）、`components/guide-article.tsx` + `lib/seo/schema.ts`（10 篇睡前故事模板级补 `Story`）、`app/[locale]/parents/[question]/page.tsx`（12 篇问答，`Guide`）、`app/[locale]/parents/page.tsx`（`en` 为 `Collection`，`zh`/`zh-hant` 为 `Guide`）及 `letters`/`words`/`videos`/`stories` 索引页（`Collection`）；跳过 `about`/`contact`/`disclosure`/`privacy` 纯信息页与 `preschool` 跳转页；`npx tsc --noEmit` 0 错误 |
 | T-09 | **P2** | **M** | **pending** | 站外事实卡片分发执行（`sui1`/`sui2`/`sui3`） | 基于 `seo-ops/offpage-fact-sheets/` 人工改写并分线发布 | 严格遵守不买链、不换链、不索要 `dofollow`、不编造“我家孩子”与研究数据、保留 `AI-assisted` 披露 |
 | T-10 | **P3** | **S** | **pending** | `keyword-map.csv` 蚕食对追踪（只观察不删页） | 上线后结合 Search Console 数据复盘 `[疑似蚕食对]` 与 `/words/` vs `/play/` 表现 | 若同意图词互抢展示，仅通过内链锚文本与定位分化汇聚，不删 `preschool-english` 或已有支援页 |
 | T-11 | **P3** | **L** | **pending** | 中文睡前故事与家长问答跨语种扩展评估 | 评估是否为 10 篇 `zh` 睡前故事补充 `zh-hant`/`en` 版本，以及 `/parents/[question]` 是否补充 `zh` 版本 | 若立项：对应路由加入 `sitemap.ts`、`llms.txt` 与 `hreflang` 互链，通过 `tsc` 与 `seo-audit.mjs` |
