@@ -7,7 +7,7 @@ import { LetterWordTable } from '@/components/letter-word-table'
 import { PageIntro } from '@/components/page-intro'
 import { wordsForTheme } from '@/lib/content/letter-words'
 import type { WordTheme } from '@/lib/content/letter-words/types'
-import { WORD_THEME_META, QUALIFYING_THEMES, themeLabel } from '@/lib/content/word-themes'
+import { QUALIFYING_THEMES, themeLabel, themeLocalizedCopy } from '@/lib/content/word-themes'
 import { getDictionary } from '@/lib/i18n'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
@@ -15,12 +15,12 @@ import { toTraditional } from '@/lib/i18n/traditional'
 import { pageGraph, type FaqEntry } from '@/lib/seo/schema'
 
 export function themeMetadata(theme: WordTheme, locale: Locale): Metadata {
-  const meta = WORD_THEME_META[theme]
+  const { title, description } = themeLocalizedCopy(theme, locale)
   return buildPageMetadata({
     locale,
     path: `/words/${theme}`,
-    title: locale === 'en' ? meta.titleEn : meta.titleZh,
-    description: locale === 'en' ? meta.descriptionEn : meta.descriptionZh,
+    title,
+    description,
   })
 }
 
@@ -70,12 +70,10 @@ function themeFaqs(theme: WordTheme, locale: Locale): FaqEntry[] {
 
 export function ThemeWordPage({ theme, locale }: { theme: WordTheme; locale: Locale }) {
   const dict = getDictionary(locale)
-  const meta = WORD_THEME_META[theme]
+  const { title, description } = themeLocalizedCopy(theme, locale)
   const rows = wordsForTheme(theme)
   const faqs = themeFaqs(theme, locale)
   const pagePath = `/words/${theme}`
-  const title = locale === 'en' ? meta.titleEn : meta.titleZh
-  const description = locale === 'en' ? meta.descriptionEn : meta.descriptionZh
   const eyebrow =
     locale === 'en' ? 'Word list' : locale === 'zh-hant' ? toTraditional('单词总表') : '单词总表'
   const tableTitle =

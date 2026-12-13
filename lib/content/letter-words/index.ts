@@ -77,6 +77,17 @@ export function hasWordPage(word: string): boolean {
   return findWordVideo(word) !== undefined
 }
 
+const ZH_BY_WORD = new Map<string, string>(
+  Object.values(WORDS_BY_LETTER)
+    .flat()
+    .map((row) => [row.word.toLowerCase(), row.zh]),
+)
+
+/** Simplified Chinese gloss from the letter-word bank, or null when missing. */
+export function meaningForWord(word: string): string | null {
+  return ZH_BY_WORD.get(word.toLowerCase()) ?? null
+}
+
 /**
  * Top direct-answer sentence for a letter page: names the letter's words and
  * how many there are. Generated from the word list so it stays true.

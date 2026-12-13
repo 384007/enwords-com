@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
+import { storiesForWord } from '@/lib/content/bedtime-stories'
+import { meaningForWord } from '@/lib/content/letter-words'
 import { WORD_VIDEO_SLUGS, findWordVideo } from '@/lib/content/word-videos'
 import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
@@ -42,7 +44,8 @@ async function loadWord(params: WordPageProps['params']) {
 export async function generateMetadata({ params }: WordPageProps): Promise<Metadata> {
   const { locale, entry } = await loadWord(params)
   const { meta } = getDictionary(locale)
-  const meaning = localizeText(entry.meaning, locale)
+  const rawMeaning = entry.meaning ?? meaningForWord(entry.word)
+  const meaning = localizeText(rawMeaning, locale)
   const vars = { word: capitalize(entry.word), meaning: meaning ?? '', letter: entry.letter }
   const title = meaning ? format(meta.word.title, vars) : format(meta.word.titleNoMeaning, vars)
 
@@ -58,7 +61,8 @@ export default async function WordPage({ params }: WordPageProps) {
   const { locale, entry } = await loadWord(params)
   const dict = getDictionary(locale)
   const { pages, meta, nav, common } = dict
-  const meaning = localizeText(entry.meaning, locale)
+  const rawMeaning = entry.meaning ?? meaningForWord(entry.word)
+  const meaning = localizeText(rawMeaning, locale)
   const story = localizeText(entry.story, locale)
   const displayWord = capitalize(entry.word)
   const vars = { word: displayWord, meaning: meaning ?? '', letter: entry.letter }
@@ -78,6 +82,7 @@ export default async function WordPage({ params }: WordPageProps) {
     entry.tiktokUrl ? { label: 'TikTok', url: entry.tiktokUrl } : null,
   ].filter((link): link is { label: string; url: string } => link !== null)
   const cmsVideo = await getPublishedVideoBySlug(`${entry.letter.toLowerCase()}-${entry.word}`)
+  const relatedStories = locale === 'zh' ? storiesForWord(entry.word) : []
 
   return (
     <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
@@ -237,6 +242,26 @@ export default async function WordPage({ params }: WordPageProps) {
           <p className="mt-4 leading-7 text-muted-foreground">{pages.word.noStory}</p>
         )}
       </section>
+
+      {relatedStories.length > 0 ? (
+        <section aria-labelledby="word-stories-title" className="mt-12">
+          <h2 id="word-stories-title" className="text-xl font-bold">
+            睡前推理故事里学 {displayWord}
+          </h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {relatedStories.map((s) => (
+              <li key={s.slug}>
+                <Link
+                  href={localePath('zh', `/stories/${s.slug}`)}
+                  className="block rounded-2xl border border-border bg-card px-5 py-4 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                >
+                  {s.title} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
     </article>
   )
 }

@@ -141,7 +141,11 @@ export default async function WordsPage({ params }: WordsPageProps) {
               >
                 <span className="text-xl font-bold">{item.label}</span>
                 <span className="text-sm text-muted-foreground">
-                  {locale === 'en' ? `${item.count} words` : `${item.count} 个单词`}
+                  {locale === 'en'
+                    ? `${item.count} words`
+                    : locale === 'zh-hant'
+                      ? `${item.count} 個單字`
+                      : `${item.count} 个单词`}
                 </span>
               </Link>
             </li>

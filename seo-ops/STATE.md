@@ -1,16 +1,15 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> 更新日期：`2026-12-13`  
-> 线上基线：本轮 **8 批** 已合入 `origin/main`（`HEAD -> main` 为 `3499af8`）并**部署上线**（Cloudflare Workers Version ID：`48ce652e`）。  
-> 索引提交：IndexNow 已提交 **12 条** URL。  
-> 额度窗口：5h 额度剩余约 **24%**（重置时间：`2026-12-13T15:51:31Z`），当前处于额度尾段 `seo-ops` P3 填缝收口。  
-> 工作区状态：本轮 P3 填缝仅写入 `seo-ops/` 文档，**未修改站点代码，未执行 `git commit` / `git push` / 部署**；工作区另存留此前未提交的 [SITE_MAP.md](./SITE_MAP.md) 与 [scripts/seo-audit.mjs](../scripts/seo-audit.mjs) 改动。
+> 更新日期：`2026-12-13`
+> 线上基线：已合入 `origin/main`（`HEAD -> main` 为 `163ad46`，含前 8 批、`geo-prompts.csv`、`citation-audit-template.md`、`SITE_MAP.md`、`seo-audit.mjs`）并已部署（Cloudflare Workers Version ID：`48ce652e`；`163ad46` 中 `SITE_MAP.md` 与 `seo-audit.mjs` 已入库）。
+> 索引提交：IndexNow 已提交 **12 条** URL。
+> 工作区状态：当前工作区未提交/未部署三家整合其余改动（[docs/seo-geo-gap-report.md](../docs/seo-geo-gap-report.md)、模板层故事↔单词双向内链、三语英文/简体回退修复、[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）；**未执行 `git commit` / `git push` / 部署**。
 
 ---
 
 ## 1. 当前运行约束（Guardrails）
 
-1. **发布控制（额度尾段）**：本次 P3 填缝只写 `seo-ops/` 文件，不改站点代码，不执行 `git commit`、`git push` 或线上部署。
+1. **发布控制**：本轮只改代码与运营文档，不执行 `git commit`、`git push` 或线上部署（待人工复核后统一构建、提交并部署）。
 2. **事实与问 AI 红线**：
    - 不编造“我家孩子”经历、研究数据、搜索量、评分、价格或用户数；单词短视频与词量对外/文档统一表述为“几百支、还在不断增加”，不写固定总数。
    - **不实际问 AI**：本轮不向任何外部 AI 模型发问；后续复测或审计执行问 AI **必须先由项目主人当次点头**，并在**无痕去偏**环境下运行。
@@ -43,10 +42,12 @@
 
 | 文件 | 状态 | 说明 |
 | :--- | :--- | :--- |
-| [geo-prompts.csv](./geo-prompts.csv) | **本轮新建（未提交）** | 40 条目标 Prompt（`zh` 20、`zh-hant` 10、`en` 学中文 10），`target_url` 均已核实 `app/[locale]` 真实存在；`baseline_2026_12_12` 全标 `unknown`；`notes` 写明已知整体基线、无痕去偏要求及“问 AI 只主人当次点头”。 |
-| [citation-audit-template.md](./citation-audit-template.md) | **本轮新建（未提交）** | 两周一次 AI 引用审计流程（SOP）：含报错率/提及率/官网引用率（全样本与提及后带链率）/引用准确度（0–2 分，对照 12 条证据胶囊）计算口径、逐题与汇总记录表头、T1–T5 触发改版条件；不实际问 AI。 |
-| [STATE.md](./STATE.md) | **本轮更新（未提交）** | 同步 8 批上线（`48ce652e`）、IndexNow 12 条、5h 剩余约 24% 额度（重置 `2026-12-13T15:51:31Z`）与下轮队列。 |
-| [SITE_MAP.md](./SITE_MAP.md) · [scripts/seo-audit.mjs](../scripts/seo-audit.mjs) | **工作区既有未提交** | 全站结构速查档与审计脚本增强（`hreflang`、`LearningResource`、`VideoObject`、`video-sitemap`、`llms*.txt` 校验），留待下轮评审提交。 |
+| [geo-prompts.csv](./geo-prompts.csv) · [citation-audit-template.md](./citation-audit-template.md) | **已合入 `163ad46`** | 40 条目标 Prompt（`zh` 20、`zh-hant` 10、`en` 学中文 10）与两周一次 AI 引用审计 SOP（不实际问 AI）。 |
+| [SITE_MAP.md](./SITE_MAP.md) · [scripts/seo-audit.mjs](../scripts/seo-audit.mjs) | **已合入 `163ad46`** | ≤1500 字全站结构地图与升级后的审计脚本（hreflang 三语互指/自指向/`x-default`、video-sitemap 必填与时区、`llms*.txt` 体积与链接可达、`BreadcrumbList`/`LearningResource`/`VideoObject` 与分板块孤岛页检查）。 |
+| [docs/seo-geo-gap-report.md](../docs/seo-geo-gap-report.md) | **本轮新建（未提交）** | 45 行 SEO/GEO gap 实证报告（覆盖 `play/words` 蚕食、无视频词、视频 schema、三语回退、教育实体字段、`admin/cms/api`、`ads.txt`、缓存头与 `llms` 体积）。 |
+| [STATE.md](./STATE.md) · [TASKS.md](./TASKS.md) | **本轮更新（未提交）** | 同步 `163ad46` 已入库及三家整合执行清单全部落实状态。 |
+| 故事↔单词双向内链（模板层） | **本轮新建/修改（未提交）** | 新建 [lib/content/bedtime-stories.ts](../lib/content/bedtime-stories.ts)，升级 [components/guide-article.tsx](../components/guide-article.tsx)（URL 自动转链、`视频待补` 替换为单词视频链接、6 词视频栏）与 [app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)（`zh` 反向故事链接）。 |
+| 三语英文/简体回退修复（≤5 文件） | **本轮修改（未提交）** | [lib/content/letter-words/index.ts](../lib/content/letter-words/index.ts) 新增 `meaningForWord` 兜底 225 词；[lib/content/play-words.ts](../lib/content/play-words.ts) 补全 411 词 `zht`/`mnemonicZht` 繁中转换；[lib/content/word-themes.ts](../lib/content/word-themes.ts)、[components/theme-word-page.tsx](../components/theme-word-page.tsx)、[app/[locale]/words/page.tsx](../app/[locale]/words/page.tsx) 繁中化；`npx tsc --noEmit` 0 错误。 |
 
 ---
 

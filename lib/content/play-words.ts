@@ -10,6 +10,7 @@ import wordImages from './word-images.json'
 import wordPinyin from './word-pinyin.json'
 import wordHomophones from './word-homophones.json'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
+import { toTraditional } from '@/lib/i18n/traditional'
 import type { Letter } from '@/lib/letters'
 
 export type PlayWord = {
@@ -111,7 +112,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         letter: letterOf(row.word),
         ipa: row.ipa,
         zh: row.zh,
-        zht: row.zh,
+        zht: toTraditional(row.zh),
         pinyin: pinyinFor(row.word).pinyin,
         pinyinPlain: pinyinFor(row.word).plain,
         pinyinInitial: pinyinFor(row.word).initial,
@@ -123,7 +124,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         phonics: null,
         rhymes: [],
         mnemonicZh: homophoneFor(row.word).zhMnemonic || null,
-        mnemonicZht: null,
+        mnemonicZht: homophoneFor(row.word).zhMnemonic ? toTraditional(homophoneFor(row.word).zhMnemonic) : null,
         zhHomo: homophoneFor(row.word).zhHomo,
         enHomo: homophoneFor(row.word).enHomo,
         enMnemonic: homophoneFor(row.word).enMnemonic,

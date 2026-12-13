@@ -1,4 +1,8 @@
+import type { ReactNode } from 'react'
 import Link from 'next/link'
+import { findBedtimeStoryByBreadcrumb } from '@/lib/content/bedtime-stories'
+import { hasWordPage, meaningForWord } from '@/lib/content/letter-words'
+import { findWordVideo } from '@/lib/content/word-videos'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import type { GuideContent } from '@/lib/content/guides'
 
@@ -7,7 +11,58 @@ type GuideArticleProps = {
   locale: Locale
 }
 
+const INTERNAL_URL_RE = /(https:\/\/enwords\.com(\/[A-Za-z0-9\-/_]*))/g
+const PENDING_VIDEO_RE = /^视频待补——([a-z]+)\s+的\s+10\s+秒小视频还在制作中/i
+
+function renderInlineText(text: string): ReactNode {
+  const parts: ReactNode[] = []
+  let lastIndex = 0
+  for (const match of text.matchAll(INTERNAL_URL_RE)) {
+    const fullUrl = match[1]
+    const pathname = match[2] || '/'
+    const start = match.index ?? 0
+    if (start > lastIndex) {
+      parts.push(text.slice(lastIndex, start))
+    }
+    parts.push(
+      <Link key={`${start}-${pathname}`} href={pathname} className="font-semibold text-accent underline underline-offset-4 hover:opacity-80">
+        {fullUrl}
+      </Link>,
+    )
+    lastIndex = start + fullUrl.length
+  }
+  if (parts.length === 0) return text
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex))
+  return parts
+}
+
+function renderParagraph(paragraph: string, locale: Locale): ReactNode {
+  const pendingMatch = paragraph.match(PENDING_VIDEO_RE)
+  if (pendingMatch) {
+    const word = pendingMatch[1].toLowerCase()
+    if (hasWordPage(word)) {
+      return (
+        <Link
+          href={localePath(locale, `/words/${word}`)}
+          className="inline-flex items-center gap-1.5 font-semibold text-accent underline underline-offset-4 hover:opacity-80"
+        >
+          ▶ 视频已上线：观看 {word} 的 10 秒英文发音短视频 →
+        </Link>
+      )
+    }
+  }
+  return renderInlineText(paragraph)
+}
+
 export function GuideArticle({ guide, locale }: GuideArticleProps) {
+  const bedtimeStory = locale === 'zh' ? findBedtimeStoryByBreadcrumb(guide.breadcrumbName) : undefined
+  const storyWordLinks = bedtimeStory
+    ? bedtimeStory.words.filter((word) => hasWordPage(word)).map((word) => ({
+        word,
+        meaning: findWordVideo(word)?.meaning ?? meaningForWord(word),
+      }))
+    : []
+
   return (
     <article className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
       <header>
@@ -24,7 +79,7 @@ export function GuideArticle({ guide, locale }: GuideArticleProps) {
             </h2>
             {section.paragraphs?.map((paragraph) => (
               <p key={paragraph} className="mt-4 text-lg leading-8 text-muted-foreground text-pretty">
-                {paragraph}
+                {renderParagraph(paragraph, locale)}
               </p>
             ))}
             {section.bullets && (
@@ -32,7 +87,7 @@ export function GuideArticle({ guide, locale }: GuideArticleProps) {
                 {section.bullets.map((bullet) => (
                   <li key={bullet} className="flex gap-3 text-lg leading-8 text-muted-foreground text-pretty">
                     <span aria-hidden="true" className="mt-3.5 size-2 shrink-0 rounded-full bg-accent" />
-                    <span>{bullet}</span>
+                    <span>{renderInlineText(bullet)}</span>
                   </li>
                 ))}
               </ul>
@@ -40,6 +95,27 @@ export function GuideArticle({ guide, locale }: GuideArticleProps) {
           </section>
         ))}
       </div>
+
+      {storyWordLinks.length > 0 && (
+        <nav aria-labelledby="guide-story-words" className="mt-16 border-t border-border pt-10">
+          <h2 id="guide-story-words" className="text-xl font-bold">
+            本篇故事 {storyWordLinks.length} 个英文词的免费发音视频页
+          </h2>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {storyWordLinks.map((item) => (
+              <li key={item.word}>
+                <Link
+                  href={localePath(locale, `/words/${item.word}`)}
+                  className="block rounded-2xl border border-border px-5 py-4 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                >
+                  ▶ {item.word}
+                  {item.meaning ? `（${item.meaning}）` : ''}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       {guide.faq.length > 0 && (
       <section aria-labelledby="guide-faq" className="mt-16">

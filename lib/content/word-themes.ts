@@ -3,6 +3,7 @@
 // the list is computed from the letter-word data, not hard-coded.
 import { THEME_COUNTS } from '@/lib/content/letter-words'
 import type { WordTheme } from '@/lib/content/letter-words/types'
+import { toTraditional } from '@/lib/i18n/traditional'
 
 export const THEME_MIN_WORDS = 6
 
@@ -112,5 +113,24 @@ export const QUALIFYING_THEMES: WordTheme[] = WORD_THEME_ORDER.filter(
 )
 
 export function themeLabel(theme: WordTheme, locale: string): string {
-  return locale === 'en' ? WORD_THEME_META[theme].labelEn : WORD_THEME_META[theme].labelZh
+  if (locale === 'en') return WORD_THEME_META[theme].labelEn
+  const zh = WORD_THEME_META[theme].labelZh
+  return locale === 'zh-hant' ? toTraditional(zh) : zh
+}
+
+export function themeLocalizedCopy(theme: WordTheme, locale: string) {
+  const meta = WORD_THEME_META[theme]
+  if (locale === 'en') {
+    return {
+      label: meta.labelEn,
+      title: meta.titleEn,
+      description: meta.descriptionEn,
+    }
+  }
+  const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
+  return {
+    label: t(meta.labelZh),
+    title: t(meta.titleZh),
+    description: t(meta.descriptionZh),
+  }
 }
