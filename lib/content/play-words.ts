@@ -143,13 +143,22 @@ export function findPlayWord(slug: string): PlayWord | undefined {
   return bySlug.get(slug.toLowerCase())
 }
 
+const BY_LETTER = new Map<Letter, PlayWord[]>()
+const INDEX_BY_SLUG = new Map<string, number>()
+PLAY_WORDS.forEach((word, index) => {
+  INDEX_BY_SLUG.set(word.slug, index)
+  const list = BY_LETTER.get(word.letter)
+  if (list) list.push(word)
+  else BY_LETTER.set(word.letter, [word])
+})
+
 export function playWordsForLetter(letter: Letter): PlayWord[] {
-  return PLAY_WORDS.filter((word) => word.letter === letter)
+  return BY_LETTER.get(letter) ?? []
 }
 
 /** Next word in the alphabetical play sequence (wraps to the first). */
 export function nextPlayWord(slug: string): PlayWord {
-  const index = PLAY_WORDS.findIndex((word) => word.slug === slug)
+  const index = INDEX_BY_SLUG.get(slug) ?? -1
   return PLAY_WORDS[(index + 1) % PLAY_WORDS.length]
 }
 

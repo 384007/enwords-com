@@ -86,5 +86,14 @@ export type CmsVideoEntry = { slug: string; data: CmsVideoData; body: string }
 
 export const CMS_VIDEO_ENTRIES: CmsVideoEntry[] = `
 
-writeFileSync(out, `${header}${JSON.stringify(entries, null, 2)}\n`)
-console.log(`build-cms-videos: ${entries.length} entries -> lib/content/cms-videos.ts`)
+const next = `${header}${JSON.stringify(entries, null, 2)}\n`
+let current = ''
+try {
+  current = readFileSync(out, 'utf8')
+} catch {}
+if (current === next) {
+  console.log(`build-cms-videos: ${entries.length} entries, unchanged`)
+} else {
+  writeFileSync(out, next)
+  console.log(`build-cms-videos: ${entries.length} entries -> lib/content/cms-videos.ts`)
+}

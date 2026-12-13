@@ -9,12 +9,13 @@ cd "$(dirname "$0")/.."
 if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && [ -f "$HOME/.config/cloudflare/api-token" ]; then
   export CLOUDFLARE_API_TOKEN="$(cat "$HOME/.config/cloudflare/api-token")"
 fi
-# OpenNext's populate-cache uses the Cloudflare SDK, which ignores proxy
-# env vars and fails direct behind this egress; preload undici env proxy.
+# Wrangler's fetch ignores proxy env vars and fails direct behind this
+# egress; preload undici env proxy.
 export NODE_OPTIONS="--import $PWD/scripts/proxy-preload.mjs ${NODE_OPTIONS:-}"
-# Default cache chunk (25 concurrent) overloads the populate helper
-# worker through this egress (500s after ~24 writes); 5 is stable.
-./node_modules/.bin/wrangler deploy
+# OPEN_NEXT_DEPLOY stops wrangler from detecting the OpenNext project and
+# delegating back to `opennextjs-cloudflare deploy` (which re-runs the
+# populate-cache scan over .open-next/cache before calling wrangler again).
+OPEN_NEXT_DEPLOY=true ./node_modules/.bin/wrangler deploy
 ZONE_ID="$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   "https://api.cloudflare.com/client/v4/zones?name=enwords.com" \
   | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).result[0].id))")"

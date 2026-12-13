@@ -31,9 +31,6 @@ const nextConfig = {
     // default leaves one core idle. Use all cores on this 4-CPU box.
     cpus: 4,
   },
-  outputFileTracingIncludes: {
-    '/**': ['./.v0-cms/**/*.md'],
-  },
   async redirects() {
     return [
       { source: '/', destination: '/en', permanent: true },
