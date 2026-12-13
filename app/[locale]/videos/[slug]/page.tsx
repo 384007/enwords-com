@@ -12,7 +12,7 @@ import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { b2PosterUrl, b2VideoUrl, getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
+import { WORD_VIDEO_UPLOAD_DATE, b2PosterUrl, b2VideoUrl, getEmbedUrl, getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, getVideoDate, youtubeEmbedUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -74,6 +74,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const wordVideo = findWordVideo(video.data.word)
   const b2Url = b2VideoUrl(wordVideo?.b2File)
   const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
+  const thumbnailUrl = thumbnail ?? b2Poster
   const uploadDate = getVideoDate(video)
   const pagePath = `/videos/${video.slug}`
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }
@@ -89,17 +90,18 @@ export default async function VideoPage({ params }: VideoPageProps) {
       description,
       learningResourceType: 'Video',
     }),
-    ...(embedUrl && thumbnail && uploadDate
+    ...((embedUrl || b2Url) && thumbnailUrl
       ? [
           videoObjectNode({
             locale,
             path: pagePath,
             name: copy.word,
             description,
-            embedUrl,
+            embedUrl: embedUrl ?? undefined,
+            contentUrl: b2Url ?? undefined,
             transcript,
-            thumbnailUrl: thumbnail,
-            uploadDate,
+            thumbnailUrl,
+            uploadDate: uploadDate ?? WORD_VIDEO_UPLOAD_DATE,
           }),
         ]
       : []),
