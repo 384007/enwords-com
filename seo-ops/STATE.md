@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> 本轮记录：日期 `2026-12-14`（Batch 2 视频 GEO 线上闭环），Batch 2 commit `e298eeb` 已合入并 push 至 `origin/main` 且完成线上部署（基线 `212ce89`），完成 **T-04 闭环** 与 **T-12 模板层及机器可读入口加固**。`2026-12-14` 线上实测：`video-sitemap.xml` 返回 `200`（`1434` urls，`player_loc==loc` 为 `0`，含 `a-apple`）；`/en/words/apple`、`/zh/words/apple`、`/en/videos`、`/llms.txt` 均返回 `200`，且 `apple` 页含 `VideoObject`。
+> 本轮记录（T-01 增量闭环）：日期 `2026-12-14`，核实 **T-01 已闭环（`done`）**。T-01 原内容（10 篇睡前故事开放 `zh-hant`、`llms*.txt` 补 6 条官方社媒）已于 commit `16f4b8f` 落库并随后续部署上线；`2026-12-14` 线上实测 10/10 `zh-hant` 故事页 `200`（`breakfast-table`/`farm-barn`/`forest-overnight-shadow`/`garden-nest`/`kitchen-cookie`/`rainy-window`/`rooftop-starlight`/`seaside-overnight-footprints`/`train-night-lights`/`zoo-overnight-roar`），`llms.txt` `200` 含 YouTube/Instagram/TikTok/X/Facebook/Pinterest 6 条，`llms-full.txt` `200`。agy 本轮仅同步台账，未修改业务代码、未运行 `build`/`tsc`、未部署；台账由父代理审查后提交推送。
+> 历史轮次记录：日期 `2026-12-14`（Batch 2 视频 GEO 线上闭环），Batch 2 commit `e298eeb` 已合入并 push 至 `origin/main` 且完成线上部署（基线 `212ce89`），完成 **T-04 闭环** 与 **T-12 模板层及机器可读入口加固**。`2026-12-14` 线上实测：`video-sitemap.xml` 返回 `200`（`1434` urls，`player_loc==loc` 为 `0`，含 `a-apple`）；`/en/words/apple`、`/zh/words/apple`、`/en/videos`、`/llms.txt` 均返回 `200`，且 `apple` 页含 `VideoObject`。
 > 更新日期：`2026-12-14`
 > 线上基线：已合入 `origin/main` 并部署（Batch 2 commit `e298eeb`）。
 > 索引提交：IndexNow 此前已提交 **12 条** URL；可按需执行 `node scripts/submit-indexnow.mjs` 提交 Batch 2 新增/更新 URL。
@@ -9,7 +10,7 @@
 > - Video Sitemap 一致性修复（[app/video-sitemap.xml/route.ts](../app/video-sitemap.xml/route.ts) 对齐词页三语标题/本地化摘要、纳入有 B2 兜底的 5 支 CMS 视频页、统一使用 `youtube-nocookie.com/embed` 作为 `player_loc` 并严守 `player_loc != loc` 且保留 `+08:00` 时区）
 > - 词页 / 播放页 / 视频页内链与可引用文本补强（[app/[locale]/words/[word]/page.tsx](../app/[locale]/words/[word]/page.tsx)、[app/[locale]/videos/[slug]/page.tsx](../app/[locale]/videos/[slug]/page.tsx)、[app/[locale]/videos/page.tsx](../app/[locale]/videos/page.tsx)、[app/[locale]/play/[slug]/page.tsx](../app/[locale]/play/[slug]/page.tsx)、[app/[locale]/words/page.tsx](../app/[locale]/words/page.tsx)）：补全音标/自然拼读/例句/主题内链/同字母邻词互链/文字稿去 `#` 标签与 `zh-hant` 术语对齐，文案坚持“几百支、还在不断增加”
 > - 机器可读视频入口一致性同步（[app/llms.txt/route.ts](../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../app/llms-full.txt/route.ts)）
-> - 运营台账同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）：`2026-12-14` 仅更新 T-04 闭环状态与实测证据，本次台账更新未执行 `git commit` / `git push` / 部署。
+> - 运营台账同步（[STATE.md](./STATE.md)、[TASKS.md](./TASKS.md)）：`2026-12-14` 先后完成 T-04 闭环更新与 T-01 增量闭环更新（补录 `16f4b8f` 与线上实测证据），本次台账更新未执行 `build`/`tsc`、`git commit` / `git push` / 部署。
 
 ---
 
