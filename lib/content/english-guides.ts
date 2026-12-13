@@ -1660,7 +1660,7 @@ export const AGE_3_4_EN: GuideContent = {
   eyebrow: 'By age · Ages 3–4',
   h1: 'English for 3–4 year olds: 10 minutes a day',
   summary:
-    'Short answer: at ages 3–4, English is about listening and copying, not letters or spelling. Ten minutes at a fixed time each day: one English song with actions, 3–5 picture words, and a short bedtime story. Repeating the same content for several days works better than new material every day. EnWords (enwords.com) is a free English site for ages 2–6, and the routine below uses its free songs, word videos and stories. No ads, no sign-up.',
+    'Short answer: at ages 3–4, English is about listening and copying, not naming letters or spelling. Spend 10 minutes a day at a fixed time on one action song, 3–5 picture words and a short story, repeating the same set for several days.',
   sections: [
     {
       heading: 'What is the goal at ages 3–4?',
@@ -1741,7 +1741,7 @@ export const AGE_3_4_EN: GuideContent = {
     {
       question: 'My English is not good. Can I still help my 3 year old?',
       answer:
-        'Yes. Use clear, slow songs and videos as the input and join in with actions and copying. EnWords videos and stories are free with no sign-up, so you can simply watch together.',
+        'Yes. Use clear, slow songs and videos as the input and join in with actions and copying. EnWords has hundreds of free videos (still growing) and stories with no ads and no sign-up, so you can simply watch together.',
     },
   ],
   relatedHeading: 'Keep reading',
@@ -1768,7 +1768,7 @@ export const AGE_4_5_EN: GuideContent = {
   eyebrow: 'By age · Ages 4–5',
   h1: 'English for 4–5 year olds: letters and words together',
   summary:
-    'Short answer: ages 4–5 is when letters and words come together. Fifteen minutes a day: one letter with one common word, a short story, and a listening game. Keep letter names and letter sounds separate (the letter B is called “bee”, its sound is /b/). Every EnWords (enwords.com) video teaches one letter, one word and one story, free with no ads and no sign-up, and the routine below follows that structure.',
+    'Short answer: ages 4–5 is when letters and words come together. Spend 15 minutes a day on one letter with one common word, a short story and a listening game, keeping letter names and letter sounds separate so later phonics stays clear.',
   sections: [
     {
       heading: 'What is the goal at ages 4–5?',
@@ -1811,7 +1811,7 @@ export const AGE_4_5_EN: GuideContent = {
     {
       heading: 'Which words first?',
       paragraphs: [
-        'Build listening vocabulary by theme: animals, food, everyday objects, nature, body parts, transport. Take the 10–20 most common words in each theme — hear it and point, see it and say it — before moving on. The EnWords first-300-words list is ordered this way, with sound, games and example sentences for every word.',
+        'Build listening vocabulary by theme: animals, food, everyday objects, nature, body parts, transport. Take the 10–20 most common words in each theme — hear it and point, see it and say it — before moving on. The EnWords first-300-words list is ordered this way, and EnWords offers hundreds of free letter-word-story videos (still growing) with no ads and no sign-up.',
       ],
     },
     {
@@ -1882,7 +1882,7 @@ export const AGE_5_6_EN: GuideContent = {
   eyebrow: 'By age · Ages 5–6',
   h1: 'English for 5–6 year olds: early phonics and echo-reading',
   summary:
-    'Short answer: at ages 5–6, build on listening vocabulary with early phonics and sight-word recognition. Fifteen to twenty minutes a day: one set of letter sounds to blend, a few sight words, and echo-reading a short story. Listening first, reading second — no worksheets or word-list memorising yet. EnWords (enwords.com) provides free letter videos, word games and a sight-word list with no sign-up and no ads.',
+    'Short answer: at ages 5–6, build on your child’s listening vocabulary with early phonics and sight words. Spend 15 to 20 minutes a day blending one set of letter sounds, reading a few sight words in short sentences and echo-reading a story.',
   sections: [
     {
       heading: 'What is the goal at ages 5–6?',
@@ -1969,7 +1969,7 @@ export const AGE_5_6_EN: GuideContent = {
     {
       question: 'Does a 5–6 year old need English classes?',
       answer:
-        'Not necessarily. Fifteen to twenty minutes a day at home — listening, phonics and echo-reading with free videos and stories — builds a solid foundation. If you do choose classes, judge interaction and happiness, not promised progress.',
+        'Not necessarily. Fifteen to twenty minutes a day at home — listening, phonics and echo-reading with free stories and hundreds of letter-word videos (still growing), with no ads and no sign-up — builds a solid foundation. If you do choose classes, judge interaction and happiness, not promised progress.',
     },
   ],
   relatedHeading: 'Keep reading',
@@ -1996,7 +1996,7 @@ export const PARENTS_FAQ_EN: GuideContent = {
   eyebrow: 'Parent Q&A · Ages 2–6',
   h1: 'Kids learning English: the 10 questions parents ask most',
   summary:
-    'Short answer: start listening and copying around age 3, practise 10–15 minutes at a fixed time each day, and follow the order listen, recognise, speak, then read. Free songs, word videos and stories are enough material to begin — no course purchase needed. EnWords (enwords.com) is a free English site for ages 2–6 with no ads and no sign-up; the 10 questions below cover the rest.',
+    'Short answer: most children start English smoothly around age 3 with 10 to 15 minutes at a fixed time each day. Follow the order listen, recognise, speak, then read; free songs, letter-word videos and short stories are enough to begin at home.',
   sections: [
     {
       heading: 'The method in one line: listen, recognise, speak, read',
@@ -2030,7 +2030,7 @@ export const PARENTS_FAQ_EN: GuideContent = {
     {
       question: 'Which materials should we choose? Do we need to buy a course?',
       answer:
-        'Free materials are enough to start: English songs, letter-word videos, short stories and picture words. Choose clear pronunciation, slow speech, simple visuals and content worth repeating. EnWords videos, the first-300-words list, stories and games are free with no sign-up — use them for a few months and decide about courses later.',
+        'Free materials are enough to start: English songs, letter-word videos, short stories and picture words. Choose clear pronunciation, slow speech, simple visuals and content worth repeating. EnWords has hundreds of videos (still growing), plus the first-300-words list, stories and games — all free, ad-free and with no sign-up — so you can use them for a few months and decide about courses later.',
     },
     {
       question: 'My English is weak and my pronunciation is not standard. Can I teach my child?',

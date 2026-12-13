@@ -18,6 +18,12 @@ const TAIWAN_PHRASE_REPLACEMENTS: readonly [RegExp, string][] = [
   // which collapse into one phrase after this replacement — dedupe below.
   [/學英語/g, '學英文'],
   [/小孩學英文、小孩學英文、兒童學英文、兒童學英文/g, '小孩學英文、兒童學英文'],
+  [/周末/g, '週末'],
+  [/家長英語/g, '家長英文'],
+  [/英語班/g, '英文班'],
+  [/小學英語/g, '小學英文'],
+  [/英語的聲音/g, '英文的聲音'],
+  [/重復/g, '重複'],
 ]
 
 export function toTraditional(text: string) {

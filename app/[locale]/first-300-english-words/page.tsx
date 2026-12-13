@@ -24,7 +24,7 @@ const COPY = {
     eyebrow: '单词清单 · 2–6 岁',
     h1: '儿童英文 300 词清单：先学这些就够了',
     summary:
-      '简短回答：2–6 岁小孩学英文，先积累 300 个每天看得见、用得上的常见词，比背单词表有效。下面按动物、食物、颜色数字、身体部位、日常用品、自然、交通工具 7 个主题整理，每个词都能点开听发音、玩听音游戏。EnWords（enwords.com）全免费、无广告、免注册。',
+      '简短回答：2–6 岁学英文先按 7 个日常主题积累这 300 个常见词，比死背单词表有效，点词可免费听发音与玩听音游戏。',
     howHeading: '这份清单怎么用？',
     how: [
       '按主题学：一次一个主题，每次碰 3–5 个词，听懂、指对、说得出再加新词。',
@@ -54,7 +54,8 @@ const COPY = {
       },
       {
         question: '这份清单收费吗？需要注册吗？',
-        answer: '全免费、无广告、免注册免登录。每个词的游戏页和视频都可以直接打开。',
+        answer:
+          '全免费、无广告、免注册免登录。每个词的游戏页都能直接打开，带「视频」链接的词可直接看视频（站内几百支视频还在不断增加）。',
       },
     ],
     relatedHeading: '继续阅读',
@@ -78,7 +79,7 @@ const COPY = {
     eyebrow: 'Word list · Ages 2–6',
     h1: 'First 300 English words for kids: start with these',
     summary:
-      'Short answer: for ages 2–6, 300 everyday words your child sees and uses beats memorising a word list. The list below is grouped into seven themes — animals, food, colours and numbers, body parts, everyday objects, nature and vehicles — and every word opens its sound and a listen-and-tap game. EnWords (enwords.com) is free, with no ads and no sign-up.',
+      'Short answer: for ages 2–6, learning these 300 everyday words across seven daily themes beats memorising a word list. Tap any word below to hear clear pronunciation and play a free listen-and-tap game, with no ads and no sign-up needed.',
     howHeading: 'How to use this list',
     how: [
       'Learn by theme: one theme at a time, 3–5 words per session — hear it, point to it, say it, then add more.',
@@ -108,7 +109,8 @@ const COPY = {
       },
       {
         question: 'Is this list free? Do we need to sign up?',
-        answer: 'Completely free, with no ads and no sign-up. Every word’s game page and video opens directly.',
+        answer:
+          'Completely free, with no ads and no sign-up. Every word’s game page opens directly, and words marked “Video” link straight to their video (hundreds of videos, still growing).',
       },
     ],
     relatedHeading: 'Keep reading',
