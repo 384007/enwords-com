@@ -481,6 +481,8 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/english-listening-for-kids', label: 'English listening for kids: understand before speaking' },
+    { path: '/english-games-for-kids', label: 'English games for kids: what to play by age' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
@@ -1550,6 +1552,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter list by short vowel' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
     { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
@@ -2108,6 +2111,368 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
     { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: 'How can kids remember English words without rote drills?' },
     { path: '/parents/english-picture-books-for-beginners', label: 'How to choose and read English picture books for beginners?' },
+  ],
+  updatedLabel: 'Last updated: December 14, 2026',
+}
+
+export const ENGLISH_LISTENING_EN: GuideContent = {
+  meta: {
+    title: 'English Listening for Kids: How to Practise at Home (Ages 2–6)',
+    description:
+      'English listening for kids, explained for parents: what to listen to at ages 2–3, 3–5 and 5–6, a 10–15 minute daily listening routine, and how to tell your child understands without testing.',
+  },
+  breadcrumbName: 'English listening for kids',
+  eyebrow: 'English listening · Listening first',
+  h1: 'English listening for kids: a parent guide for ages 2–6',
+  summary:
+    'Short answer: kids build English listening through short, repeated listening every day — not long sessions. Ages 2–3 listen to action songs and word sounds and point to what they hear; ages 3–5 add short cartoons and stories and catch key words; ages 5–6 follow simple sentences and echo them. Ten to fifteen minutes a day with the same material for several days beats new material every day.',
+  sections: [
+    {
+      heading: 'Why listening comes before speaking and reading',
+      paragraphs: [
+        'Children learn language in order: listen first, speak next, read last. Listening builds the link between sound and meaning — hearing “apple” and picturing an apple, hearing “Stand up” and standing up. With that base, phonics later has something to attach to; without it, reading becomes memorising letter shapes.',
+        'So in the early years, judge progress by how much your child understands, not how much they say or read. Pointing, acting out instructions and choosing the right picture are all real evidence of listening growth.',
+      ],
+    },
+    {
+      heading: 'What to listen to by age: 2–3, 3–5 and 5–6',
+      bullets: [
+        'Ages 2–3: action songs and single word sounds. The lyrics are instructions your child copies; words come one at a time with a picture to point at. Five to ten minutes, with willingness to listen and move as the goal.',
+        'Ages 3–5: songs as the base, plus slow, repetitive short cartoons and stories. Catching key words — animals, colours, numbers — and the gist is enough; sentence-by-sentence understanding is not required.',
+        'Ages 5–6: simple sentences and story listening. Your child can answer who did what, echo short sentences, and start matching heard words to letter sounds ready for phonics.',
+      ],
+      paragraphs: [
+        'Age is only a guide. If cartoons lose your child, step back to songs and words; if a 4-year-old keeps asking what the story said, add stories early. Aim for material that is mostly understood with a few new words — all easy means no growth, all hard means switching off.',
+      ],
+    },
+    {
+      heading: 'A 10–15 minute daily listening routine',
+      bullets: [
+        'Step 1 Warm-up (3 minutes): a familiar action song, copying the movements, to switch ears on.',
+        'Step 2 Word listening (5 minutes): pick 3 to 5 words, hear the sound, look at the picture, point. Repeat each word a few times and say it together.',
+        'Step 3 Story or cartoon (5 minutes): one short segment. Point at the picture on key words, then chat in your home language about what happened.',
+        'Step 4 Play it back (2 minutes): a listen-and-tap word game with today’s words. Choosing correctly is visible proof of understanding.',
+      ],
+      paragraphs: [
+        'A fixed time matters more than random playback: after breakfast, bath time or bedtime all work. Keep the same material for 3 to 5 days — children move from just listening to joining in on key words and predicting the next line, which is listening becoming internalised.',
+      ],
+    },
+    {
+      heading: 'How to tell your child understands — without testing',
+      bullets: [
+        'Pointing: hearing a word and pointing to the picture or object, such as “banana”.',
+        'Following instructions: doing “Put the cup on the table” even if that exact combination was never drilled.',
+        'Joining in: filling the last word when a song or story pauses on a key word.',
+        'Choosing correctly: picking the right picture first time in a listen-and-tap game, not by elimination.',
+        'Retelling the gist: saying in your home language who did what after a story.',
+      ],
+    },
+    {
+      heading: 'How listening fits EnWords content',
+      paragraphs: [
+        'EnWords has hundreds of A–Z letter-and-word videos and keeps adding more. Each teaches one letter, one word and one short story, which makes them ready-made close-listening material: word sound first, then the word inside story sentences.',
+      ],
+      bullets: [
+        'Warm up with a kids English song — see the songs guide for choosing by age.',
+        'Close-listen on the letters page or word list: today’s 3 to 5 words, sound plus picture.',
+        'Listen to a short bedtime story: simple, repeated sentences for sentence-level listening.',
+        'Finish with the word games: listen and tap the picture you hear.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'English as all-day background music: no pointing, no interaction, and children tune it out. Ten focused minutes beat hours of background.',
+        'Translating every sentence: children learn to wait for the translation instead of listening. Point at pictures for key words and chat about the gist once.',
+        'Material that is too hard: fast speech and long sentences make children switch off and link English with frustration.',
+        'Listening without using it: words heard but never pointed at, played with or used at home fade fast. Use today’s words once the same day.',
+        'Pushing speaking too early: demanding speech during the listening stage interrupts accumulation. Pointing, doing and choosing are learning.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'How long should kids practise English listening each day?',
+      answer:
+        'Ten to fifteen focused minutes a day is enough for ages 2–6; ages 2–3 can split it into two five-minute sessions. A fixed time and repeated material beat an occasional long session.',
+    },
+    {
+      question: 'My child only listens and never speaks. Is that progress?',
+      answer:
+        'Yes. Many children listen for months before speaking. Pointing correctly, following instructions, joining in on song words and choosing right in listening games are all progress; speech usually follows naturally.',
+    },
+    {
+      question: 'Does watching cartoons count as listening practice?',
+      answer:
+        'Yes, with the right choice and co-watching. Pick slow, repetitive cartoons where pictures match the words, watch 10 to 15 minutes, point out key words, and replay those words in a game afterwards. Long solo viewing of hard cartoons gives little listening value.',
+    },
+    {
+      question: 'Can I help if my own English is not strong?',
+      answer:
+        'Yes. Let recordings and videos provide the sounds; you provide company, pointing, actions and chatting about the story. Children mainly need a reason to keep listening.',
+    },
+    {
+      question: 'Should listening material have subtitles?',
+      answer:
+        'Not at ages 2–4 — pictures and actions are enough. At 5–6, English subtitles can help match sound to text once reading starts; home-language subtitles make children read instead of listen, so switch those off.',
+    },
+    {
+      question: 'When is listening good enough to start phonics?',
+      answer:
+        'When your child knows the letters, hears common letter sounds, and understands a base of spoken words — hearing “cat” and knowing it is a cat. That is usually around ages 4–5. The thicker the listening base, the smoother phonics goes.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
+    { path: '/english-games-for-kids', label: 'English games for kids: what to play by age' },
+    { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+    { path: '/stories', label: 'English stories: short bedtime stories' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/game', label: 'Word games: listen and tap the picture' },
+    { path: '/kids-english-learning-methods', label: 'Kids English learning methods: 6 ways that work' },
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedLabel: 'Last updated: December 14, 2026',
+}
+
+export const CVC_WORDS_EN: GuideContent = {
+  meta: {
+    title: 'CVC Words for Kids: Word List by Short Vowel and How to Practise',
+    description:
+      'CVC words (consonant + vowel + consonant, like cat, dog, pig) are the first step in phonics: a starter word list grouped by short a/e/i/o/u, the blend steps, and a 10-minute daily routine for ages 4–6.',
+  },
+  breadcrumbName: 'CVC words for kids',
+  eyebrow: 'CVC words · First phonics step',
+  h1: 'CVC words for kids: a phonics starter guide for ages 4–6',
+  summary:
+    'Short answer: CVC words are three-letter words built as consonant + short vowel + consonant, such as cat, dog and pig. They are the first step in phonics: children learn each letter sound, then blend the three sounds into a word. Start at ages 4–6, once letters are known and some spoken words are understood, with 3 to 5 words a day.',
+  sections: [
+    {
+      heading: 'What does CVC mean, and why start phonics here?',
+      paragraphs: [
+        'C stands for consonant and V for vowel. A CVC word has three letters and three sounds in a one-to-one match with no exceptions, which makes it the ideal first phonics lesson: blend c-a-t and the child reads “cat” alone for the first time.',
+        'The prerequisites matter: your child knows the letters, knows each letter’s common sound, and understands the spoken word — hearing “cat” and knowing it means a cat. Blending without that base is just reciting letters.',
+      ],
+    },
+    {
+      heading: 'Starter CVC word list by short vowel',
+      paragraphs: [
+        'Start with short a, finish one group before the next, and pick words your child already understands and can see in a picture.',
+        'Not every three-letter word is a CVC blending word: the “ar” in car and the “ow” in cow make different sounds. Leave those for letter combinations later.',
+      ],
+      bullets: [
+        'Short a: cat, bat, bag, cap, hat, map, dad, sad.',
+        'Short e: bed, hen, pen, red, leg, net, pet, ten.',
+        'Short i: pig, dig, kid, zip, win, lid.',
+        'Short o: dog, top, mom, mop, nod, pop, fog, hop.',
+        'Short u: bus, cup, sun, run, fun, hug, mud, mug.',
+      ],
+    },
+    {
+      heading: 'Blending in three steps: sounds, blend, meaning',
+      bullets: [
+        'Step 1 Sounds: point at each letter and say its sound — c… a… t — slowly and cleanly, without adding an extra “uh” after consonants.',
+        'Step 2 Blend: speed up — c-a-t, ca-t, cat — until the three sounds become one word. If your child stalls, model the blend and let them copy.',
+        'Step 3 Meaning: as soon as the word is read, look at the picture or point at the real thing. Read plus understood is learned.',
+        'Change-a-letter game: cat becomes bat, hat, mat. Children spot the pattern and blending turns from memory into reasoning.',
+      ],
+    },
+    {
+      heading: 'A 10-minute daily CVC routine',
+      bullets: [
+        'Review (3 minutes): quickly read yesterday’s 3 to 5 words; correct means move on, no drilling.',
+        'New words (5 minutes): 3 new words from the same short-vowel group, through sounds, blend and meaning, with a picture or object.',
+        'Game finish (2 minutes): listen-and-tap or picture-choice with today’s words.',
+        'One short-vowel group per week; move on when most words in the group can be blended independently.',
+      ],
+    },
+    {
+      heading: 'What comes after CVC words?',
+      bullets: [
+        'Sight words: the, is, my and other words that cannot be sounded out, learned by sight alongside CVC.',
+        'Letter combinations: sh, ch, th and long vowels such as the a_e in cake, added once CVC is fluent.',
+        'Short sentences: CVC words inside sentences — “The cat is sad.” — moving from reading words to reading lines.',
+        'Stories: simple, repetitive short stories are where blending gets used for real.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Blending before letter sounds are solid: a child who mixes up the sounds of b and d will stall. Secure single letter sounds first.',
+        'Blending with letter names: saying “C-A-T” never makes “cat”. Blend with sounds; names and sounds are different things.',
+        'Blending without meaning: reading a word without knowing what it refers to is chanting. Pair every word with a picture or object.',
+        'Too many words at once: 3 to 5 new words a day is plenty. Greed here makes children dread phonics.',
+        'Over-correcting pronunciation: slightly imperfect short vowels are fine. Courage to blend first; accuracy follows with repetition.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start CVC words?',
+      answer:
+        'Usually ages 4–6, once they know the 26 letters, know each letter’s common sound, and understand a base of spoken words. Children not there yet should build letter sounds and listening first — there is no need to rush.',
+    },
+    {
+      question: 'How do CVC words relate to phonics?',
+      answer:
+        'CVC words are the first step of phonics. Phonics teaches letter sounds, uses CVC words to practise blending them, and only then adds letter combinations and long vowels. Skipping CVC makes independent reading much harder.',
+    },
+    {
+      question: 'My child can read cat but not bat. What should I do?',
+      answer:
+        'That means the word was memorised, not the pattern. Play change-a-letter: read cat, bat, hat, mat in a row so your child notices only the first sound changes. A few words from the same family reveal the pattern.',
+    },
+    {
+      question: 'Do CVC words need to be memorised?',
+      answer:
+        'No. The goal is blending on sight of a new CVC word: split the sounds, blend, read. With repeated blending, common words become instant-recognition words as a result, not by memorising.',
+    },
+    {
+      question: 'Are all three-letter words CVC words?',
+      answer:
+        'No. Words like car, cow and see contain letter combinations with different sounds and are not short-vowel CVC words. Avoid them at the start and teach them with letter combinations later, so the first rule stays clean.',
+    },
+    {
+      question: 'How many CVC words a day is right?',
+      answer:
+        'Three to five new words in about 10 minutes, staying within one short-vowel group for several days, plus review and a game finish. That sticks better than 20 words in one sitting.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40 to learn' },
+    { path: '/english-listening-for-kids', label: 'English listening for kids: understand before speaking' },
+    { path: '/english-games-for-kids', label: 'English games for kids: what to play by age' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/game', label: 'Word games: listen and tap the picture' },
+    { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
+    { path: '/stories', label: 'English stories: short bedtime stories' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedLabel: 'Last updated: December 14, 2026',
+}
+
+export const ENGLISH_GAMES_EN: GuideContent = {
+  meta: {
+    title: 'English Games for Kids: What to Play at Home by Age (2–6)',
+    description:
+      'English games for kids by age: action games for ages 2–3, treasure hunts, flashcard and listen-and-tap games for 3–5, and phonics and memory games for 5–6 — playable at home with no special materials.',
+  },
+  breadcrumbName: 'English games for kids',
+  eyebrow: 'English games · Learn by playing',
+  h1: 'English games for kids: a parent guide for ages 2–6',
+  summary:
+    'Short answer: choose English games by age — action and pointing games at ages 2–3, treasure hunts, flashcard games and listen-and-tap at 3–5, and phonics and memory games at 5–6. Play 5 to 10 minutes, one word theme at a time, with a parent in the game. If your child asks for another round, the game is working.',
+  sections: [
+    {
+      heading: 'Why games carry early English learning',
+      paragraphs: [
+        'Children aged 2–6 learn by playing: in a game, a word is tied to movement, pictures and emotion, so it sticks better than repeat-after-me. Games also create turns and feedback, so children willingly repeat — and repetition is exactly what early learning needs. Judge any English game by one test: does your child want another round?',
+        'Games are not a reward after learning; they are the practice. Put the target words inside the rules and your child hears and says them many times while playing.',
+      ],
+    },
+    {
+      heading: 'Games by age: 2–3, 3–5 and 5–6',
+      bullets: [
+        'Ages 2–3 Action and pointing: Simon Says, touch-your-head and clap-your-hands instructions, pointing at body parts. Rules as simple as possible; understanding and reacting is the goal.',
+        'Ages 3–5 Finding and matching: treasure hunts (“Find something red”), flashcard slap, picture matching pairs, listen-and-tap. Winning and losing appear — lose on purpose sometimes and engagement rises.',
+        'Ages 5–6 Phonics and memory: change-a-letter blending (cat to bat), listen-and-choose-the-letter, memory pairs where you must say the word, simple sentence chains. Letter sounds and sight words go inside the rules.',
+      ],
+    },
+    {
+      heading: 'Six English games to play at home (no materials to buy)',
+      bullets: [
+        'Simon Says: give instructions like “Stand up” and “Touch your nose” — only obey when the instruction starts with “Simon says”. Trains listening and body-part words.',
+        'Treasure hunt: say “Find a cup” or “Find something blue”; your child runs to find it and holds it up saying the word. Trains household and colour words.',
+        'Flashcard slap: spread a few word cards, say a word, your child slaps the right card. Trains listening recognition; speed up gradually.',
+        'Matching pairs: two sets of picture cards face down; a matched pair only counts if your child says the word. Trains memory and speaking.',
+        'Listen and tap: hear a word, choose the right picture from a few options. The EnWords word games work exactly like this, with a game page for every word.',
+        'Change-a-letter: write cat and take turns changing the first letter — bat, hat, mat. Trains the CVC blending pattern.',
+      ],
+    },
+    {
+      heading: 'Using screen games without hurting eyes or interest',
+      bullets: [
+        'Five to ten minutes at a time, rotated with songs and stories — not the only activity when sitting down.',
+        'Choose games with a clear language goal — listen-and-tap, matching, blending — and skip pure tap-the-animation games with no language input.',
+        'Play together: say the words along, choose wrong on purpose so your child corrects you. Interaction matters more than the game itself.',
+        'Bring words back into life: learned “apple” in a game, point at a real apple at meals and say it again. That is when the word lands.',
+      ],
+      paragraphs: [
+        'EnWords has hundreds of letter-and-word videos and keeps adding more, and every word has its own game page — listen-and-tap, picture choice, matching and more — which makes a good closing round for daily listening or word practice.',
+      ],
+    },
+    {
+      heading: 'Three rules for designing a good English game',
+      bullets: [
+        'One theme per round: animals today, colours tomorrow. A focused theme is what creates enough repetition.',
+        'Let your child win more than lose: most turns should succeed, with occasional challenge. A game your child always loses gets abandoned after two tries.',
+        'Model instead of correcting: when your child says a word wrong, naturally say it correctly yourself and keep playing. Do not stop the game to lecture.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Turning the game into a test: stopping mid-game to ask “what does this word mean?” kills the game feeling. Put checking inside the rules, not in extra questions.',
+        'Rules that are too complex: ages 2–4 cannot follow multi-step rules. Start with games explainable in one sentence.',
+        'Only screen games: action and treasure-hunt games tie words to the body and the real home, which screens cannot replace.',
+        'Taking winning seriously: a parent who always wins loses the player. Losing theatrically is an interest-keeping skill.',
+        'No follow-up use: game words not used once in real life the same day fade quickly. Point at the real object and say the word — the cheapest fix there is.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'How long should kids play English games each day?',
+      answer:
+        'Five to ten minutes, one or two rounds a day, works well as a closer after songs or word practice. Add a round if your child is keen; stop while interest is high and the next session starts willingly.',
+    },
+    {
+      question: 'What English games suit a 2-year-old?',
+      answer:
+        'Action and pointing games: touch your head, clap your hands, point at body parts, copy song movements. Rules explainable in one sentence, and reacting correctly already proves understanding — speaking the word is not required.',
+    },
+    {
+      question: 'Can we play English games without flashcards or materials?',
+      answer:
+        'Yes. Simon Says, treasure hunts and body-part pointing need nothing but household objects. When pictures help, use free printable flashcards or the listen-and-tap word game pages.',
+    },
+    {
+      question: 'Can games replace songs and stories?',
+      answer:
+        'Not fully. Games are best for repetition and willingness to speak, songs give rhythm and sentence feel, stories give whole sentences and plot. Rotate all three in short daily pieces for the best effect.',
+    },
+    {
+      question: 'My child only wants to win and will not say English words. What then?',
+      answer:
+        'Make saying the word part of the rules: a matched pair counts only when the word is said, a found object is held up and named. Allow single words first, model the full sentence yourself, and do not demand repetition outside the game.',
+    },
+    {
+      question: 'When should phonics games start?',
+      answer:
+        'At ages 5–6, after letter sounds are known. Start with change-a-letter CVC blending (cat, bat, hat), then listen-and-choose-the-letter. Children still securing letter sounds should play listen-and-tap and flashcard games first.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/game', label: 'Word games: listen and tap the picture' },
+    { path: '/english-listening-for-kids', label: 'English listening for kids: understand before speaking' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter list by short vowel' },
+    { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
+    { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
+    { path: '/printable-flashcards', label: 'Free printable A–Z flashcards' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
   ],
   updatedLabel: 'Last updated: December 14, 2026',
 }
