@@ -53,6 +53,18 @@ export type PlayWord = {
   source: 'game' | 'site' | 'both'
 }
 
+function defineLazyTraditional(obj: Record<string, unknown>, key: string, compute: () => string | null) {
+  Object.defineProperty(obj, key, {
+    enumerable: true,
+    configurable: true,
+    get() {
+      const value = compute()
+      Object.defineProperty(obj, key, { value, enumerable: true, configurable: true, writable: true })
+      return value
+    },
+  })
+}
+
 type GameWordRow = (typeof gameWords)[number]
 
 const capitalize = (slug: string) => slug.charAt(0).toUpperCase() + slug.slice(1)
@@ -108,13 +120,14 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
       existing.exampleEn = row.example
       existing.source = 'both'
     } else {
-      bySlug.set(row.word, {
+      const homophone = homophoneFor(row.word)
+      const entry = {
         slug: row.word,
         word: capitalize(row.word),
         letter: letterOf(row.word),
         ipa: row.ipa,
         zh: row.zh,
-        zht: toTraditional(row.zh),
+        zht: '',
         pinyin: pinyinFor(row.word).pinyin,
         pinyinPlain: pinyinFor(row.word).plain,
         pinyinInitial: pinyinFor(row.word).initial,
@@ -125,15 +138,21 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         exampleZht: null,
         phonics: null,
         rhymes: [],
-        mnemonicZh: homophoneFor(row.word).zhMnemonic || null,
-        mnemonicZht: homophoneFor(row.word).zhMnemonic ? toTraditional(homophoneFor(row.word).zhMnemonic) : null,
-        zhHomo: homophoneFor(row.word).zhHomo,
-        enHomo: homophoneFor(row.word).enHomo,
-        enMnemonic: homophoneFor(row.word).enMnemonic,
+        mnemonicZh: homophone.zhMnemonic || null,
+        mnemonicZht: null as string | null,
+        zhHomo: homophone.zhHomo,
+        enHomo: homophone.enHomo,
+        enMnemonic: homophone.enMnemonic,
         distractors: [],
         hasVideoPage: hasWordPage(row.word),
         source: 'site',
-      })
+      } satisfies PlayWord
+      // Defer OpenCC conversion on site-only rows until a zh-hant page actually reads zht/mnemonicZht.
+      defineLazyTraditional(entry as unknown as Record<string, unknown>, 'zht', () => toTraditional(row.zh))
+      defineLazyTraditional(entry as unknown as Record<string, unknown>, 'mnemonicZht', () =>
+        homophone.zhMnemonic ? toTraditional(homophone.zhMnemonic) : null,
+      )
+      bySlug.set(row.word, entry)
     }
   }
 }
@@ -154,6 +173,8 @@ PLAY_WORDS.forEach((word, index) => {
   if (list) list.push(word)
   else BY_LETTER.set(word.letter, [word])
 })
+
+const PICTURED_WORDS: PlayWord[] = PLAY_WORDS.filter((word) => word.emoji)
 
 export function playWordsForLetter(letter: Letter): PlayWord[] {
   return BY_LETTER.get(letter) ?? []
@@ -185,7 +206,7 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
     ? PLAY_WORDS.filter((word) => word.letter === target.letter)
     : PLAY_WORDS.filter((word) => word.letter !== target.letter && word.emoji)
   // Deterministic stride pick so rebuilds produce identical pages.
-  const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
+  const start = INDEX_BY_SLUG.get(target.slug) ?? -1
   for (let i = 1; picked.length < 3 && i <= pool.length; i += 1) {
     tryAdd(pool[(start + i * 7) % pool.length])
   }
@@ -217,8 +238,8 @@ export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
   }
   for (const option of gameOptionsFor(target)) tryAdd(option)
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
-  const start = PLAY_WORDS.findIndex((word) => word.slug === target.slug)
-  const pictured = PLAY_WORDS.filter((word) => word.emoji)
+  const start = INDEX_BY_SLUG.get(target.slug) ?? -1
+  const pictured = PICTURED_WORDS
   for (let i = 1; picked.length < count && i <= pictured.length; i += 1) {
     tryAdd(pictured[(start + i * 13) % pictured.length])
   }

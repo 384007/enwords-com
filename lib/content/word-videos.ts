@@ -7303,10 +7303,24 @@ export const WORD_VIDEO_SLUGS = WORD_VIDEO_ENTRIES.map((entry) => entry.word)
 /** Queue words with no public YouTube / Instagram / TikTok link and no B2 video yet: no page is built for these. */
 export const WORDS_WITHOUT_VIDEO: string[] = []
 
+const WORD_VIDEO_BY_WORD = new Map<string, WordVideoEntry>(
+  WORD_VIDEO_ENTRIES.map((entry) => [entry.word, entry]),
+)
+
+const WORD_VIDEOS_BY_LETTER = (() => {
+  const map = new Map<string, WordVideoEntry[]>()
+  for (const entry of WORD_VIDEO_ENTRIES) {
+    const list = map.get(entry.letter)
+    if (list) list.push(entry)
+    else map.set(entry.letter, [entry])
+  }
+  return map
+})()
+
 export function findWordVideo(word: string) {
-  return WORD_VIDEO_ENTRIES.find((entry) => entry.word === word)
+  return WORD_VIDEO_BY_WORD.get(word)
 }
 
 export function wordVideosByLetter(letter: string) {
-  return WORD_VIDEO_ENTRIES.filter((entry) => entry.letter === letter)
+  return WORD_VIDEOS_BY_LETTER.get(letter) ?? []
 }

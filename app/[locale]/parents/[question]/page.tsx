@@ -26,6 +26,8 @@ function guideFor(question: ParentQuestion, locale: Locale): GuideContent {
   return localizeContent(question.zh, locale)
 }
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return QUESTION_LOCALES.flatMap((locale) =>
     PARENT_QUESTION_SLUGS.map((slug) => ({ locale, question: slug })),

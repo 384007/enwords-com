@@ -251,9 +251,14 @@ function copyFor(locale: Locale) {
   return locale === 'en' ? COPY.en : COPY.zh
 }
 
-// Converted once per build worker; the labels are identical on every
-// zh-hant play page, so per-page OpenCC conversion is wasted work.
-const GAME_LABELS_ZH_HANT = toTraditionalDeep(COPY.zh.game)
+// Converted lazily on first zh-hant render and cached per isolate so /en and /zh pay zero OpenCC boot cost.
+let gameLabelsZhHantCache: typeof COPY.zh.game | null = null
+function getGameLabelsZhHant() {
+  if (!gameLabelsZhHantCache) {
+    gameLabelsZhHantCache = toTraditionalDeep(COPY.zh.game)
+  }
+  return gameLabelsZhHantCache
+}
 
 function localizedZh(word: PlayWord, locale: Locale) {
   return locale === 'zh-hant' ? word.zht : word.zh
@@ -285,7 +290,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
   const dict = getDictionary(locale)
   const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
   const zh = localizedZh(word, locale)
-  const displayWord: PlayWord = { ...word, zh }
+  const displayWord: PlayWord = locale === 'zh-hant' ? { ...word, zh } : word
   const next = nextPlayWord(word.slug)
   const pool = gamePoolFor(word)
   const sameLetter = playWordsForLetter(word.letter).filter((item) => item.slug !== word.slug).slice(0, 8)
@@ -382,7 +387,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           }))}
           nextWord={next.word}
           nextHref={localePath(locale, `/play/${next.slug}`)}
-          labels={locale === 'zh-hant' ? GAME_LABELS_ZH_HANT : copy.game}
+          labels={locale === 'zh-hant' ? getGameLabelsZhHant() : copy.game}
           allowChinese={locale === 'en'}
           labelsZh={locale === 'en' ? COPY.en.gameZh : undefined}
         />

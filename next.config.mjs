@@ -21,6 +21,15 @@ const securityHeaders = [
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
 ]
 
+// Edge/CDN cache policy for public localized pages only (leaves llms.txt,
+// sitemap.xml, video-sitemap.xml, robots.txt, /api/*, /_next/* untouched).
+const edgeHtmlCacheHeaders = [
+  {
+    key: 'Cache-Control',
+    value: 'public, max-age=300, s-maxage=86400, stale-while-revalidate=604800',
+  },
+]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
@@ -160,7 +169,11 @@ const nextConfig = {
     ]
   },
   async headers() {
-    return [{ source: '/:path*', headers: securityHeaders }]
+    return [
+      { source: '/:path*', headers: securityHeaders },
+      { source: '/:locale(en|zh|zh-hant)', headers: edgeHtmlCacheHeaders },
+      { source: '/:locale(en|zh|zh-hant)/:path*', headers: edgeHtmlCacheHeaders },
+    ]
   },
 }
 

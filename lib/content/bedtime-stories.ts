@@ -153,18 +153,31 @@ export function localizeBedtimeStoryText(text: string, locale: Locale): string {
  * Converts a Simplified-Chinese bedtime story GuideContent to zh-hant using the
  * shared OpenCC pipeline plus story-specific Taiwan wording/link adjustments.
  */
+const localizedStoryCache = new WeakMap<GuideContent, GuideContent>()
+
 export function localizeBedtimeStory(guide: GuideContent, locale: Locale): GuideContent {
+  if (locale !== 'zh-hant') return guide
+  const cached = localizedStoryCache.get(guide)
+  if (cached) return cached
   const localized = localizeContent(guide, locale)
-  if (locale !== 'zh-hant') return localized
-  return mapStringsDeep(localized, applyStoryTraditionalFixes)
+  const result = mapStringsDeep(localized, applyStoryTraditionalFixes)
+  localizedStoryCache.set(guide, result)
+  return result
 }
 
-const STORY_BY_BREADCRUMB = new Map(
-  BEDTIME_STORIES.flatMap((story) => [
-    [story.breadcrumbName, story] as const,
-    [localizeBedtimeStoryText(story.breadcrumbName, 'zh-hant'), story] as const,
-  ]),
-)
+let storyByBreadcrumbCache: Map<string, BedtimeStoryEntry> | null = null
+
+function getStoryByBreadcrumbMap() {
+  if (!storyByBreadcrumbCache) {
+    storyByBreadcrumbCache = new Map(
+      BEDTIME_STORIES.flatMap((story) => [
+        [story.breadcrumbName, story] as const,
+        [localizeBedtimeStoryText(story.breadcrumbName, 'zh-hant'), story] as const,
+      ]),
+    )
+  }
+  return storyByBreadcrumbCache
+}
 
 const STORIES_BY_WORD = (() => {
   const map = new Map<string, BedtimeStoryEntry[]>()
@@ -180,7 +193,7 @@ const STORIES_BY_WORD = (() => {
 })()
 
 export function findBedtimeStoryByBreadcrumb(breadcrumbName: string): BedtimeStoryEntry | undefined {
-  return STORY_BY_BREADCRUMB.get(breadcrumbName)
+  return getStoryByBreadcrumbMap().get(breadcrumbName)
 }
 
 export function storiesForWord(word: string): readonly BedtimeStoryEntry[] {

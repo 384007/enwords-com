@@ -35,6 +35,8 @@ function describeLetter(letter: Letter, locale: Locale) {
   }
 }
 
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return LETTERS.map((letter) => ({ letter: letterToSlug(letter) }))
 }

@@ -4,22 +4,24 @@ import { en } from '@/lib/i18n/dictionaries/en'
 import { zh, type Dictionary } from '@/lib/i18n/dictionaries/zh'
 import { toTraditionalDeep } from '@/lib/i18n/traditional'
 
-const zhHantBase = toTraditionalDeep(zh)
-const zhHant: Dictionary = {
-  ...zhHantBase,
-  languages: zh.languages,
-}
+let zhHantCache: Dictionary | null = null
 
-const dictionaries: Record<Locale, Dictionary> = {
-  zh,
-  'zh-hant': zhHant,
-  en,
+function getZhHantDictionary(): Dictionary {
+  if (zhHantCache) return zhHantCache
+  const zhHantBase = toTraditionalDeep(zh)
+  zhHantCache = {
+    ...zhHantBase,
+    languages: zh.languages,
+  }
+  return zhHantCache
 }
 
 const traditionalCache = new WeakMap<object, unknown>()
 
-export function getDictionary(locale: Locale) {
-  return dictionaries[locale]
+export function getDictionary(locale: Locale): Dictionary {
+  if (locale === 'en') return en
+  if (locale === 'zh-hant') return getZhHantDictionary()
+  return zh
 }
 
 export async function resolveLocale(params: Promise<{ locale: string }>): Promise<Locale> {
