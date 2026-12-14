@@ -71,6 +71,15 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
         'Days 6 and 7: review what you have learned, and repeat your child’s favorite song or story.',
       ],
     },
+    {
+      heading: 'Kids learning English: key facts at a glance',
+      paragraphs: [
+        'Starting age: children can meet English through songs, pictures and action commands from around age 2, and most show clear interest in letters and sounds around age 4. There is no single best age; matching content to the [ages 2 to 6 guide](/age-guide) matters more than starting early.',
+        'Daily time: 10 to 15 minutes a session, 3 to 4 days a week, repeated at a fixed time of day, builds a habit better than occasional long sessions.',
+        'Learning order: listen first, then recognize, then speak, then read. Ages 2 to 3 listen and match pictures; letter sounds and [phonics](/phonics-for-kids) come from around age 4, not word lists or grammar.',
+        'Free start at home: EnWords offers free [A–Z letter sound pages](/letters), hundreds of word videos and still growing, and [word games](/game), so parents can learn alongside the audio and video without buying a course or textbook first.',
+      ],
+    },
   ],
   faqHeading: 'Common questions',
   faq: [
@@ -93,6 +102,11 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
       question: 'Is an online course or a class better than learning at home?',
       answer:
         'The two can work together. Daily exposure at home is the foundation. Classes or structured courses add interaction once your child is interested.',
+    },
+    {
+      question: 'What are the three most important things when kids learn English?',
+      answer:
+        'First, order: listen, recognize, speak, then read, with letter sounds and phonics from around age 4. Second, time: 10 to 15 minutes a day at a fixed time. Third, company: parents learning alongside the audio and video, using games and repetition instead of correction and word lists.',
     },
     {
       question: 'Will learning English affect my child’s home language?',
@@ -118,7 +132,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
     { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
   ],
-  updatedLabel: 'Last updated: December 9, 2026',
+  updatedLabel: 'Last updated: December 15, 2026',
 }
 
 export const PRESCHOOL_ENGLISH_EN: GuideContent = {
@@ -1555,6 +1569,15 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
         'Sounding out with home-language approximations: they distort pronunciation over time. Listen to the real sound and repeat the example word.',
       ],
     },
+    {
+      heading: 'Phonics for kids: key facts at a glance',
+      paragraphs: [
+        'Definition: phonics teaches the link between letters and sounds so children can read a word by blending sounds, like c-a-t becoming cat. It is not IPA: ages 2 to 6 learn phonics only, not a symbol chart.',
+        'Starting age: usually from around age 4, after songs, stories and word videos, once a child shows interest in letters. Ages 5 to 6 learn sounds and blending systematically; ages 2 to 3 just listen and match pictures.',
+        'Learning order: the most common sound of each letter first (B as /b/, ball), then letter names, then [CVC words](/cvc-words-for-kids) like cat, dog and pig, then reading in short sentences and stories.',
+        'Daily practice: 10 minutes is enough — 2 minutes of warm-up song, 4 minutes on one new or three review letters, 3 minutes of [word games](/game), and 2 or 3 blended words to finish. The free [A–Z letter pages](/letters) cover it; no textbook needed first.',
+      ],
+    },
   ],
   faqHeading: 'Frequently asked questions',
   faq: [
@@ -1584,6 +1607,11 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
         'Not at this stage. The free EnWords letter pages cover all 26 sounds with example words, hundreds of word videos are still growing, and word games give daily practice.',
     },
     {
+      question: 'What are the three most important things in phonics for kids?',
+      answer:
+        'First, listening before blending: rules only work on sounds children already know. Second, sounds before names: B is /b/ and ball before it is bee. Third, little and often: one letter at a time, 10 minutes a day, blending regular three-letter words like cat and dog first.',
+    },
+    {
       question: 'My child keeps getting stuck blending. What helps?',
       answer:
         'Go back to listening: more songs, stories and word videos, and practise hearing first sounds. Blending builds on familiar sounds; forcing it early makes children fear reading.',
@@ -1603,7 +1631,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
     { path: '/parents', label: 'Parent guides' },
   ],
-  updatedLabel: 'Last updated: December 13, 2026',
+  updatedLabel: 'Last updated: December 15, 2026',
 }
 
 export const SIGHT_WORDS_EN: GuideContent = {
