@@ -13,6 +13,7 @@ type AboutPageProps = {
 }
 
 const PAGE_PATH = '/about'
+const PAGE_UPDATED = '2026-12-14'
 
 export async function generateMetadata({ params }: AboutPageProps): Promise<Metadata> {
   const locale = await resolveLocale(params)
@@ -42,12 +43,24 @@ export default async function AboutPage({ params }: AboutPageProps) {
             { name: nav.home, path: localePath(locale) },
             { name: pages.about.title, path: localePath(locale, PAGE_PATH) },
           ],
+          webPageType: 'AboutPage',
+          dateModified: PAGE_UPDATED,
+          webPageAboutOrganization: true,
         })}
       />
       <PageIntro eyebrow={pages.about.eyebrow} title={pages.about.title} />
-      <div className="mt-10 space-y-6 text-lg leading-8 text-muted-foreground text-pretty">
-        {pages.about.paragraphs.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
+      <div className="mt-12 space-y-10">
+        {pages.about.sections.map((section, index) => (
+          <section key={section.heading} aria-labelledby={`about-section-${index}`} className="space-y-4">
+            <h2 id={`about-section-${index}`} className="text-2xl font-bold text-balance">
+              {section.heading}
+            </h2>
+            {section.paragraphs.map((paragraph) => (
+              <p key={paragraph} className="text-lg leading-8 text-muted-foreground text-pretty">
+                {paragraph}
+              </p>
+            ))}
+          </section>
         ))}
       </div>
       <p className="mt-10 text-lg">
@@ -58,6 +71,16 @@ export default async function AboutPage({ params }: AboutPageProps) {
       </p>
       <ul className="mt-6 space-y-3 text-lg">
         <li>
+          <Link href={localePath(locale, '/contact')} className="font-semibold text-accent underline-offset-4 hover:underline">
+            {pages.about.linkLabels.contact}
+          </Link>
+        </li>
+        <li>
+          <Link href={localePath(locale, '/disclosure')} className="font-semibold text-accent underline-offset-4 hover:underline">
+            {pages.about.linkLabels.disclosure}
+          </Link>
+        </li>
+        <li>
           <Link href={localePath(locale, '/age-guide')} className="font-semibold text-accent underline-offset-4 hover:underline">
             {pages.about.linkLabels.ageGuide}
           </Link>
@@ -67,12 +90,8 @@ export default async function AboutPage({ params }: AboutPageProps) {
             {pages.about.linkLabels.letters}
           </Link>
         </li>
-        <li>
-          <Link href={localePath(locale, '/contact')} className="font-semibold text-accent underline-offset-4 hover:underline">
-            {pages.about.linkLabels.contact}
-          </Link>
-        </li>
       </ul>
+      <p className="mt-12 text-sm text-muted-foreground">{pages.about.updated}</p>
     </div>
   )
 }

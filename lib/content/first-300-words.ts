@@ -7,6 +7,19 @@
 import { wordsForTheme, type WordTheme } from '@/lib/content/letter-words'
 import { findPlayWord } from '@/lib/content/play-words'
 
+export const FIRST_300_PAGE_META = {
+  zh: {
+    title: '儿童英文 300 词清单：2–6 岁先学哪些单词（按主题）',
+    description:
+      '小孩学英文先学哪些单词？按动物、食物、颜色数字、身体部位、日常用品、自然、交通工具整理的 300 个基础英文单词，每个词配音标、中文意思，点开听发音、玩听音游戏，免费免注册。',
+  },
+  en: {
+    title: 'First 300 English Words for Kids, by Theme (Ages 2–6)',
+    description:
+      'Which English words should kids learn first? 300 everyday words grouped by animals, food, colours and numbers, body parts, objects, nature and vehicles — each with pronunciation and a listening game. Free, no sign-up.',
+  },
+} as const
+
 export type First300Word = {
   slug: string
   word: string

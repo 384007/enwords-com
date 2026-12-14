@@ -1,0 +1,44 @@
+# EnWords copy-lint allowlist (case-insensitive substring or re:<regex>)
+# Lines starting with # and blank lines are ignored.
+
+# Explicitly allowlisted structural / brand-safe phrases
+26 letters
+ages 2-6
+ages 2–6
+2-6 岁
+2–6 岁
+2-6 歲
+2–6 歲
+每篇故事 5-8 个词
+每篇故事 5–8 个词
+每篇故事 5-8 個單字
+每篇故事 5–8 個單字
+First 300 English words
+
+# 26 English alphabet letters / printable cards / tracing sheets
+26 个字母
+26 个英文字母
+26 个 A–Z 字母
+26 个 A-Z 字母
+26 個字母
+26 個英文字母
+26 個 A–Z 字母
+26 個 A-Z 字母
+26 printable
+26 张可打印
+26 張可列印
+26 A–Z
+
+# Curated starter word list title (First 300 English words)
+First 300
+300 词清单
+300 單字清單
+300 个基础英文
+300 個基礎英文
+300 everyday words
+300 common words
+these 300 words
+all 300 words
+300-word
+300 个常用英文单词
+300 個常用英文單字

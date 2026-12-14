@@ -316,18 +316,14 @@ export const en: Dictionary = {
       eyebrow: 'Parent guides · How kids learn English',
       title: 'Parent guides',
       description:
-        'Practical, free guides for families helping children aged 2 to 6 learn English at home: where to start, methods that work, age-by-age steps, and printable resources — no sign-up, no ads.',
+        'Practical, free guides for families with children aged 2 to 6 learning English at home: browse by where to start, age group, common parent questions, or videos and stories to watch together — no sign-up, no ads.',
       questionsHeading: 'Common parent questions',
-      comingTitle: 'Guides are being written',
-      comingMessage: 'These are the topics we are planning. They will appear here as they are published.',
-      topics: [
-        'Where to start with ABC at home',
-        'Letter sounds and read-along methods',
-        'A ten-minute daily English routine',
-        'Growing English in a multilingual home',
-        'Choosing English content for your child',
-        'A first-time parent guide',
-      ],
+      groups: {
+        startHere: 'Start here',
+        byAge: 'By age',
+        questions: 'Common parent questions',
+        watchTogether: 'Watch and read together',
+      },
     },
     preschool: {
       eyebrow: 'Early English · Toddlers and preschool',
@@ -359,16 +355,41 @@ export const en: Dictionary = {
     about: {
       eyebrow: 'About',
       title: 'About EnWords',
-      paragraphs: [
-        'EnWords (enwords.com) is a free English early-learning site for children aged 2 to 6 who are just starting with English, and for the parents learning alongside them. Young children do not need an expensive course to begin: a short, clear, joyful piece of content they can watch and repeat every day usually fits this age better.',
-        'The site has three kinds of content: hundreds of short A–Z letter and word videos (still growing), each teaching one letter, one word and one tiny story; word stories and word lists by letter and theme, with pronunciation, meanings and simple example sentences; and parent guides on how to start, how long to practise each day, and what to do at each age.',
-        'Everything on EnWords is free, with no ads, no sign-up and no login. Every video, word list, story and guide opens directly — no account, no payment, no paywall.',
-        'The videos are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are also checked by a person. Content stays at the zero-base early stage — listening, recognising, speaking and first letter sounds — and does not promise any specific English level or test result.',
-        'EnWords is run by an individual. It is not a tutoring company and has no institutional backing. The idea is simple: parents should be able to find usable English early-learning content for their child without paying or registering.',
-        'For content suggestions, questions or partnership ideas, email hello@enwords.com or reach us through the contact page.',
+      sections: [
+        {
+          heading: 'What EnWords is',
+          paragraphs: [
+            'EnWords (enwords.com) is a free English early-learning site for children aged 2 to 6 at the zero-base stage, and for the parents learning alongside them. Young children do not need an expensive course to begin: short, clear content they can watch and repeat every day fits this age better.',
+            'EnWords is run by an individual — it is not a tutoring company and has no institutional backing. The site is available in English, Simplified Chinese and Traditional Chinese.',
+          ],
+        },
+        {
+          heading: 'How each video is designed',
+          paragraphs: [
+            'Each short video teaches one letter, one word and one tiny story. The pace is slow and easy to repeat at home, designed for ages 2 to 6 and simple enough for parents to say along with their child.',
+            'Alongside the videos, the site offers A–Z letter pages, word lists by letter and theme with pronunciation and example sentences, browser-based word games, printable A–Z flashcards and tracing worksheets, short English stories and parent guides.',
+          ],
+        },
+        {
+          heading: 'What we do not do',
+          paragraphs: [
+            'Everything on EnWords is free, with no ads, no sign-up and no login. Every video, word list, game, printable resource, story and guide opens directly — no account, no payment and no paywall.',
+            'Consistent with our disclosure policy and privacy policy, the site contains no affiliate links, paid promotions or sponsored content. EnWords does not collect personal information from children, carries no third-party ad tracking aimed at children, and loads no third-party analytics scripts.',
+            'Videos and interactive word game pages are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are checked by a person. Content stays at the zero-base early stage — listening, recognising, speaking and first letter sounds — and does not promise any specific English level or test result.',
+          ],
+        },
+        {
+          heading: 'Service region, updates and contact',
+          paragraphs: [
+            'EnWords serves families around the world. The A–Z letter and word video library currently has hundreds of short videos and is still growing, with new videos published over time.',
+            'For content suggestions, questions or partnership ideas, email hello@enwords.com or reach us through our contact page.',
+          ],
+        },
       ],
+      updated: 'Last updated: December 14, 2026',
       linkLabels: {
         contact: 'Contact us',
+        disclosure: 'Disclosure',
         ageGuide: 'How to use EnWords by age (ages 2 to 6)',
         letters: 'Letters A–Z: sounds and example words',
       },

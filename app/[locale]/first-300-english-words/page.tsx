@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { JsonLd } from '@/components/json-ld'
-import { FIRST_300_GROUPS, FIRST_300_WORDS } from '@/lib/content/first-300-words'
+import { FIRST_300_GROUPS, FIRST_300_PAGE_META, FIRST_300_WORDS } from '@/lib/content/first-300-words'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
@@ -17,9 +17,8 @@ const PAGE_UPDATED = '2026-12-13'
 
 const COPY = {
   zh: {
-    title: '儿童英文 300 词清单：2–6 岁先学哪些单词（按主题）',
-    description:
-      '小孩学英文先学哪些单词？按动物、食物、颜色数字、身体部位、日常用品、自然、交通工具整理的 300 个基础英文单词，每个词配音标、中文意思，点开听发音、玩听音游戏，免费免注册。',
+    title: FIRST_300_PAGE_META.zh.title,
+    description: FIRST_300_PAGE_META.zh.description,
     breadcrumb: '300 词清单',
     eyebrow: '单词清单 · 2–6 岁',
     h1: '儿童英文 300 词清单：先学这些就够了',
@@ -72,9 +71,8 @@ const COPY = {
     updated: '最后更新：2026 年 12 月 13 日',
   },
   en: {
-    title: 'First 300 English Words for Kids, by Theme (Ages 2–6)',
-    description:
-      'Which English words should kids learn first? 300 everyday words grouped by animals, food, colours and numbers, body parts, objects, nature and vehicles — each with pronunciation and a listening game. Free, no sign-up.',
+    title: FIRST_300_PAGE_META.en.title,
+    description: FIRST_300_PAGE_META.en.description,
     breadcrumb: 'First 300 words',
     eyebrow: 'Word list · Ages 2–6',
     h1: 'First 300 English words for kids: start with these',

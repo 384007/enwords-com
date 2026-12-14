@@ -102,6 +102,14 @@ type PageGraphInput = {
   crumbs: BreadcrumbCrumb[]
   faq?: FaqEntry[]
   article?: { headline: string; datePublished: string; image?: string }
+  /** When set, overrides the default WebPage @type (e.g. CollectionPage or AboutPage). */
+  webPageType?: string
+  /** Optional last-modified date on the WebPage node when explicitly displayed on page. */
+  dateModified?: string
+  /** When true, links the WebPage node to the existing site EducationalOrganization via about.@id. */
+  webPageAboutOrganization?: boolean
+  /** Optional mainEntity @id reference on the WebPage node (e.g. an ItemList). */
+  mainEntityId?: string
   /** When set, the page also carries a LearningResource node of this type. */
   learningResourceType?: string
   extraNodes?: Record<string, unknown>[]
@@ -115,6 +123,10 @@ export function pageGraph({
   crumbs,
   faq,
   article,
+  webPageType = 'WebPage',
+  dateModified,
+  webPageAboutOrganization,
+  mainEntityId,
   learningResourceType,
   extraNodes,
 }: PageGraphInput) {
@@ -125,12 +137,15 @@ export function pageGraph({
 
   const graph: Record<string, unknown>[] = [
     {
-      '@type': 'WebPage',
+      '@type': webPageType,
       '@id': webPageId,
       url,
       name,
       description,
       inLanguage,
+      ...(dateModified ? { dateModified } : {}),
+      ...(webPageAboutOrganization ? { about: { '@id': ORGANIZATION_ID } } : {}),
+      ...(mainEntityId ? { mainEntity: { '@id': mainEntityId } } : {}),
       isPartOf: { '@id': WEBSITE_ID },
       breadcrumb: { '@id': breadcrumbId },
     },
