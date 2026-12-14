@@ -10,7 +10,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
   eyebrow: 'Kids learn English · ESL and bilingual families',
   h1: 'How Kids Learn English at Home',
   summary:
-    'Short answer: kids learn English best when they hear it, see it and use it every day, in short and regular sessions. Start with listening and pictures, then add speaking, letter sounds and reading as the child grows. Ten to fifteen minutes a day, a few times a week, builds the habit more reliably than occasional long lessons.',
+    'Short answer: EnWords recommends starting with listening and pictures, then building toward speaking, letter sounds and reading as the child shows readiness (stages often overlap rather than following one rigid line). Ten to fifteen minutes per session, three to five days a week (or daily if relaxed), builds the habit more reliably than occasional long lessons.',
   sections: [
     {
       heading: 'Who this guide is for',
@@ -26,18 +26,18 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
     },
     {
       heading: 'Four stages: listen, recognize, speak, read',
-      paragraphs: ['Move through these stages in order. You do not need to rush to the next one.'],
+      paragraphs: ['EnWords suggests moving through these overlapping stages gradually rather than rushing ahead.'],
       bullets: [
         'Listen: English songs and simple instructions such as “Stand up” and “Wash your hands”.',
         'Recognize: match pictures to words, and learn colors, animals and food words.',
         'Speak: repeat words and short phrases. Accept every attempt, and model the correct form instead of correcting every mistake.',
-        'Read: from about age four, separate letter names from letter sounds, then practice simple blends such as c-a-t.',
+        'Read: once familiar words and interest in letters appear (often around age four), keep letter names and letter sounds distinct, then practice simple blends such as c-a-t.',
       ],
     },
     {
-      heading: 'How much time each day?',
+      heading: 'How much time per session and how many days a week?',
       paragraphs: [
-        'Ten to fifteen minutes is enough for most young children. Several short sessions built into play work better than one long lesson.',
+        'Ten to fifteen minutes per session is enough for most young children, three to five days a week (or a short daily routine when relaxed). Several short sessions built into play work better than one long lesson.',
       ],
       bullets: [
         'Use a fixed time, such as after breakfast or before bedtime.',
@@ -53,7 +53,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
         'Correcting every error. Repeat the correct version naturally instead.',
         'Treating English as a test subject. Keep it playful.',
         'Dropping English on busy days. A two-minute routine is better than none.',
-        'Teaching letter names and sounds together. Teach the sounds first.',
+        'Teaching letter names and sounds without distinguishing them. Emphasize letter sounds for reading.',
       ],
     },
     {
@@ -72,11 +72,11 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
       ],
     },
     {
-      heading: 'Kids learning English: key facts at a glance',
+      heading: 'Kids learning English: key points at a glance',
       paragraphs: [
         'Starting age: children can meet English through songs, pictures and action commands from around age 2, and most show clear interest in letters and sounds around age 4. There is no single best age; matching content to the [ages 2 to 6 guide](/age-guide) matters more than starting early.',
-        'Daily time: 10 to 15 minutes a session, 3 to 4 days a week, repeated at a fixed time of day, builds a habit better than occasional long sessions.',
-        'Learning order: listen first, then recognize, then speak, then read. Ages 2 to 3 listen and match pictures; letter sounds and [phonics](/phonics-for-kids) come from around age 4, not word lists or grammar.',
+        'Session time & frequency: EnWords recommends 5 to 10 minutes per session at ages 2 to 3, and 10 to 15 minutes at ages 3 to 6, 3 to 5 days a week (starting with 3 to 4 days, or daily if relaxed), repeated at a fixed time of day.',
+        'Recommended progression (not a single rigid order): listen, recognize, speak, then read—with stages often overlapping. Ages 2 to 3 listen and match pictures; letter sounds and [phonics](/phonics-for-kids) follow readiness signals (commonly around age 4–5), rather than word lists or grammar.',
         'Free start at home: EnWords offers free [A–Z letter sound pages](/letters), hundreds of word videos and still growing, and [word games](/game), so parents can learn alongside the audio and video without buying a course or textbook first.',
       ],
     },
@@ -96,7 +96,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
     {
       question: 'Does my child need phonics?',
       answer:
-        'Phonics helps children connect letters with sounds, usually from around age four. Start with the most common sounds, and introduce letter names later.',
+        'Look for readiness signals rather than a strict birthday: once your child understands everyday spoken words, shows curiosity about letters and hears beginning sounds (commonly around ages 4 to 5), start with common letter sounds and move into simple blending at ages 5 to 6. If singing the ABC song or learning names alongside sounds, just keep names and sounds clearly distinct.',
     },
     {
       question: 'Is an online course or a class better than learning at home?',
@@ -106,7 +106,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
     {
       question: 'What are the three most important things when kids learn English?',
       answer:
-        'First, order: listen, recognize, speak, then read, with letter sounds and phonics from around age 4. Second, time: 10 to 15 minutes a day at a fixed time. Third, company: parents learning alongside the audio and video, using games and repetition instead of correction and word lists.',
+        'First, a gentle progression: listen and match pictures first, then speak and read as readiness signals appear (letter sounds and phonics commonly around ages 4–5). Second, short regular sessions: 10 to 15 minutes per session, 3 to 5 days a week (or daily if relaxed) at a fixed time. Third, company: parents learning alongside the audio and video, using games and repetition instead of correction and word lists.',
     },
     {
       question: 'Will learning English affect my child’s home language?',
@@ -145,7 +145,7 @@ export const PRESCHOOL_ENGLISH_EN: GuideContent = {
   eyebrow: 'Preschool English · Ages 4–6',
   h1: 'Preschool English for Ages 4 to 6',
   summary:
-    'Short answer: at ages 4 to 6, children are ready to connect letters with sounds, read simple words and say short sentences. Teach letter sounds before letter names, keep sessions to 10 to 15 minutes, and keep them playful. This builds the readiness that kindergarten and Primary 1 English rely on.',
+    'Short answer: at ages 4 to 6, children are ready to connect letters with sounds, read simple words and say short sentences. EnWords suggests prioritizing letter sounds over letter names (or keeping both clearly distinct if learned together), keeping sessions to 10 to 15 minutes three to five days a week, and keeping practice playful. This builds the readiness that kindergarten and Primary 1 English rely on.',
   sections: [
     {
       heading: 'What preschool English should cover',
@@ -164,9 +164,9 @@ export const PRESCHOOL_ENGLISH_EN: GuideContent = {
       ],
     },
     {
-      heading: 'Letter sounds first, then letter names',
+      heading: 'Prioritizing letter sounds alongside letter names',
       paragraphs: [
-        'Children learn letter sounds first, such as /b/ for B, and then letter names. Pair each letter with one example word, such as ball for B, and one simple action. This links the shape, the sound and the meaning.',
+        'EnWords suggests focusing on letter sounds first—such as /b/ for B—while keeping letter names distinct if your child already sings the ABC song. Pair each letter with one example word, such as ball for B, and one simple action. This links the shape, the sound and the meaning.',
       ],
     },
     {
@@ -208,7 +208,7 @@ export const PRESCHOOL_ENGLISH_EN: GuideContent = {
     {
       question: 'Should my child learn letter names or letter sounds first?',
       answer:
-        'Sounds first. Letter sounds are what children use to read. Letter names matter for spelling and for talking about letters, so they can come once the sounds are familiar.',
+        'EnWords recommends prioritizing letter sounds because children use sounds to blend and read words. Letter names help with spelling and talking about letters—if your child learns both together, simply keep the name (“bee”) and the sound (/b/) clearly separate.',
     },
     {
       question: 'My child is in Nursery at age three. Is this too early?',
@@ -370,12 +370,12 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
   eyebrow: 'Kids English learning methods · Ages 2–6',
   h1: 'Kids English Learning Methods That Work at Home',
   summary:
-    'Short answer: there is no single best method for kids learning English. What works is a combination, layered by age: listening first as the foundation, songs and picture words at ages 2 to 3, phonics and shared reading from age 4, and play throughout. Ten to fifteen minutes a day at a fixed time beats occasional long lessons.',
+    'Short answer: there is no single best method for kids learning English. EnWords suggests a combination layered by age: listening first as the foundation, songs and picture words at ages 2 to 3, phonics and shared reading once readiness signals appear (commonly from age 4–5), and play throughout. Ten to fifteen minutes per session, three to five days a week (or daily if relaxed), beats occasional long lessons.',
   sections: [
     {
       heading: 'Method 1: Listening first, speaking later',
       paragraphs: [
-        'Children learn language in order: listen, speak, then read. Before a child says English words, they usually need a period of listening only. That quiet period is not a lack of progress; it is how the brain connects sounds to meaning. Your job is daily, understandable input: slow speech, pictures that match the words, and the same content repeated.',
+        'EnWords recommends starting with plenty of listening before expecting speaking or reading (in practice, listening, pointing and early speaking overlap rather than following one rigid line). Before a child says English words, they usually need a period of listening only. That quiet period is not a lack of progress; it is how the brain connects sounds to meaning. Your job is regular, understandable input: slow speech, pictures that match the words, and the same content repeated.',
       ],
       bullets: [
         'Choose short videos that teach one letter or one word at a time, with clear pronunciation. Rewatching beats constantly switching to new material.',
@@ -406,9 +406,9 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
       ],
     },
     {
-      heading: 'Method 4: Phonics, from around age 4',
+      heading: 'Method 4: Phonics, guided by readiness signals',
       paragraphs: [
-        'Phonics teaches how letters map to sounds, and it is the step that takes children from recognizing whole words to reading new ones. It works best after children are familiar with English sounds, usually from around age 4. Teach common letter sounds first, letter names later, then blend simple words such as c-a-t.',
+        'Phonics teaches how letters map to sounds, and it is the step that takes children from recognizing whole words to reading new ones. It works more smoothly after children are familiar with English sounds and show curiosity about letters—usually around age 4 or older. EnWords recommends prioritizing common letter sounds (keeping letter names distinct if already learned), then blending simple words such as c-a-t.',
       ],
       bullets: [
         'One letter sound at a time, with one example word — B for ball. The letter pages pair each sound with example words and video.',
@@ -448,12 +448,12 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
       ],
     },
     {
-      heading: 'A daily 10–15 minute routine',
+      heading: 'A 10–15 minute session routine (about 14 minutes total)',
       bullets: [
         'Warm up, 2 minutes: sing a familiar English song with actions.',
         'New content, 5 minutes: one short video, one letter or a few words, repeated together two or three times.',
         'Play, 5 minutes: a treasure hunt or role swap using what you just learned.',
-        'Close, 2 minutes: one page of a picture book or a goodbye sentence. Stop while your child still wants more.',
+        'Close, 2 minutes: one page of a picture book or a goodbye sentence (about 14 minutes total). Stop while your child still wants more.',
       ],
     },
     {
@@ -482,7 +482,7 @@ export const KIDS_ENGLISH_METHODS_EN: GuideContent = {
     {
       question: 'How long and how often should we practice?',
       answer:
-        'Five to ten minutes at ages 2 to 3, ten to fifteen minutes at ages 4 to 6, three to five days a week. Short, frequent and fixed beats one long weekend session for building the habit.',
+        'EnWords recommends 5 to 10 minutes per session at ages 2 to 3 and 10 to 15 minutes at ages 3 to 6, three to five days a week (or daily if relaxed). Short, frequent sessions at a fixed time beat one long weekend session for building the habit.',
     },
     {
       question: 'Does watching English cartoons count as learning?',
@@ -584,7 +584,7 @@ export const CHILDREN_ENGLISH_LEARNING_EN: GuideContent = {
         'Your family does not need to switch languages. Attach English to fixed routines instead: bedtime stories, naming foods at breakfast, a bath-time song, counting steps outside. Fixed contexts tell children when English happens and connect words to real life.',
       ],
       bullets: [
-        'Fixed time: ten minutes at the same time daily beats learning whenever you remember.',
+        'Fixed time: 10 to 15 minutes at the same time of day, three to five days a week (or daily if relaxed), beats learning whenever you remember.',
         'Labels: put English words on the fridge, door and cup, and read them in passing.',
         'Learn together: read and act along with videos. Participation matters more than supervision.',
         'Home language stays: a strong home language and English can grow side by side.',
@@ -716,9 +716,9 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_EN: GuideContent = {
       ],
     },
     {
-      heading: 'Age 4: adding letters and sounds',
+      heading: 'Around age 4: adding letters and sounds by interest',
       paragraphs: [
-        'Around age 4, children become sensitive to how letters map to sounds, and the 26 letters can begin in earnest. Teach common letter sounds before letter names, one example word per letter — B for ball. One letter at a time, with the letter page for sound, example words and video, then replay it in a game. That beats reciting the whole alphabet at once.',
+        'Around age 4, once children show curiosity about letters and know a base of spoken words, the 26 letters can begin gently. EnWords suggests pairing each letter with its common sound and one example word—B for ball, /b/—and keeping names and sounds clearly distinct if your child already sings the ABC song. One letter at a time, with the letter page for sound, example words and video, then replay it in a game.',
       ],
       bullets: [
         'Two or three new letters a week, with old letters returning in games.',
@@ -1140,7 +1140,7 @@ export const AGE_GUIDE_EN: GuideContent = {
         'Pick videos in letter order or by a favourite theme (animals, food, transport), one video at a time.',
         'Keep the letter name and the letter sound separate: the letter B is called "bee" and sounds like /b/.',
         'Review with the word lists: say the word from the picture, point to the picture you hear. That suits this age better than copying words out.',
-        'Ten to fifteen minutes a day at a fixed time, and stop while your child still wants more.',
+        'Ten to fifteen minutes per session, three to five days a week (or daily if relaxed), at a fixed time, stopping while your child still wants more.',
       ],
     },
     {
@@ -1156,12 +1156,12 @@ export const AGE_GUIDE_EN: GuideContent = {
       ],
     },
     {
-      heading: 'A simple daily routine',
+      heading: 'A simple session routine',
       bullets: [
         'Watch one video for your child\'s age band all the way through, saying the words along together.',
         'Meet the same word once more with a word list or story: point, repeat, or go and find the object.',
         'Stay with the same video for a few days. Move on when your child starts finishing words or copying actions unprompted.',
-        'Three to four days a week is enough. A fixed time matters more than a long session.',
+        'Three to five days a week (starting with 3–4 days, or daily if relaxed) is enough. A fixed time matters more than a long session.',
       ],
     },
     {
@@ -1189,7 +1189,7 @@ export const AGE_GUIDE_EN: GuideContent = {
     {
       question: 'Is ages 5 to 6 too late to start phonics?',
       answer:
-        'No. First check that your child knows the letters and can hear common sounds, then start with simple blending. The more listening vocabulary they have, the smoother phonics goes.',
+        'No. Phonics follows readiness signals rather than a fixed birthday: first check that your child recognises common letters, hears common sounds and knows everyday spoken words, then start with simple blending. The more listening vocabulary they have, the smoother phonics goes.',
     },
     {
       question: 'What if my child does not match their age band?',
@@ -1202,9 +1202,9 @@ export const AGE_GUIDE_EN: GuideContent = {
         'No. EnWords is completely free, with no ads, no sign-up and no login. Videos, word lists, stories and parent guides all open directly.',
     },
     {
-      question: 'How long should we practise each day?',
+      question: 'How long per session and how many days a week?',
       answer:
-        'Five to ten minutes at ages 2 to 3, ten to fifteen minutes at ages 3 to 6, three to four days a week. A fixed time and repeated content build the habit better than occasional long sessions.',
+        'EnWords recommends five to ten minutes per session at ages 2 to 3, and ten to fifteen minutes at ages 3 to 6, three to five days a week (starting with 3 to 4 days, or daily when relaxed). A fixed time and repeated content build the habit better than occasional long sessions.',
     },
   ],
   relatedHeading: 'Keep reading',
@@ -1494,7 +1494,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   eyebrow: 'Phonics for kids · Letter sounds',
   h1: 'Phonics for Kids: What It Is, When to Start and Letter Sounds',
   summary:
-    'Short answer: phonics for kids teaches the link between letters and sounds so children aged 4 to 6 can read a word by blending its sounds — c-a-t becomes cat. Most children start around age 4, after plenty of listening: first each letter\'s most common sound, then letter names, then blending simple words. Ten minutes a day with letter pages and word videos is enough to begin; no textbook needed.',
+    'Short answer: phonics for kids teaches the link between letters and sounds so children can read a word by blending its sounds — c-a-t becomes cat. Look for readiness signals rather than a fixed birthday: after plenty of listening and curiosity about letters (commonly around ages 4–5 for letter sounds and ages 5–6 for simple blending), keep letter sounds distinct from letter names and practise blending simple words. Ten minutes per session, three to five days a week (or daily if relaxed), with letter pages and word videos is enough to begin; no textbook needed.',
   sections: [
     {
       heading: 'What does phonics actually teach?',
@@ -1552,7 +1552,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
       ],
     },
     {
-      heading: 'A 10-minute daily phonics routine',
+      heading: 'A 10-minute phonics session routine (3–5 days a week or daily)',
       bullets: [
         'Minutes 0 to 2: sing a phonics song and point at the letters.',
         'Minutes 2 to 6: one new letter or three review letters, with the letter page and word video.',
@@ -1563,19 +1563,19 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
     {
       heading: 'Common mistakes',
       bullets: [
-        'Teaching letter names before sounds: names (bee) and sounds (/b/) get mixed, and blending breaks. Sounds first, names after.',
+        'Mixing up letter names and sounds: names (bee) and sounds (/b/) do different jobs, and blending breaks if they blur. If learned together, keep sounds and names clearly distinct and use the sound (/b/) when blending.',
         'All 26 letters at once: too much to hold and easy to confuse. One at a time, repeated over days.',
         'Rules without listening: phonics maps sounds children already know onto letters. Without listening first, rules are empty.',
         'Sounding out with home-language approximations: they distort pronunciation over time. Listen to the real sound and repeat the example word.',
       ],
     },
     {
-      heading: 'Phonics for kids: key facts at a glance',
+      heading: 'Phonics for kids: key points at a glance',
       paragraphs: [
         'Definition: phonics teaches the link between letters and sounds so children can read a word by blending sounds, like c-a-t becoming cat. It is not IPA: ages 2 to 6 learn phonics only, not a symbol chart.',
-        'Starting age: usually from around age 4, after songs, stories and word videos, once a child shows interest in letters. Ages 5 to 6 learn sounds and blending systematically; ages 2 to 3 just listen and match pictures.',
-        'Learning order: the most common sound of each letter first (B as /b/, ball), then letter names, then [CVC words](/cvc-words-for-kids) like cat, dog and pig, then reading in short sentences and stories.',
-        'Daily practice: 10 minutes is enough — 2 minutes of warm-up song, 4 minutes on one new or three review letters, 3 minutes of [word games](/game), and 2 or 3 blended words to finish. The free [A–Z letter pages](/letters) cover it; no textbook needed first.',
+        'When to start: follow readiness signals rather than a fixed birthday—after songs, stories and everyday words, once your child shows interest in letters and hears beginning sounds (commonly around ages 4–5, with systematic blending at ages 5–6; ages 2–3 just listen and match pictures).',
+        'Recommended progression (not one rigid rule): EnWords suggests prioritising each letter’s most common sound (B as /b/, ball) while keeping letter names distinct, then blending [CVC words](/cvc-words-for-kids) like cat, dog and pig, then reading in short sentences and stories.',
+        'Session practice: 10 minutes per session (3 to 5 days a week, or daily if relaxed) is enough — 2 minutes of warm-up song, 4 minutes on one new or three review letters, 3 minutes of [word games](/game), and 1 minute blending 2 or 3 simple words to finish (10 minutes total). The free [A–Z letter pages](/letters) cover it; no textbook needed first.',
       ],
     },
   ],
@@ -1589,7 +1589,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
     {
       question: 'What age should kids start phonics?',
       answer:
-        'Usually around age 4, after songs, stories and word videos, once they show interest in letters. Ages 5 to 6 can learn sounds and blending systematically; ages 2 to 3 just listen.',
+        'Look for readiness signals rather than a strict age: start after songs, stories and everyday word videos, once your child shows interest in letters and hears beginning sounds (commonly around ages 4–5, moving into systematic blending at ages 5–6; ages 2–3 just listen).',
     },
     {
       question: 'Should children learn phonics and IPA together?',
@@ -1599,17 +1599,17 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
     {
       question: 'Letter names or letter sounds first?',
       answer:
-        'Sounds first. B starts as /b/ and ball; the name bee comes after. Blending uses sounds, so names first cause confusion.',
+        'EnWords recommends prioritizing letter sounds (/b/ for ball) because blending uses sounds. If your child already sings the ABC song or learns name, sound and example word together, keep the name (“bee”) and the sound (/b/) clearly distinct—it does not have to be one strict sequence.',
     },
     {
       question: 'Do we need to buy a phonics textbook?',
       answer:
-        'Not at this stage. The free EnWords letter pages cover all 26 sounds with example words, hundreds of word videos are still growing, and word games give daily practice.',
+        'Not at this stage. The free EnWords letter pages cover all 26 sounds with example words, hundreds of word videos are still growing, and word games give 10-minute practice sessions (3 to 5 days a week or daily).',
     },
     {
       question: 'What are the three most important things in phonics for kids?',
       answer:
-        'First, listening before blending: rules only work on sounds children already know. Second, sounds before names: B is /b/ and ball before it is bee. Third, little and often: one letter at a time, 10 minutes a day, blending regular three-letter words like cat and dog first.',
+        'First, listening before blending: start phonics when readiness signals appear around familiar spoken words. Second, distinguish sounds and names: B sounds /b/ in ball while its name is bee—prioritize sounds for blending. Third, little and often: one letter at a time, 10 minutes per session (3–5 days a week or daily), blending regular three-letter words like cat and dog first.',
     },
     {
       question: 'My child keeps getting stuck blending. What helps?',
@@ -1808,7 +1808,7 @@ export const AGE_3_4_EN: GuideContent = {
         'Tuesday, Thursday: song + food words (apple, banana, egg, milk, cake) with real objects or toys.',
         'Saturday: review the week with a hear-and-find game and a favourite song on repeat.',
         'Sunday: rest, or just a story with no new words.',
-        'Four or five days a week for 10 minutes beats one long weekend session at this age.',
+        'Three to five days a week (such as 4–5 days, or daily if relaxed) for 10 minutes beats one long weekend session at this age.',
       ],
     },
     {
@@ -1868,9 +1868,9 @@ export const AGE_3_4_EN: GuideContent = {
         'No, as long as the method fits: listening and copying only — songs, actions and picture words for 10 minutes a day, with no letter drills or word lists.',
     },
     {
-      question: 'How long should a 3–4 year old practise English each day?',
+      question: 'How long and how often should a 3–4 year old practise English?',
       answer:
-        'About 10 minutes, four or five days a week. A fixed time of day matters more than length, and stopping while your child still wants more keeps it fun.',
+        'About 10 minutes per session, three to five days a week (or daily when relaxed). A fixed time of day matters more than length, and stopping while your child still wants more keeps it fun.',
     },
     {
       question: 'Should a 3–4 year old learn letters?',
@@ -1953,7 +1953,7 @@ export const AGE_4_5_EN: GuideContent = {
         'Wednesday–Thursday: letter B + bear, reviewing A words alongside.',
         'Friday: theme review day — animal or food listening games only, no new letter.',
         'Saturday: your child picks a favourite video to rewatch and echo together.',
-        'Sunday: rest. Fifteen minutes a day, about five days a week, at a fixed time.',
+        'Sunday: rest. About fifteen minutes per session, three to five days a week (shown as five here, or daily if relaxed), at a fixed time.',
       ],
     },
     {
@@ -1992,14 +1992,14 @@ export const AGE_4_5_EN: GuideContent = {
         'Together: one letter with one common word, heard again inside a short story. Shape, sound and meaning stick better together than in an alphabet drill.',
     },
     {
-      question: 'How long should a 4–5 year old practise English each day?',
+      question: 'How long and how often should a 4–5 year old practise English?',
       answer:
-        'About 15 minutes, five days a week. One new letter at a time, repeated over 2–3 days; a fixed daily time matters more than length.',
+        'About 15 minutes per session, three to five days a week (or daily if relaxed). One new letter at a time, repeated over 2–3 days; a fixed time matters more than length.',
     },
     {
       question: 'Can phonics start at age 4?',
       answer:
-        'Letter sounds can start now, but blending sounds into words usually waits until around age 5, once letters and common sounds are familiar. At 4–5, focus on separating letter names from sounds.',
+        'Follow readiness signals: if your child already understands everyday spoken words and shows curiosity about letters, letter sounds can start around age 4; blending sounds into words usually follows once most common sounds are familiar and beginning sounds are heard clearly (commonly late age 4 to age 5). At 4–5, keep letter names and sounds clearly distinct.',
     },
     {
       question: 'How many English words should a 4–5 year old know?',
@@ -2067,7 +2067,7 @@ export const AGE_5_6_EN: GuideContent = {
         'Tuesday and Thursday: echo-read a story and review a theme (animals, then food).',
         'Friday: game day — listening games and blending games, child’s choice.',
         'Saturday: a favourite picture book or story again, no new words.',
-        'Sunday: rest. Fifteen to twenty minutes a day, about five days a week.',
+        'Sunday: rest. Fifteen to twenty minutes per session, three to five days a week (shown as five here, or daily if relaxed).',
       ],
     },
     {
@@ -2106,9 +2106,9 @@ export const AGE_5_6_EN: GuideContent = {
         'No. Once letters and common sounds are familiar, simple blending comes quickly — and the more listening vocabulary a child has, the smoother phonics goes.',
     },
     {
-      question: 'How long should a 5–6 year old practise English each day?',
+      question: 'How long and how often should a 5–6 year old practise English?',
       answer:
-        'Fifteen to twenty minutes, about five days a week, rotating phonics, sight words and echo-reading, with 1–2 review-and-games days.',
+        'Fifteen to twenty minutes per session, three to five days a week (or daily if relaxed), rotating phonics, sight words and echo-reading, with 1–2 review-and-games days.',
     },
     {
       question: 'Should a 5–6 year old memorise word lists?',
@@ -2151,12 +2151,12 @@ export const PARENTS_FAQ_EN: GuideContent = {
   eyebrow: 'Parent Q&A · Ages 2–6',
   h1: 'Kids learning English: the 10 questions parents ask most',
   summary:
-    'Short answer: most children start English smoothly around age 3 with 10 to 15 minutes at a fixed time each day. Follow the order listen, recognise, speak, then read; free songs, letter-word videos and short stories are enough to begin at home.',
+    'Short answer: EnWords suggests starting around age 2–3 with listening and copying, spending 10 to 15 minutes per session three to five days a week (or daily when relaxed) at a fixed time. Our recommended progression is listen, recognise, speak, then read (with stages overlapping); free songs, letter-word videos and short stories are enough to begin at home.',
   sections: [
     {
-      heading: 'The method in one line: listen, recognise, speak, read',
+      heading: 'The suggested progression: listen, recognise, speak, read',
       paragraphs: [
-        'The order for ages 2–6 is fixed: lots of listening first (songs, commands, stories), then picture-word recognition, then copying and speaking, and only then letter phonics and sight words. Skipping listening and jumping to reading and memorising is the most common detour. Short, frequent sessions repeating the same content beat occasional long ones.',
+        'For ages 2–6, EnWords recommends starting with listening (songs, commands, stories), then picture-word recognition, then copying and speaking, and moving into letter phonics and sight words once readiness signals appear (stages often overlap in real life rather than following one sole fixed order). Skipping listening and jumping straight to memorising word lists is a common detour. Short, regular sessions repeating the same content are easier to sustain than occasional long ones.',
       ],
       bullets: [
         'Ages 3–4: listening and copying, 10 minutes a day.',
@@ -2175,12 +2175,12 @@ export const PARENTS_FAQ_EN: GuideContent = {
     {
       question: 'What is the right method? What should kids learn first?',
       answer:
-        'Listen first, then recognise, then speak, then read. Songs, action commands and short stories first; picture words next; copying and speaking after that; letters and sounds from age 4; phonics around age 5. One letter or a few words at a time — repetition beats quantity.',
+        'EnWords recommends starting with listening, then picture recognition and speaking, and adding reading as readiness signals appear (stages often overlap rather than following one sole order). Songs, action commands and short stories first; picture words and copying next; letters and common sounds once curiosity about letters appears (commonly around ages 4–5); simple blending around ages 5–6. One letter or a few words at a time — repetition beats quantity.',
     },
     {
-      question: 'How long should kids practise English each day?',
+      question: 'How long per session and how many days a week should kids practise?',
       answer:
-        'About 10 minutes at ages 3–4, 15 minutes at 4–5, and 15–20 minutes at 5–6, four or five days a week. A fixed time of day matters more than length, and stopping while your child still wants more keeps the habit alive.',
+        'About 10 minutes per session at ages 3–4, 15 minutes at 4–5, and 15–20 minutes at 5–6, three to five days a week (or daily if relaxed). A fixed time of day matters more than length, and stopping while your child still wants more keeps the habit alive.',
     },
     {
       question: 'Which materials should we choose? Do we need to buy a course?',
@@ -2205,7 +2205,7 @@ export const PARENTS_FAQ_EN: GuideContent = {
     {
       question: 'When should phonics start, and how?',
       answer:
-        'Around age 5, once letters and common sounds are familiar. The order is single letter sounds, simple blending (c-a-t for cat), then common combinations, practised inside words your child already understands. At 4–5, first separate letter names from letter sounds.',
+        'Follow readiness signals rather than a strict age: once your child understands everyday spoken words, knows common letters and hears beginning sounds (commonly transitioning around ages 4–5 into blending at 5–6). Practise single letter sounds, simple blending (c-a-t for cat), then common combinations inside familiar words, keeping letter names and letter sounds distinct.',
     },
     {
       question: 'How many English words should kids learn, and which ones first?',
@@ -2260,7 +2260,7 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
     {
       heading: 'Why listening comes before speaking and reading',
       paragraphs: [
-        'Children learn language in order: listen first, speak next, read last. Listening builds the link between sound and meaning — hearing “apple” and picturing an apple, hearing “Stand up” and standing up. With that base, phonics later has something to attach to; without it, reading becomes memorising letter shapes.',
+        'In early language learning, children usually build a foundation of listening comprehension before moving into speaking and reading (though listening, pointing and early speaking often develop alongside each other). Listening builds the link between sound and meaning — hearing “apple” and picturing an apple, hearing “Stand up” and standing up. With that base, phonics later has something to attach to; without it, reading becomes memorising letter shapes.',
         'So in the early years, judge progress by how much your child understands, not how much they say or read. Pointing, acting out instructions and choosing the right picture are all real evidence of listening growth.',
       ],
     },
@@ -2600,7 +2600,7 @@ export const ENGLISH_GAMES_EN: GuideContent = {
       ],
     },
     {
-      heading: 'Using screen games without hurting eyes or interest',
+      heading: 'Pacing screen games with short, interactive rounds',
       bullets: [
         'Five to ten minutes at a time, rotated with songs and stories — not the only activity when sitting down.',
         'Choose games with a clear language goal — listen-and-tap, matching, blending — and skip pure tap-the-animation games with no language input.',

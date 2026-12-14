@@ -63,7 +63,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         breadcrumbName: 'Teach a 2-year-old English',
         h1: 'How do I teach my 2-year-old English at home?',
         summary:
-          'Use English songs, picture words and simple actions in short sessions of five to ten minutes, once or twice a day. Focus on listening and imitation rather than speaking or reading. Speaking usually follows after a long period of listening.',
+          'Use English songs, picture words and simple actions in short sessions of five to ten minutes, a few days a week or once or twice a day when relaxed. Focus on listening and imitation rather than speaking or reading. Speaking usually follows after a long period of listening.',
         sections: [
           {
             heading: 'Start with songs and actions',
@@ -134,7 +134,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         breadcrumbName: '两岁宝宝学英语',
         h1: '两岁宝宝在家怎么学英语？',
         summary:
-          '每天安排一到两次、每次五到十分钟的英文儿歌、图片单词和简单动作。这个阶段重点是听和模仿，不是开口或认字。孩子通常需要先听很久，才会自然开口。',
+          '每次五到十分钟的英文儿歌、图片单词和简单动作，每周安排几天或每天安排一到两次即可。这个阶段重点是听和模仿，不是开口或认字。孩子通常需要先听很久，才会自然开口。',
         sections: [
           {
             heading: '先从儿歌和动作开始',
@@ -357,7 +357,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         breadcrumbName: 'Letter names or sounds first',
         h1: 'Should my child learn letter names or letter sounds first?',
         summary:
-          'Teach letter sounds first. Children read by linking sounds to letters, so the sound is what they need most. Letter names help with spelling and talking about letters, and they are easier to learn once the common sounds feel familiar.',
+          'EnWords recommends prioritizing letter sounds for reading readiness. Children read by linking sounds to letters, so the sound is what they need most for blending. Letter names help with spelling and talking about letters—if your child already learns names alongside sounds (or sings the ABC song), simply keep the sound and the name clearly distinct rather than treating one order as the only rule.',
         sections: [
           {
             heading: 'Why sounds come first',
@@ -428,7 +428,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         breadcrumbName: '字母名还是字母音',
         h1: '孩子应该先学字母名称还是字母发音？',
         summary:
-          '先教字母发音。孩子读英文是靠把发音和字母对应起来，所以发音是他们最需要的。字母名称对拼写和认字母有帮助，但等常见发音熟悉以后再学，会更容易。',
+          '本站建议把重心先放在字母发音上。孩子读英文主要是靠把发音和字母对应起来拼读，所以发音对认读最直接。字母名称对唱字母歌和拼写有帮助——如果孩子已经一边唱字母歌或用三件套一起认，只要把“字母名称”和“字母发音”区分清楚即可，不必把先音后名当成唯一死规矩。',
         sections: [
           {
             heading: '为什么先学发音',
@@ -534,9 +534,9 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         faq: [
           {
-            question: 'Is 10 minutes a day really enough for a preschooler?',
+            question: 'Are 10-minute sessions really enough for a preschooler?',
             answer:
-              'Yes. For ages 2 to 6, 10 to 15 focused minutes three to five times a week matches preschool attention spans and builds a steady habit.',
+              'Yes. For ages 2 to 6, 10 to 15 focused minutes three to five times a week (or daily when relaxed) matches preschool attention spans and builds a steady habit.',
           },
           {
             question: 'Is one 15-minute session or two 5-minute sessions better?',
@@ -604,9 +604,9 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         faq: [
           {
-            question: '每天只学 10 分钟英文，真的够吗？',
+            question: '每次只学 10 分钟英文，真的够吗？',
             answer:
-              '够的。2–6 岁孩子专注时间有限，每周 3 到 5 次、每次 10–15 分钟高专注互动，比偶尔一次硬学半小时更容易长期坚持。',
+              '够的。2–6 岁孩子专注时间有限，每周 3 到 5 次、每次 10–15 分钟高专注互动（有余力也可每天短练），比偶尔一次硬学半小时更容易长期坚持。',
           },
           {
             question: '一次学 15 分钟，还是拆成两次各 5 分钟更好？',
@@ -1980,9 +1980,9 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: 'What to do at ages 3–4, 4–5 and 5–6',
             bullets: [
-              'Ages 3–4 (listening and ear play): skip formal phonics rules. Sing action songs, watch short picture-word videos, and play casual first-sound games (“B-b-ball!”) for about 10 minutes a day.',
-              'Ages 4–5 (letter sounds and shapes): introduce one or two letter sounds a week with matching example words, clear mouth-shape audio and simple letter spotting—about 10–15 minutes a day.',
-              'Ages 5–6 (simple blending and sight words): practise blending short vowel–consonant words (cat, dog, sun) inside words your child already knows by ear, paired with a few common sight words in short sentences.',
+              'Ages 3–4 (listening and ear play): skip formal phonics rules. Sing action songs, watch short picture-word videos, and play casual first-sound games (“B-b-ball!”) for about 10 minutes per session, 3–5 days a week.',
+              'Ages 4–5 (letter sounds and shapes): introduce one or two letter sounds a week with matching example words, clear mouth-shape audio and simple letter spotting—about 10–15 minutes per session, 3–5 days a week (or daily if relaxed).',
+              'Ages 5–6 (simple blending and sight words): practise blending short vowel–consonant words (cat, dog, sun) inside words your child already knows by ear, paired with a few common sight words in short sentences for 10–15 minutes per session.',
             ],
           },
           {
@@ -2061,9 +2061,9 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: '3–4 岁、4–5 岁、5–6 岁分龄怎么学',
             bullets: [
-              '3–4 岁（耳朵暖身期）：先不教拼读规则。每天花约 10 分钟听动作儿歌、看字母单词短视频，在游戏里带一句开头音（例如「b-b-ball」），重在喜欢听。',
-              '4–5 岁（字母音累积期）：每周认识 1–2 个字母音和对应例词，搭配清楚的慢速发音和指认小游戏，每天 10–15 分钟，把字母名和字母音慢慢分清楚。',
-              '5–6 岁（拼读入门期）：挑孩子已经听得懂的短词（cat、dog、sun 等）练简单拼读，同时在短句和短故事里认几个高频词，每天 15 分钟左右。',
+              '3–4 岁（耳朵暖身期）：先不教拼读规则。每周 3–5 天、每次约 10 分钟听动作儿歌、看字母单词短视频，在游戏里带一句开头音（例如「b-b-ball」），重在喜欢听。',
+              '4–5 岁（字母音累积期）：每周认识 1–2 个字母音和对应例词，搭配清楚的慢速发音和指认小游戏，每次 10–15 分钟（每周 3–5 天或每天短练），把字母名和字母音慢慢分清楚。',
+              '5–6 岁（拼读入门期）：挑孩子已经听得懂的短词（cat、dog、sun 等）练简单拼读，同时在短句和短故事里认几个高频词，每次 10–15 分钟左右。',
             ],
           },
           {
@@ -3096,11 +3096,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             ],
           },
           {
-            heading: 'A simple 10–15 minute daily pairing routine',
+            heading: 'A simple 10–15 minute pairing session (about 12–14 minutes total)',
             bullets: [
-              'Minutes 1–5 (phonics sounds & blending): review 2 to 3 letter sounds with clear audio and blend 2 or 3 CVC words.',
-              'Minutes 6–9 (sight words in short sentences): show 2 or 3 sight words inside one short sentence frame—such as “I like …” or “The cat is on …” —rather than drilling blank flashcards alone.',
-              'Minutes 10–12 (read & play): read one short story page where your child spots the sight word and sounds out one CVC word, or finish with a quick listen-and-tap game.',
+              'Minutes 1–5 (phonics sounds & blending, 5 min): review 2 to 3 letter sounds with clear audio and blend 2 or 3 CVC words.',
+              'Minutes 6–9 (sight words in short sentences, 4 min): show 2 or 3 sight words inside one short sentence frame—such as “I like …” or “The cat is on …” —rather than drilling blank flashcards alone.',
+              'Minutes 10–14 (read & play, 3–5 min): read one short story page where your child spots the sight word and sounds out one CVC word, or finish with a quick listen-and-tap game (12–14 minutes total, 3–5 days a week or daily).',
             ],
           },
           {
@@ -3172,11 +3172,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             ],
           },
           {
-            heading: '三、每天 10–15 分钟怎么搭配练才不混淆',
+            heading: '三、单次 10–15 分钟怎么搭配练才不混淆（合计 12–14 分钟）',
             bullets: [
               '前 5 分钟练自然拼读：复习 2–3 个字母发音，试着把 2–3 个 CVC 单词拆音连起来读。',
               '中间 4 分钟在短句里认高频词：每次只练 2–3 个高频词，直接套进 “I like …” 或 “The cat is on …” 等短句框里读，少单拿裸词卡干背。',
-              '最后 3 分钟在故事和小游戏里用出来：读一两页简单英文短故事，让孩子负责认出句中的高频词、拼出一个简单词，或者玩一局听音选图小游戏收尾。',
+              '最后 3–5 分钟在故事和小游戏里用出来：读一两页简单英文短故事，让孩子负责认出句中的高频词、拼出一个简单词，或者玩一局听音选图小游戏收尾（全套约 12–14 分钟，每周 3–5 天或每天短练）。',
             ],
           },
           {
@@ -3249,7 +3249,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Echo and add one or two words instead of quizzing: when your child says “Dog!”, reply warmly with “Big dog!” or “I see a dog.” without asking them to repeat the full line.',
               'Keep one sentence frame steady for a week: reuse simple starters such as “I want …” or “Look at the …” and swap only the familiar food, animal or toy word at the end.',
               'Pair describing and action words with known nouns: bring words together in real routines, like “red apple”, “open the box” or “wash hands”.',
-              'Borrow whole chunks from stories and daily phrases: short stories with repeated lines and fixed routine phrases help children absorb ready-to-say sentences by ear.',
+              'Borrow whole chunks from stories and daily phrases: short [English stories](/stories) with repeated lines and our [daily parent-child phrase lists](/parent-child-english-phrases) help children absorb ready-to-say sentences by ear.',
             ],
           },
           {
@@ -3263,7 +3263,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: 'Free stories, phrase lists and content note',
             paragraphs: [
-              'EnWords offers daily parent-child phrase guides, short read-along stories with repeated sentence patterns, listen-and-tap word games and hundreds of free A–Z word videos (still growing) with example sentences—all free, with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides and stories are checked by a person, and we do not promise speaking timelines or test results.',
+              'EnWords offers [daily parent-child phrase guides](/parent-child-english-phrases), short read-along [English stories](/stories) with repeated sentence patterns, listen-and-tap [word games](/game) and hundreds of free A–Z [word videos](/words) (still growing) with example sentences—all free, with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides and stories are checked by a person, and we do not promise speaking timelines or test results.',
             ],
           },
         ],
@@ -3325,7 +3325,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '接话扩 1–2 个词，不逼复读：孩子指着球说 “Ball!” 时，家长笑着接一句 “Yes, red ball!” 或 “Roll the ball.”，让他自然听见单词怎么放进短句里，不要每次都要求“跟我念整句”。',
               '一周固定 1 个句型框，只换熟悉的词：选 “I want …” “Look at the …” “It is …” 这类简单句型，一周内反复套用孩子已学过的食物、动物或玩具单词，比天天换新句型更容易开口。',
               '把颜色、大小和动作词配进老单词：吃饭、洗澡、玩耍时把熟悉名词加上常见形容词或动词，比如 “red apple” “open the box” “wash hands”。',
-              '借短故事和日常固定口语整块吸收：共读句型反复出现的英文短故事，或在起床、出门等固定场景每天说同一句亲子短句，孩子听熟后常会整句脱口而出。',
+              '借短故事和日常固定口语整块吸收：共读句型反复出现的[英文短故事](/stories)，或在起床、出门等固定场景参考[亲子日常英语口语句库](/parent-child-english-phrases)每天说同一句，孩子听熟后常会整句脱口而出。',
             ],
           },
           {
@@ -3339,7 +3339,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: '四、站内免费短句、故事资源与内容制作说明',
             paragraphs: [
-              'EnWords 站内免费提供 7 大场景亲子日常英语口语句库、句子简单且反复出现的睡前推理短故事，以及几百支还在不断增加的 A–Z 单词短视频（每词页含双语例句）和单词小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，故事与文字指南经人工整理核对，仅面向 2–6 岁零基础启蒙，不承诺开口时间或考级结果。',
+              'EnWords 站内免费提供 7 大场景[亲子日常英语口语句库](/parent-child-english-phrases)、句子简单且反复出现的[英文睡前推理短故事](/stories)，以及几百支还在不断增加的 A–Z [单词短视频与词表](/words)（每词页含双语例句）和[单词小游戏](/game)，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，故事与文字指南经人工整理核对，仅面向 2–6 岁零基础启蒙，不承诺开口时间或考级结果。',
             ],
           },
         ],
@@ -3404,21 +3404,21 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             bullets: [
               'Respond to meaning first: let your child feel understood (“You saw a big dog? Yes, two dogs!”) before modelling any change.',
               'Echo the natural line once without “No, say it again”: keep your voice warm and casual, pronounce the word or ending clearly, and continue the conversation.',
-              'Revisit clear audio later in play: if the same sound mix-up repeats often, listen together to the word video or letter sound another day instead of drilling on the spot.',
+              'Revisit clear audio later in play: if the same sound mix-up repeats often, listen together to the [word videos](/words) or [A–Z letter sound pages](/letters) another day instead of drilling on the spot.',
             ],
           },
           {
             heading: 'When to give a gentle model vs let slips pass',
             bullets: [
               'Everyday chat and story play (prioritise flow): echo naturally and skip grammar lectures on plurals, articles or verb tenses.',
-              'Dedicated letter-sound or phonics games (one clear model): when practising a specific sound such as /b/ vs /p/, play the audio once or show your mouth shape playfully without scolding.',
+              'Dedicated letter-sound or [phonics](/phonics-for-kids) games (one clear model): when practising a specific sound such as /b/ vs /p/, play the audio once or show your mouth shape playfully without scolding.',
               'Mixing English and the home language (normal bridge): if a child drops an English word into a home-language sentence, respond naturally rather than treating it as a mistake.',
             ],
           },
           {
             heading: 'Free audio models and content note',
             paragraphs: [
-              'Parents do not need a perfect accent to model well—EnWords provides free A–Z letter sound pages, hundreds of slow, clear A–Z word videos (still growing) and listen-and-tap games so children hear steady pronunciation with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and EnWords does not offer live speech scoring or promise specific speaking outcomes.',
+              'Parents do not need a perfect accent to model well—EnWords provides free [A–Z letter sound pages](/letters), hundreds of slow, clear A–Z [word videos](/words) (still growing) and listen-and-tap games alongside our [kids learn English home guide](/kids-learn-english) so children hear steady pronunciation with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and EnWords does not offer live speech scoring or promise specific speaking outcomes.',
             ],
           },
         ],
@@ -3479,21 +3479,21 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             bullets: [
               '第一步先接住孩子想表达的意思：先肯定内容、让他知道自己表达成功了，比如笑着回应 “You see two dogs?”。',
               '第二步自然复述一次正确说法（不说“错了”） ：把发音或复数、时态顺手用正常语调带出来，例如把 “He go!” 接成 “Yes, he goes to the park!”，重点音节稍微清晰一点即可，不强迫当场跟读。',
-              '第三步事后借标准音频多听巩固：如果某个单词发音总是混淆，不要在对话里反复纠，改天一起看单词短视频或点开字母发音页再听两遍标准音。',
+              '第三步事后借标准音频多听巩固：如果某个单词发音总是混淆，不要在对话里反复纠，改天一起看[单词短视频](/words)或点开[字母发音页](/letters)再听两遍标准音。',
             ],
           },
           {
             heading: '三、什么时候温和示范，什么时候直接放过',
             bullets: [
               '日常对话和玩耍（重在聊下去）：遇到漏复数、漏 a/the 或时态用错，只用温和复述自然带过，不展开讲语法对错。',
-              '专项听字母音或拼读游戏（轻示范一次）：专门练 /b/ 和 /p/、或听音辨首音时，可以放慢嘴型示范一次或重放音频，听对鼓励，没听清就笑着换下一题。',
+              '专项听字母音或[自然拼读](/phonics-for-kids)游戏（轻示范一次）：专门练 /b/ 和 /p/、或听音辨首音时，可以放慢嘴型示范一次或重放音频，听对鼓励，没听清就笑着换下一题。',
               '一句话里中英文混着说（正常过渡不用纠）：孩子把刚学到的英文单词嵌进中文句子里，说明他在主动用词，顺着意思接话就行，不用当成错误纠正。',
             ],
           },
           {
             heading: '四、借标准音频帮孩子打底与内容制作说明',
             paragraphs: [
-              '家长自己口音不完美也不用担心把孩子带偏，把主要发音示范交给标准音频即可。EnWords 免费提供 26 个英文字母发音页、自然拼读指南、几百支还在不断增加的 A–Z 单词短视频与听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，不提供真人纠音打分或承诺口音效果。',
+              '家长自己口音不完美也不用担心把孩子带偏，把主要发音示范交给标准音频即可。EnWords 免费提供 26 个[英文字母发音页](/letters)、[自然拼读指南](/phonics-for-kids)、几百支还在不断增加的 A–Z [单词短视频](/words)与听音小游戏，也可配合[小孩学英文入门指南](/kids-learn-english)安排日常接触，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，不提供真人纠音打分或承诺口音效果。',
             ],
           },
         ],
