@@ -1799,6 +1799,33 @@ export const AGE_3_4_EN: GuideContent = {
       ],
     },
     {
+      heading: 'A 4-week starter plan (one theme a week)',
+      paragraphs: [
+        'Keep the same 10-minute routine and change only the 3–5 words in the middle. After four weeks your child should understand and point to roughly 20–40 words; then keep going theme by theme (colours, body parts, everyday objects, vehicles).',
+      ],
+      bullets: [
+        'Week 1 Animals: cat, dog, bird, fish, bear. Play: make the animal sound, point to the picture, hide a toy and find it.',
+        'Week 2 Food: apple, banana, egg, milk, cake. Play: point at mealtimes, pretend to feed a toy, name a favourite.',
+        'Week 3 Colours: red, blue, yellow, green, black. Play: find something this colour in the room, point to clothes.',
+        'Week 4 Body parts: eye, ear, nose, mouth, hand. Play: Touch your nose on command, point in the mirror.',
+        'Day 5 each week is review only: mix earlier words in a hear-and-find game, high-five for correct pointing, no scores.',
+      ],
+    },
+    {
+      heading: '10 everyday phrases to copy',
+      paragraphs: [
+        'No sentence drills at this age — just repeat the same English phrase in the same daily moment, with the action, and your child links the whole phrase to what is happening:',
+      ],
+      bullets: [
+        'Good morning. — on waking; Good night. — at bedtime.',
+        'Wash your hands. — before meals; Brush your teeth. — morning and night.',
+        'Are you hungry? — before eating; Yummy! — for a favourite bite.',
+        'Put on your shoes. — before going out; Let’s go! — at the door.',
+        'Look! A dog. — swap the last word for whatever you see outside.',
+        'I love you. — with the bedtime hug; often the first phrase children copy.',
+      ],
+    },
+    {
       heading: 'When to move to the next stage',
       paragraphs: [
         'When your child understands common commands, recognises a few dozen picture words and starts showing interest in letter shapes, move to the ages 4–5 routine: letters and words together. Slower is fine — extra months of listening never hurt later learning.',
@@ -1832,6 +1859,16 @@ export const AGE_3_4_EN: GuideContent = {
       answer:
         'Yes. Use clear, slow songs and videos as the input and join in with actions and copying. EnWords has hundreds of free videos (still growing) and stories with no ads and no sign-up, so you can simply watch together.',
     },
+    {
+      question: 'My child cannot sit still for 10 minutes. What then?',
+      answer:
+        'Split it up: a 3-minute song in the morning, 2 minutes of food words at a meal, a 5-minute story at bedtime. Short attention is normal at 3–4; joining in with actions and pointing already counts as learning.',
+    },
+    {
+      question: 'Does a 3–4 year old need English classes?',
+      answer:
+        'Not necessarily. What matters most now is steady daily listening and interaction, which 10 minutes of songs, action commands and picture words at home provides. If you do choose a class, check that it is built on listening and play, not letter drills and worksheets.',
+    },
   ],
   relatedHeading: 'Keep reading',
   related: [
@@ -1844,7 +1881,7 @@ export const AGE_3_4_EN: GuideContent = {
     { path: '/stories', label: 'English bedtime stories' },
     { path: '/parents', label: 'Guides for parents' },
   ],
-  updatedLabel: 'Last updated: December 13, 2026',
+  updatedLabel: 'Last updated: December 14, 2026',
 }
 
 export const AGE_4_5_EN: GuideContent = {

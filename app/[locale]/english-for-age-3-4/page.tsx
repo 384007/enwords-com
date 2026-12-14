@@ -13,7 +13,7 @@ type PageProps = {
 }
 
 const PAGE_PATH = '/english-for-age-3-4'
-const PAGE_UPDATED = '2026-12-13'
+const PAGE_UPDATED = '2026-12-14'
 
 function guideFor(locale: Locale): GuideContent {
   return locale === 'en' ? AGE_3_4_EN : localizeContent(AGE_3_4_GUIDE, locale)
