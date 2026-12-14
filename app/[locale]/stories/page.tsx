@@ -96,6 +96,11 @@ const ZH_BEDTIME_STORIES = [
     title: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？',
     words: 'apple、fish、melon、box、kiwi、onion',
   },
+  {
+    slug: 'kindergarten-classroom-mystery',
+    title: '放学后的幼儿园，教室里少了一样东西，窗边的小印子是谁的？',
+    words: 'cap、pen、glue、decal、ball、toy',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
