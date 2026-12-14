@@ -7,11 +7,11 @@
 
 ---
 
-1. **看英文动画片该开英文字幕、关字幕，还是几岁才适合看？怎么把动画片变成有效输入？**
+1. **看英文动画片该开英文字幕、关字幕，还是几岁才适合看？怎么把动画片变成有效输入？**（**已落地**：`2026-12-14` → `/parents/english-cartoon-subtitles-for-kids`）
    - 建议内链：`/children-english-cartoons`、`/english-listening-for-kids`、`/parents/screen-time-toddler-english`、`/parents/should-parents-translate-english`
    - 不重复依据：`screen-time-toddler-english` 仅讨论 2 岁幼儿看短单词视频的时长与屏幕边界；`should-parents-translate-english` 聚焦家长逐句翻译与是否开中文字幕，尚无专门围绕 **3–6 岁英文动画选择、字幕开关与看完互动** 的问答页。
 
-2. **自然拼读（Phonics）和高频词（Sight Words）先学哪个、平时怎么搭配？**
+2. **自然拼读（Phonics）和高频词（Sight Words）先学哪个、平时怎么搭配？**（**已落地**：`2026-12-14` → `/parents/phonics-vs-sight-words-order`）
    - 建议内链：`/phonics-for-kids`、`/sight-words-for-kids`、`/cvc-words-for-kids`、`/parents/when-to-start-phonics`
    - 不重复依据：`letter-names-or-sounds-first` 对比的是字母名与字母音；`when-to-start-phonics` 聚焦自然拼读起步信号与是否先认字母，现有 18 篇均未涉及 **Phonics 与 Sight Words 的先后及搭配**。
 

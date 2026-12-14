@@ -2892,6 +2892,314 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
       ZH_LABELS,
     ),
   },
+  {
+    slug: 'english-cartoon-subtitles-for-kids',
+    updatedAt: '2026-12-14',
+    en: buildGuide(
+      {
+        title: 'English Cartoon Subtitles for Kids: On, Off, and Age Guide (2–6)',
+        description:
+          'Should kids watch English cartoons with English subtitles, Chinese subtitles, or no subtitles? Age guide for ages 2–6 and how to turn cartoon time into real listening input.',
+        breadcrumbName: 'English cartoon subtitles',
+        h1: 'Should kids watch English cartoons with English subtitles or no subtitles?',
+        summary:
+          'For children aged 2 to 6, turn all subtitles off at ages 2 to 4 so their ears focus on matching sounds to pictures; at ages 5 to 6, when early letter-sound reading starts, switching on English subtitles can help link spoken words to print—and avoid Chinese subtitles at any stage. Pick slow cartoons where visuals show the meaning, watch for 10 to 15 minutes with a parent, and replay a few key words in a game afterwards.',
+        sections: [
+          {
+            heading: 'Subtitles off vs English subtitles vs Chinese subtitles by age',
+            bullets: [
+              'Ages 2–4 (no subtitles): pre-readers cannot use text yet. Keep the screen clear so they watch actions, facial expressions and objects to guess meaning directly by ear.',
+              'Ages 5–6 (English subtitles optional for early readers): once your child recognises letters and simple CVC or sight words, English subtitles help connect familiar spoken words to spelling—as long as they still listen rather than rushing to read every line.',
+              'All ages (avoid Chinese subtitles): home-language subtitles pull a child’s eyes to reading Chinese, turning the English soundtrack into ignored background noise.',
+            ],
+          },
+          {
+            heading: 'Which cartoons work for ages 2–6',
+            bullets: [
+              'Ages 2–3: stick to short action songs and single-word videos (5–10 minutes max) where each word matches a clear picture, rather than fast plot cartoons.',
+              'Ages 3–6: choose slow-paced, everyday family or animal cartoons with short repeated lines and clear visual clues—if your child can guess most of what happens with the sound off, the difficulty fits.',
+              'Stick with one episode across 3 to 5 days: rewatching lets children move from guessing the plot to catching individual words and predicting the next line.',
+            ],
+          },
+          {
+            heading: 'How to turn cartoon time into active listening input',
+            bullets: [
+              'Sit together and point: you do not need to explain every line—just point to an object on screen and repeat one key word clearly.',
+              'Ask one playful choice question: pause once or twice for a low-pressure prompt like “Is it big or little?” instead of quizzing “What did they say?”.',
+              'Connect off-screen right after: spot the same object at home, act out one verb from the episode, or play a 2-minute listen-and-tap word game using the words from the video.',
+            ],
+          },
+          {
+            heading: 'Free starter videos, games and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing) with clear slow pronunciation, plus ad-free, no-sign-up word games and listening guides for ages 2 to 6. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise specific English levels or test results.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'What age is best to start English cartoons for listening?',
+            answer:
+              'Keep ages 2 to 3 mainly on songs, picture books and short word videos for 5 to 10 minutes. Simple plot cartoons usually become useful listening input around ages 3 to 4, once a child can sit through a short story and catch familiar words.',
+          },
+          {
+            question: 'If my 5-year-old tries to read Chinese subtitles, should I switch to English subtitles or no subtitles?',
+            answer:
+              'Turn Chinese subtitles off completely. Start with no subtitles first so their ears do the work; if your 5- to 6-year-old already knows letter sounds and enjoys spotting familiar words, you can turn on English subtitles for a second or third rewatch.',
+          },
+          {
+            question: 'Can watching English cartoons alone replace reading or interactive games?',
+            answer:
+              'No. Passive solo viewing gives much weaker results than 10 to 15 minutes of co-watching followed by pointing, acting out or playing a short listen-and-tap game with the same words.',
+          },
+          {
+            question: 'What if my child does not understand most of the cartoon?',
+            answer:
+              'Step back to simpler, slower clips or short word videos first. If almost every line is unfamiliar, children watch only the moving pictures and stop listening to the English.',
+          },
+        ],
+        related: [
+          { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+          { path: '/english-listening-for-kids', label: 'English listening for kids: ages 2–6 guide' },
+          { path: '/parents/screen-time-toddler-english', label: 'Are English videos okay for a 2-year-old?' },
+          { path: '/parents/should-parents-translate-english', label: 'Should I translate English into Chinese for my child?' },
+          { path: '/words', label: 'Word videos and A–Z word index' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+        ],
+        updatedLabel: 'Last updated: December 14, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '英文动画片字幕开还是关？2–6 岁儿童学英文动画片指南',
+        description:
+          '看英文动画片字幕开还是关、几岁适合看、怎么把动画片变成有效听力输入？给 2–6 岁家长的分龄字幕与陪看指南，不看中文字幕、看完用小游戏复现。',
+        breadcrumbName: '英文动画片字幕',
+        h1: '看英文动画片字幕开还是关？几岁适合、怎么变成有效输入？',
+        summary:
+          '看英文动画片字幕开还是关，主要看孩子在 2–6 岁里的哪个阶段：2–4 岁建议关掉全部字幕，专心用耳朵听声音配画面；5–6 岁开始认读后可以开英文字幕对照声音和拼写，任何年龄都不建议开中文字幕。挑语速慢、画面能猜出意思的动画每次看 10–15 分钟，家长陪看指认关键词，看完再用生活实物或小游戏复现一遍，才能变成有效听力输入。',
+        sections: [
+          {
+            heading: '一、字幕开还是关：2–4 岁、5–6 岁和中文字幕怎么选',
+            bullets: [
+              '2–4 岁建议全关字幕：还没开始认字前，文字帮不上忙，关掉字幕反而能把注意力留在动作、表情和画面上，靠耳朵直接猜词义。',
+              '5–6 岁认读期可开英文字幕：已经认识字母音、开始拼读简单词时，开英文字幕能帮孩子把听到的词和字母拼写对上；但若只顾着盯字而不听声音，仍可先关字幕看第一遍、第二遍再开。',
+              '任何阶段都不建议开中文字幕：只要画面下方有中文，眼睛会本能先读中文，英文台词很快退成听不进去的背景音。',
+            ],
+          },
+          {
+            heading: '二、几岁适合看英文动画片？怎么选片不走神',
+            bullets: [
+              '2–3 岁先不急着看剧情动画：这个阶段注意力短，更适合 5–10 分钟的动作儿歌和单个单词短片，听到词就能指认画面或做动作。',
+              '3–6 岁选慢速日常动画：挑家庭、幼儿园、动物等熟悉场景，语速比日常对话慢、短句反复出现；判断标准很简单——关掉声音光看画面，孩子大概能猜出在演什么，难度就合适。',
+              '同一集连看 3 到 5 天：重复看同一集，孩子才会从“看热闹”进步到听清关键词、甚至跟着接出下一句台词。',
+            ],
+          },
+          {
+            heading: '三、怎么把看英文动画片变成有效输入',
+            bullets: [
+              '陪看时轻点画面不逐句翻译：家长不用当场讲中文，听到刚学过的动物、食物或动作词时，指着画面重复一遍即可。',
+              '用轻松选择题代替考问：看的时候顺口问一句“Is it big or little?”，比看完逼问“刚才说了几个词”更有效。',
+              '看完 2 分钟立刻复现：关掉屏幕后，顺手在家里找对应实物、演一遍动画里的动作，或用听音选图小游戏巩固刚才听到的单词。',
+            ],
+          },
+          {
+            heading: '免费启蒙短视频、小游戏与内容制作说明',
+            paragraphs: [
+              '2–6 岁学英文刚起步时，EnWords 免费提供几百支 A–Z 字母与单词短视频（还在不断增加），语速慢、每支只讲一个字母、一个单词和一个小故事，适合在看剧情动画前先垫底，也可搭配无广告、免注册的单词小游戏一起复习。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺考级或固定进步速度。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '孩子几岁开始看英文动画片比较合适？',
+            answer:
+              '2–3 岁更适合短时的动作儿歌和单词视频，每次 5–10 分钟；通常到 3–4 岁后，孩子能看懂简单连续情节，再加入语速慢的剧情动画会更容易吸收。',
+          },
+          {
+            question: '5–6 岁开英文字幕时，孩子只盯着字幕看怎么办？',
+            answer:
+              '可以第一遍关掉字幕纯看画面和听声音，熟悉剧情后第二遍或第三遍再开英文字幕，让字幕用来核对“刚才听到的词长什么样”，而不是代替听。',
+          },
+          {
+            question: '孩子每天看半小时英文动画片，不陪看能学英文吗？',
+            answer:
+              '独自长时间看画面，孩子往往只看懂故事动作而忽略台词。每次 10–15 分钟、家长在旁指认关键词并在看完用小游戏或实物互动一两分钟，转化成有效听力的效果稳得多。',
+          },
+          {
+            question: '如果动画片里的句子孩子大部分听不懂，要继续看吗？',
+            answer:
+              '建议先暂停换更简单、更慢的内容，或先看单词短片和绘本垫高词汇量。全篇听不懂时，英文容易变成单纯的背景音，既留不下词，也容易打击兴趣。',
+          },
+        ],
+        related: [
+          { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看才学得到' },
+          { path: '/english-listening-for-kids', label: '儿童英文听力怎么练？2–6 岁家长指南' },
+          { path: '/parents/screen-time-toddler-english', label: '两岁左右宝宝看英文视频可以吗？' },
+          { path: '/parents/should-parents-translate-english', label: '小孩学英文需要一句一句翻译成中文吗？' },
+          { path: '/words', label: '小孩必学基础英文单词总表与短视频' },
+          { path: '/game', label: '免费儿童英语单词小游戏（2–6 岁）' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'phonics-vs-sight-words-order',
+    updatedAt: '2026-12-14',
+    en: buildGuide(
+      {
+        title: 'Phonics vs Sight Words: Which Comes First & How to Pair (Ages 2–6)',
+        description:
+          'Should kids learn phonics or sight words first? Start with listening and phonics letter sounds around age 4, then weave in common sight words inside short sentences—plus a 10–15 minute pairing routine.',
+        breadcrumbName: 'Phonics vs sight words',
+        h1: 'Should kids learn phonics or sight words first, and how do they work together?',
+        summary:
+          'Start with listening first, then build your core around phonics letter sounds around age 4 before steadily layering in common sight words inside short sentences—the two work side by side rather than as an either-or choice. Phonics helps children decode regular words like cat and pig, while sight words cover frequent, irregular words like the, said and you so reading simple lines flows smoothly.',
+        sections: [
+          {
+            heading: 'Which comes first and why they solve different jobs',
+            bullets: [
+              'Phonics comes first as the main engine: English is sound-based, so knowing common letter sounds and blending simple three-letter CVC words (cat, dog, sun) lets a child sound out new regular words instead of memorising every word by shape.',
+              'Sight words clear the traffic around phonics: common words like the, I, you, was and said appear in almost every sentence and often break basic phonics rules. Recognising a small batch on sight stops a child from stalling on every other word.',
+              'Why not start with sight-word memorisation alone: drilling long sight-word lists before knowing letter sounds turns reading into guessing by shape and wears out memory fast.',
+            ],
+          },
+          {
+            heading: 'How to pace phonics and sight words across ages 2–6',
+            bullets: [
+              'Ages 2–3 (listening and spoken words first): neither formal phonics nor sight words yet—build ear familiarity through action songs, picture books and concrete everyday words.',
+              'Age 4–5 (letter sounds + tiny starter set): focus on letter sounds (/a/ apple, /b/ ball) and first-sound listening games; only introduce 3 to 5 very frequent sentence helpers (such as I, see, a, the) once your child wants to read captions.',
+              'Ages 5–6 (CVC blending + weekly sight-word groups): pair simple CVC blending (cat, pen, pig) with small groups of 5 to 10 sight words inside short lines like “I see a red cat.”',
+            ],
+          },
+          {
+            heading: 'A simple 10–15 minute daily pairing routine',
+            bullets: [
+              'Minutes 1–5 (phonics sounds & blending): review 2 to 3 letter sounds with clear audio and blend 2 or 3 CVC words.',
+              'Minutes 6–9 (sight words in short sentences): show 2 or 3 sight words inside one short sentence frame—such as “I like …” or “The cat is on …” —rather than drilling blank flashcards alone.',
+              'Minutes 10–12 (read & play): read one short story page where your child spots the sight word and sounds out one CVC word, or finish with a quick listen-and-tap game.',
+            ],
+          },
+          {
+            heading: 'Free A–Z resources and content note',
+            paragraphs: [
+              'EnWords provides free phonics, CVC word and first-40 sight word guides, interactive A–Z letter pages, short read-along stories, and hundreds of free A–Z word videos (still growing) with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides and word lists are checked by a person, and we do not promise reading levels or test scores.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'If we teach sight words alongside phonics, will my child try to sound out words like “the”?',
+            answer:
+              'That is normal and easy to handle gently. Remind your child that most words can be sounded out, while a few everyday helper words like “the” or “said” are trick words we recognise whole so reading stays quick.',
+          },
+          {
+            question: 'My 4-year-old does not know all 26 letter sounds yet—should we add sight words now?',
+            answer:
+              'Hold off on formal sight-word sets until most common single-letter sounds feel steady. Keep listening, singing and learning concrete everyday words first, then add sight words a few at a time once simple blending begins.',
+          },
+          {
+            question: 'How many sight words should we add per week once reading starts?',
+            answer:
+              'Around 3 to 5 words a week (or one small 5-to-10-word group reviewed across one to two weeks) is plenty for ages 4 to 6. Knowing 10 words inside real sentences beats half-remembering 50 on loose cards.',
+          },
+          {
+            question: 'Can we skip phonics if my child memorises lots of sight words early?',
+            answer:
+              'No. Visual memorisation works for the first few dozen short words, then hits a wall when books add unfamiliar nouns and verbs. Phonics gives children the tool to tackle new words on their own.',
+          },
+        ],
+        related: [
+          { path: '/phonics-for-kids', label: 'What is phonics? Letter sounds and 10-minute routine' },
+          { path: '/sight-words-for-kids', label: 'Sight words for kids: first 40 words and sentence practice' },
+          { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter blending lists' },
+          { path: '/parents/when-to-start-phonics', label: 'When should kids start phonics? Letters or phonics first?' },
+          { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
+          { path: '/stories', label: 'Short English stories for kids' },
+        ],
+        updatedLabel: 'Last updated: December 14, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '自然拼读和高频词先学哪个？4–6 岁怎么搭配学英文',
+        description:
+          '自然拼读和高频词先学哪个、平时怎么搭配？2–3 岁先积累听力，4 岁左右先用自然拼读字母发音打底，再把高频词放进短句里搭配认读，每天 10–15 分钟不混淆。',
+        breadcrumbName: '自然拼读和高频词',
+        h1: '自然拼读和高频词先学哪个？平时怎么搭配才不混？',
+        summary:
+          '自然拼读和高频词先学哪个，答案是在 2–6 岁做好听力积累后，4 岁左右先从自然拼读的字母发音和简单拼读打底，再把常用高频词放进短句里搭配着认，两条线并行而不是只选其一。自然拼读用来拼出 cat、pig 这类规则单词，高频词用来整词认读 the、said、you 等不按拼读规则读的高频功能词，合起来孩子才能顺畅读句子。',
+        sections: [
+          {
+            heading: '一、自然拼读和高频词先学哪个？分工有什么不同',
+            bullets: [
+              '先学自然拼读打底：英文大部分基础词按发音规则拼写，先掌握字母发音和三字母 CVC 拼读（如 cat、dog、sun），孩子遇到没背过的规则单词也能自己试着拼出来。',
+              '高频词解决“读句子卡壳”：像 the、I、you、was、said 这些词几乎每句都有，但常不按拼读规则发音，需要看一眼就整词认出，才能把句意连起来。',
+              '为什么不建议一开始就狂背高频词表：还没建立字母音概念就靠字形硬背几十个词，孩子只能死记外形，词一多就容易认混、忘得也快。',
+            ],
+          },
+          {
+            heading: '二、2–6 岁不同阶段怎么安排先后与衔接',
+            bullets: [
+              '2–3 岁（先积累听力和实物词）：先听儿歌、看图认生活单词，不急着学拼读规则，也不要求认高频词。',
+              '4–5 岁（字母发音为主＋零星带出最常见词）：先用字母发音和听音辨首音打底（/æ/ apple、/b/ ball），孩子对读小句子有兴趣时，再顺带认识 I、see、a、the 这几个最常用的句子搭桥词。',
+              '5–6 岁（CVC 拼读＋分组高频词并行）：一边拼读规则三字母词，一边每周认一小批（5–10 个）高频词，放到 “I see a red cat.” 这类短句里一起读。',
+            ],
+          },
+          {
+            heading: '三、每天 10–15 分钟怎么搭配练才不混淆',
+            bullets: [
+              '前 5 分钟练自然拼读：复习 2–3 个字母发音，试着把 2–3 个 CVC 单词拆音连起来读。',
+              '中间 4 分钟在短句里认高频词：每次只练 2–3 个高频词，直接套进 “I like …” 或 “The cat is on …” 等短句框里读，少单拿裸词卡干背。',
+              '最后 3 分钟在故事和小游戏里用出来：读一两页简单英文短故事，让孩子负责认出句中的高频词、拼出一个简单词，或者玩一局听音选图小游戏收尾。',
+            ],
+          },
+          {
+            heading: '站内免费拼读、高频词资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内免费提供自然拼读入门、CVC 单词表、首批 40 个高频词（Sight Words）例句指南、26 个字母发音页、英文短篇故事，以及几百支还在不断增加的 A–Z 单词短视频与听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，词表与文字指南经人工整理核对，仅面向零基础启蒙，不承诺考级或固定阅读水平。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '孩子学了自然拼读后，看到 the、said 也想硬拼怎么办？',
+            answer:
+              '这说明孩子已经在主动用拼读规则了。直接温和告诉他：大部分词能拼，但像 the、said 这几个小助手词有自己的特别读法，看一眼直接认出来就行，不用纠结。',
+          },
+          {
+            question: '26 个字母发音还没认全，要先加高频词吗？',
+            answer:
+              '建议先把常见单字母发音和听音辨首音练稳，再开始成批加高频词。前期继续多听故事和日常单词，等开始拼三字母词时再搭配高频词，顺序最顺。',
+          },
+          {
+            question: '开始搭配后，每周认多少个高频词合适？',
+            answer:
+              '4–6 岁每周稳稳认熟 3–5 个（或一两周消化一组 5–10 个词）就够了。能在句子和故事里认出 10 个，比闪卡上勉强认 50 个更管用。',
+          },
+          {
+            question: '如果孩子靠记忆力早早认了不少高频词，还需要学自然拼读吗？',
+            answer:
+              '需要。只靠字形记忆在前期几十个词时看不出问题，后面绘本词汇量一上来很快记不住；自然拼读能帮孩子自己拼出没见过的规则词，两条腿走路才稳。',
+          },
+        ],
+        related: [
+          { path: '/phonics-for-kids', label: '自然拼读是什么？26 个字母发音怎么练' },
+          { path: '/sight-words-for-kids', label: '儿童英文高频词：4–6 岁先认哪 40 个' },
+          { path: '/cvc-words-for-kids', label: 'CVC 单词是什么？拼读入门词表' },
+          { path: '/parents/when-to-start-phonics', label: '孩子几岁开始学自然拼读？先认字母还是先拼读？' },
+          { path: '/letters', label: '字母 A–Z 发音、例词与视频' },
+          { path: '/stories', label: '儿童英文短篇故事与睡前推理故事' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
+      },
+      ZH_LABELS,
+    ),
+  },
 ]
 
 export const PARENT_QUESTION_SLUGS = PARENT_QUESTIONS.map((question) => question.slug)

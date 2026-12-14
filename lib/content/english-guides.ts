@@ -2133,6 +2133,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
     { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: 'How can kids remember English words without rote drills?' },
     { path: '/parents/english-picture-books-for-beginners', label: 'How to choose and read English picture books for beginners?' },
+    { path: '/parents/english-cartoon-subtitles-for-kids', label: 'Should kids watch English cartoons with English subtitles or no subtitles?' },
+    { path: '/parents/phonics-vs-sight-words-order', label: 'Should kids learn phonics or sight words first, and how do they work together?' },
   ],
   updatedLabel: 'Last updated: December 14, 2026',
 }
@@ -2157,18 +2159,19 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
       ],
     },
     {
-      heading: 'What to listen to by age: 2–3, 3–5 and 5–6',
+      heading: 'Age-by-age listening ladder: what to listen to and how to tell they understand (ages 2–6)',
       bullets: [
-        'Ages 2–3: action songs and single word sounds. The lyrics are instructions your child copies; words come one at a time with a picture to point at. Five to ten minutes, with willingness to listen and move as the goal.',
-        'Ages 3–5: songs as the base, plus slow, repetitive short cartoons and stories. Catching key words — animals, colours, numbers — and the gist is enough; sentence-by-sentence understanding is not required.',
-        'Ages 5–6: simple sentences and story listening. Your child can answer who did what, echo short sentences, and start matching heard words to letter sounds ready for phonics.',
+        'Ages 2–3 (action songs and single concrete words): listen to slow action songs (like Clap Your Hands) and everyday word sounds for 5 to 10 minutes a day. Signs of understanding: pointing to an apple when hearing “apple” or jumping on “jump”—watch body responses, not speaking.',
+        'Ages 3–4 (songs + short word clips and daily commands): keep action songs and add single-word A–Z videos plus short everyday commands (“Sit down”, “Put it here”). Signs of understanding: tapping the right picture on the first try in a listening game and following simple commands without translation.',
+        'Ages 4–5 (slow cartoons + repetitive stories): add short stories with repeated sentence patterns and slow everyday cartoons, focusing on key animals, colours and action words. Signs of understanding: filling in the final word when a song or story pauses, and telling you the gist in your home language.',
+        'Ages 5–6 (simple sentences + first-sound listening): listen to short connected stories and two-step instructions, and start linking heard words to beginning letter sounds ready for phonics. Signs of understanding: answering who did what after a story, and matching a spoken /b/ sound to familiar words like ball or bus.',
       ],
       paragraphs: [
         'Age is only a guide. If cartoons lose your child, step back to songs and words; if a 4-year-old keeps asking what the story said, add stories early. Aim for material that is mostly understood with a few new words — all easy means no growth, all hard means switching off.',
       ],
     },
     {
-      heading: 'A 10–15 minute daily listening routine',
+      heading: 'A 10–15 minute daily listening routine (with a sample session)',
       bullets: [
         'Step 1 Warm-up (3 minutes): a familiar action song, copying the movements, to switch ears on.',
         'Step 2 Word listening (5 minutes): pick 3 to 5 words, hear the sound, look at the picture, point. Repeat each word a few times and say it together.',
@@ -2176,6 +2179,7 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
         'Step 4 Play it back (2 minutes): a listen-and-tap word game with today’s words. Choosing correctly is visible proof of understanding.',
       ],
       paragraphs: [
+        'Sample 15-minute session after dinner: play one familiar action song and move together (3 minutes); next, open three chosen words on EnWords—such as apple, banana and milk—watch the short word videos, hear the audio and point to real fruit or milk on the table (5 minutes); then listen to a short story or slow cartoon clip featuring those words while pointing on key moments (5 minutes); finish with two quick rounds of a listen-and-tap word game (2 minutes). For ages 2–3, do steps 1 and 2 plus one game round for 5–8 minutes total.',
         'A fixed time matters more than random playback: after breakfast, bath time or bedtime all work. Keep the same material for 3 to 5 days — children move from just listening to joining in on key words and predicting the next line, which is listening becoming internalised.',
       ],
     },
@@ -2244,12 +2248,24 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
       answer:
         'When your child knows the letters, hears common letter sounds, and understands a base of spoken words — hearing “cat” and knowing it is a cat. That is usually around ages 4–5. The thicker the listening base, the smoother phonics goes.',
     },
+    {
+      question: 'Does playing English audio in the background actually help listening?',
+      answer:
+        'Not when unfamiliar audio plays while your child is absorbed in blocks or toys—without pictures, objects or actions linking sound to meaning, children tune it out as room noise. Ten to fifteen minutes of focused, interactive listening works far better; only replay songs and stories your child already understands during car rides or playtime.',
+    },
+    {
+      question: 'If my child does not understand what they hear, should I translate it into Chinese right away?',
+      answer:
+        'Do not translate line by line. Immediate translation trains children to wait for Chinese instead of listening to English. Point to the picture, hold up the real object or act the word out first; only give a quick one- or two-word home-language hint when an abstract idea leaves them stuck, then keep listening.',
+    },
   ],
   relatedHeading: 'Keep reading',
   related: [
     { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
     { path: '/english-games-for-kids', label: 'English games for kids: what to play by age' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
+    { path: '/parents/english-cartoon-subtitles-for-kids', label: 'Should kids watch English cartoons with English subtitles or no subtitles?' },
+    { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: 10 minutes a day' },
     { path: '/stories', label: 'English stories: short bedtime stories' },
     { path: '/words', label: 'Basic English words for kids: full word list' },
     { path: '/game', label: 'Word games: listen and tap the picture' },

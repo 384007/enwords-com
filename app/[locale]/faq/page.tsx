@@ -30,6 +30,8 @@ function guideFor(locale: Locale): GuideContent {
         { path: '/parents/should-parents-translate-english', label: '小孩学英文，需要家长一句一句翻译成中文吗？' },
         { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: '孩子英文单词怎么记牢？怎样不用死记硬背就记住？' },
         { path: '/parents/english-picture-books-for-beginners', label: '零基础孩子英文绘本怎么选、怎么读？' },
+        { path: '/parents/english-cartoon-subtitles-for-kids', label: '看英文动画片字幕开还是关？几岁适合、怎么变成有效输入？' },
+        { path: '/parents/phonics-vs-sight-words-order', label: '自然拼读和高频词先学哪个？平时怎么搭配才不混？' },
       ],
     },
     locale,
