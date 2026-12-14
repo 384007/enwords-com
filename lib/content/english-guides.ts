@@ -2283,6 +2283,36 @@ export const CVC_WORDS_EN: GuideContent = {
       ],
     },
     {
+      heading: 'Word families: change one letter, read a whole row',
+      paragraphs: [
+        'A word family shares the same ending, like cat, bat and hat in the -at family. Once one word is readable, changing only the first letter sound unlocks the whole row — this is where blending turns from memorising words into using a pattern. Line a family up in a column, cover the first letter, read the shared ending, then uncover each first letter and blend the full word.',
+      ],
+      bullets: [
+        '-at family: cat, bat, hat, mat, sat.',
+        '-an family: can, man, pan, ran, van.',
+        '-ap family: cap, map, nap, tap, gap.',
+        '-et family: get, jet, net, pet, wet.',
+        '-ig family: big, dig, pig, wig, fig.',
+        '-og family: dog, fog, hog, jog, log.',
+        '-ug family: bug, hug, jug, mug, rug.',
+        'Stay with one family until your child can change the first letter and read a new word alone, then move to the next family. Do not mix families from different short vowels on the same day.',
+      ],
+    },
+    {
+      heading: 'Blending sentences: from words to lines',
+      paragraphs: [
+        'As soon as CVC words can be blended independently, put them into sentences of three to five words so your child discovers “I can read a sentence”. Keep sentences to blendable CVC words plus one or two sight words (a, the, is, on, in), move a finger word by word, and check meaning with a picture or action afterwards.',
+      ],
+      bullets: [
+        'A cat sat on a mat. — readable with the -at family alone.',
+        'The dog is big.',
+        'I can hop and run.',
+        'The pig is in the mud.',
+        'Dad has a red cap.',
+        'Two or three sentences a day is enough; keep the same sentence for a few days until it flows, then change. If a word is misread, model the whole sentence once and let your child echo it rather than correcting word by word.',
+      ],
+    },
+    {
       heading: 'A 10-minute daily CVC routine',
       bullets: [
         'Review (3 minutes): quickly read yesterday’s 3 to 5 words; correct means move on, no drilling.',
@@ -2342,6 +2372,16 @@ export const CVC_WORDS_EN: GuideContent = {
       question: 'How many CVC words a day is right?',
       answer:
         'Three to five new words in about 10 minutes, staying within one short-vowel group for several days, plus review and a game finish. That sticks better than 20 words in one sitting.',
+    },
+    {
+      question: 'What is a CVC word, and how is it different from other three-letter words?',
+      answer:
+        'A CVC word is consonant + short vowel + consonant with three letters matching three sounds one to one, like cat, pig and bus. Not every three-letter word works that way: the ar in car, ow in cow and ee in see are letter combinations with different sounds. Practising only CVC words at the start keeps the first rule clean, so children dare to blend on their own.',
+    },
+    {
+      question: 'How do I use word families to teach change-a-letter blending?',
+      answer:
+        'Line one family up in a column, such as cat, bat, hat, mat. Read the shared ending -at first, then change the first letter one at a time: cover it and read the ending, uncover it and blend the first sound with the ending into the whole word. When your child reads a word in the family they have never been taught, the pattern is learned and you can move to the next family.',
     },
   ],
   relatedHeading: 'Keep reading',
