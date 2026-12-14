@@ -112,7 +112,7 @@ function guideContent(): GuideContent {
       { path: '/stories/forest-overnight-shadow', label: '睡前推理故事：森林里过夜，半夜的影子是谁的？' },
       { path: '/words', label: '单词总表' },
       { path: '/letters', label: '字母 A–Z' },
-      { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+      { path: '/kids-learn-english', label: '小孩学英文入门指南' },
       { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
       { path: '/game', label: '单词小游戏：听音选图' },
     ],

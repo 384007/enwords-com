@@ -70,11 +70,11 @@ export const zh = {
     disclosure: '披露声明',
   },
   meta: {
-    keywords: ['儿童英语', 'ABC 字母', '早教英语', '英语启蒙', '小孩学英语', '2-6岁'],
+    keywords: ['小孩学英文', '小孩学英语', '儿童英语', 'ABC 字母', '英语启蒙', '2-6岁'],
     home: {
-      title: 'EnWords | 免费 ABC 英语视频 · 2–6 岁儿童英语启蒙',
+      title: '小孩学英文 | 免费 ABC 英语视频 · 2–6 岁儿童英语启蒙 | EnWords',
       description:
-        'EnWords 提供免费的 ABC 英语启蒙视频，每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子，服务全球家庭。',
+        '小孩学英文从 EnWords 开始：免费 ABC 英语启蒙视频，每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子，服务全球家庭。',
     },
     letters: {
       title: 'A–Z 字母发音与学英语视频',
@@ -180,8 +180,8 @@ export const zh = {
       emptyMessage: '新的英文小故事正在录制中，敬请期待。',
     },
     parentGuides: {
-      eyebrow: '家长指南 · 小孩学英语',
-      title: '小孩学英语，家长先学会怎么陪',
+      eyebrow: '家长指南 · 小孩学英文',
+      title: '小孩学英文，家长先学会怎么陪',
       description: '从零基础到日常习惯，我们会陆续整理适合全球家庭的英语启蒙指南。',
       cta: '前往家长指南',
       moreTitle: '按年龄、教材与动画继续看',
@@ -197,7 +197,7 @@ export const zh = {
       ],
       cards: [
         {
-          title: '小孩学英语从哪里开始',
+          title: '小孩学英文从哪里开始',
           description: '字母发音、常见单词和跟读方法，给零基础家长的第一步。',
         },
         {

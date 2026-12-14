@@ -72,11 +72,11 @@ export const en: Dictionary = {
     disclosure: 'Disclosure',
   },
   meta: {
-    keywords: ['kids English', 'ABC letters', 'early English', 'learn English for kids', 'English for toddlers', 'ABC videos'],
+    keywords: ['kids learn English', 'kids English', 'ABC letters', 'early English', 'English for toddlers', 'ABC videos'],
     home: {
-      title: 'English for Kids: Free A–Z Alphabet Videos | EnWords',
+      title: 'Kids Learn English: Free A–Z Alphabet Videos | EnWords',
       description:
-        'Free ABC English videos for kids aged 2 to 6. Each video teaches one letter, one word and one short story, with parent guides for learning English at home.',
+        'Kids learn English with free ABC videos for ages 2 to 6. Each video teaches one letter, one word and one short story, with parent guides for learning English at home.',
     },
     letters: {
       title: 'A–Z Alphabet Videos for Kids Learning English',
@@ -202,7 +202,7 @@ export const en: Dictionary = {
       ],
       cards: [
         {
-          title: 'Where to start with English at home',
+          title: 'Kids learn English: where to start at home',
           description: 'Letter sounds, first words and read-along habits for parents starting from zero.',
         },
         {

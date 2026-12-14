@@ -86,7 +86,7 @@ const COPY = {
       ['/free-resources', '儿童英语免费资源总览（免注册）'],
       ['/printable-flashcards', '免费可打印 A–Z 英文闪卡'],
       ['/age-guide', '按年龄学英语：2–6 岁分龄指南'],
-      ['/kids-learn-english', '小孩学英语：零基础怎么开始'],
+      ['/kids-learn-english', '小孩学英文：零基础怎么开始'],
       ['/first-300-english-words', '儿童英文 300 词清单（按主题）'],
       ['/faq', '家长常见问题：几岁开始、每天多久、选什么教材'],
     ],

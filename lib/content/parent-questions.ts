@@ -185,7 +185,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           },
         ],
         related: [
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
           { path: '/parents/screen-time-toddler-english', label: '宝宝看英文视频可以吗？' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
@@ -763,7 +763,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           },
         ],
         related: [
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
           { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
@@ -911,7 +911,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         related: [
           { path: '/parents/how-long-english-session', label: '学习时间多长比较合适？' },
           { path: '/parents/bilingual-home-balance', label: '双语家庭怎么平衡' },
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/game', label: '单词小游戏：听音选图' },
         ],
@@ -1055,7 +1055,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         related: [
           { path: '/parents/bilingual-home-balance', label: '双语家庭怎么平衡' },
           { path: '/parents/toddler-english-at-home', label: '两岁宝宝在家怎么学英语？' },
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
         ],
@@ -1198,7 +1198,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/parents/parent-english-not-perfect', label: '家长英文不好，还能教吗？' },
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/parents/child-refuses-to-speak-english', label: '孩子不肯说英文怎么办' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
@@ -1345,7 +1345,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         related: [
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
           { path: '/parents/toddler-english-at-home', label: '两岁宝宝在家怎么学英语？' },
-          { path: '/kids-learn-english', label: '小孩学英语入门指南' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
@@ -2811,7 +2811,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/stories', label: '儿童英文短篇故事与睡前推理故事' },
-          { path: '/kids-learn-english', label: '小孩学英语入门指南（2–6 岁）' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南（2–6 岁）' },
           { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
           { path: '/graded-readers-comparison', label: '牛津阅读树、RAZ、海尼曼、红火箭分级读物怎么选' },
           { path: '/parents/should-parents-translate-english', label: '小孩学英文需要一句一句翻译成中文吗？' },

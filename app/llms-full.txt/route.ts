@@ -123,7 +123,7 @@ const CORE_ENGLISH_LINKS: readonly LinkItem[] = [
 const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '首页', path: '', note: '免费的 ABC 英语启蒙视频，适合 2–6 岁孩子。' },
   { label: '字母 A–Z 发音与例词', path: '/letters', note: '每个字母的发音、例词和视频。' },
-  { label: '小孩学英语入门指南', path: '/kids-learn-english', note: '小孩学英语、小孩学英文、儿童学英语的入门顺序。' },
+  { label: '小孩学英文入门指南', path: '/kids-learn-english', note: '小孩学英语、小孩学英文、儿童学英语的入门顺序。' },
   { label: '小孩学英文方法', path: '/kids-english-learning-methods', note: '听力先行、儿歌律动、看图认词、自然拼读、绘本共读、游戏化 6 种小孩学英文方法。' },
   { label: '儿童英语学习', path: '/children-english-learning', note: '2–6 岁阶段目标、免费资源怎么选、家庭英语环境与进度判断。' },
   { label: '儿童英语启蒙', path: '/children-english-enlightenment', note: '0 基础怎么开始：2–3 岁、4 岁、5–6 岁分龄做法与第一周安排。' },
