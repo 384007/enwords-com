@@ -166,10 +166,71 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
                   <span className="mt-2 block text-sm opacity-80">
                     {locale === 'zh-hant' ? '學 6 個單字' : '学 6 个词'}：{story.words}
                   </span>
+                  <span className="mt-2 block text-xs font-semibold text-accent">
+                    {locale === 'zh-hant' ? '附可列印單字表與發音影片 →' : '附可打印 6 词表与发音视频 →'}
+                  </span>
                 </Link>
               </li>
             ))}
           </ul>
+
+          <div className="mt-8 rounded-3xl border border-border bg-card p-6 sm:p-8">
+            <h3 className="text-xl font-bold">
+              {locale === 'zh-hant' ? '列印單字表這樣用' : '打印词表这样用'}
+            </h3>
+            <p className="mt-3 text-base leading-7 text-muted-foreground">
+              {locale === 'zh-hant'
+                ? '上方 13 篇睡前推理故事文末都附有專屬「可列印 6 單字複習表」，免註冊、無廣告。家長或老師只要打開任意一篇故事，用瀏覽器按 Ctrl+P（Mac 按 Cmd+P）或選「列印／另存為 PDF」，就能印出帶出門複習。'
+                : '上方 13 篇睡前推理故事文末都附有专属「可打印 6 词复习卡」，免注册、无广告。家长或老师只需打开任意一篇故事，用浏览器按 Ctrl+P（Mac 按 Cmd+P）或选「打印 / 另存为 PDF」，就能印出带在身边复习。'}
+            </p>
+            <ul className="mt-4 space-y-2 text-sm leading-7 text-muted-foreground">
+              <li>
+                {locale === 'zh-hant'
+                  ? '1. 睡前先唸完故事，讓孩子在劇情裡聽過這 6 個英文單字。'
+                  : '1. 睡前先念完故事，让孩子在剧情里听过这 6 个英文词。'}
+              </li>
+              <li>
+                {locale === 'zh-hant'
+                  ? '2. 隔天早餐或上學路上，從列印單字表挑 2 個單字請孩子指圖說出意思，不用背拼寫。'
+                  : '2. 第二天早饭或上学路上，从打印词表挑 2 个词让孩子回忆故事动作与意思，不用背拼写。'}
+              </li>
+              <li>
+                {locale === 'zh-hant'
+                  ? '3. 回家後點故事頁或單字頁看 10 秒發音影片，再搭配免費單字小遊戲鞏固；家用或課堂列印皆免費，請保留 enwords.com 出處、勿售賣。故事為人工智慧輔助生成、經人工整理後發佈之虛構共讀文本。'
+                  : '3. 回家后点单词页看 10 秒发音视频，再搭配听音点选小游戏巩固；家庭或课堂打印均免费，请保留 enwords.com 出处、勿售卖。故事为人工智能辅助生成、经人工整理后发布的虚构共读文本。'}
+              </li>
+            </ul>
+            <p className="mt-4 text-sm font-semibold">
+              <Link href={localePath(locale, '/printable-flashcards')} className="text-accent hover:underline">
+                {locale === 'zh-hant' ? '免費可列印 A–Z 英文閃卡' : '免费可打印 A–Z 英文闪卡'}
+              </Link>
+              {' · '}
+              <Link href={localePath(locale, '/free-resources')} className="text-accent hover:underline">
+                {locale === 'zh-hant' ? '2–6 歲零成本週課表' : '2–6 岁零成本周课表'}
+              </Link>
+              {' · '}
+              <Link href={localePath(locale, '/kids-learn-english')} className="text-accent hover:underline">
+                {locale === 'zh-hant' ? '小孩學英文入門指南' : '小孩学英文入门指南'}
+              </Link>
+            </p>
+          </div>
+        </section>
+      )}
+
+      {locale === 'en' && (
+        <section className="mt-12 rounded-3xl border border-border bg-card p-6 sm:p-8">
+          <h2 className="text-xl font-bold">How to use printable word lists with these stories</h2>
+          <p className="mt-3 text-base leading-7 text-muted-foreground">
+            Each short story video page links to its matching word page and printable A–Z sets. Press Ctrl+P (Cmd+P on Mac) on our{' '}
+            <Link href={localePath(locale, '/printable-flashcards')} className="font-semibold text-accent underline underline-offset-4">
+              free printable flashcards
+            </Link>{' '}
+            or{' '}
+            <Link href={localePath(locale, '/free-resources')} className="font-semibold text-accent underline underline-offset-4">
+              zero-cost weekly schedule
+            </Link>{' '}
+            to review 2–3 story words the next morning without screens. Free for home and classroom printing with enwords.com attribution; stories and videos are AI-assisted and labelled as such.
+          </p>
         </section>
       )}
 

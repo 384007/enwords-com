@@ -1405,7 +1405,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: 'A gentle K2 second-half weekly rhythm (no placement or assessment guarantees)',
             paragraphs: [
-              'During the second half of K2, 10 to 15 relaxed minutes four or five days a week is plenty for beginners. Home practice aims to build listening familiarity and speaking comfort before Primary 1, and does not promise school placement or assessment outcomes.',
+              'During the second half of K2, 10 to 15 relaxed minutes four or five days a week is plenty for beginners (following the same steady listening-first order as our [ages 2–6 home English starter roadmap](/kids-learn-english)). Home practice aims to build listening familiarity and speaking comfort before Primary 1, and does not promise school placement or assessment outcomes.',
             ],
             bullets: [
               'Monday & Wednesday (classroom prompts + word videos): spend 5 minutes acting out 2–3 classroom instructions, then watch 1–2 free EnWords A–Z word videos and reinforce them with a listen-and-tap game.',
@@ -1429,7 +1429,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: 'Free readiness tools and content note',
             paragraphs: [
-              'EnWords offers hundreds of free A–Z letter and word videos (still growing), 300 themed starter words, short stories and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise school placement or assessment scores.',
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), 300 themed starter words, short stories and listen-and-tap word games on the [EnWords home page](/), plus guidance on [children English learning stages and choosing free resources](/children-english-learning), with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise school placement or assessment scores.',
             ],
           },
         ],
@@ -1471,6 +1471,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/parents/bilingual-home-balance', label: 'Balancing two languages at home' },
           { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics and echo-reading' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
+          { path: '/kids-learn-english', label: 'How kids learn English at home' },
         ],
         updatedLabel: 'Last updated: December 14, 2026',
       },
@@ -1510,7 +1511,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: 'K2 下半年每周衔接节奏（不承诺分班或评估结果）',
             paragraphs: [
-              '大班（K2）下半年不用每天做套题，保持每天 10–15 分钟、每周 4–5 天的固定节奏即可。以下安排适合零基础或刚起步家庭在家巩固兴趣与课堂熟悉感，不承诺任何学校分班或入学评估结果。',
+              '大班（K2）下半年不用每天做套题，保持每天 10–15 分钟、每周 4–5 天的固定节奏即可，整体顺序也可以参考 [2–6 岁在家学英语入门路线](/kids-learn-english)。以下安排适合零基础或刚起步家庭在家巩固兴趣与课堂熟悉感，不承诺任何学校分班或入学评估结果。',
             ],
             bullets: [
               '周一、周三（课堂指令 + 单词短视频）：用 5 分钟边做动作边听 2–3 句课堂英文指令，再看 1–2 支 EnWords 免费 A–Z 单词短视频并用听音小游戏巩固。',
@@ -1534,7 +1535,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           {
             heading: '免费学前准备资源与内容制作说明',
             paragraphs: [
-              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加）、儿童英文 300 词清单、短篇故事和听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺入学测试成绩或水平。',
+              '在 [EnWords 首页全部免费启蒙资源](/) 里可以找到几百支免费的 A–Z 字母与单词短视频（还在不断增加）、儿童英文 300 词清单、短篇故事和听音小游戏，也可对照 [儿童英语学习阶段目标与免费资源挑选](/children-english-learning) 安排进度，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺入学测试成绩或水平。',
             ],
           },
         ],
@@ -1576,6 +1577,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/parents/bilingual-home-balance', label: '双语家庭怎么平衡' },
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
+          { path: '/kids-learn-english', label: '小孩学英文入门指南' },
         ],
         updatedLabel: '最后更新：2026 年 12 月 14 日',
       },

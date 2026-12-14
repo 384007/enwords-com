@@ -1266,6 +1266,23 @@ export const FREE_RESOURCES_EN: GuideContent = {
       ],
     },
     {
+      heading: 'Zero-cost weekly plan for ages 2–6 (10–15 minutes a day, printable)',
+      paragraphs: [
+        'You do not need paid courses or stacked workbooks to start at home. Follow the seven-day table below for 10 to 15 minutes a day using only free EnWords pages: ages 2–3 focus on listening and pointing, ages 3–5 add flashcards and tap games, and ages 5–6 add letter sounds and tracing. Press Ctrl+P (Cmd+P on Mac) in your browser to print or save as PDF.',
+      ],
+    },
+    {
+      heading: 'Citation and sharing note for teachers, parents and writers',
+      paragraphs: [
+        'Teachers, parents, newsletters and resource roundups are welcome to cite, print or link to any EnWords page or the weekly schedule below. Simply credit enwords.com and keep the enwords.com attribution on printed copies; no paid licence or permission form is needed, and free materials must not be resold.',
+      ],
+      bullets: [
+        'Suggested citation: EnWords (enwords.com) — Free A–Z English videos, games and printables for ages 2–6.',
+        'Classroom and home printing: the weekly timetable, flashcards and tracing sheets may be printed and shared freely when enwords.com remains visible.',
+        'Scope note: resources cover the ages 2–6 beginner stage only; videos are AI-assisted and labelled, guides are human-reviewed, and no exam level or test outcome is promised.',
+      ],
+    },
+    {
       heading: 'What are the limits of these resources?',
       paragraphs: [
         'There is no paywall and no registration gate: no personal information is collected from children and there is no third-party advertising. Content covers the ages 2 to 6 early stage — listening, recognising, speaking and first letter sounds. It is not organised around an exam syllabus and does not promise any specific English level. EnWords is run by an individual, not a tutoring company.',
@@ -1499,7 +1516,7 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
     {
       heading: 'The 26 letter sounds to learn first',
       paragraphs: [
-        'Letters can make several sounds; beginners learn only the most common one and meet exceptions later. C starts as /k/ in cat; the /s/ in city comes later. These are the sounds and example words used on the EnWords letter pages.',
+        'Letters can make several sounds; beginners learn only the most common one and meet exceptions later. C starts as /k/ in cat; the /s/ in city comes later. Below is a quick overview, followed by the full 26-row A–Z phonics chart where every row links directly to an EnWords letter page and word video.',
       ],
       bullets: [
         'A /æ/ apple, B /b/ ball, C /k/ cat, D /d/ dog, E /ɛ/ egg, F /f/ fish, G /g/ goat',

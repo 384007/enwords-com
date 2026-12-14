@@ -1,11 +1,11 @@
 locale,path,primary_keyword,intent,hub_or_support,notes
-zh,/,儿童英语启蒙,Informational / Navigational,hub,全站简体总枢纽（2–6岁免费ABC英语视频与全站入口）
-zh,/kids-learn-english,小孩学英语,Informational,hub,主攻「小孩学英语/小孩学英文/儿童学英语」总指南；[疑似蚕食对] 与 /zh/children-english-learning、/zh/children-english-enlightenment 均覆盖2–6岁零基础入门（仅改title无法区分，不删页）；建议保留本页为主枢纽
-zh,/children-english-learning,儿童英语学习,Informational,support,[疑似蚕食对] 与 /zh/kids-learn-english、/zh/children-english-enlightenment 目标重叠（均覆盖2–6岁阶段与入门）；建议保留 /zh/kids-learn-english 为主枢纽，本页承接「儿童英语学习/免费资源筛选/进度判断」精确长尾，不删页
-zh,/children-english-enlightenment,儿童英语启蒙入门,Informational,support,[疑似蚕食对] 与 /zh/kids-learn-english、/zh/children-english-learning 均面向2–6岁零基础起跑与第一周安排；建议保留 /zh/kids-learn-english 为主枢纽，本页承接「儿童英语启蒙」概念与第一周实操，不删页
+zh,/,小孩学英文（品牌入口）/ 儿童英语启蒙,Informational / Navigational,hub,[核心词-一词一主战][title/H1冻结] 主战「小孩学英文（品牌入口）」与「儿童英语启蒙（全站总枢纽）」；支援页：/zh/kids-learn-english、/zh/children-english-enlightenment、/zh/free-resources、/zh/stories/*；GSC 28天数据验证前不改title/H1
+zh,/kids-learn-english,小孩学英文 / 小孩学英语,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「小孩学英文/小孩学英语」入门方法总指南；支援页：/zh/、/zh/children-english-learning、/zh/children-english-enlightenment、/zh/age-guide、/zh/stories/*、/zh/parents/prepare-primary-1-english-singapore；[疑似蚕食对] 不删页，GSC 28天验证
+zh,/children-english-learning,儿童英语学习,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「儿童英语学习」阶段目标与免费资源筛选（同时作「小孩学英文」支援页）；支援页：/zh/kids-english-learning-methods、/zh/age-guide、/zh/stories/*、/zh/parents/prepare-primary-1-english-singapore；[疑似蚕食对] 不与 /zh/kids-learn-english 互抢，不删页，GSC 28天验证
+zh,/children-english-enlightenment,儿童英语启蒙,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「儿童英语启蒙」0基础概念与第一周实操（与 /zh/ 首页品牌入口分工，同时作「小孩学英文」支援页）；支援页：/zh/kids-learn-english、/zh/age-guide、/zh/free-resources；[疑似蚕食对] 不删页，GSC 28天验证
 zh,/kids-english-learning-methods,小孩学英文方法,Informational,hub,6种启蒙学法对比与每日流程主枢纽，与分龄页互补
 zh,/age-guide,儿童英语分龄指南,Informational,hub,2–6岁分龄总枢纽（串联3–4/4–5/5–6/6+）；[疑似蚕食对] 与 /zh/early-english 存在2–6岁分龄内容重叠；建议保留本页为主分龄枢纽，不删页
-zh,/early-english,早教英语,Informational,support,[疑似蚕食对] 与 /zh/age-guide 重叠（覆盖2–3岁与4–6岁启蒙分段）；仅改title无法完全去重，建议保留 /zh/age-guide 为主分龄枢纽，本页承接「早教英语」精确搜索且仅开放zh/zh-hant，不删页
+zh,/early-english,幼儿英语 / 早教英语,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「幼儿英语」与「早教英语」（2–3岁与4–6岁分段启蒙，仅开放zh/zh-hant）；支援页：/zh/age-guide、/zh/parents/toddler-english-at-home、/zh/parents/screen-time-toddler-english；[疑似蚕食对] 与 /zh/age-guide 互补不删页
 zh,/english-for-age-3-4,3-4岁小孩学英文,Informational,support,/age-guide 下3–4岁分龄支柱页（听音模仿与每日10分钟安排）
 zh,/english-for-age-4-5,4-5岁小孩学英文,Informational,support,/age-guide 下4–5岁分龄支柱页（字母名与发音分开、每日15分钟）
 zh,/english-for-age-5-6,5-6岁小孩学英文,Informational,support,/age-guide 下5–6岁分龄支柱页（拼读入门、高频词与短句跟读）
@@ -22,7 +22,7 @@ zh,/parents/child-refuses-to-speak-english,孩子不肯说英文怎么办,Inform
 zh,/parents/parent-english-not-perfect,家长英文不好能教吗,Informational,support,单题痛点支援页，支援 /zh/parents 与 /zh/faq
 zh,/parents/bilingual-home-balance,双语家庭语言怎么平衡,Informational,support,单题问答支援页（家庭双语输入平衡），支援 /zh/parents
 zh,/parents/screen-time-toddler-english,宝宝看英文视频可以吗,Informational,support,单题问答支援页（2岁视频屏幕时间指引），支援 /zh/early-english
-zh,/parents/prepare-primary-1-english-singapore,新加坡升小一英文准备,Informational,support,新加坡区域长尾单题支援页，支援 /zh/english-for-age-5-6
+zh,/parents/prepare-primary-1-english-singapore,新加坡升小一英文准备,Informational,support,[赢家页] 新加坡区域长尾单题支援页；正文已语境链向 /zh/kids-learn-english、/zh/children-english-learning、/zh/，并支援 /zh/english-for-age-5-6
 zh,/parents/how-many-english-words-per-day,小孩一天学几个英文单词合适,Informational,support,单题问答支援页（2–6岁分龄每日单词量与一周复习节奏），支援 /zh/first-300-english-words 与 /zh/age-guide
 zh,/parents/english-songs-or-videos-for-kids,英文儿歌和单词视频哪个更适合启蒙,Informational,support,单题中立对比问答支援页（儿歌vs单词视频并排对比与搭配节奏），支援 /zh/kids-english-songs 与 /zh/videos
 zh,/parents/when-to-start-phonics,孩子几岁开始学自然拼读,Informational,support,单题问答支援页（看字母音与首音信号不死卡年龄＋3–6岁分龄拼读步骤），支援 /zh/phonics-for-kids 与 /zh/letters
@@ -34,7 +34,7 @@ zh,/parents/english-picture-books-for-beginners,零基础英文绘本怎么选�
 zh,/parents/english-cartoon-subtitles-for-kids,英文动画片字幕,Informational,support,单题问答支援页（2–4岁关字幕＋5–6岁认读期英文字幕＋不开中文字幕＋陪看复现），支援 /zh/children-english-cartoons、/zh/english-listening-for-kids、/zh/parents/screen-time-toddler-english 与 /zh/parents/should-parents-translate-english
 zh,/parents/phonics-vs-sight-words-order,自然拼读和高频词先学哪个,Informational,support,单题问答支援页（先自然拼读字母发音打底＋高频词放进短句搭配认读），支援 /zh/phonics-for-kids、/zh/sight-words-for-kids、/zh/cvc-words-for-kids 与 /zh/parents/when-to-start-phonics
 zh,/letters,英文字母发音视频,Informational,hub,A–Z 26个字母发音、例词与视频总入口枢纽
-zh,/phonics-for-kids,儿童自然拼读,Informational,hub,自然拼读概念、与音标区别及26个字母发音入门枢纽
+zh,/phonics-for-kids,儿童自然拼读（phonics for kids 中文）,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「儿童自然拼读」（概念、26字母发音表与首屏A–Z播放入口）；支援页：/zh/letters、/zh/sight-words-for-kids、/zh/cvc-words-for-kids、/zh/parents/letter-names-or-sounds-first、/zh/parents/when-to-start-phonics、/zh/parents/phonics-vs-sight-words-order
 zh,/sight-words-for-kids,儿童英文高频词,Informational,support,4–6岁首批40个高频词认读指南，承接 /phonics-for-kids 延伸阅读
 zh,/words,小孩基础英文单词表,Informational,hub,简体核心词表枢纽（按字母与主题汇总，视频与词量仅表述为几百支且还在增加，不写固定总数）
 zh,/first-300-english-words,儿童英文300词清单,Informational,support,按7个日常主题拆解的300词启蒙清单（特指该精选清单名，非全站词汇总量），配套 /zh/words
@@ -51,23 +51,23 @@ zh,/stories/train-night-lights-mystery,坐火车去远方睡前故事,Informatio
 zh,/stories/rainy-window-mystery,雨夜窗边滴答声睡前故事,Informational,support,睡前推理故事第9篇（drizzle/fog/gale/ivy/gecko/bulb），与单词页双向互通
 zh,/stories/breakfast-table-mystery,清晨厨房早餐桌睡前故事,Informational,support,睡前推理故事第10篇（dish/cup/fork/juice/jelly/egg），与单词页双向互通
 zh,/game,儿童英语单词小游戏,Transactional,hub,9模式免费听音点选单词游戏枢纽，导流至各 /play/[slug] 页
-zh,/free-resources,儿童英语免费资源,Transactional,hub,站内全部免费资源（视频/闪卡/描红/词表/故事/游戏）汇总枢纽
+zh,/free-resources,儿童英语免费资源,Transactional,hub,[title/H1冻结][引用资产] 站内全部免费资源汇总＋2–6岁零成本周课表可打印版＋引用说明；支援 /zh/、/zh/kids-learn-english、/zh/children-english-learning
 zh,/printable-flashcards,免费可打印英文闪卡,Transactional,support,/free-resources 下A–Z可打印单词闪卡工具页
 zh,/printable-worksheets,免费儿童英文描红,Transactional,support,/free-resources 下4–6岁A–Z字母描红练习工具页
 zh,/kids-english-songs,儿童英文歌曲,Informational,support,分龄英文儿歌选择与陪唱指南
-zh,/children-english-cartoons,儿童英文动画,Informational,support,分龄英文动画挑选、字幕与陪看指南
-zh,/children-english-textbooks,儿童英文教材怎么选,Commercial Investigation,hub,分级读物/拼读/闪卡/绘本教材类型对比与免费替代主枢纽
+zh,/children-english-cartoons,儿童英文动画,Informational,hub,[核心词-一词一主战][title/H1冻结] 主战「儿童英文动画」（分龄英文动画挑选、字幕与陪看指南）；支援页：/zh/videos、/zh/parents/english-cartoon-subtitles-for-kids、/zh/english-listening-for-kids
+zh,/children-english-textbooks,儿童英文教材,Commercial Investigation,hub,[核心词-一词一主战][title/H1冻结] 主战「儿童英文教材」（分级读物/拼读/闪卡/绘本教材类型对比与免费替代）；支援页：/zh/graded-readers-comparison、/zh/english-learning-tools-comparison、/zh/enwords-vs-other-platforms、/zh/free-resources
 zh,/english-learning-tools-comparison,幼儿英语启蒙工具对比,Commercial Investigation,support,免费网站、App、点读笔与网课四类工具客观对比
 zh,/graded-readers-comparison,英文分级读物对比,Commercial Investigation,support,牛津阅读树ORT、RAZ、海尼曼、红火箭四套读物对比（/children-english-textbooks 子页）
 zh,/enwords-vs-other-platforms,EnWords平台对比,Commercial Investigation,support,EnWords 与 Super Simple Songs、Starfall、收费App客观对比
 zh,/parent-child-english-phrases,亲子日常英语口语,Informational,support,7大生活场景亲子日常英语口语指令句库
-zh-hant,/,免費兒童英文啟蒙,Informational / Navigational,hub,繁體總樞紐（台灣「學英文」用語，2–6歲免費ABC英文啟蒙影片）
-zh-hant,/kids-learn-english,小孩學英文,Informational,hub,主攻台灣繁體「小孩學英文」總入門；[疑似蠶食對] 與 /zh-hant/children-english-learning、/zh-hant/children-english-enlightenment 均覆蓋2–6歲零基礎入門；僅改title無法區分，建議保留本頁為主樞紐，不刪頁
-zh-hant,/children-english-learning,兒童英語學習,Informational,support,[疑似蠶食對] 與 /zh-hant/kids-learn-english、/zh-hant/children-english-enlightenment 主題重疊；建議保留 /zh-hant/kids-learn-english 為主樞紐，本頁保留長尾不刪頁
-zh-hant,/children-english-enlightenment,兒童英語啟蒙,Informational,support,[疑似蠶食對] 與 /zh-hant/kids-learn-english、/zh-hant/children-english-learning 主題重疊；建議保留 /zh-hant/kids-learn-english 為主樞紐，本頁保留長尾不刪頁
+zh-hant,/,免費兒童英文啟蒙 / 小孩學英文（品牌入口）,Informational / Navigational,hub,[核心詞-一詞一主戰][title/H1凍結] 繁體總樞紐（台灣「學英文」用語，承接品牌入口與免費兒童英文啟蒙）；支援頁：/zh-hant/kids-learn-english、/zh-hant/children-english-enlightenment、/zh-hant/free-resources、/zh-hant/stories/*
+zh-hant,/kids-learn-english,小孩學英文,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰台灣繁體「小孩學英文」入門方法總指南；支援頁：/zh-hant/、/zh-hant/children-english-learning、/zh-hant/children-english-enlightenment、/zh-hant/age-guide、/zh-hant/stories/*、/zh-hant/parents/prepare-primary-1-english-singapore；[疑似蠶食對] 不刪頁，GSC 28天驗證
+zh-hant,/children-english-learning,兒童英語學習,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰「兒童英語學習」階段目標與免費資源篩選（同時作「小孩學英文」支援頁）；支援頁：/zh-hant/kids-english-learning-methods、/zh-hant/age-guide、/zh-hant/stories/*；[疑似蠶食對] 不刪頁
+zh-hant,/children-english-enlightenment,兒童英語啟蒙,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰「兒童英語啟蒙」0基礎概念與第一週實操（同時作「小孩學英文」支援頁）；支援頁：/zh-hant/kids-learn-english、/zh-hant/age-guide、/zh-hant/free-resources；[疑似蠶食對] 不刪頁
 zh-hant,/kids-english-learning-methods,小孩學英文方法,Informational,hub,6種小孩學英文方法與每天流程主樞紐
 zh-hant,/age-guide,兒童學英文分齡指南,Informational,hub,2–6歲分齡總樞紐；[疑似蠶食對] 與 /zh-hant/early-english 存在分齡重疊；建議保留本頁為主分齡樞紐，不刪頁
-zh-hant,/early-english,早教英語,Informational,support,[疑似蠶食對] 與 /zh-hant/age-guide（2–6歲分齡）及 /zh-hant/parents/toddler-english-at-home（2歲段）重疊；建議保留 /zh-hant/age-guide 為主分齡樞紐，本頁保留「早教英語」精確詞，不刪頁
+zh-hant,/early-english,幼兒英語 / 早教英語,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰繁體「幼兒英語／早教英語」（2–3歲與4–6歲分段啟蒙）；支援頁：/zh-hant/age-guide、/zh-hant/parents/toddler-english-at-home、/zh-hant/parents/screen-time-toddler-english；[疑似蠶食對] 不刪頁
 zh-hant,/english-for-age-3-4,3-4歲小孩學英文,Informational,support,/age-guide 下3–4歲分齡支柱頁
 zh-hant,/english-for-age-4-5,4-5歲小孩學英文,Informational,support,/age-guide 下4–5歲分齡支柱頁；[疑似蠶食對] 與 /zh-hant/parents/preschool-english-routine 均目標「4歲英文每天安排」；僅改title無法去重，建議保留本頁為主，不刪頁
 zh-hant,/english-for-age-5-6,5-6歲小孩學英文,Informational,support,/age-guide 下5–6歲分齡支柱頁
@@ -75,7 +75,7 @@ zh-hant,/english-for-age-6-plus,6歲零基礎學英文,Informational,support,/ag
 zh-hant,/parents,小孩學英文家長指南,Informational,hub,繁體家長陪學導航與10問列表入口；[已改title區分] 透過共用 PARENTS_GUIDE title 更新同步轉為「家長指南｜2–6 歲小孩學英文陪學路線與資源導航」，移除「常見問題」以與 /zh-hant/faq 區分
 zh-hant,/faq,小孩學英文常見問題,Informational,hub,繁體10大常見問題集中頁；[已改title區分] 在 /zh-hant/parents title 去重後，本頁主攻「小孩學英文常見問題」
 zh-hant,/letters,英文字母發音影片,Informational,hub,繁體 A–Z 字母學英文影片總樞紐
-zh-hant,/phonics-for-kids,兒童自然拼讀,Informational,hub,自然拼讀入門樞紐，連結 /zh-hant/parents/letter-names-or-sounds-first 單題問答
+zh-hant,/phonics-for-kids,兒童自然拼讀,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰繁體「兒童自然拼讀」（含首屏A–Z播放入口與26字母發音表）；支援頁：/zh-hant/letters、/zh-hant/sight-words-for-kids、/zh-hant/cvc-words-for-kids、/zh-hant/parents/letter-names-or-sounds-first、/zh-hant/parents/when-to-start-phonics、/zh-hant/parents/phonics-vs-sight-words-order
 zh-hant,/sight-words-for-kids,兒童英文高頻詞,Informational,support,4–6歲首批40個高頻詞認讀指南
 zh-hant,/words,兒童基礎英文單字總表,Informational,hub,繁體基礎英文單字總表樞紐（單字與影片總量統一表述為幾百支且持續增加）
 zh-hant,/first-300-english-words,兒童英文300單字清單,Informational,support,7大主題300基礎英文單字清單（特指該清單頁名）
@@ -92,12 +92,12 @@ zh-hant,/stories/train-night-lights-mystery,坐火車去遠方睡前故事,Infor
 zh-hant,/stories/rainy-window-mystery,雨夜窗邊滴答聲睡前故事,Informational,support,繁體睡前推理故事第9篇（drizzle/fog/gale/ivy/gecko/bulb），與單字影片頁雙向互通
 zh-hant,/stories/breakfast-table-mystery,清晨廚房早餐桌睡前故事,Informational,support,繁體睡前推理故事第10篇（dish/cup/fork/juice/jelly/egg），與單字影片頁雙向互通
 zh-hant,/game,兒童英語單字小遊戲,Transactional,hub,繁體免費9模式單字遊戲總樞紐
-zh-hant,/free-resources,兒童英語免費資源,Transactional,hub,繁體站內全部免費學英文資源總匯
+zh-hant,/free-resources,兒童英語免費資源,Transactional,hub,[title/H1凍結][引用資產] 繁體站內免費資源總匯＋2–6歲零成本週課表可列印版＋引用說明；支援 /zh-hant/、/zh-hant/kids-learn-english
 zh-hant,/printable-flashcards,免費可列印英文閃卡,Transactional,support,A–Z 可列印單字閃卡工具頁
 zh-hant,/printable-worksheets,免費兒童英文描紅,Transactional,support,4–6歲 A–Z 字母描紅練習工具頁
 zh-hant,/kids-english-songs,兒童英文歌曲,Informational,support,繁體分齡兒童英文兒歌挑選與陪唱指南
-zh-hant,/children-english-cartoons,兒童英文動畫,Informational,support,繁體分齡兒童英文動畫挑選與陪看指南
-zh-hant,/children-english-textbooks,兒童英文教材怎麼選,Commercial Investigation,hub,繁體兒童英文教材類型對比與免費替代主樞紐
+zh-hant,/children-english-cartoons,兒童英文動畫,Informational,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰繁體「兒童英文動畫」（分齡挑選與陪看指南）；支援頁：/zh-hant/videos、/zh-hant/parents/english-cartoon-subtitles-for-kids、/zh-hant/english-listening-for-kids
+zh-hant,/children-english-textbooks,兒童英文教材,Commercial Investigation,hub,[核心詞-一詞一主戰][title/H1凍結] 主戰繁體「兒童英文教材」（教材類型對比與免費替代）；支援頁：/zh-hant/graded-readers-comparison、/zh-hant/english-learning-tools-comparison、/zh-hant/enwords-vs-other-platforms、/zh-hant/free-resources
 zh-hant,/english-learning-tools-comparison,幼兒英語啟蒙方式對比,Commercial Investigation,support,網站、App、點讀筆與網課客觀對比
 zh-hant,/graded-readers-comparison,英文分級讀物怎麼選,Commercial Investigation,support,ORT、RAZ、海尼曼、紅火箭四套分級讀物對比
 zh-hant,/enwords-vs-other-platforms,EnWords平台對比,Commercial Investigation,support,EnWords 與 Super Simple Songs、Starfall、收費App對比
@@ -111,7 +111,7 @@ zh-hant,/parents/child-refuses-to-speak-english,孩子不肯說英文怎麼辦,I
 zh-hant,/parents/parent-english-not-perfect,家長英文不好能教嗎,Informational,support,單題痛點支援頁，支援 /zh-hant/parents 與 /zh-hant/faq
 zh-hant,/parents/bilingual-home-balance,雙語家庭語言怎麼平衡,Informational,support,單題問答支援頁（家庭雙語輸入平衡），支援 /zh-hant/parents
 zh-hant,/parents/screen-time-toddler-english,寶寶看英文影片可以嗎,Informational,support,單題問答支援頁（2歲影片螢幕時間指引），支援 /zh-hant/early-english
-zh-hant,/parents/prepare-primary-1-english-singapore,新加坡升小一英文準備,Informational,support,新加坡區域長尾單題支援頁，支援 /zh-hant/english-for-age-5-6
+zh-hant,/parents/prepare-primary-1-english-singapore,新加坡升小一英文準備,Informational,support,[贏家頁] 新加坡區域長尾單題支援頁；正文已語境鏈向 /zh-hant/kids-learn-english、/zh-hant/children-english-learning、/zh-hant/，並支援 /zh-hant/english-for-age-5-6
 zh-hant,/parents/how-many-english-words-per-day,小孩一天學幾個英文單字合適,Informational,support,單題問答支援頁（2–6歲分齡每日單字量與一週複習節奏），支援 /zh-hant/first-300-english-words 與 /zh-hant/age-guide
 zh-hant,/parents/english-songs-or-videos-for-kids,英文兒歌和單字影片哪個更適合啟蒙,Informational,support,單題中立對比問答支援頁（兒歌vs單字影片並排對比與搭配節奏），支援 /zh-hant/kids-english-songs 與 /zh-hant/videos
 zh-hant,/parents/when-to-start-phonics,孩子幾歲開始學自然拼讀,Informational,support,單題問答支援頁（看字母音與首音訊號不死卡年齡＋3–6歲分齡拼讀步驟），支援 /zh-hant/phonics-for-kids 與 /zh-hant/letters
@@ -122,14 +122,14 @@ zh-hant,/parents/how-to-teach-english-vocabulary-to-kids,孩子英文單字怎�
 zh-hant,/parents/english-picture-books-for-beginners,零基礎英文繪本怎麼選怎麼讀,Informational,support,單題問答支援頁（重複句型＋圖能猜意＋親子共讀三步法），支援 /zh-hant/stories、/zh-hant/kids-learn-english 與 /zh-hant/age-guide
 zh-hant,/parents/english-cartoon-subtitles-for-kids,英文動畫片字幕,Informational,support,單題問答支援頁（2–4歲關字幕＋5–6歲認讀期英文字幕＋不開中文字幕＋陪看複現），支援 /zh-hant/children-english-cartoons、/zh-hant/english-listening-for-kids、/zh-hant/parents/screen-time-toddler-english 與 /zh-hant/parents/should-parents-translate-english
 zh-hant,/parents/phonics-vs-sight-words-order,自然拼讀和高頻詞先學哪個,Informational,support,單題問答支援頁（先自然拼讀字母發音打底＋高頻詞放進短句搭配認讀），支援 /zh-hant/phonics-for-kids、/zh-hant/sight-words-for-kids、/zh-hant/cvc-words-for-kids 與 /zh-hant/parents/when-to-start-phonics
-en,/,free ABC English videos for kids,Informational / Navigational,hub,Global English homepage hub for ages 2–6 free ABC videos and bilingual families
-en,/kids-learn-english,kids learn english at home,Informational,hub,Primary English-learning starter hub; [疑似蚕食对] overlaps with /en/children-english-learning and /en/children-english-enlightenment on ages 2–6 zero-base guidance (title edit alone cannot separate; recommend keeping this page as primary hub; do not delete)
-en,/children-english-learning,children english learning,Informational,support,[疑似蚕食对] overlaps with /en/kids-learn-english and /en/children-english-enlightenment (same ages 2–6 stages and home routine intent); recommend keeping /en/kids-learn-english as primary hub; do not delete
+en,/,english for kids,Informational / Navigational,hub,[核心词-一词一主战][title/H1冻结] Primary hub for "english for kids" (C-tier broad keyword; keep aligned without hard-chasing); supports: /en/kids-learn-english / /en/free-resources / /en/english-words-for-kids / /en/preschool-english (retained)
+en,/kids-learn-english,kids learn English,Informational,hub,[核心词-一词一主战][title/H1冻结] Primary hub for "kids learn English"; supports: /en/ / /en/children-english-learning / /en/children-english-enlightenment / /en/parents/prepare-primary-1-english-singapore; [疑似蚕食对] do not delete; validate with GSC 28-day data
+en,/children-english-learning,children english learning,Informational,support,[title/H1冻结] Support page for /en/kids-learn-english (ages 2–6 stages & free resource criteria) and linked from winner pages; do not delete
 en,/children-english-enlightenment,children english enlightenment,Informational,support,[疑似蚕食对] overlaps with /en/kids-learn-english and /en/children-english-learning ("enlightenment" is a literal CN phrasing of 英语启蒙); recommend keeping /en/kids-learn-english as primary hub; do not delete
 en,/kids-english-learning-methods,kids english learning methods,Informational,hub,6-method comparison hub for home English learning
 en,/age-guide,english by age 2 to 6,Informational,hub,Master age-by-age English roadmap hub (routes to 3–4 / 4–5 / 5–6 / 6+ and toddler/preschool)
 en,/toddler-english,toddler english ages 2-3,Informational,hub,English-only ages 2–3 pillar; [疑似蚕食对] overlaps with /en/parents/toddler-english-at-home on 2-year-old home English; recommend keeping this page as primary hub; do not delete
-en,/preschool-english,preschool english ages 4-6,Informational,hub,English-only ages 4–6 pillar retained per guardrail (不删preschool-english); [疑似蚕食对] overlaps with /en/english-for-age-4-5 and /en/english-for-age-5-6 on ages 4–6 phonics and letters; keep retained alongside age-specific guides
+en,/preschool-english,preschool english ages 4-6,Informational,hub,[title/H1冻结][护栏保留] English-only ages 4–6 pillar retained per guardrail (不删preschool-english); supports /en/ and /en/kids-learn-english
 en,/english-for-age-3-4,english for 3-4 year olds,Informational,support,Age 3–4 routine spoke under /en/age-guide
 en,/english-for-age-4-5,english for 4-5 year olds,Informational,support,Age 4–5 spoke under /en/age-guide; [已改title区分] [疑似蚕食对] overlaps with /en/parents/preschool-english-routine and /en/preschool-english; edited AGE_4_5_EN.meta.title to focus on Letters + Sounds & Weekly Plan (removing Daily Routine overlap); recommend keeping this page as primary for age 4–5
 en,/english-for-age-5-6,english for 5-6 year olds,Informational,support,Age 5–6 spoke under /en/age-guide; partial overlap with retained /en/preschool-english on early phonics (keep both; do not delete preschool-english)
@@ -137,7 +137,7 @@ en,/english-for-age-6-plus,starting english at age 6-7,Informational,support,Age
 en,/parents,english learning guides for parents,Informational,hub,English parent guides directory linking guide spokes and all 10 parent questions
 en,/faq,kids learning english faq,Informational,hub,Consolidated 10-question parent FAQ hub (distinct title from /en/parents)
 en,/letters,alphabet videos for kids,Informational,hub,A–Z alphabet sounds and videos hub
-en,/phonics-for-kids,phonics for kids,Informational,hub,Phonics guide hub for ages 4–6 (links to letter sounds and /parents/letter-names-or-sounds-first)
+en,/phonics-for-kids,phonics for kids,Informational,hub,[核心词-一词一主战][title/H1冻结] Primary hub for "phonics for kids" (above-fold A–Z entry + 26-row table); supports: /en/letters / /en/sight-words-for-kids / /en/cvc-words-for-kids / /en/parents/letter-names-or-sounds-first / /en/parents/when-to-start-phonics / /en/parents/phonics-vs-sight-words-order
 en,/sight-words-for-kids,sight words for kids,Informational,support,First 40 sight words guide for ages 4–6
 en,/english-words-for-kids,english words for kids,Informational,hub,Primary English vocabulary keyword hub; [已改title区分] [疑似蚕食对] shares A–Z/theme lists and identical 3 FAQs with /en/words; recommend keeping this page as primary for "english words for kids"; do not delete
 en,/words,word videos a-z index,Informational,support,[已改title区分] [疑似蚕食对] overlaps with /en/english-words-for-kids (identical 3 FAQs and A–Z directory); edited en.meta.words.title to "Word Videos A–Z Index for Kids" to differentiate role; recommend keeping /en/english-words-for-kids as primary keyword page; do not delete
@@ -145,12 +145,12 @@ en,/first-300-english-words,first 300 english words for kids,Informational,suppo
 en,/videos,abc english videos,Informational,hub,Published ABC video catalog hub
 en,/stories,short english stories for kids,Informational,hub,Short read-along stories index hub
 en,/game,free english word games for kids,Transactional,hub,9-mode listen-and-tap word games hub (includes Learn Chinese flip mode on /en/play/[slug])
-en,/free-resources,free english resources for kids,Transactional,hub,Master index of all free no-sign-up EnWords resources
+en,/free-resources,free english resources for kids,Transactional,hub,[title/H1冻结][citation asset] Master index + printable 7-day zero-cost schedule + citation guide; supports /en/ and /en/kids-learn-english
 en,/printable-flashcards,free printable alphabet flashcards,Transactional,support,26 printable A–Z flashcards tool page under /en/free-resources
 en,/printable-worksheets,free printable alphabet tracing worksheets,Transactional,support,26 printable A–Z tracing worksheets tool page under /en/free-resources
 en,/kids-english-songs,kids english songs,Informational,support,Action / ABC and phonics songs guide by age
-en,/children-english-cartoons,english cartoons for kids,Informational,support,Age-fit English cartoons and co-watching guide
-en,/children-english-textbooks,children english textbooks,Commercial Investigation,hub,Overview of textbook/material types and free alternatives
+en,/children-english-cartoons,english cartoons for kids,Informational,support,[title/H1冻结] EN spoke paired with zh/zh-hant 「儿童英文动画」 hub; supports /en/videos and /en/parents/english-cartoon-subtitles-for-kids
+en,/children-english-textbooks,children english textbooks,Commercial Investigation,support,[title/H1冻结] EN spoke paired with zh/zh-hant 「儿童英文教材」 hub; supports /en/graded-readers-comparison and /en/free-resources
 en,/english-learning-tools-comparison,kids english learning tools comparison,Commercial Investigation,support,Websites vs apps vs reading pens vs online classes comparison
 en,/graded-readers-comparison,graded readers comparison,Commercial Investigation,support,ORT vs Raz-Kids vs Heinemann vs Red Rocket comparison
 en,/enwords-vs-other-platforms,enwords vs other platforms,Commercial Investigation,support,EnWords vs Super Simple Songs / Starfall / paid apps
@@ -172,7 +172,7 @@ en,/parents/child-refuses-to-speak-english,child refuses to speak english,Inform
 en,/parents/parent-english-not-perfect,teach child english without perfect english,Informational,support,Single-question Q&A support page under /en/parents and /en/faq
 en,/parents/bilingual-home-balance,bilingual family english balance,Informational,support,Single-question Q&A support page under /en/parents
 en,/parents/screen-time-toddler-english,are english videos okay for toddlers,Informational,support,Single-question Q&A support page supporting /en/toddler-english
-en,/parents/prepare-primary-1-english-singapore,prepare primary 1 english singapore,Informational,support,Singapore-specific P1 readiness Q&A support page under /en/preschool-english
+en,/parents/prepare-primary-1-english-singapore,prepare primary 1 english singapore,Informational,support,[winner] Singapore-specific P1 readiness Q&A support page; body links to /en/kids-learn-english / /en/children-english-learning / /en/ and supports /en/preschool-english
 en,/parents/how-many-english-words-per-day,how many english words per day for kids,Informational,support,Single-question Q&A support page (ages 2–6 daily word targets and review cadence) under /en/first-300-english-words and /en/age-guide
 en,/parents/english-songs-or-videos-for-kids,english songs or word videos for kids,Informational,support,Single-question neutral comparison Q&A support page (songs vs word videos) supporting /en/kids-english-songs and /en/videos
 en,/parents/when-to-start-phonics,when to start phonics for kids,Informational,support,Single-question Q&A support page (readiness signals over strict age plus ages 3–6 steps) supporting /en/phonics-for-kids and /en/letters
