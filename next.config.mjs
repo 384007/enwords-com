@@ -99,6 +99,17 @@ const nextConfig = {
       { source: '/letters/:path*', destination: '/en/letters/:path*', permanent: true },
       { source: '/words', destination: '/en/words', permanent: true },
       { source: '/words/:path*', destination: '/en/words/:path*', permanent: true },
+      // Old singular /word/<word> URLs (crawled by Google 2026-12-08..12,
+      // still showing in Search Console video reports) 404ed; land them on
+      // the current /words/<word> watch pages.
+      { source: '/word', destination: '/en/words', permanent: true },
+      { source: '/word/:path*', destination: '/en/words/:path*', permanent: true },
+      { source: '/en/word', destination: '/en/words', permanent: true },
+      { source: '/en/word/:path*', destination: '/en/words/:path*', permanent: true },
+      { source: '/zh/word', destination: '/zh/words', permanent: true },
+      { source: '/zh/word/:path*', destination: '/zh/words/:path*', permanent: true },
+      { source: '/zh-hant/word', destination: '/zh-hant/words', permanent: true },
+      { source: '/zh-hant/word/:path*', destination: '/zh-hant/words/:path*', permanent: true },
       { source: '/videos', destination: '/en/videos', permanent: true },
       { source: '/videos/:path*', destination: '/en/videos/:path*', permanent: true },
       { source: '/parents/teach-english-words', destination: '/zh/parents/teach-english-words', permanent: true },
