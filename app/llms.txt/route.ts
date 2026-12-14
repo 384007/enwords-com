@@ -228,6 +228,7 @@ export function GET() {
     '## Optional',
     `- [About](${absoluteUrl(localePath('en', '/about'))}): what EnWords is, who it is for (ages 2 to 6), free/no ads/no sign-up, AI-assisted videos, run by an individual.`,
     `- [Privacy](${absoluteUrl(localePath('en', '/privacy'))}): no personal information collected from children, no third-party ads or ad tracking aimed at children.`,
+    `- [Disclosure](${absoluteUrl(localePath('en', '/disclosure'))}): all content is free, no affiliate links or sponsored content, AI-assisted videos are labelled, no promised English level or test result.`,
     `- [Sitemap](${absoluteUrl('/sitemap.xml')}): all pages in every language.`,
     `- [Video sitemap](${absoluteUrl('/video-sitemap.xml')}): video pages that have a playable source.`,
     `- [Contact](${absoluteUrl(localePath('en', '/contact'))}): content suggestions and questions; contact email ${CONTACT_EMAIL}.`,

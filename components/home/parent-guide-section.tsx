@@ -17,6 +17,9 @@ const MORE_HREFS = [
   '/english-for-age-5-6',
   '/faq',
   '/first-300-english-words',
+  '/children-english-learning',
+  '/children-english-textbooks',
+  '/children-english-cartoons',
 ] as const
 
 type ParentGuideSectionProps = {

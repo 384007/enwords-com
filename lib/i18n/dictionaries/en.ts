@@ -185,13 +185,16 @@ export const en: Dictionary = {
       description:
         'From first letters to daily routines, we are putting together practical guides for families learning English at home.',
       cta: 'Go to parent guides',
-      moreTitle: 'More by age, plus the word list',
+      moreTitle: 'More by age, textbooks and cartoons',
       moreLabels: [
         'English for ages 3–4',
         'English for ages 4–5',
         'English for ages 5–6',
         'Parent FAQ',
         'First 300 English words',
+        'Children English learning guide',
+        'How to choose English textbooks for kids',
+        'English cartoons for kids: how to choose',
       ],
       cards: [
         {
