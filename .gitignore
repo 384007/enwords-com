@@ -31,3 +31,7 @@ next-env.d.ts
 
 # local build output
 .vercel/
+
+# private GSC CSV exports (never commit to public repo)
+/seo-ops/data/gsc/*
+!/seo-ops/data/gsc/README.md

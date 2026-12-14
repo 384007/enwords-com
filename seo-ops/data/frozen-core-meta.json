@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "scopeRule": "Derived strictly from seo-ops/keyword-map.csv rows tagged with 冻结/凍結 (do not edit manually; use --update-frozen)",
+  "captureSource": "rendered .next/server/app/*.html",
+  "totalRoutes": 26,
+  "pages": {
+    "/zh": {
+      "title": "小孩学英文 | 免费 ABC 英语视频 · 2–6 岁儿童英语启蒙 | EnWords",
+      "h1": "小孩学英文：免费 ABC 英语视频，从第一个字母开始",
+      "description": "小孩学英文从 EnWords 开始：免费 ABC 英语启蒙视频，每个视频教一个字母、一个单词和一个小故事，适合 2–6 岁孩子，服务全球家庭。",
+      "canonical": "https://enwords.com/zh"
+    },
+    "/zh/kids-learn-english": {
+      "title": "小孩学英文怎么开始？2–6 岁儿童英语入门指南 | EnWords",
+      "h1": "小孩学英文怎么开始？2–6 岁家长入门指南",
+      "description": "小孩学英文（小孩学英语）怎么开始？从开始年龄、每天时长、学习顺序到常见误区，给 2–6 岁家长的入门指南。",
+      "canonical": "https://enwords.com/zh/kids-learn-english"
+    },
+    "/zh/children-english-learning": {
+      "title": "儿童英语学习｜2–6 岁阶段目标、免费资源与家庭环境指南 | EnWords",
+      "h1": "儿童英语学习：2–6 岁阶段目标与免费资源指南",
+      "description": "儿童英语学习怎么规划？2–6 岁各阶段目标、免费网站和视频资源怎么选、家庭英语环境怎么建、进度怎么判断，一篇给家长的完整指南。",
+      "canonical": "https://enwords.com/zh/children-english-learning"
+    },
+    "/zh/children-english-enlightenment": {
+      "title": "儿童英语启蒙｜0 基础怎么开始？2–6 岁分龄做法 | EnWords",
+      "h1": "儿童英语启蒙：0 基础从哪里开始？",
+      "description": "儿童英语启蒙从零开始怎么做？2–3 岁、4 岁、5–6 岁各阶段学什么，每天 10 分钟做什么，0 基础第一周安排和常见误区，给家长的实操指南。",
+      "canonical": "https://enwords.com/zh/children-english-enlightenment"
+    },
+    "/zh/early-english": {
+      "title": "幼儿英语与早教英语｜2–3 岁与 4–6 岁分龄启蒙指南 | EnWords",
+      "h1": "幼儿英语与早教英语怎么学？2–3 岁与 4–6 岁分段入门",
+      "description": "幼儿英语与早教英语怎么学？按 2–3 岁和 4–6 岁分段说明学习重点、每次时长、免费启蒙内容与幼儿园前准备，与分龄总览分工衔接。",
+      "canonical": "https://enwords.com/zh/early-english"
+    },
+    "/zh/phonics-for-kids": {
+      "title": "自然拼读是什么？儿童自然拼读几岁开始、怎么练 | EnWords",
+      "h1": "儿童自然拼读是什么？几岁开始、26 个字母发音怎么练",
+      "description": "自然拼读（phonics）是什么、和音标有什么区别、几岁开始学、26 个字母发音怎么练、怎么拼读简单单词，给 4–6 岁家长的入门指南，附免费字母发音页。",
+      "canonical": "https://enwords.com/zh/phonics-for-kids"
+    },
+    "/zh/free-resources": {
+      "title": "儿童英语免费资源：视频、闪卡、描红与故事（免注册） | EnWords",
+      "h1": "儿童英语免费资源：不用注册，直接用",
+      "description": "EnWords 儿童英语免费资源总览：几百支 A–Z 字母单词视频、可打印闪卡与描红练习、单词表、英文故事和家长指南，全免费、无广告、免注册，适合 2–6 岁。",
+      "canonical": "https://enwords.com/zh/free-resources"
+    },
+    "/zh/children-english-cartoons": {
+      "title": "儿童英文动画怎么选｜按年龄挑片、字幕与陪看方法 | EnWords",
+      "h1": "儿童英文动画：怎么选、怎么看才学得到",
+      "description": "儿童英文动画怎么选才学得到东西？按 2–3 岁、4–6 岁挑片标准，字幕开不开、每次看多久、家长陪看怎么做，附看完复现单词的方法。",
+      "canonical": "https://enwords.com/zh/children-english-cartoons"
+    },
+    "/zh/children-english-textbooks": {
+      "title": "儿童英文教材怎么选｜分级读物、自然拼读、单词卡对比 | EnWords",
+      "h1": "儿童英文教材怎么选：先看类型，再看品牌",
+      "description": "儿童英文教材有哪些类型？分级读物、自然拼读教材、单词卡、绘本、练习册怎么选，按年龄和目标对比，附免费替代资源和选购避坑清单。",
+      "canonical": "https://enwords.com/zh/children-english-textbooks"
+    },
+    "/zh-hant": {
+      "title": "小孩學英文 | 免費 ABC 英語影片 · 2–6 歲兒童英語啟蒙 | EnWords",
+      "h1": "小孩學英文：免費 ABC 英語影片，從第一個字母開始",
+      "description": "小孩學英文從 EnWords 開始：免費 ABC 英語啟蒙影片，每個影片教一個字母、一個單字和一個小故事，適合 2–6 歲孩子，服務全球家庭。",
+      "canonical": "https://enwords.com/zh-hant"
+    },
+    "/zh-hant/kids-learn-english": {
+      "title": "小孩學英文怎麼開始？2–6 歲兒童英語入門指南 | EnWords",
+      "h1": "小孩學英文怎麼開始？2–6 歲家長入門指南",
+      "description": "小孩學英文（小孩學英文）怎麼開始？從開始年齡、每天時長、學習順序到常見誤區，給 2–6 歲家長的入門指南。",
+      "canonical": "https://enwords.com/zh-hant/kids-learn-english"
+    },
+    "/zh-hant/children-english-learning": {
+      "title": "兒童英語學習｜2–6 歲階段目標、免費資源與家庭環境指南 | EnWords",
+      "h1": "兒童英語學習：2–6 歲階段目標與免費資源指南",
+      "description": "兒童英語學習怎麼規劃？2–6 歲各階段目標、免費網站和影片資源怎麼選、家庭英語環境怎麼建、進度怎麼判斷，一篇給家長的完整指南。",
+      "canonical": "https://enwords.com/zh-hant/children-english-learning"
+    },
+    "/zh-hant/children-english-enlightenment": {
+      "title": "兒童英語啟蒙｜0 基礎怎麼開始？2–6 歲分齡做法 | EnWords",
+      "h1": "兒童英語啟蒙：0 基礎從哪裡開始？",
+      "description": "兒童英語啟蒙從零開始怎麼做？2–3 歲、4 歲、5–6 歲各階段學什麼，每天 10 分鐘做什麼，0 基礎第一週安排和常見誤區，給家長的實操指南。",
+      "canonical": "https://enwords.com/zh-hant/children-english-enlightenment"
+    },
+    "/zh-hant/early-english": {
+      "title": "幼兒英語與早教英語｜2–3 歲與 4–6 歲分齡啟蒙指南 | EnWords",
+      "h1": "幼兒英語與早教英語怎麼學？2–3 歲與 4–6 歲分段入門",
+      "description": "幼兒英語與早教英語怎麼學？按 2–3 歲和 4–6 歲分段說明學習重點、每次時長、免費啟蒙內容與幼兒園前準備，與分齡總覽分工銜接。",
+      "canonical": "https://enwords.com/zh-hant/early-english"
+    },
+    "/zh-hant/phonics-for-kids": {
+      "title": "自然拼讀是什麼？兒童自然拼讀幾歲開始、怎麼練 | EnWords",
+      "h1": "兒童自然拼讀是什麼？幾歲開始、26 個字母發音怎麼練",
+      "description": "自然拼讀（phonics）是什麼、和音標有什麼區別、幾歲開始學、26 個字母發音怎麼練、怎麼拼讀簡單單字，給 4–6 歲家長的入門指南，附免費字母發音頁。",
+      "canonical": "https://enwords.com/zh-hant/phonics-for-kids"
+    },
+    "/zh-hant/free-resources": {
+      "title": "兒童英語免費資源：影片、閃卡、描紅與故事（免註冊） | EnWords",
+      "h1": "兒童英語免費資源：不用註冊，直接用",
+      "description": "EnWords 兒童英語免費資源總覽：幾百支 A–Z 字母單字影片、可列印閃卡與描紅練習、單字表、英文故事和家長指南，全免費、無廣告、免註冊，適合 2–6 歲。",
+      "canonical": "https://enwords.com/zh-hant/free-resources"
+    },
+    "/zh-hant/children-english-cartoons": {
+      "title": "兒童英文動畫怎麼選｜按年齡挑片、字幕與陪看方法 | EnWords",
+      "h1": "兒童英文動畫：怎麼選、怎麼看才學得到",
+      "description": "兒童英文動畫怎麼選才學得到東西？按 2–3 歲、4–6 歲挑片標準，字幕開不開、每次看多久、家長陪看怎麼做，附看完復現單字的方法。",
+      "canonical": "https://enwords.com/zh-hant/children-english-cartoons"
+    },
+    "/zh-hant/children-english-textbooks": {
+      "title": "兒童英文教材怎麼選｜分級讀物、自然拼讀、單字卡對比 | EnWords",
+      "h1": "兒童英文教材怎麼選：先看型別，再看品牌",
+      "description": "兒童英文教材有哪些型別？分級讀物、自然拼讀教材、單字卡、繪本、練習冊怎麼選，按年齡和目標對比，附免費替代資源和選購避坑清單。",
+      "canonical": "https://enwords.com/zh-hant/children-english-textbooks"
+    },
+    "/en": {
+      "title": "English for Kids: Free A–Z Alphabet Videos | EnWords",
+      "h1": "Free English for kids: ABC videos to start with the very first letter",
+      "description": "Free English for kids aged 2 to 6: hundreds of ABC alphabet videos (still growing), each teaching one letter, one word and one short story for learning at home.",
+      "canonical": "https://enwords.com/en"
+    },
+    "/en/kids-learn-english": {
+      "title": "Kids Learn English at Home: A Guide for ESL and Bilingual Families | EnWords",
+      "h1": "How Kids Learn English at Home",
+      "description": "How kids learn English at home: when to start, how long to practice, and what matters for ESL and bilingual families, including families in Singapore.",
+      "canonical": "https://enwords.com/en/kids-learn-english"
+    },
+    "/en/children-english-learning": {
+      "title": "Children English Learning: Stages, Free Resources and Home Routines | EnWords",
+      "h1": "Children English Learning: Stages and Free Resources for Ages 2–6",
+      "description": "Children English learning for ages 2 to 6: stage-by-stage goals, how to choose free websites and videos, building an English routine at home, and how to judge progress without word-count tests.",
+      "canonical": "https://enwords.com/en/children-english-learning"
+    },
+    "/en/preschool-english": {
+      "title": "Preschool English for Ages 4–6: Phonics, Letters and Sentences | EnWords",
+      "h1": "Preschool English for Ages 4 to 6",
+      "description": "Preschool English for ages 4 to 6, including families of kindergarten children in Singapore: letter sounds, simple phonics, sight words and sentences to prepare for Primary 1.",
+      "canonical": "https://enwords.com/en/preschool-english"
+    },
+    "/en/phonics-for-kids": {
+      "title": "What Is Phonics? Phonics for Kids Ages 4–6, Explained | EnWords",
+      "h1": "Phonics for Kids: What It Is, When to Start and Letter Sounds",
+      "description": "What is phonics, how it differs from IPA, when to start, the 26 letter sounds with example words, and a 10-minute daily routine using free letter pages and word games.",
+      "canonical": "https://enwords.com/en/phonics-for-kids"
+    },
+    "/en/free-resources": {
+      "title": "Free English Resources for Kids: Videos, Flashcards, Worksheets | EnWords",
+      "h1": "Free English resources for kids: no sign-up, just start",
+      "description": "All EnWords free English resources for kids aged 2 to 6 in one place: hundreds of A–Z letter and word videos, printable flashcards and tracing worksheets, word lists, stories and parent guides. Free, no ads, no sign-up.",
+      "canonical": "https://enwords.com/en/free-resources"
+    },
+    "/en/children-english-cartoons": {
+      "title": "Children English Cartoons: How to Choose and Watch by Age | EnWords",
+      "h1": "Children English Cartoons: Choosing and Watching Well",
+      "description": "Children English cartoons that actually teach: choosing criteria for ages 2 to 3 and 4 to 6, subtitles on or off, session length, and how co-watching turns screen time into listening practice.",
+      "canonical": "https://enwords.com/en/children-english-cartoons"
+    },
+    "/en/children-english-textbooks": {
+      "title": "Children English Textbooks and Materials: How to Choose by Type | EnWords",
+      "h1": "Children English Textbooks: Choose the Type Before the Brand",
+      "description": "Children English textbooks compared by type: graded readers, phonics programs, flashcards, picture books and workbooks — what to buy at each age, and free alternatives that cover the early stage.",
+      "canonical": "https://enwords.com/en/children-english-textbooks"
+    }
+  }
+}
