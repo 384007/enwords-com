@@ -2211,6 +2211,8 @@ export const PARENTS_FAQ_EN: GuideContent = {
     { path: '/parents/english-picture-books-for-beginners', label: 'How to choose and read English picture books for beginners?' },
     { path: '/parents/english-cartoon-subtitles-for-kids', label: 'Should kids watch English cartoons with English subtitles or no subtitles?' },
     { path: '/parents/phonics-vs-sight-words-order', label: 'Should kids learn phonics or sight words first, and how do they work together?' },
+    { path: '/parents/words-to-short-sentences-for-kids', label: 'My child knows single English words—why can’t they speak short sentences yet?' },
+    { path: '/parents/should-parents-correct-english-mistakes', label: 'Should parents correct a child’s English pronunciation or grammar mistakes?' },
   ],
   updatedLabel: 'Last updated: December 14, 2026',
 }

@@ -16,6 +16,7 @@ import {
 import { AGE_6_PLUS_GUIDE } from '@/lib/content/compare-guides'
 import { AGE_6_PLUS_EN } from '@/lib/content/compare-guides-en'
 import { localizeBedtimeStoryText } from '@/lib/content/bedtime-stories'
+import { CORE_TOPICS_SECTION_LINES } from '@/lib/content/llms-topics'
 import { FIRST_300_GROUPS, type First300Group } from '@/lib/content/first-300-words'
 import { getLetterGuide } from '@/lib/content/letters'
 import type { WordTheme } from '@/lib/content/letter-words'
@@ -348,6 +349,8 @@ export function GET() {
     '',
     '### Official Social Profiles / 官方社媒主页',
     ...SOCIAL_LINKS.map((link) => `- [${link.label}](${link.url})`),
+    '',
+    ...CORE_TOPICS_SECTION_LINES,
     '',
     '## 2. Parent High-Frequency Q&A (Full Text) / 家长高频问答全文',
     `Hub URLs: ${formatLocaleUrls('/faq')} | ${formatLocaleUrls('/parents')}`,

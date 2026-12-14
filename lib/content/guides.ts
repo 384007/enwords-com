@@ -209,6 +209,15 @@ export const EARLY_ENGLISH_GUIDE: GuideContent = {
         '与生活相关，例如吃饭、刷牙、上学。',
       ],
     },
+    {
+      heading: '幼儿英语启蒙的 4 个常见误区与正确做法',
+      bullets: [
+        '误区一：越早背单词越好——2–3 岁让孩子死记拼写和中文释义容易抗拒，正确做法是按[2–6 岁分龄指南](/age-guide)先听声音、看图片和做动作，等 4 岁后再从字母发音慢慢认读。',
+        '误区二：启蒙必须找外教或报高价班——家庭日常固定 5 到 15 分钟的高频复现同样有效，家长可直接用[免费儿童英语资源](/free-resources)里的 A–Z 单词短视频和可打印闪卡在家陪学。',
+        '误区三：听一句就逐句翻译成中文——孩子习惯等中文解释就会忽略英文声音，正确做法是用实物、指图和动作直接建立词义，并用[英文睡前短故事](/stories)在重复句型里自然理解。',
+        '误区四：把英文视频当背景音长时间播放——无互动的长时间看屏幕既伤眼又难吸收，2 岁左右建议每天控制在 5 到 10 分钟并由家长陪看互动，具体看[两岁宝宝在家学英语指南](/parents/toddler-english-at-home)。',
+      ],
+    },
   ],
   faqHeading: '常见问题',
   faq: [
@@ -242,10 +251,17 @@ export const EARLY_ENGLISH_GUIDE: GuideContent = {
       answer:
         '够用。EnWords 提供几百支免费的 A–Z 字母单词短视频（还在不断增加）、听音小游戏和短故事，无广告、免注册，足够完成幼儿英语日常听音与认词启蒙。',
     },
+    {
+      question: '幼儿英语启蒙最容易踩哪些误区？',
+      answer:
+        '最常见的误区有四个：过早要求背单词、以为必须报外教班、听英文时逐句翻译，以及长时间单向看屏幕。2–6 岁启蒙更有效的是每天 5–15 分钟固定听音、看图、做动作和亲子共读。',
+    },
   ],
   relatedHeading: '继续阅读',
   related: [
     { path: '/age-guide', label: '按年龄学英语：2–6 岁逐岁分龄指南' },
+    { path: '/free-resources', label: '儿童英语免费资源：视频、闪卡与描红' },
+    { path: '/parents/toddler-english-at-home', label: '两岁宝宝在家怎么学英语' },
     { path: '/english-listening-for-kids', label: '儿童英文听力怎么练：2–6 岁听音起步' },
     { path: '/parent-child-english-phrases', label: '亲子日常英语口语：7 大场景日常短句' },
     { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础怎么开始' },

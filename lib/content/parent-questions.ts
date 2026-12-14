@@ -3222,6 +3222,316 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
       ZH_LABELS,
     ),
   },
+  {
+    slug: 'words-to-short-sentences-for-kids',
+    updatedAt: '2026-12-15',
+    en: buildGuide(
+      {
+        title: 'From Single Words to Short Sentences: How Kids Start Speaking (Ages 2–6)',
+        description:
+          'Why can a child name single English words but not say short sentences yet? Practical ways to bridge words into daily two-word phrases and short sentences for ages 2–6.',
+        breadcrumbName: 'From words to short sentences',
+        h1: 'My child knows single English words—why can’t they speak short sentences yet?',
+        summary:
+          'Knowing single words without speaking short sentences is normal for ages 2 to 6: children need whole sentence frames—not grammar rules—to connect words they already know. Start by echoing your child’s single word into a short two- to three-word phrase (“Ball!” → “Yes, red ball!” or “Roll the ball.”), repeat fixed daily phrases during routines, and read short repeated-line stories together before expecting full sentences.',
+        sections: [
+          {
+            heading: 'Why single words come before short sentences',
+            bullets: [
+              'Concrete nouns stick first: children usually collect isolated words (apple, dog, cup) before hearing how helper words (a, the, is, want, big) glue them together.',
+              'Word cards alone leave gaps in real life: if a child only hears standalone words, they do not yet have ready-made sentence chunks to borrow during play or meals.',
+              'Two-word pairings already count as progress: around ages 2 to 3, phrases like “more milk” or “blue car” are the natural bridge from single words to short sentences.',
+            ],
+          },
+          {
+            heading: 'Four ways to bridge from single words to short sentences',
+            bullets: [
+              'Echo and add one or two words instead of quizzing: when your child says “Dog!”, reply warmly with “Big dog!” or “I see a dog.” without asking them to repeat the full line.',
+              'Keep one sentence frame steady for a week: reuse simple starters such as “I want …” or “Look at the …” and swap only the familiar food, animal or toy word at the end.',
+              'Pair describing and action words with known nouns: bring words together in real routines, like “red apple”, “open the box” or “wash hands”.',
+              'Borrow whole chunks from stories and daily phrases: short stories with repeated lines and fixed routine phrases help children absorb ready-to-say sentences by ear.',
+            ],
+          },
+          {
+            heading: 'What to expect across ages 2–6',
+            bullets: [
+              'Ages 2–3: single words plus gestures, gradually trying two-word pairs like “my cup” or “big ball”.',
+              'Ages 3–4: joining in on three- to four-word routine phrases heard many times in songs, daily care and shared reading.',
+              'Ages 5–6: swapping nouns or verbs inside familiar sentence frames during play, picture-book retelling and simple everyday chats.',
+            ],
+          },
+          {
+            heading: 'Free stories, phrase lists and content note',
+            paragraphs: [
+              'EnWords offers daily parent-child phrase guides, short read-along stories with repeated sentence patterns, listen-and-tap word games and hundreds of free A–Z word videos (still growing) with example sentences—all free, with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides and stories are checked by a person, and we do not promise speaking timelines or test results.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Should I ask my 3-year-old to repeat a full sentence word by word?',
+            answer:
+              'No. Forcing word-by-word repetition after every single word makes talking feel like a test. Echo the short sentence warmly once so your child hears the model naturally and keeps enjoying the exchange.',
+          },
+          {
+            question: 'How many sentence patterns should we practise in one week?',
+            answer:
+              'One or two short frames—such as “I see …” or “I want …” —are plenty for a week. Hearing the same frame with different familiar words helps children spot how sentences fit together.',
+          },
+          {
+            question: 'Does my child need grammar rules before speaking short sentences?',
+            answer:
+              'No. At ages 2 to 6, children build sentences by listening to and reusing whole spoken chunks in daily life, not by studying grammar rules.',
+          },
+          {
+            question: 'What if my child understands short English sentences but still answers with one word or in Chinese?',
+            answer:
+              'Understanding always comes before spontaneous full sentences. Keep responding naturally in short English phrases and let your child point, act out or use a single word until they feel ready to say more.',
+          },
+        ],
+        related: [
+          { path: '/parent-child-english-phrases', label: 'Daily English phrases for parents and kids (7 routines)' },
+          { path: '/stories', label: 'Short English stories with repeated sentences' },
+          { path: '/parents/child-refuses-to-speak-english', label: 'My child refuses to speak English: what to do' },
+          { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: 'How to help kids remember English words' },
+          { path: '/english-listening-for-kids', label: 'English listening for kids (ages 2–6)' },
+          { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+        ],
+        updatedLabel: 'Last updated: December 15, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '从单词到短句：孩子认得单个英文单词为什么不会说短句？（2–6 岁指南）',
+        description:
+          '孩子认得单个英文单词却不会说短句怎么办？适合 2–6 岁家长的从单词到短句过渡方法：接话扩词、固定句型框套词、日常口语与短故事复现，不讲语法。',
+        breadcrumbName: '从单词到短句',
+        h1: '孩子认得单个英文单词，为什么还不会说短句？怎么从单词过渡到日常对话？',
+        summary:
+          '从单词到短句需要现成的句型声音模板和生活场景输入，所以 2–6 岁孩子先认得单个英文单词、还不会自己连成短句非常正常。家长不用急着讲语法，可以先用“接话扩词”（孩子说 “Ball!”，家长接 “Yes, red ball!”）、每周固定 1–2 个句型框套用熟悉单词，并反复共读句子重复出现的短故事，帮孩子把单个单词串进日常短句里。',
+        sections: [
+          {
+            heading: '一、孩子认得单个英文单词，为什么还是不会说短句？',
+            bullets: [
+              '具体名词最先记住，连接词听得还不够：孩子最容易记住 apple、dog、cup 这类看得见的实物词，但把词连起来的 a、the、is、want、big 等小词，需要放在整句里听很多遍才会自然带出来。',
+              '只看单张词卡缺少整句语境：平时如果只练单个单词发音，孩子脑子里只有孤立词块，到了生活场景里没有现成短句可以借用。',
+              '从词到句本来就有过渡期：2–4 岁孩子先用单个词或“两个词搭配”（如 big dog、more milk）回应，本身就是走向短句的正常过程，不用催着一下说出长句。',
+            ],
+          },
+          {
+            heading: '二、从单词到短句怎么过渡：4 个日常做法',
+            bullets: [
+              '接话扩 1–2 个词，不逼复读：孩子指着球说 “Ball!” 时，家长笑着接一句 “Yes, red ball!” 或 “Roll the ball.”，让他自然听见单词怎么放进短句里，不要每次都要求“跟我念整句”。',
+              '一周固定 1 个句型框，只换熟悉的词：选 “I want …” “Look at the …” “It is …” 这类简单句型，一周内反复套用孩子已学过的食物、动物或玩具单词，比天天换新句型更容易开口。',
+              '把颜色、大小和动作词配进老单词：吃饭、洗澡、玩耍时把熟悉名词加上常见形容词或动词，比如 “red apple” “open the box” “wash hands”。',
+              '借短故事和日常固定口语整块吸收：共读句型反复出现的英文短故事，或在起床、出门等固定场景每天说同一句亲子短句，孩子听熟后常会整句脱口而出。',
+            ],
+          },
+          {
+            heading: '三、2–6 岁从单词到短句的常见节奏',
+            bullets: [
+              '2–3 岁：以听懂指令和蹦单个单词、双词组合（如 my cup、big ball）为主，先把声音和生活动作连上。',
+              '3–4 岁：在儿歌、睡前短故事和固定生活对话里，开始跟着接出 3–4 个词的熟悉短句。',
+              '5–6 岁：能在常用句型里自己替换名词或动词表达需求，也可结合故事复述和简单生活问答多用出来。',
+            ],
+          },
+          {
+            heading: '四、站内免费短句、故事资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内免费提供 7 大场景亲子日常英语口语句库、句子简单且反复出现的睡前推理短故事，以及几百支还在不断增加的 A–Z 单词短视频（每词页含双语例句）和单词小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，故事与文字指南经人工整理核对，仅面向 2–6 岁零基础启蒙，不承诺开口时间或考级结果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '孩子只说一个词时，家长要马上让他跟着复述整句吗？',
+            answer:
+              '不建议每次逼着复述。反复打断会让说话变成考试，家长自然接话扩成 2–3 个词的短句示范一遍即可，孩子听多了会在放松时自己模仿。',
+          },
+          {
+            question: '一周给孩子输入几个日常英文短句比较合适？',
+            answer:
+              '每次集中用熟 1–2 个句型框（例如 “I see …” 或 “I want …” ）就够了。同一句型配合不同老单词在日常重复几天，比一次教七八个新句子更管用。',
+          },
+          {
+            question: '从单词到短句，需要先给 3–6 岁孩子讲语法吗？',
+            answer:
+              '不需要。2–6 岁学英文主要靠在具体情境里整句听熟、直接套用，把常见短句当成固定搭配用顺即可，不用讲单复数或时态规则。',
+          },
+          {
+            question: '孩子能听懂英文短句，但还是只用单个词或中文回答怎么办？',
+            answer:
+              '听懂本来就比整句说出来早一步。只要孩子能用指认、做动作或单个词接上互动，就继续用简单英文短句轻松回应他，不用硬逼说整句。',
+          },
+        ],
+        related: [
+          { path: '/parent-child-english-phrases', label: '亲子日常英语口语句库（7 大生活场景）' },
+          { path: '/stories', label: '儿童英文短篇故事与睡前推理故事' },
+          { path: '/parents/child-refuses-to-speak-english', label: '孩子不肯说英文怎么办？沉默期怎么引导' },
+          { path: '/parents/how-to-teach-english-vocabulary-to-kids', label: '孩子英文单词怎么记牢？' },
+          { path: '/english-listening-for-kids', label: '儿童英文听力怎么练？2–6 岁指南' },
+          { path: '/game', label: '免费儿童英语单词小游戏（2–6 岁）' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 15 日',
+      },
+      ZH_LABELS,
+    ),
+  },
+  {
+    slug: 'should-parents-correct-english-mistakes',
+    updatedAt: '2026-12-15',
+    en: buildGuide(
+      {
+        title: 'Should Parents Correct Kids’ English Mistakes? How to Handle Errors (Ages 2–6)',
+        description:
+          'When a 2- to 6-year-old mispronounces an English word or mixes up plurals and tenses, should parents correct them on the spot? Gentle recasting steps that keep kids speaking.',
+        breadcrumbName: 'Correcting English mistakes',
+        h1: 'Should parents correct a child’s English pronunciation or grammar mistakes?',
+        summary:
+          'When a child aged 2 to 6 mispronounces an English word or leaves off a plural or past-tense ending, do not stop them mid-sentence to say “That’s wrong.” Instead, acknowledge what they meant and echo the natural form warmly once (“Two dog!” → “Yes, two dogs!”)—a gentle recast that models clear pronunciation and grammar without making your child afraid to speak.',
+        sections: [
+          {
+            heading: 'Why on-the-spot correction often backfires at ages 2–6',
+            bullets: [
+              'Interrupting shifts focus from meaning to fear of errors: if every slip triggers a correction, shy beginners quickly go quiet.',
+              'Missing plurals (-s) or tense endings is a normal stage: young children absorb word endings gradually from hearing complete lines over time, not from rule reminders.',
+              'Pronunciation settles with listening and muscle growth: sounds like /th/, /r/, /v/ or word-final consonants take months of relaxed listening rather than immediate drills.',
+            ],
+          },
+          {
+            heading: 'How to correct gently: the three-step echo method',
+            bullets: [
+              'Respond to meaning first: let your child feel understood (“You saw a big dog? Yes, two dogs!”) before modelling any change.',
+              'Echo the natural line once without “No, say it again”: keep your voice warm and casual, pronounce the word or ending clearly, and continue the conversation.',
+              'Revisit clear audio later in play: if the same sound mix-up repeats often, listen together to the word video or letter sound another day instead of drilling on the spot.',
+            ],
+          },
+          {
+            heading: 'When to give a gentle model vs let slips pass',
+            bullets: [
+              'Everyday chat and story play (prioritise flow): echo naturally and skip grammar lectures on plurals, articles or verb tenses.',
+              'Dedicated letter-sound or phonics games (one clear model): when practising a specific sound such as /b/ vs /p/, play the audio once or show your mouth shape playfully without scolding.',
+              'Mixing English and the home language (normal bridge): if a child drops an English word into a home-language sentence, respond naturally rather than treating it as a mistake.',
+            ],
+          },
+          {
+            heading: 'Free audio models and content note',
+            paragraphs: [
+              'Parents do not need a perfect accent to model well—EnWords provides free A–Z letter sound pages, hundreds of slow, clear A–Z word videos (still growing) and listen-and-tap games so children hear steady pronunciation with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and EnWords does not offer live speech scoring or promise specific speaking outcomes.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'If I do not point out “two dog” or “he go,” will my child keep the mistake forever?',
+            answer:
+              'No. Hearing the natural recast (“Yes, two dogs!”) repeatedly in real situations teaches the pattern reliably without creating stress around talking.',
+          },
+          {
+            question: 'What if my child mixes up sounds like /v/ and /w/ or drops ending sounds?',
+            answer:
+              'That is very common at ages 2 to 6, especially when those sounds differ from the home language. Keep replaying clear slow audio during relaxed letter and word play rather than forcing repeated drills.',
+          },
+          {
+            question: 'My own English pronunciation is not perfect—will I pass mistakes on to my child?',
+            answer:
+              'Encouraging relaxed interaction at home helps far more than staying silent out of worry. Let clear audio and short videos carry the main pronunciation model while you stay a supportive speaking partner.',
+          },
+          {
+            question: 'Should I interrupt if my child mixes Chinese and English in one sentence?',
+            answer:
+              'No. Mixing two languages in one line is a normal bilingual stage and shows your child is actively using known words. Reply naturally in the target language without calling it an error.',
+          },
+        ],
+        related: [
+          { path: '/parents/bilingual-home-balance', label: 'How bilingual families balance English and a home language' },
+          { path: '/parents/child-refuses-to-speak-english', label: 'My child refuses to speak English: what to do' },
+          { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English to teach my child?' },
+          { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
+          { path: '/phonics-for-kids', label: 'What is phonics? Letter sounds for kids' },
+          { path: '/words', label: 'Word videos and A–Z word index' },
+        ],
+        updatedLabel: 'Last updated: December 15, 2026',
+      },
+      EN_LABELS,
+    ),
+    zh: buildGuide(
+      {
+        title: '孩子说英文说错了要纠正吗？发音不准和复数时态怎么纠（2–6 岁）',
+        description:
+          '孩子说英文说错了要纠正吗？2–6 岁孩子英文发音不准、复数漏 -s 或时态用错时，不建议当场打断指错，用“先接住意思＋温和复述正确说法＋事后听标准音频”保护开口自信。',
+        breadcrumbName: '说错英文要纠正吗',
+        h1: '孩子说英文说错了要纠正吗？发音不准或复数时态出错怎么纠？',
+        summary:
+          '孩子说英文说错了要纠正吗？对于 2–6 岁刚开始学英文的孩子，不建议当场打断说“不对、重念一遍”，而是用“温和复述”自然示范正确说法（比如孩子说 “Two dog!”，家长笑着接 “Yes, two dogs!”）。这样既能把标准发音和词尾变化送到耳朵里，又不会打击孩子开口说英文的意愿。',
+        sections: [
+          {
+            heading: '一、为什么 2–6 岁不建议当场打断纠错？',
+            bullets: [
+              '当场指错容易让孩子不敢开口：刚把脑子里的英文词说出来就被纠正“不对”，孩子会把注意力从“表达意思”转向“怕出错”，很容易退回沉默。',
+              '漏掉复数 -s 或时态变化是正常阶段：学龄前孩子先把意思说出来最重要，单复数、三单和过去式需要靠大量听正确整句慢慢内化，现场讲规则效果很差。',
+              '部分发音要等听力和口腔肌肉慢慢跟上：像 /θ/、/r/、/v/ 或词尾辅音，往往要靠多听几十遍清晰音频慢慢发准，当场连逼三遍反而会卡壳。',
+            ],
+          },
+          {
+            heading: '二、家长怎么纠才合适：温和复述三步法',
+            bullets: [
+              '第一步先接住孩子想表达的意思：先肯定内容、让他知道自己表达成功了，比如笑着回应 “You see two dogs?”。',
+              '第二步自然复述一次正确说法（不说“错了”） ：把发音或复数、时态顺手用正常语调带出来，例如把 “He go!” 接成 “Yes, he goes to the park!”，重点音节稍微清晰一点即可，不强迫当场跟读。',
+              '第三步事后借标准音频多听巩固：如果某个单词发音总是混淆，不要在对话里反复纠，改天一起看单词短视频或点开字母发音页再听两遍标准音。',
+            ],
+          },
+          {
+            heading: '三、什么时候温和示范，什么时候直接放过',
+            bullets: [
+              '日常对话和玩耍（重在聊下去）：遇到漏复数、漏 a/the 或时态用错，只用温和复述自然带过，不展开讲语法对错。',
+              '专项听字母音或拼读游戏（轻示范一次）：专门练 /b/ 和 /p/、或听音辨首音时，可以放慢嘴型示范一次或重放音频，听对鼓励，没听清就笑着换下一题。',
+              '一句话里中英文混着说（正常过渡不用纠）：孩子把刚学到的英文单词嵌进中文句子里，说明他在主动用词，顺着意思接话就行，不用当成错误纠正。',
+            ],
+          },
+          {
+            heading: '四、借标准音频帮孩子打底与内容制作说明',
+            paragraphs: [
+              '家长自己口音不完美也不用担心把孩子带偏，把主要发音示范交给标准音频即可。EnWords 免费提供 26 个英文字母发音页、自然拼读指南、几百支还在不断增加的 A–Z 单词短视频与听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，不提供真人纠音打分或承诺口音效果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '如果孩子说 “two dog” 或 “he go” 我不当场指出错了，他会一直错下去吗？',
+            answer:
+              '不会。只要家长每次用 “Yes, two dogs!” 这类温和复述把正确说法自然送回对话里，孩子在真实语境听多以后会自己慢慢修正，而且不会怕开口。',
+          },
+          {
+            question: '孩子总把 /v/ 读成 /w/，或者漏掉单词结尾的音怎么办？',
+            answer:
+              '这是 2–6 岁非常常见的现象，尤其受母语发音习惯影响时更明显。平时多放慢速清晰的单词音频和字母发音页，让耳朵先分清差别，比当场逼着连念十遍更有效。',
+          },
+          {
+            question: '家长自己英文发音不够标准，用温和复述会教错孩子吗？',
+            answer:
+              '家庭日常互动的鼓励价值远大于口音顾虑。遇到拿不准的词，直接和孩子一起点开站内单词短视频或标准音频跟听一遍，就是很好的示范方式。',
+          },
+          {
+            question: '孩子说话时一半中文一半英文，要让他全部重说一遍吗？',
+            answer:
+              '不用。双语启蒙阶段把熟悉的英文词插进中文句里很正常，说明他记住了词义并愿意用出来，顺着意思温和回应或用简短英文整句接话即可。',
+          },
+        ],
+        related: [
+          { path: '/parents/bilingual-home-balance', label: '双语家庭英文和家里语言怎么平衡？' },
+          { path: '/parents/child-refuses-to-speak-english', label: '孩子不肯说英文怎么办？' },
+          { path: '/parents/parent-english-not-perfect', label: '家长英文不好还能教孩子学英文吗？' },
+          { path: '/letters', label: '字母 A–Z 发音、例词与视频' },
+          { path: '/phonics-for-kids', label: '自然拼读是什么？26 个字母发音怎么练' },
+          { path: '/words', label: '小孩必学基础英文单词总表与短视频' },
+        ],
+        updatedLabel: '最后更新：2026 年 12 月 15 日',
+      },
+      ZH_LABELS,
+    ),
+  },
 ]
 
 export const PARENT_QUESTION_SLUGS = PARENT_QUESTIONS.map((question) => question.slug)

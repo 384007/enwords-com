@@ -19,7 +19,7 @@
    - 建议内链：`/english-learning-tools-comparison`、`/enwords-vs-other-platforms`、`/free-resources`、`/parents/toddler-english-at-home`
    - 不重复依据：现有 18 篇全部围绕家庭陪学方法，尚无单题问答承接家长关于 **启蒙工具选型（网站/App/点读笔/外教课）与是否必须付费报班** 的决策疑问。
 
-4. **孩子认得一些单个英文单词，为什么还是不会说短句？怎么从单词过渡到日常对话？**
+4. **孩子认得一些单个英文单词，为什么还是不会说短句？怎么从单词过渡到日常对话？**（**已落地**：`2026-12-15` → `/parents/words-to-short-sentences-for-kids`）
    - 建议内链：`/parent-child-english-phrases`、`/stories`、`/parents/child-refuses-to-speak-english`、`/parents/how-to-teach-english-vocabulary-to-kids`
    - 不重复依据：`child-refuses-to-speak-english` 针对孩子抗拒开口或沉默期；`how-to-teach-english-vocabulary-to-kids` 聚焦单个词记忆，现有 18 篇均未覆盖 **由孤立单词过渡到生活短句/日常对话**。
 
@@ -31,7 +31,7 @@
    - 建议内链：`/age-guide`、`/english-for-age-5-6`、`/english-for-age-6-plus`、`/cvc-words-for-kids`、`/printable-worksheets`
    - 不重复依据：`teach-english-alphabet-at-home` 与 `how-to-teach-english-vocabulary-to-kids` 仅在各自 1 条 FAQ 中顺带提及不强迫描红或抄写，尚无围绕 **学龄前是否需要学语法与拼写规则** 的专题单题问答。
 
-7. **孩子说英文发音不准或把复数、时态说错了，家长要当场纠正吗？**
+7. **孩子说英文发音不准或把复数、时态说错了，家长要当场纠正吗？**（**已落地**：`2026-12-15` → `/parents/should-parents-correct-english-mistakes`）
    - 建议内链：`/parents/bilingual-home-balance`、`/parents/child-refuses-to-speak-english`、`/parents/parent-english-not-perfect`、`/letters`
    - 不重复依据：`bilingual-home-balance` 仅说明中英文混用时不必当场打断；`parent-english-not-perfect` 谈的是家长自身口音顾虑，现有 18 篇未直接回答 **孩子英文输出出错时家长的纠错方式**。
 

@@ -32,6 +32,8 @@ function guideFor(locale: Locale): GuideContent {
         { path: '/parents/english-picture-books-for-beginners', label: '零基础孩子英文绘本怎么选、怎么读？' },
         { path: '/parents/english-cartoon-subtitles-for-kids', label: '看英文动画片字幕开还是关？几岁适合、怎么变成有效输入？' },
         { path: '/parents/phonics-vs-sight-words-order', label: '自然拼读和高频词先学哪个？平时怎么搭配才不混？' },
+        { path: '/parents/words-to-short-sentences-for-kids', label: '孩子认得单个英文单词，为什么还不会说短句？怎么过渡？' },
+        { path: '/parents/should-parents-correct-english-mistakes', label: '孩子说英文说错了要纠正吗？发音不准或复数时态出错怎么纠？' },
       ],
     },
     locale,
