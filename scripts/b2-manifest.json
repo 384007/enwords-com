@@ -21,6 +21,11 @@
    "file": "posters/addax.jpg",
    "sha1": "73a7064e980d8073247e18baa71aca89ce4d660a"
   },
+  "africa": {
+   "bytes": 103476,
+   "file": "posters/africa.jpg",
+   "sha1": "32016d4772b2a9e3a547872f7f45d3b0ffd1cf21"
+  },
   "ahem": {
    "bytes": 95054,
    "file": "posters/ahem.jpg",
@@ -121,10 +126,20 @@
    "file": "posters/aunt.jpg",
    "sha1": "2ff31c4837845ab8c81cc1f6e96c133e322a16d4"
   },
+  "avocado": {
+   "bytes": 131325,
+   "file": "posters/avocado.jpg",
+   "sha1": "6728487c98a9ef67e65032f5c76fd74e1e49a027"
+  },
   "axe": {
    "bytes": 111449,
    "file": "posters/axe.jpg",
    "sha1": "a6456dfb5687b4d8771cbdd250e7ed48b1322f14"
+  },
+  "baby": {
+   "bytes": 111729,
+   "file": "posters/baby.jpg",
+   "sha1": "92e870239af1b97195360b50265ea36a80137792"
   },
   "badger": {
    "bytes": 121013,
@@ -156,6 +171,11 @@
    "file": "posters/banjo.jpg",
    "sha1": "a5b6061f6a3897b34a58382b6e7e974d4a34113b"
   },
+  "bank": {
+   "bytes": 110308,
+   "file": "posters/bank.jpg",
+   "sha1": "4dd0d386ec3d8d4c34f9cb20ab8c5269492f327a"
+  },
   "bat": {
    "bytes": 98555,
    "file": "posters/bat.jpg",
@@ -176,6 +196,11 @@
    "file": "posters/belt.jpg",
    "sha1": "d9c0c7bb68a1b9a50e992ef9c0256061faa8d3d8"
   },
+  "billionaire": {
+   "bytes": 117905,
+   "file": "posters/billionaire.jpg",
+   "sha1": "cd329390239bb3a9d2ecfc588299e2b0099b4b07"
+  },
   "bin": {
    "bytes": 88407,
    "file": "posters/bin.jpg",
@@ -185,6 +210,16 @@
    "bytes": 281423,
    "file": "posters/bison.jpg",
    "sha1": "53b98a7f32283c51e8768e59c4f9a98e3dafd6b9"
+  },
+  "black": {
+   "bytes": 90488,
+   "file": "posters/black.jpg",
+   "sha1": "087e09bbc8722ca69268c358e7772296a47e696a"
+  },
+  "blue": {
+   "bytes": 106835,
+   "file": "posters/blue.jpg",
+   "sha1": "3ce76b2b35e8c1ab3ed0e1b450865af5ad9cfc87"
   },
   "blush": {
    "bytes": 242698,
@@ -206,6 +241,11 @@
    "file": "posters/bongo.jpg",
    "sha1": "0014880eb6ef101af55e2ca96091a61442f23725"
   },
+  "book": {
+   "bytes": 86335,
+   "file": "posters/book.jpg",
+   "sha1": "e33f4ed201eff58d2be5b8575eba1a176b01237a"
+  },
   "boot": {
    "bytes": 98084,
    "file": "posters/boot.jpg",
@@ -220,6 +260,21 @@
    "bytes": 207293,
    "file": "posters/box.jpg",
    "sha1": "740a2f4a7460d3748344d85f69b3412619b94be5"
+  },
+  "brave": {
+   "bytes": 110948,
+   "file": "posters/brave.jpg",
+   "sha1": "ca18749d01eea2f74a00f9d6b5a147c63635a37f"
+  },
+  "brown": {
+   "bytes": 108180,
+   "file": "posters/brown.jpg",
+   "sha1": "e7cb34985a2aa3c076bb5838662904725c43f409"
+  },
+  "bubble": {
+   "bytes": 101316,
+   "file": "posters/bubble.jpg",
+   "sha1": "6087e530deebae824e2704e69c2bf828065c58f2"
   },
   "bulb": {
    "bytes": 227960,
@@ -240,6 +295,16 @@
    "bytes": 101082,
    "file": "posters/buy.jpg",
    "sha1": "fe00a42677daa0567613711f75b061d0a0a2f667"
+  },
+  "cake": {
+   "bytes": 102153,
+   "file": "posters/cake.jpg",
+   "sha1": "7f2937d0bdb4a0f10c5e352f5bed0aac2b333b94"
+  },
+  "camera": {
+   "bytes": 125060,
+   "file": "posters/camera.jpg",
+   "sha1": "ca9a076dfd6f67206e37d6b987d954fda6cecc46"
   },
   "can": {
    "bytes": 89531,
@@ -281,10 +346,20 @@
    "file": "posters/chef.jpg",
    "sha1": "6f87982ae64a88c853dda7256299c30420c74c41"
   },
+  "chess": {
+   "bytes": 106539,
+   "file": "posters/chess.jpg",
+   "sha1": "7addbf3f6dff073ea2de9be2833876df3078368b"
+  },
   "chimp": {
    "bytes": 123022,
    "file": "posters/chimp.jpg",
    "sha1": "4c1151b17df9ea04e868cf8ad2a89ffe09f77ddc"
+  },
+  "christmas": {
+   "bytes": 106657,
+   "file": "posters/christmas.jpg",
+   "sha1": "cd328b6ddbf4d4973bc20214f34fdbf6a37c7a30"
   },
   "clam": {
    "bytes": 78333,
@@ -316,6 +391,11 @@
    "file": "posters/comet.jpg",
    "sha1": "425e48f98c374ff8a3b2409421a37c585ecd441e"
   },
+  "conductor": {
+   "bytes": 104184,
+   "file": "posters/conductor.jpg",
+   "sha1": "3f286459c6c6b187b4039560c5e1935ac543a5ef"
+  },
   "coo": {
    "bytes": 294476,
    "file": "posters/coo.jpg",
@@ -331,10 +411,20 @@
    "file": "posters/cot.jpg",
    "sha1": "a0ffc71c918bb19c29b69dfb3c9912949976801e"
   },
+  "courage": {
+   "bytes": 114097,
+   "file": "posters/courage.jpg",
+   "sha1": "8e1d98e777b7209ff3de8506243d684a6af5b6c7"
+  },
   "cow": {
    "bytes": 331137,
    "file": "posters/cow.jpg",
    "sha1": "c7f776eb0c309b904d7e65516cdf84e97149331b"
+  },
+  "cricket": {
+   "bytes": 101115,
+   "file": "posters/cricket.jpg",
+   "sha1": "7e3d2fedf2faabb69401b45b5bb68e7af0a87278"
   },
   "cub": {
    "bytes": 109220,
@@ -355,6 +445,16 @@
    "bytes": 98647,
    "file": "posters/dam.jpg",
    "sha1": "28bc1106f330ca58c5942fccc34953efd5bdcb64"
+  },
+  "dance": {
+   "bytes": 117909,
+   "file": "posters/dance.jpg",
+   "sha1": "ddb86433ce56bb97214bd3b76383126fe8d16731"
+  },
+  "deal": {
+   "bytes": 84306,
+   "file": "posters/deal.jpg",
+   "sha1": "d400e4cadec3b91c63711a5762d19fd288415a52"
   },
   "decal": {
    "bytes": 167634,
@@ -411,10 +511,20 @@
    "file": "posters/dip.jpg",
    "sha1": "02cdd7b47f4ce94fa2d31b985168e0746f3f1f90"
   },
+  "director": {
+   "bytes": 108242,
+   "file": "posters/director.jpg",
+   "sha1": "e0ba87487c0297e9780bcd4e56d3dfcd3d979971"
+  },
   "dish": {
    "bytes": 97395,
    "file": "posters/dish.jpg",
    "sha1": "1ec2a3a93e72dba6b33cfaf81c7b45e5bd822e71"
+  },
+  "dog": {
+   "bytes": 147062,
+   "file": "posters/dog.jpg",
+   "sha1": "697ee2157ec4c58afc1f5c86f8ca2098db0e38cc"
   },
   "dolphin": {
    "bytes": 80146,
@@ -430,6 +540,16 @@
    "bytes": 84625,
    "file": "posters/drill.jpg",
    "sha1": "6069d365d0e886a9a85608c7ce278c6dd0c668a0"
+  },
+  "drive": {
+   "bytes": 89417,
+   "file": "posters/drive.jpg",
+   "sha1": "74ec8d5f40c0d8bb5fd9bf2bfef0a2e4eda390f8"
+  },
+  "driver": {
+   "bytes": 105099,
+   "file": "posters/driver.jpg",
+   "sha1": "a586ad9d0783a2b539765e692bd1f8fd09f74f31"
   },
   "drizzle": {
    "bytes": 112507,
@@ -496,6 +616,11 @@
    "file": "posters/eft.jpg",
    "sha1": "4f275b85d0e046573cdaa99075241ae06fb540b5"
   },
+  "egg": {
+   "bytes": 207729,
+   "file": "posters/egg.jpg",
+   "sha1": "3e01d7be406410cd3e79a8ba896ca91815c1f8a6"
+  },
   "egret": {
    "bytes": 248800,
    "file": "posters/egret.jpg",
@@ -531,6 +656,16 @@
    "file": "posters/elver.jpg",
    "sha1": "9eb13d79b177717b5c7b936128a1448d8a31bc6c"
   },
+  "emperor": {
+   "bytes": 116343,
+   "file": "posters/emperor.jpg",
+   "sha1": "ed01f19709e391aae9f991243a326b23bfecb7ab"
+  },
+  "empire": {
+   "bytes": 119688,
+   "file": "posters/empire.jpg",
+   "sha1": "a3d1fbe3adc73db49e0f9c504cef8089585daece"
+  },
   "enoki": {
    "bytes": 297540,
    "file": "posters/enoki.jpg",
@@ -561,10 +696,20 @@
    "file": "posters/fang.jpg",
    "sha1": "16778f8d79ac37f1229493bdab624608eb8a26bd"
   },
+  "fashion": {
+   "bytes": 115971,
+   "file": "posters/fashion.jpg",
+   "sha1": "cb3c1589e2085628d6e460c2a058e38344bf73f1"
+  },
   "fawn": {
    "bytes": 277201,
    "file": "posters/fawn.jpg",
    "sha1": "18f7f7ca1bdb6c86d6fd196d4d74a35a764e5d45"
+  },
+  "feather": {
+   "bytes": 94636,
+   "file": "posters/feather.jpg",
+   "sha1": "70c0470b5e63ed4a9df829a20111a6c35750d4ff"
   },
   "fern": {
    "bytes": 279633,
@@ -576,6 +721,11 @@
    "file": "posters/ferry.jpg",
    "sha1": "6ebd3cd9451577d8dd066b7da0209c18acdb2bc2"
   },
+  "festival": {
+   "bytes": 113885,
+   "file": "posters/festival.jpg",
+   "sha1": "5b4d2fbef1b01ababf4421790cbd9694cf955ee9"
+  },
   "fig": {
    "bytes": 97583,
    "file": "posters/fig.jpg",
@@ -585,6 +735,11 @@
    "bytes": 120040,
    "file": "posters/fir.jpg",
    "sha1": "6d5e88339990dfc4fae166a0789c8436a198232a"
+  },
+  "fish": {
+   "bytes": 209505,
+   "file": "posters/fish.jpg",
+   "sha1": "b5caebf981c15c29305b50e0006a023d244dabdb"
   },
   "fist": {
    "bytes": 103969,
@@ -641,6 +796,11 @@
    "file": "posters/foil.jpg",
    "sha1": "2435cf52c1f2b20a9a70811b14cfea0c6d96485c"
   },
+  "forest": {
+   "bytes": 96929,
+   "file": "posters/forest.jpg",
+   "sha1": "68cfed32d5da528cafbfe0586a02f061e7021166"
+  },
   "fork": {
    "bytes": 227719,
    "file": "posters/fork.jpg",
@@ -650,6 +810,11 @@
    "bytes": 199692,
    "file": "posters/fort.jpg",
    "sha1": "309ab65a23d6c3be834526724c62480187e951a3"
+  },
+  "four": {
+   "bytes": 166807,
+   "file": "posters/four.jpg",
+   "sha1": "59ae71601d490096b9cd90b3454f454c5c061c0e"
   },
   "fox": {
    "bytes": 124682,
@@ -700,6 +865,11 @@
    "bytes": 121286,
    "file": "posters/gem.jpg",
    "sha1": "d83717a485b018d761188e15ac9acc1bf00fed27"
+  },
+  "ghost": {
+   "bytes": 96751,
+   "file": "posters/ghost.jpg",
+   "sha1": "7cdc3e4a195ad819fe04dfce13044c3e73ce729c"
   },
   "gift": {
    "bytes": 90332,
@@ -761,10 +931,25 @@
    "file": "posters/gown.jpg",
    "sha1": "f95b8bd896650a3893a3fdd15d4b23bb4f4e7d76"
   },
+  "grandma": {
+   "bytes": 106737,
+   "file": "posters/grandma.jpg",
+   "sha1": "863b204b37016dcccfee02e8b0dee55627dc089f"
+  },
   "gravy": {
    "bytes": 173901,
    "file": "posters/gravy.jpg",
    "sha1": "bf0c7390678483b0291338da51096a60a2d1ec81"
+  },
+  "gray": {
+   "bytes": 88442,
+   "file": "posters/gray.jpg",
+   "sha1": "a3915d7c217ae21c15b7a902904f8cb48839ec6e"
+  },
+  "green": {
+   "bytes": 114042,
+   "file": "posters/green.jpg",
+   "sha1": "66fb7805af0d871a0b89191ff7373a756ffdde17"
   },
   "gym": {
    "bytes": 83205,
@@ -800,6 +985,11 @@
    "bytes": 122932,
    "file": "posters/hay.jpg",
    "sha1": "2514dc89ab4eeca678b34d66d4eecd5993286492"
+  },
+  "hazel": {
+   "bytes": 352740,
+   "file": "posters/hazel.jpg",
+   "sha1": "b3506337a59b354efc6b5437c918ecea8c81e80e"
   },
   "heap": {
    "bytes": 110463,
@@ -916,6 +1106,11 @@
    "file": "posters/inch.jpg",
    "sha1": "1377582447d2cb4d4dab88b5d4e07b6a1718e1db"
   },
+  "indri": {
+   "bytes": 167874,
+   "file": "posters/indri.jpg",
+   "sha1": "bc37e0d13021b354417f8c367ae227ece6869815"
+  },
   "inlay": {
    "bytes": 58853,
    "file": "posters/inlay.jpg",
@@ -975,6 +1170,11 @@
    "bytes": 103864,
    "file": "posters/jab.jpg",
    "sha1": "0e1d2d7587de2c01bee387c9bfcccafdca08058b"
+  },
+  "jade": {
+   "bytes": 99130,
+   "file": "posters/jade.jpg",
+   "sha1": "e7cbe0426e00230375394c884ac1d845f0cc2346"
   },
   "jaguar": {
    "bytes": 121114,
@@ -1076,6 +1276,11 @@
    "file": "posters/junco.jpg",
    "sha1": "b0979cd746ddff6625d62edc9c15e1ac753693ba"
   },
+  "kale": {
+   "bytes": 136214,
+   "file": "posters/kale.jpg",
+   "sha1": "bd1e9fad87e1790ae1d5d4ac76906a1d854be13e"
+  },
   "kart": {
    "bytes": 170680,
    "file": "posters/kart.jpg",
@@ -1141,10 +1346,20 @@
    "file": "posters/lap.jpg",
    "sha1": "b7be6e0677db42518459dfe3c3de409ea5c36fb1"
   },
+  "larch": {
+   "bytes": 352023,
+   "file": "posters/larch.jpg",
+   "sha1": "59711509b1a0b7442db654f76259aa88810975de"
+  },
   "lark": {
    "bytes": 100413,
    "file": "posters/lark.jpg",
    "sha1": "f631d7d3c9c1a142d89b02946f803b5c52603ae5"
+  },
+  "launch": {
+   "bytes": 85898,
+   "file": "posters/launch.jpg",
+   "sha1": "d523d3db38050dabcc554e804fda4b157c9e32b9"
   },
   "lazy": {
    "bytes": 104730,
@@ -1156,6 +1371,11 @@
    "file": "posters/leap.jpg",
    "sha1": "2907bf2612070bd8d75bb38959c63458a0294a4e"
   },
+  "letter": {
+   "bytes": 82921,
+   "file": "posters/letter.jpg",
+   "sha1": "3835985b0d632915298b5d67821d16b8dff02a3d"
+  },
   "lid": {
    "bytes": 97808,
    "file": "posters/lid.jpg",
@@ -1165,6 +1385,11 @@
    "bytes": 183072,
    "file": "posters/lilac.jpg",
    "sha1": "35d9664dc7a338c9adc05c13ab8f0511074c3e61"
+  },
+  "lime": {
+   "bytes": 92837,
+   "file": "posters/lime.jpg",
+   "sha1": "e13d7e9c48eefe1b7ad72188713c3287111b6457"
   },
   "lion": {
    "bytes": 119699,
@@ -1191,10 +1416,30 @@
    "file": "posters/loom.jpg",
    "sha1": "202e36d8664b3d14c18947adb62daffe99f72c54"
   },
+  "love": {
+   "bytes": 99995,
+   "file": "posters/love.jpg",
+   "sha1": "7191a17dc0d732ca304fbf28885996fa0ee31b58"
+  },
   "lynx": {
    "bytes": 98637,
    "file": "posters/lynx.jpg",
    "sha1": "42e60cbd84b7999422addb4ed57d63453e500266"
+  },
+  "magenta": {
+   "bytes": 88633,
+   "file": "posters/magenta.jpg",
+   "sha1": "77cacce7c0b5ee090b511f3ed4cef7ac22a75b32"
+  },
+  "mako": {
+   "bytes": 250104,
+   "file": "posters/mako.jpg",
+   "sha1": "ea10fa0ae319a1a70ee93fbd6c47cc8ac4854b83"
+  },
+  "manor": {
+   "bytes": 104012,
+   "file": "posters/manor.jpg",
+   "sha1": "2d5abbb853c347d27a3c2752274cb1985b2c9913"
   },
   "mat": {
    "bytes": 221887,
@@ -1221,6 +1466,11 @@
    "file": "posters/moon.jpg",
    "sha1": "26b37c1080f1c80fac16df3a1cd394386c69d5e1"
   },
+  "moonlight": {
+   "bytes": 103316,
+   "file": "posters/moonlight.jpg",
+   "sha1": "acbf1389ae85adf47d383a79f5d49329dc631be7"
+  },
   "moose": {
    "bytes": 221264,
    "file": "posters/moose.jpg",
@@ -1230,6 +1480,11 @@
    "bytes": 102492,
    "file": "posters/mop.jpg",
    "sha1": "9715bfffc62317255f97e09776c597b702a87cdc"
+  },
+  "movie": {
+   "bytes": 96262,
+   "file": "posters/movie.jpg",
+   "sha1": "ab83c62561d6ed2de1d01a8fd92203ef837f7ed4"
   },
   "mow": {
    "bytes": 125238,
@@ -1245,6 +1500,16 @@
    "bytes": 134268,
    "file": "posters/mug.jpg",
    "sha1": "b6f5d9363bdf17cd6cc14388688c71a28807718c"
+  },
+  "museum": {
+   "bytes": 80478,
+   "file": "posters/museum.jpg",
+   "sha1": "4c09918175348bcc93526007de78de4c519f06cd"
+  },
+  "music": {
+   "bytes": 93936,
+   "file": "posters/music.jpg",
+   "sha1": "a0ce0eb7db8ec68117c81d1d5ca2055e71c2112a"
   },
   "myna": {
    "bytes": 129831,
@@ -1266,10 +1531,20 @@
    "file": "posters/nap.jpg",
    "sha1": "ce2e7b201f025c752944aac98359822fe5510606"
   },
+  "nappy": {
+   "bytes": 335272,
+   "file": "posters/nappy.jpg",
+   "sha1": "9d41b333ff3ec88c0ac5145e85c45c4e381afe5a"
+  },
   "navel": {
    "bytes": 133199,
    "file": "posters/navel.jpg",
    "sha1": "3e61270854ccf213ed28b6fe61aab516c1729399"
+  },
+  "navy": {
+   "bytes": 84376,
+   "file": "posters/navy.jpg",
+   "sha1": "e8b0b4ddffdef5c0dd155d1d5988bcc28af30708"
   },
   "nectar": {
    "bytes": 106802,
@@ -1285,6 +1560,11 @@
    "bytes": 226797,
    "file": "posters/nib.jpg",
    "sha1": "c96cfb6c48c19c7f506fc60f1c034680e0b9122a"
+  },
+  "nine": {
+   "bytes": 146666,
+   "file": "posters/nine.jpg",
+   "sha1": "92071a4155915ab4dc0cdbf59a7fc8afa5d84b2c"
   },
   "nod": {
    "bytes": 165130,
@@ -1326,6 +1606,11 @@
    "file": "posters/okra.jpg",
    "sha1": "f13a00f6afb42d5a127620a93bbe7213729dcd5e"
   },
+  "olla": {
+   "bytes": 279724,
+   "file": "posters/olla.jpg",
+   "sha1": "16c78b2f900e9929301e0aed80b8151d24d3aa5a"
+  },
   "onion": {
    "bytes": 91912,
    "file": "posters/onion.jpg",
@@ -1340,6 +1625,11 @@
    "bytes": 192334,
    "file": "posters/ooze.jpg",
    "sha1": "4de148a56ec2cc2299b35c7c08a080d85f0d6279"
+  },
+  "orange": {
+   "bytes": 99535,
+   "file": "posters/orange.jpg",
+   "sha1": "98be170b191b9529a036619851462e6c49dd1984"
   },
   "orca": {
    "bytes": 182094,
@@ -1356,10 +1646,20 @@
    "file": "posters/ox.jpg",
    "sha1": "ee1fb08fac5406f27bdd891213bfc65dc74dcce4"
   },
+  "paris": {
+   "bytes": 110412,
+   "file": "posters/paris.jpg",
+   "sha1": "e5b8966a660cc0b114c4f1199edbc50b87b715e6"
+  },
   "pea": {
    "bytes": 104917,
    "file": "posters/pea.jpg",
    "sha1": "9dc2dd7b20c462ba8a89f9e6943c3fb046e29129"
+  },
+  "peach": {
+   "bytes": 101273,
+   "file": "posters/peach.jpg",
+   "sha1": "98126d9a354850572e563747728b19f83d408fad"
   },
   "pecan": {
    "bytes": 100740,
@@ -1391,10 +1691,25 @@
    "file": "posters/pig.jpg",
    "sha1": "b154d25961595b33315345c0e61fb105b9d271c9"
   },
+  "pita": {
+   "bytes": 226696,
+   "file": "posters/pita.jpg",
+   "sha1": "ebd9bf6cc06e250492898653cd527dbfb7f7d1ec"
+  },
+  "pool": {
+   "bytes": 99132,
+   "file": "posters/pool.jpg",
+   "sha1": "3e256a2e5351f69e3052d3ee4af373f528b578d3"
+  },
   "pop": {
    "bytes": 96956,
    "file": "posters/pop.jpg",
    "sha1": "0e93d8ef480d657ed2e35de424029733a559ab12"
+  },
+  "president": {
+   "bytes": 127791,
+   "file": "posters/president.jpg",
+   "sha1": "5648f033db5da7b71198754270ba17310044b3c1"
   },
   "pug": {
    "bytes": 96568,
@@ -1440,6 +1755,11 @@
    "bytes": 87218,
    "file": "posters/quartz.jpg",
    "sha1": "80d9e96a61df212d809a20024062018a1039af98"
+  },
+  "quaver": {
+   "bytes": 335028,
+   "file": "posters/quaver.jpg",
+   "sha1": "8fdd7cc44e94ac409f3418f9b6d1a952201584e7"
   },
   "quay": {
    "bytes": 108076,
@@ -1521,6 +1841,11 @@
    "file": "posters/quoll.jpg",
    "sha1": "0497a6279a8634e09486481481e7563bd9acb1d2"
   },
+  "race": {
+   "bytes": 111814,
+   "file": "posters/race.jpg",
+   "sha1": "a4ee1ddef7f5040753c48744329b7bc3a975810a"
+  },
   "radio": {
    "bytes": 89450,
    "file": "posters/radio.jpg",
@@ -1540,6 +1865,11 @@
    "bytes": 94360,
    "file": "posters/ragu.jpg",
    "sha1": "db4c1db9722c567b176af4a6a195ff523e0d3eca"
+  },
+  "rain": {
+   "bytes": 104498,
+   "file": "posters/rain.jpg",
+   "sha1": "0f9502600e7a994bc00a15163b79be696b1f6022"
   },
   "rainbow": {
    "bytes": 127296,
@@ -1591,6 +1921,11 @@
    "file": "posters/reef.jpg",
    "sha1": "bc16ce449edcf4a98e2b829825be12ea47975693"
   },
+  "relax": {
+   "bytes": 103214,
+   "file": "posters/relax.jpg",
+   "sha1": "dbccaf3e97212234db0d7da304755e89e53e3818"
+  },
   "rhea": {
    "bytes": 238312,
    "file": "posters/rhea.jpg",
@@ -1626,10 +1961,20 @@
    "file": "posters/rook.jpg",
    "sha1": "8fd61fb5edf04a212e1a0340146d1cd296821343"
   },
+  "ruby": {
+   "bytes": 132746,
+   "file": "posters/ruby.jpg",
+   "sha1": "1a8a3a48f69b44f6b2a325b89ce5870e0b46bf3e"
+  },
   "run": {
    "bytes": 126500,
    "file": "posters/run.jpg",
    "sha1": "33e12cf6abfa63dc82af85c51bf8e89a07afbf69"
+  },
+  "sailboat": {
+   "bytes": 115347,
+   "file": "posters/sailboat.jpg",
+   "sha1": "384aa3e1671e93d2628aa9363e3d30aba33026d8"
   },
   "salt": {
    "bytes": 98526,
@@ -1666,6 +2011,11 @@
    "file": "posters/seek.jpg",
    "sha1": "ae56889e1a9e468c38b9fb62b478fb0889229b15"
   },
+  "seven": {
+   "bytes": 130821,
+   "file": "posters/seven.jpg",
+   "sha1": "253f8aadea4ad5e21f7f649b342bc2f604bb939f"
+  },
   "sew": {
    "bytes": 98745,
    "file": "posters/sew.jpg",
@@ -1675,6 +2025,11 @@
    "bytes": 122629,
    "file": "posters/shrub.jpg",
    "sha1": "66e4ef6819b2344fab68e7873886221dd48db277"
+  },
+  "silver": {
+   "bytes": 103708,
+   "file": "posters/silver.jpg",
+   "sha1": "2106f6b7dc2292d61fb429c070d938dac9bbd191"
   },
   "sip": {
    "bytes": 95599,
@@ -1690,6 +2045,11 @@
    "bytes": 89363,
    "file": "posters/skate.jpg",
    "sha1": "2c125b3cc2bdb7bf1df698abe7977cab167333da"
+  },
+  "skunk": {
+   "bytes": 355025,
+   "file": "posters/skunk.jpg",
+   "sha1": "04ffe747a5ca94987708e624bef7bea7d21c2bf2"
   },
   "sky": {
    "bytes": 115574,
@@ -1730,6 +2090,26 @@
    "bytes": 96652,
    "file": "posters/soy.jpg",
    "sha1": "be5c0a5a94ee69b918bc7d3c2b1b53f0ba299a30"
+  },
+  "splash": {
+   "bytes": 109974,
+   "file": "posters/splash.jpg",
+   "sha1": "c5e22c48c8047b9a1c8404596d315ad12b68921d"
+  },
+  "stage": {
+   "bytes": 117502,
+   "file": "posters/stage.jpg",
+   "sha1": "07e9becaa4995e4e66f1d792bb9729b17a4dc57a"
+  },
+  "station": {
+   "bytes": 105185,
+   "file": "posters/station.jpg",
+   "sha1": "ff4848d8cdc43e9a61538cc79350aec8c4270f84"
+  },
+  "strawberry": {
+   "bytes": 106753,
+   "file": "posters/strawberry.jpg",
+   "sha1": "655ada692393db94d887209d6457f9e645d9aea0"
   },
   "sun": {
    "bytes": 122883,
@@ -1781,6 +2161,11 @@
    "file": "posters/tea.jpg",
    "sha1": "c2cc898e98da46f564ea647a08937ad72941e130"
   },
+  "ten": {
+   "bytes": 120087,
+   "file": "posters/ten.jpg",
+   "sha1": "7a3248291500f6b4f357d308ec86985c248d4040"
+  },
   "tent": {
    "bytes": 92022,
    "file": "posters/tent.jpg",
@@ -1790,6 +2175,16 @@
    "bytes": 106083,
    "file": "posters/thaw.jpg",
    "sha1": "4ebab1fba2e97241cc87a1048e40f705404d5b9d"
+  },
+  "thorn": {
+   "bytes": 247784,
+   "file": "posters/thorn.jpg",
+   "sha1": "a4cd564d918842c0f6c4f53843df112ff16fd111"
+  },
+  "three": {
+   "bytes": 147438,
+   "file": "posters/three.jpg",
+   "sha1": "825adefe3c663cfe18df57f4007f4132f21c5e2e"
   },
   "tie": {
    "bytes": 88658,
@@ -1836,6 +2231,11 @@
    "file": "posters/toy.jpg",
    "sha1": "92b20f41e68d00061027d0560dfd1ee60f4e760a"
   },
+  "trophy": {
+   "bytes": 95231,
+   "file": "posters/trophy.jpg",
+   "sha1": "f560b9224e91513bcff891dce769f910781c4529"
+  },
   "tub": {
    "bytes": 155704,
    "file": "posters/tub.jpg",
@@ -1856,6 +2256,11 @@
    "file": "posters/tuna.jpg",
    "sha1": "b191f5fc796dff9364b8518c4fb421a5a0a0b718"
   },
+  "turquoise": {
+   "bytes": 94795,
+   "file": "posters/turquoise.jpg",
+   "sha1": "ca2ea787bcd4f203d62a9ffe074db8604d8a1dee"
+  },
   "tusk": {
    "bytes": 102134,
    "file": "posters/tusk.jpg",
@@ -1865,6 +2270,11 @@
    "bytes": 259581,
    "file": "posters/tux.jpg",
    "sha1": "af8430bcec40d41d5117399734248b49e9dd923e"
+  },
+  "two": {
+   "bytes": 160306,
+   "file": "posters/two.jpg",
+   "sha1": "2b81ec920d2bd1d2288d3a5a173aa83b5dc20c1d"
   },
   "ube": {
    "bytes": 181718,
@@ -1951,6 +2361,11 @@
    "file": "posters/utensil.jpg",
    "sha1": "3db84d5da30a863b9e5a17b0842f928c7de223f8"
   },
+  "uva": {
+   "bytes": 408983,
+   "file": "posters/uva.jpg",
+   "sha1": "ca515c2ccb624136f57100df8882bf42af7729af"
+  },
   "vale": {
    "bytes": 114832,
    "file": "posters/vale.jpg",
@@ -2000,6 +2415,16 @@
    "bytes": 225464,
    "file": "posters/veld.jpg",
    "sha1": "62fe1aa1de918cf6f29b8c639b12e53d5c748240"
+  },
+  "velvet": {
+   "bytes": 91942,
+   "file": "posters/velvet.jpg",
+   "sha1": "53101b1dac6660c7960fce27cf1028f39a256ab4"
+  },
+  "venice": {
+   "bytes": 105968,
+   "file": "posters/venice.jpg",
+   "sha1": "0843060202ad44215c8c9bda1e944e3ddb1c97b2"
   },
   "vent": {
    "bytes": 109724,
@@ -2076,6 +2501,11 @@
    "file": "posters/wasp.jpg",
    "sha1": "99a1861a278e79406edafada610196a54654f270"
   },
+  "water": {
+   "bytes": 107162,
+   "file": "posters/water.jpg",
+   "sha1": "7e20e6e43563e9bdf853374930012cb7c3ee07dd"
+  },
   "web": {
    "bytes": 114520,
    "file": "posters/web.jpg",
@@ -2100,6 +2530,11 @@
    "bytes": 81105,
    "file": "posters/whisk.jpg",
    "sha1": "49009f2c723f2f9e2efc09b3daac889215cd16a9"
+  },
+  "white": {
+   "bytes": 96365,
+   "file": "posters/white.jpg",
+   "sha1": "81a69eaca6a6a8903f3904160db7ccf986e858c6"
   },
   "wig": {
    "bytes": 90032,
@@ -2211,6 +2646,11 @@
    "file": "posters/yell.jpg",
    "sha1": "3911e7d5ce71b795565ada89cada97db809066c8"
   },
+  "yellow": {
+   "bytes": 92502,
+   "file": "posters/yellow.jpg",
+   "sha1": "4f2508ff6df955ad0fe61f7e700fec43410667c9"
+  },
   "yeti": {
    "bytes": 82720,
    "file": "posters/yeti.jpg",
@@ -2301,6 +2741,11 @@
    "file": "posters/zeppelin.jpg",
    "sha1": "5a697adf073014a34e9eff4ee8f35d2a3171290c"
   },
+  "zero": {
+   "bytes": 88036,
+   "file": "posters/zero.jpg",
+   "sha1": "b7ee7803222cf001f9735c3ce5da3db9dc6a2bd1"
+  },
   "zest": {
    "bytes": 103010,
    "file": "posters/zest.jpg",
@@ -2350,28 +2795,13 @@
    "bytes": 227819,
    "file": "posters/zucchini.jpg",
    "sha1": "a30262be3bd3744974f587d176b90f3d06bb80c8"
-  },
-  "dog": {
-   "bytes": 147062,
-   "file": "posters/dog.jpg",
-   "sha1": "697ee2157ec4c58afc1f5c86f8ca2098db0e38cc"
-  },
-  "egg": {
-   "bytes": 207729,
-   "file": "posters/egg.jpg",
-   "sha1": "3e01d7be406410cd3e79a8ba896ca91815c1f8a6"
-  },
-  "fish": {
-   "bytes": 209505,
-   "file": "posters/fish.jpg",
-   "sha1": "b5caebf981c15c29305b50e0006a023d244dabdb"
   }
  },
  "totals": {
-  "posterBytes": 62184355,
-  "videoBytes": 4452523014,
-  "wordsWithPoster": 470,
-  "wordsWithVideo": 470,
+  "posterBytes": 74107969,
+  "videoBytes": 5357118252,
+  "wordsWithPoster": 559,
+  "wordsWithVideo": 559,
   "wordsWithoutVideo": 0
  },
  "videos": {
@@ -2398,6 +2828,12 @@
    "file": "videos/addax.mp4",
    "sha1": "1ba35b54314ca0d3df06c54e2abc53e9742a8f17",
    "source": "queue-path"
+  },
+  "africa": {
+   "bytes": 10465225,
+   "file": "videos/africa.mp4",
+   "sha1": "6c35c6e75a1c11c7c49cd07dd653413457165589",
+   "source": "videos_20261214"
   },
   "ahem": {
    "bytes": 4075060,
@@ -2519,11 +2955,23 @@
    "sha1": "b6dd79dae41e2f9be7252ef581a2ea3ea63aa034",
    "source": "queue-path"
   },
+  "avocado": {
+   "bytes": 11858272,
+   "file": "videos/avocado.mp4",
+   "sha1": "bd04214b96e4d6e8508c98ff71c8a83ad9d0dbea",
+   "source": "videos_20261214"
+  },
   "axe": {
    "bytes": 10111182,
    "file": "videos/axe.mp4",
    "sha1": "58be25aba2d073b1be797e74821f546e0fc889ef",
    "source": "catchup"
+  },
+  "baby": {
+   "bytes": 10822879,
+   "file": "videos/baby.mp4",
+   "sha1": "c515b3bcbaa916dc617971752029e1ac54e6347e",
+   "source": "videos_20261214"
   },
   "badger": {
    "bytes": 11074138,
@@ -2561,6 +3009,12 @@
    "sha1": "38ebc21b686a789c71877cd6bbb6532e8fbefee5",
    "source": "drive20261209"
   },
+  "bank": {
+   "bytes": 10260866,
+   "file": "videos/bank.mp4",
+   "sha1": "6900bbb5a91cf71e24eb6fba20a0e68a7263eed9",
+   "source": "videos_20261214"
+  },
   "bat": {
    "bytes": 8851036,
    "file": "videos/bat.mp4",
@@ -2585,6 +3039,12 @@
    "sha1": "635d2364923f7389aaf11e28dcaf085ef176ef82",
    "source": "queue-path"
   },
+  "billionaire": {
+   "bytes": 10071046,
+   "file": "videos/billionaire.mp4",
+   "sha1": "ad5799f877955bfcdb7c45d9f5ac2874360594f4",
+   "source": "videos_20261214"
+  },
   "bin": {
    "bytes": 8451447,
    "file": "videos/bin.mp4",
@@ -2596,6 +3056,18 @@
    "file": "videos/bison.mp4",
    "sha1": "dd00905f5e9644ffc61cdcd7b0b04deebfcc0b31",
    "source": "queue-path"
+  },
+  "black": {
+   "bytes": 9683940,
+   "file": "videos/black.mp4",
+   "sha1": "227a057ac6d418efcccdeea0f09007fe7c3eba25",
+   "source": "videos_old"
+  },
+  "blue": {
+   "bytes": 10668038,
+   "file": "videos/blue.mp4",
+   "sha1": "b0dcd143ac8017e75d0d0bb341c8ed90a2a726ca",
+   "source": "videos_old"
   },
   "blush": {
    "bytes": 13533309,
@@ -2621,6 +3093,12 @@
    "sha1": "404b6f046281cf81e1cec9451e99518bd4ff618b",
    "source": "drive20261209"
   },
+  "book": {
+   "bytes": 9893667,
+   "file": "videos/book.mp4",
+   "sha1": "400ba302772b142b14e543f1d95cd56001a60a73",
+   "source": "videos_20261214"
+  },
   "boot": {
    "bytes": 11240728,
    "file": "videos/boot.mp4",
@@ -2638,6 +3116,24 @@
    "file": "videos/box.mp4",
    "sha1": "1d8bafa267e5c9ec417bcd9d38a0e9f029d36cd4",
    "source": "catchup"
+  },
+  "brave": {
+   "bytes": 10189082,
+   "file": "videos/brave.mp4",
+   "sha1": "75960e00f3c82752a3ad5f598009970fa5cdf1b4",
+   "source": "videos_20261214"
+  },
+  "brown": {
+   "bytes": 9604028,
+   "file": "videos/brown.mp4",
+   "sha1": "f1bbeada6755ed84eaf74bc2896a6f26a5b3650b",
+   "source": "videos_old"
+  },
+  "bubble": {
+   "bytes": 11659566,
+   "file": "videos/bubble.mp4",
+   "sha1": "999985f397e2944a33473c8b27496eb31fe6b0de",
+   "source": "videos_20261214"
   },
   "bulb": {
    "bytes": 9259023,
@@ -2662,6 +3158,18 @@
    "file": "videos/buy.mp4",
    "sha1": "1e9607555a02d25ed2318e4825ff2c6fe03176b8",
    "source": "videos_old"
+  },
+  "cake": {
+   "bytes": 7494960,
+   "file": "videos/cake.mp4",
+   "sha1": "bddc702410d0f8988fffa3eaf6be160f693d581d",
+   "source": "videos_20261214"
+  },
+  "camera": {
+   "bytes": 11940224,
+   "file": "videos/camera.mp4",
+   "sha1": "f254f3269ddbb79d7ad49bce29036dc77c9ea1e5",
+   "source": "videos_20261214"
   },
   "can": {
    "bytes": 8083023,
@@ -2711,11 +3219,23 @@
    "sha1": "fd21a3ef11baf8e3816cb23e85abcf05b960302a",
    "source": "queue-path"
   },
+  "chess": {
+   "bytes": 9269322,
+   "file": "videos/chess.mp4",
+   "sha1": "0774c8b4d86c1ccca06ea5875cb8ca8db7364bb6",
+   "source": "videos_20261214"
+  },
   "chimp": {
    "bytes": 10096126,
    "file": "videos/chimp.mp4",
    "sha1": "8492d24cce0b4107ccb40888957ed5f2e5491005",
    "source": "drive20261209"
+  },
+  "christmas": {
+   "bytes": 7499088,
+   "file": "videos/christmas.mp4",
+   "sha1": "5981391638ad595af0b23e8590a5a88337dd5d2b",
+   "source": "videos_20261214"
   },
   "clam": {
    "bytes": 9859503,
@@ -2753,6 +3273,12 @@
    "sha1": "ff27d4382a24880dfc5e28a4c8822cd39713349c",
    "source": "drive20261209"
   },
+  "conductor": {
+   "bytes": 10387418,
+   "file": "videos/conductor.mp4",
+   "sha1": "ef22099932746da56fb95363ed79a3928c99a2a0",
+   "source": "videos_20261214"
+  },
   "coo": {
    "bytes": 10191170,
    "file": "videos/coo.mp4",
@@ -2771,11 +3297,23 @@
    "sha1": "683b79c872019591ceff017d2508c4aeb4d06346",
    "source": "root-coverfirst"
   },
+  "courage": {
+   "bytes": 10193663,
+   "file": "videos/courage.mp4",
+   "sha1": "e1f64b7c6e0ce9a240a5d62d588b516791f6358a",
+   "source": "videos_20261214"
+  },
   "cow": {
    "bytes": 9420475,
    "file": "videos/cow.mp4",
    "sha1": "e89ce817a67c3be4c2484b5833dd9b98a73b096c",
    "source": "catchup"
+  },
+  "cricket": {
+   "bytes": 12598619,
+   "file": "videos/cricket.mp4",
+   "sha1": "c5ffd3d0841673514585872ebb67f50b1cb7112f",
+   "source": "videos_20261214"
   },
   "cub": {
    "bytes": 9992921,
@@ -2800,6 +3338,18 @@
    "file": "videos/dam.mp4",
    "sha1": "71a6da5c7e86648ebd715c2a9d11da17579a1be6",
    "source": "videos_old"
+  },
+  "dance": {
+   "bytes": 12759430,
+   "file": "videos/dance.mp4",
+   "sha1": "3fd8b1e3c247c94f1e6cf09203a44505aa7348f9",
+   "source": "videos_20261214"
+  },
+  "deal": {
+   "bytes": 7617768,
+   "file": "videos/deal.mp4",
+   "sha1": "282d7a5d9add99292a9b78dd4b432625b523be1c",
+   "source": "videos_20261214"
   },
   "decal": {
    "bytes": 8344462,
@@ -2867,11 +3417,22 @@
    "sha1": "836005c6197d37cc37d53ac2d70b377bec8ee524",
    "source": "catchup"
   },
+  "director": {
+   "bytes": 9443889,
+   "file": "videos/director.mp4",
+   "sha1": "af5d77b72e3fd0b9e39dd8516a0ebe0fb84a3644",
+   "source": "videos_20261214"
+  },
   "dish": {
    "bytes": 8365457,
    "file": "videos/dish.mp4",
    "sha1": "6d03a1705393a6ead793e09dbf7330072639cab3",
    "source": "queue-path"
+  },
+  "dog": {
+   "bytes": 9093423,
+   "file": "videos/dog.mp4",
+   "sha1": "ab75139d2f14770fee053336cc552f8b0b428a81"
   },
   "dolphin": {
    "bytes": 10176436,
@@ -2890,6 +3451,18 @@
    "file": "videos/drill.mp4",
    "sha1": "6cbf917c2bf85573e3bf8f12b16231180ceb889b",
    "source": "drive20261209"
+  },
+  "drive": {
+   "bytes": 9516936,
+   "file": "videos/drive.mp4",
+   "sha1": "eddd16d676dd30e6c785509e46639a8d29c8e20f",
+   "source": "videos_20261214"
+  },
+  "driver": {
+   "bytes": 10793769,
+   "file": "videos/driver.mp4",
+   "sha1": "bd4c4bfddfa9c95508b5e6c1e8481a703ae03142",
+   "source": "videos_20261214"
   },
   "drizzle": {
    "bytes": 13095373,
@@ -2969,6 +3542,11 @@
    "sha1": "0a41c064e76ff6c0dc8c5b474d7067d4bd8e9523",
    "source": "root-coverfirst"
   },
+  "egg": {
+   "bytes": 8815565,
+   "file": "videos/egg.mp4",
+   "sha1": "c15948318f5711ddeffe1eafb8f655e653d725c6"
+  },
   "egret": {
    "bytes": 9246773,
    "file": "videos/egret.mp4",
@@ -3011,6 +3589,18 @@
    "sha1": "59664abdc9ba6bf23995531fede0dded61296800",
    "source": "drive20261209"
   },
+  "emperor": {
+   "bytes": 10781722,
+   "file": "videos/emperor.mp4",
+   "sha1": "937966d42df6e30ae44398fbfbef2ae545b6fdd7",
+   "source": "videos_20261214"
+  },
+  "empire": {
+   "bytes": 11063058,
+   "file": "videos/empire.mp4",
+   "sha1": "52d92c34c4bbd6dba60dccdbbd44d9e20dc625de",
+   "source": "videos_20261214"
+  },
   "enoki": {
    "bytes": 9987397,
    "file": "videos/enoki.mp4",
@@ -3047,11 +3637,23 @@
    "sha1": "8e48e8af8884a6abbc00c563e023277c6287a542",
    "source": "root-coverfirst"
   },
+  "fashion": {
+   "bytes": 12191288,
+   "file": "videos/fashion.mp4",
+   "sha1": "0074f1ae0e2eecc3b5471a4fd170460b3a41ad91",
+   "source": "videos_20261214"
+  },
   "fawn": {
    "bytes": 11594732,
    "file": "videos/fawn.mp4",
    "sha1": "d4bc6121cdea754e4ba1280e58b5492c0862a976",
    "source": "root-coverfirst"
+  },
+  "feather": {
+   "bytes": 11271993,
+   "file": "videos/feather.mp4",
+   "sha1": "ed9b9202221b5f0058fb56d09ef3a6481088542b",
+   "source": "videos_20261214"
   },
   "fern": {
    "bytes": 9669468,
@@ -3065,6 +3667,12 @@
    "sha1": "e059d2c106c84800d3df645ea515c9661d12255f",
    "source": "drive20261209"
   },
+  "festival": {
+   "bytes": 15282547,
+   "file": "videos/festival.mp4",
+   "sha1": "2fa9bcf18c6ce58fd5b0c585f5dc62b1aafef3c5",
+   "source": "videos_20261214"
+  },
   "fig": {
    "bytes": 9053200,
    "file": "videos/fig.mp4",
@@ -3076,6 +3684,11 @@
    "file": "videos/fir.mp4",
    "sha1": "e004414f81e00b714a200cbdfe1c7cad7d990ac5",
    "source": "root-coverfirst"
+  },
+  "fish": {
+   "bytes": 9051112,
+   "file": "videos/fish.mp4",
+   "sha1": "e5962d1892a7698f8618e32795c0ba267e43c877"
   },
   "fist": {
    "bytes": 7123513,
@@ -3143,6 +3756,12 @@
    "sha1": "a3abc5ca8f287908c3a017160da6e9b07ccc11d8",
    "source": "drive20261209"
   },
+  "forest": {
+   "bytes": 8421306,
+   "file": "videos/forest.mp4",
+   "sha1": "5132eee26b239ecd090981a1fcb9f3a54f883277",
+   "source": "videos_20261214"
+  },
   "fork": {
    "bytes": 7804700,
    "file": "videos/fork.mp4",
@@ -3154,6 +3773,12 @@
    "file": "videos/fort.mp4",
    "sha1": "2fc5e053265125883444d0ebe4e9c3c84dbaad7b",
    "source": "queue-path"
+  },
+  "four": {
+   "bytes": 9346167,
+   "file": "videos/four.mp4",
+   "sha1": "33c7fb8e4f311f8e54d8f345d7b29dd88b033865",
+   "source": "videos_old"
   },
   "fox": {
    "bytes": 10709038,
@@ -3214,6 +3839,12 @@
    "file": "videos/gem.mp4",
    "sha1": "30259b6456db99ed7eec740c0d547e0d27c5e27e",
    "source": "catchup"
+  },
+  "ghost": {
+   "bytes": 7783381,
+   "file": "videos/ghost.mp4",
+   "sha1": "8691e04b842b78e5faf2918a2b29111b25e461ee",
+   "source": "videos_20261214"
   },
   "gift": {
    "bytes": 7612813,
@@ -3287,11 +3918,29 @@
    "sha1": "bf9cb24ee4b393fc4be0e697708bf46d9635da7d",
    "source": "videos_old"
   },
+  "grandma": {
+   "bytes": 10786923,
+   "file": "videos/grandma.mp4",
+   "sha1": "bd5b4bf4cd4e62a06e894a79cbba07adc023f662",
+   "source": "videos_20261214"
+  },
   "gravy": {
    "bytes": 6038746,
    "file": "videos/gravy.mp4",
    "sha1": "0d88d74ad807a22104449c097ad278d9f314a777",
    "source": "queue-path"
+  },
+  "gray": {
+   "bytes": 7737076,
+   "file": "videos/gray.mp4",
+   "sha1": "c4586fa9ca034f1b53804a88f4b3ddd9e78e43d2",
+   "source": "videos_old"
+  },
+  "green": {
+   "bytes": 8585674,
+   "file": "videos/green.mp4",
+   "sha1": "b5b6819651a0dc737c48bc37e5ddf15fec5e0167",
+   "source": "videos_old"
   },
   "gym": {
    "bytes": 7928442,
@@ -3334,6 +3983,12 @@
    "file": "videos/hay.mp4",
    "sha1": "ba1710653f9c995ef2b917d259d71653533497bc",
    "source": "queue-path"
+  },
+  "hazel": {
+   "bytes": 13134778,
+   "file": "videos/hazel.mp4",
+   "sha1": "7677b0efdb4f9889591197f79b52130f94264db1",
+   "source": "hazel"
   },
   "heap": {
    "bytes": 11176193,
@@ -3473,6 +4128,12 @@
    "sha1": "07b61c810f327b49f8d2dceacb0ffced04d8388a",
    "source": "root-coverfirst"
   },
+  "indri": {
+   "bytes": 13789212,
+   "file": "videos/indri.mp4",
+   "sha1": "77babbcf5efce43c03efec3554eedeb0577ff977",
+   "source": "indri"
+  },
   "inlay": {
    "bytes": 7379796,
    "file": "videos/inlay.mp4",
@@ -3544,6 +4205,12 @@
    "file": "videos/jab.mp4",
    "sha1": "9de9c588b01e285e1970966f1366828f6affffbe",
    "source": "root-coverfirst"
+  },
+  "jade": {
+   "bytes": 7820604,
+   "file": "videos/jade.mp4",
+   "sha1": "0ea814a854ee1981c45911123b11bc645d5be85b",
+   "source": "jade"
   },
   "jaguar": {
    "bytes": 10242435,
@@ -3665,6 +4332,12 @@
    "sha1": "57c29d5646e843b336e86708de9aa9085d6f8396",
    "source": "queue-path"
   },
+  "kale": {
+   "bytes": 16344104,
+   "file": "videos/kale.mp4",
+   "sha1": "057a1058add412242203c05edee97e8ffa759f6f",
+   "source": "kale"
+  },
   "kart": {
    "bytes": 11445612,
    "file": "videos/kart.mp4",
@@ -3743,11 +4416,23 @@
    "sha1": "8e6e819ceeb043af2206a83d3ae7b296e695287e",
    "source": "catchup"
   },
+  "larch": {
+   "bytes": 14091335,
+   "file": "videos/larch.mp4",
+   "sha1": "c0bd490a53f23ff930ada263edc985ba2953edd9",
+   "source": "larch"
+  },
   "lark": {
    "bytes": 8085309,
    "file": "videos/lark.mp4",
    "sha1": "ceef35981fa89977170231922df5faa3f1364fa4",
    "source": "videos_20261204"
+  },
+  "launch": {
+   "bytes": 9504079,
+   "file": "videos/launch.mp4",
+   "sha1": "d7a0bd52463dd49553a1061f10a780385d2c2933",
+   "source": "videos_20261214"
   },
   "lazy": {
    "bytes": 7396826,
@@ -3761,6 +4446,12 @@
    "sha1": "0d209d4f1befd2ba43372f9f8bb0dc8a975dcab4",
    "source": "drive20261209"
   },
+  "letter": {
+   "bytes": 9270995,
+   "file": "videos/letter.mp4",
+   "sha1": "6d34c3d68587de201d8ee3fdfadd715b7de9e7c7",
+   "source": "videos_20261214"
+  },
   "lid": {
    "bytes": 9859900,
    "file": "videos/lid.mp4",
@@ -3772,6 +4463,12 @@
    "file": "videos/lilac.mp4",
    "sha1": "bc794290d0b1ebabef32073cdde691b8c11951d3",
    "source": "drive20261209"
+  },
+  "lime": {
+   "bytes": 7421900,
+   "file": "videos/lime.mp4",
+   "sha1": "250238b786f13e61c32faae003fd570900c54cef",
+   "source": "videos_old"
   },
   "lion": {
    "bytes": 10113747,
@@ -3803,11 +4500,35 @@
    "sha1": "fbfff1f2e5911c4147d37aebb8545e3c3c6585b2",
    "source": "drive20261209"
   },
+  "love": {
+   "bytes": 11371011,
+   "file": "videos/love.mp4",
+   "sha1": "cdeaf4b9351392fa64c9a7dc4c49ab18068f0449",
+   "source": "videos_20261214"
+  },
   "lynx": {
    "bytes": 7032460,
    "file": "videos/lynx.mp4",
    "sha1": "b23a06659e3abdf26e5cb83bd0b3e2c9099d3113",
    "source": "videos_old"
+  },
+  "magenta": {
+   "bytes": 9844572,
+   "file": "videos/magenta.mp4",
+   "sha1": "41926e8b2673b044433db628d6209788ee18483e",
+   "source": "videos_old"
+  },
+  "mako": {
+   "bytes": 13226647,
+   "file": "videos/mako.mp4",
+   "sha1": "aa24844c7c463326eab513bcbfcfc7c3d979a480",
+   "source": "mako"
+  },
+  "manor": {
+   "bytes": 9966106,
+   "file": "videos/manor.mp4",
+   "sha1": "20a46d255771cd79f99acd3ac45212e53fd9063a",
+   "source": "videos_20261214"
   },
   "mat": {
    "bytes": 8166989,
@@ -3839,6 +4560,12 @@
    "sha1": "854a36036656750250dde42ada6ceade85c17bf5",
    "source": "catchup"
   },
+  "moonlight": {
+   "bytes": 7787036,
+   "file": "videos/moonlight.mp4",
+   "sha1": "6f79be1dd043039dd09edfb764939f0ac7c0d097",
+   "source": "videos_20261214"
+  },
   "moose": {
    "bytes": 13492105,
    "file": "videos/moose.mp4",
@@ -3850,6 +4577,12 @@
    "file": "videos/mop.mp4",
    "sha1": "0f8dbaf54709a7fc40e2149cc29cab9faa57b3eb",
    "source": "catchup"
+  },
+  "movie": {
+   "bytes": 8813312,
+   "file": "videos/movie.mp4",
+   "sha1": "6878891bdfe963ef4f7e7adec9bc6a64d2949e89",
+   "source": "videos_20261214"
   },
   "mow": {
    "bytes": 10665925,
@@ -3868,6 +4601,18 @@
    "file": "videos/mug.mp4",
    "sha1": "e7b60e8f54c32c828bd07c4529284a99825c9c8f",
    "source": "catchup"
+  },
+  "museum": {
+   "bytes": 6596195,
+   "file": "videos/museum.mp4",
+   "sha1": "3236d1d400a75d68f376bfee8eef70ada2a4e5ef",
+   "source": "videos_20261214"
+  },
+  "music": {
+   "bytes": 8177127,
+   "file": "videos/music.mp4",
+   "sha1": "a0a8eeac8a0cc7c82049b14aec9ec22a411d07fa",
+   "source": "videos_20261214"
   },
   "myna": {
    "bytes": 10492091,
@@ -3893,11 +4638,23 @@
    "sha1": "a29b5642bc661a77f9dffc4e6db7434e612ec30d",
    "source": "catchup"
   },
+  "nappy": {
+   "bytes": 13597344,
+   "file": "videos/nappy.mp4",
+   "sha1": "3d007b4518202e0c89e49bb1cebc531c102d6c3b",
+   "source": "nappy"
+  },
   "navel": {
    "bytes": 10640636,
    "file": "videos/navel.mp4",
    "sha1": "e4b81ae2cdde8d89f615a4535b1d6f9413fd6f62",
    "source": "drive20261209"
+  },
+  "navy": {
+   "bytes": 7891717,
+   "file": "videos/navy.mp4",
+   "sha1": "2d8dc97c32cf3c31041a8544f5c52c955292af29",
+   "source": "videos_old"
   },
   "nectar": {
    "bytes": 9762049,
@@ -3916,6 +4673,12 @@
    "file": "videos/nib.mp4",
    "sha1": "2d3545506fb9f7f4d90c54aba2a2b786fb4d5db1",
    "source": "catchup"
+  },
+  "nine": {
+   "bytes": 6915804,
+   "file": "videos/nine.mp4",
+   "sha1": "b7d0ec564ef39dfffae68c7d91eb3b846804a7b5",
+   "source": "videos_old"
   },
   "nod": {
    "bytes": 7585246,
@@ -3965,6 +4728,12 @@
    "sha1": "5efcba6380c0b2e4fd7d170915da45757b9b269d",
    "source": "drive20261209"
   },
+  "olla": {
+   "bytes": 11220778,
+   "file": "videos/olla.mp4",
+   "sha1": "76130e435900fa632eda48e1951569b325cd7b6a",
+   "source": "olla"
+  },
   "onion": {
    "bytes": 9701600,
    "file": "videos/onion.mp4",
@@ -3982,6 +4751,12 @@
    "file": "videos/ooze.mp4",
    "sha1": "a00677a1008ef0cb9fbfe1210dbb2cb9e974572e",
    "source": "queue-path"
+  },
+  "orange": {
+   "bytes": 7810115,
+   "file": "videos/orange.mp4",
+   "sha1": "86666c0c05576a526ed642c6bf7c9b4882582518",
+   "source": "videos_old"
   },
   "orca": {
    "bytes": 9208073,
@@ -4001,11 +4776,23 @@
    "sha1": "9b0e26da58d3b25e52ffa818bbd1e84de4a88242",
    "source": "catchup"
   },
+  "paris": {
+   "bytes": 10189080,
+   "file": "videos/paris.mp4",
+   "sha1": "10373d91bad85149b5aa29a4073bbcb63bce6c5f",
+   "source": "videos_20261214"
+  },
   "pea": {
    "bytes": 8987655,
    "file": "videos/pea.mp4",
    "sha1": "ecfb1c441a1bec14c957b4173a3d9fa2c386461e",
    "source": "queue-path"
+  },
+  "peach": {
+   "bytes": 10700647,
+   "file": "videos/peach.mp4",
+   "sha1": "1001d949fb02abcaedf0e756b531752e607182e5",
+   "source": "videos_old"
   },
   "pecan": {
    "bytes": 10052685,
@@ -4043,11 +4830,29 @@
    "sha1": "3e38bf9035fd30d433307b5d56617111efbd37d7",
    "source": "catchup"
   },
+  "pita": {
+   "bytes": 9147542,
+   "file": "videos/pita.mp4",
+   "sha1": "c567b32edfba6e7e55ca1c501244135ce07088a9",
+   "source": "pita"
+  },
+  "pool": {
+   "bytes": 11009709,
+   "file": "videos/pool.mp4",
+   "sha1": "c9080c3656c043f118e064bfc3f97320682cbe2f",
+   "source": "videos_20261214"
+  },
   "pop": {
    "bytes": 6088849,
    "file": "videos/pop.mp4",
    "sha1": "76b4eb9c76c0b6d5e6b44f50e24d5101b2d0b433",
    "source": "root-coverfirst"
+  },
+  "president": {
+   "bytes": 11765748,
+   "file": "videos/president.mp4",
+   "sha1": "051dc88a9f354fceb248f02912f6ffa373631d03",
+   "source": "videos_20261214"
   },
   "pug": {
    "bytes": 8399286,
@@ -4102,6 +4907,12 @@
    "file": "videos/quartz.mp4",
    "sha1": "b50925aba4ea471cce0db7081017884f26e5c194",
    "source": "queue-path"
+  },
+  "quaver": {
+   "bytes": 14266912,
+   "file": "videos/quaver.mp4",
+   "sha1": "4013871fd87bea9b21e2a328a973b264baf9e754",
+   "source": "quaver"
   },
   "quay": {
    "bytes": 9763668,
@@ -4199,6 +5010,12 @@
    "sha1": "3365d46cf6de298ad8b2c2cea5bf53c50416d37f",
    "source": "videos_old"
   },
+  "race": {
+   "bytes": 14547819,
+   "file": "videos/race.mp4",
+   "sha1": "350893f501be4d84f6e2ba011f0d24d841ba0dbd",
+   "source": "videos_20261214"
+  },
   "radio": {
    "bytes": 7989365,
    "file": "videos/radio.mp4",
@@ -4222,6 +5039,12 @@
    "file": "videos/ragu.mp4",
    "sha1": "a3d91659244cb57ad8b0781b8ca9668a1d017b50",
    "source": "drive20261209"
+  },
+  "rain": {
+   "bytes": 10269133,
+   "file": "videos/rain.mp4",
+   "sha1": "260da94431a604fb54e1784d50252d4a29e269ad",
+   "source": "videos_20261214"
   },
   "rainbow": {
    "bytes": 11766620,
@@ -4283,6 +5106,12 @@
    "sha1": "457d267e9d2815277ce21267f7bf0cc871b25665",
    "source": "queue-path"
   },
+  "relax": {
+   "bytes": 7322739,
+   "file": "videos/relax.mp4",
+   "sha1": "e9a8bf41bedfd9be8297ba32ac3cf9299fe9649a",
+   "source": "videos_20261214"
+  },
   "rhea": {
    "bytes": 12259987,
    "file": "videos/rhea.mp4",
@@ -4325,11 +5154,23 @@
    "sha1": "d1378148e86302dc02847ae636702b1a720f7eb8",
    "source": "videos_20261204"
   },
+  "ruby": {
+   "bytes": 11525647,
+   "file": "videos/ruby.mp4",
+   "sha1": "79e3f21d39ea76b90290020927a88dbf934f263b",
+   "source": "ruby"
+  },
   "run": {
    "bytes": 11000111,
    "file": "videos/run.mp4",
    "sha1": "f956f9830f6c32ee790274206b424ad5d9ec518c",
    "source": "catchup"
+  },
+  "sailboat": {
+   "bytes": 10719821,
+   "file": "videos/sailboat.mp4",
+   "sha1": "36ecec11718f30c78606c8312f3be824ee31a1b3",
+   "source": "videos_20261214"
   },
   "salt": {
    "bytes": 9557925,
@@ -4373,6 +5214,12 @@
    "sha1": "27379555bc3a6badc7952a0bc9bccdae933689c1",
    "source": "videos_old"
   },
+  "seven": {
+   "bytes": 7130921,
+   "file": "videos/seven.mp4",
+   "sha1": "0545df4fa36ece5ee3a49a059942bccc85cf1f1f",
+   "source": "videos_old"
+  },
   "sew": {
    "bytes": 9314373,
    "file": "videos/sew.mp4",
@@ -4384,6 +5231,12 @@
    "file": "videos/shrub.mp4",
    "sha1": "4b089b7cb45695d252a00dcf6b79ac187ec7b63d",
    "source": "queue-path"
+  },
+  "silver": {
+   "bytes": 7930074,
+   "file": "videos/silver.mp4",
+   "sha1": "7a7bd73bd54090547a9e135525d0618f34a60337",
+   "source": "videos_old"
   },
   "sip": {
    "bytes": 8075316,
@@ -4402,6 +5255,12 @@
    "file": "videos/skate.mp4",
    "sha1": "1ce3cc6891256686223ee324d2fab9fffe5fa3f8",
    "source": "queue-path"
+  },
+  "skunk": {
+   "bytes": 13141055,
+   "file": "videos/skunk.mp4",
+   "sha1": "39127d0b17a444da3217f53b6268ba2c288dc079",
+   "source": "skunk"
   },
   "sky": {
    "bytes": 10075982,
@@ -4450,6 +5309,30 @@
    "file": "videos/soy.mp4",
    "sha1": "5463980947895ea824306df37cc58e5647f43e50",
    "source": "videos_old"
+  },
+  "splash": {
+   "bytes": 10984757,
+   "file": "videos/splash.mp4",
+   "sha1": "8db2041e94b0f6e32217c376496750ce3a210a61",
+   "source": "videos_20261214"
+  },
+  "stage": {
+   "bytes": 12763124,
+   "file": "videos/stage.mp4",
+   "sha1": "2f10aa5df5414b34d8b619b434984780145f0776",
+   "source": "videos_20261214"
+  },
+  "station": {
+   "bytes": 8719137,
+   "file": "videos/station.mp4",
+   "sha1": "c85d0dc2cd32e61318b4e8669839c6d7d3b365b4",
+   "source": "videos_20261214"
+  },
+  "strawberry": {
+   "bytes": 7501309,
+   "file": "videos/strawberry.mp4",
+   "sha1": "bcb91cba7e485baee73b16e8b1bc88bc0b92a4c9",
+   "source": "videos_20261214"
   },
   "sun": {
    "bytes": 10846265,
@@ -4511,6 +5394,12 @@
    "sha1": "21106b0c4647547f8bc8f56aca8b484418c09848",
    "source": "catchup"
   },
+  "ten": {
+   "bytes": 6714478,
+   "file": "videos/ten.mp4",
+   "sha1": "a1fb05c9dbd0521c8de843a3d379d23d4382d992",
+   "source": "videos_old"
+  },
   "tent": {
    "bytes": 8845688,
    "file": "videos/tent.mp4",
@@ -4522,6 +5411,18 @@
    "file": "videos/thaw.mp4",
    "sha1": "3b25ff30901aa160c49b357c45b0dae401d81370",
    "source": "queue-path"
+  },
+  "thorn": {
+   "bytes": 13623802,
+   "file": "videos/thorn.mp4",
+   "sha1": "b5e7b564bdad31eb2656d00685eaacfd897437ec",
+   "source": "thorn"
+  },
+  "three": {
+   "bytes": 6931057,
+   "file": "videos/three.mp4",
+   "sha1": "2f96d2a0e6712f51aaf0ccc72197239464ca561e",
+   "source": "videos_old"
   },
   "tie": {
    "bytes": 6928304,
@@ -4577,6 +5478,12 @@
    "sha1": "cc7b2b8aac7550d1e0736f305d1c6bb291964ebc",
    "source": "catchup"
   },
+  "trophy": {
+   "bytes": 8634439,
+   "file": "videos/trophy.mp4",
+   "sha1": "47c9760c069813124163cb761ec35a5314a2143f",
+   "source": "videos_20261214"
+  },
   "tub": {
    "bytes": 10015572,
    "file": "videos/tub.mp4",
@@ -4601,6 +5508,12 @@
    "sha1": "f5e4d31174816d7ef581330581dfdfd5daa695af",
    "source": "videos_20261204"
   },
+  "turquoise": {
+   "bytes": 9566802,
+   "file": "videos/turquoise.mp4",
+   "sha1": "ff4e55b22439642b92356757b651979c021e68f2",
+   "source": "videos_old"
+  },
   "tusk": {
    "bytes": 12713766,
    "file": "videos/tusk.mp4",
@@ -4612,6 +5525,12 @@
    "file": "videos/tux.mp4",
    "sha1": "4a5252eeb2de2274643f477cf8d0f55631760a28",
    "source": "queue-path"
+  },
+  "two": {
+   "bytes": 7395195,
+   "file": "videos/two.mp4",
+   "sha1": "621f43ee62ec3adb719ef10b30f1ddafeef87ee7",
+   "source": "videos_old"
   },
   "ube": {
    "bytes": 7849791,
@@ -4715,6 +5634,12 @@
    "sha1": "7f8bf8469a11526dc2daed9ad460a4203975da44",
    "source": "queue-path"
   },
+  "uva": {
+   "bytes": 14993110,
+   "file": "videos/uva.mp4",
+   "sha1": "599cb92404fd54650c5b9831afbbe25df1705602",
+   "source": "uva"
+  },
   "vale": {
    "bytes": 8949521,
    "file": "videos/vale.mp4",
@@ -4774,6 +5699,18 @@
    "file": "videos/veld.mp4",
    "sha1": "872b8f3e17da1b5b28c1623aa34508b779917394",
    "source": "queue-path"
+  },
+  "velvet": {
+   "bytes": 8514596,
+   "file": "videos/velvet.mp4",
+   "sha1": "643e327f8aa2287cd7d95d28ca4c139fdff81384",
+   "source": "videos_old"
+  },
+  "venice": {
+   "bytes": 12071485,
+   "file": "videos/venice.mp4",
+   "sha1": "16d9ff895b81002fd274a00f01cdd503a42b655c",
+   "source": "videos_20261214"
   },
   "vent": {
    "bytes": 6024909,
@@ -4865,6 +5802,12 @@
    "sha1": "134261c67d0374fbcc3d0d4e6b8ac6aa67739f65",
    "source": "queue-path"
   },
+  "water": {
+   "bytes": 10994176,
+   "file": "videos/water.mp4",
+   "sha1": "a3ac1fa3d3e93ed620306a43fa14511a8ae879f6",
+   "source": "videos_20261214"
+  },
   "web": {
    "bytes": 10266615,
    "file": "videos/web.mp4",
@@ -4894,6 +5837,12 @@
    "file": "videos/whisk.mp4",
    "sha1": "ce5bf88a0e4f9ca8fc8db10280415095e0104f84",
    "source": "queue-path"
+  },
+  "white": {
+   "bytes": 9151896,
+   "file": "videos/white.mp4",
+   "sha1": "bc3382583f0d3c3daefe8f0f2886c8ee277cf863",
+   "source": "videos_old"
   },
   "wig": {
    "bytes": 4353140,
@@ -5027,6 +5976,12 @@
    "sha1": "56a6e0150443fdb4557008e4c440757ecf4267f7",
    "source": "videos_old"
   },
+  "yellow": {
+   "bytes": 8176367,
+   "file": "videos/yellow.mp4",
+   "sha1": "5b086f036e14498031e6891e7199ebea1cab192c",
+   "source": "videos_old"
+  },
   "yeti": {
    "bytes": 7020654,
    "file": "videos/yeti.mp4",
@@ -5135,6 +6090,12 @@
    "sha1": "712750a4edb11da762b4ded3dfca879d40fd5e52",
    "source": "drive20261209"
   },
+  "zero": {
+   "bytes": 8694960,
+   "file": "videos/zero.mp4",
+   "sha1": "e7894e2464d7cd9829517a97b43e72b24086fdc4",
+   "source": "zero"
+  },
   "zest": {
    "bytes": 9617226,
    "file": "videos/zest.mp4",
@@ -5194,21 +6155,6 @@
    "file": "videos/zucchini.mp4",
    "sha1": "4b3c3c73c2d217a17bb207fe1060f97555cd48ac",
    "source": "queue-path"
-  },
-  "dog": {
-   "bytes": 9093423,
-   "file": "videos/dog.mp4",
-   "sha1": "ab75139d2f14770fee053336cc552f8b0b428a81"
-  },
-  "egg": {
-   "bytes": 8815565,
-   "file": "videos/egg.mp4",
-   "sha1": "c15948318f5711ddeffe1eafb8f655e653d725c6"
-  },
-  "fish": {
-   "bytes": 9051112,
-   "file": "videos/fish.mp4",
-   "sha1": "e5962d1892a7698f8618e32795c0ba267e43c877"
   }
  },
  "wordsNotInQueue": [

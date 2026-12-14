@@ -205,6 +205,12 @@ export default async function WordPage({ params }: WordPageProps) {
             </p>
             <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
             {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
+            {locale === 'en' && playWord?.zh && playWord.pinyin && (
+              <p className="mt-1 text-base text-muted-foreground">
+                In Chinese, &ldquo;{displayWord}&rdquo; is {playWord.zh} ({playWord.pinyin}
+                {playWord.enHomo ? ` — sounds like '${playWord.enHomo}'` : ''}).
+              </p>
+            )}
           </div>
         </div>
         <p className="mt-6 text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
