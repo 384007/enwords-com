@@ -110,6 +110,17 @@ const nextConfig = {
       { source: '/zh/word/:path*', destination: '/zh/words/:path*', permanent: true },
       { source: '/zh-hant/word', destination: '/zh-hant/words', permanent: true },
       { source: '/zh-hant/word/:path*', destination: '/zh-hant/words/:path*', permanent: true },
+      // /phonemes/<ipa> URLs crawled by Google (Search Console 404 report
+      // 2026-12-14, 21 pages) never existed in this codebase; land them on
+      // the phonics guide instead of 404ing.
+      { source: '/phonemes', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/phonemes/:path*', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/en/phonemes', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/en/phonemes/:path*', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/zh/phonemes', destination: '/zh/phonics-for-kids', permanent: true },
+      { source: '/zh/phonemes/:path*', destination: '/zh/phonics-for-kids', permanent: true },
+      { source: '/zh-hant/phonemes', destination: '/zh-hant/phonics-for-kids', permanent: true },
+      { source: '/zh-hant/phonemes/:path*', destination: '/zh-hant/phonics-for-kids', permanent: true },
       { source: '/videos', destination: '/en/videos', permanent: true },
       { source: '/videos/:path*', destination: '/en/videos/:path*', permanent: true },
       { source: '/parents/teach-english-words', destination: '/zh/parents/teach-english-words', permanent: true },
