@@ -1,6 +1,6 @@
 # 50 新词与词图抽检及高价值词页补齐审计报告（2026-12-15）
 
-> 审计范围：以当前仓库实际数据为准，覆盖最近新词入库批次（commit `e9d784d`：`50 new words + 36 backlog`，共 `86` 词）与 emoji 透明词图库（[lib/content/word-images.json](../../lib/content/word-images.json) 与 `public/images/words/*.webp`：commit `fb69c1a` 达 `125` 张，commit `087386c` 增至 `129` 张，commit `4a58a1d` 增至 `149` 张），以及高价值词页第 1 批中文翻译补齐（30 词，经 `gen_ts.py` 生成 [lib/content/zh-translations.ts](../../lib/content/zh-translations.ts)）。  
+> 审计范围：以当前仓库实际数据为准，覆盖最近新词入库批次（commit `e9d784d`：`50 new words + 36 backlog`，共 `86` 词）与 emoji 透明词图库（[lib/content/word-images.json](../../lib/content/word-images.json) 与 `public/images/words/*.webp`：commit `fb69c1a` 达 `125` 张，commit `087386c` 增至 `129` 张，commit `4a58a1d` 增至 `149` 张，commit `3e4b1cc` 增至 `169` 张），以及高价值词页第 1 批（30 词 · I-15 `7baad6f`）与第 2 批剩余全部中文翻译补齐（56 词 · I-16，经 `gen_ts.py` 生成 [lib/content/zh-translations.ts](../../lib/content/zh-translations.ts)，`ZH_STORY`/`ZH_EXAMPLE` 均达 `559 / 559`，剩余 `0`）。  
 > 审计原则：只读核查路由、文件、入口覆盖与 `VideoObject` 守卫；数据更新只改源 JSON 并走生成脚本，不手改生成文件。
 
 ---
@@ -14,9 +14,9 @@
 | 字母词表中无视频词（不建 `/words/[word]` 页） | **2**（`cliff`、`lantern`） | 仅在 `/letters/[letter]` 与 `/words` 文字列表展示，且均有 `/play/[slug]`；不输出 `VideoObject` |
 | 小游戏词库（`PLAY_WORD_SLUGS` / `/play/[slug]`） | **780** | [lib/content/play-words.ts](../../lib/content/play-words.ts)（`game-words.json` `312` 词 ∪ `letter-words` `561` 词） |
 | `e9d784d` 批次净新增视频词（`50` 新词 + `36` 补录） | **86** | `WORD_VIDEO_ENTRIES` 净新增 `86` 条词页（即「50 新词 / 86 词页」口径：其中 `75` 词同期写入 `letter-words`、`11` 词原已在 `letter-words`） |
-| `word-images.json` 词图映射总数 | **149** | `fb69c1a` 达 `125` 张（`abode`–`ilex`）；`087386c` 增至 `129` 张（+4：`imago`–`inlet`）；`4a58a1d` 增至 `149` 张（+20：`inn`–`keg`） |
-| `public/images/words/*.webp` 磁盘文件数 | **149** | 与 `word-images.json` 1:1 完全对齐，孤立文件 `0` |
-| 中文故事/例句译文覆盖（`ZH_STORY` / `ZH_EXAMPLE`） | **503 / 559** | 原 `473` 词，本轮补齐高价值第 1 批 **30** 词后升至 **503** 词（剩余 **56** 词待补） |
+| `word-images.json` 词图映射总数 | **169** | `fb69c1a` 达 `125` 张（`abode`–`ilex`）；`087386c` 增至 `129` 张（+4：`imago`–`inlet`）；`4a58a1d` 增至 `149` 张（+20：`inn`–`keg`）；`3e4b1cc` 增至 `169` 张（+20：`kick`–`mow`，详检见 [word-image-check-2026-12-15.md](./word-image-check-2026-12-15.md)） |
+| `public/images/words/*.webp` 磁盘文件数 | **169** | 与 `word-images.json` 1:1 完全对齐，孤立文件 `0` |
+| 中文故事/例句译文覆盖（`ZH_STORY` / `ZH_EXAMPLE`） | **559 / 559** | 原 `473` 词；I-15（`7baad6f`）补齐第 1 批 **30** 词至 `503`；I-16 补齐第 2 批剩余全部 **56** 词至 **559** 词（剩余 **0** 词） |
 | `word-videos.ts` 中 `meaning: null` 条目 | **260 / 559** | 其中 `e9d784d` 批次占 **35** 词、历史批次占 **225** 词；模板 `resolveWordVideoMeta` 全部回退读取 `letter-words` 中文释义（缺失 `0`） |
 
 ---
@@ -45,18 +45,20 @@
 
 > 纠正说明：初版报告第 1 项统计 `86` 词时遗漏列出 `ghost`（正文只列了 85 词），且第 2 项 `35` 词未区分「`e9d784d` 批次 `35` 词 vs 全库 `260` 词」。本表已按当前仓库实查纠正为完整 `86` 词口径，并记录高价值第 1 批（30 词）已补状态。
 
-### 1. 中文故事与例句翻译（`ZH_STORY` & `ZH_EXAMPLE` · 共 86 词缺口）
+### 1. 中文故事与例句翻译（`ZH_STORY` & `ZH_EXAMPLE` · 共 86 词缺口，已全部补齐 86/86，剩余 0）
 
-- **已补高价值第 1 批（30 词 · 2026-12-15，优先覆盖基础颜色、数字与幼儿高频生活词）**：
+- **已补第 1 批（30 词 · I-15 `7baad6f`，优先覆盖基础颜色、数字与幼儿高频生活词）**：
   - 实现方式：向翻译源 JSON（`stories_en.json`、`results_stories.json`、`examples_en.json`、`results_examples.json`）追加对应英语原文与准确简体中文译文，经 `gen_ts.py` 校验并重新生成 [lib/content/zh-translations.ts](../../lib/content/zh-translations.ts)（`473 → 503` 词，`zh-hant` 运行时经 `toTraditional()` 自动转换）；`letter-words` 中原有词义均已核对准确，未编造任何例句出处。
   - 已补逐词清单（30）：`baby, black, blue, book, brown, cake, dance, forest, four, grandma, gray, green, love, movie, music, nine, orange, peach, pool, rain, seven, silver, strawberry, ten, three, two, water, white, yellow, zero`。
-- **剩余待补（56 词，下一批继续按价值分级走脚本补齐）**：
-  - 剩余逐词清单（56）：`africa, avocado, bank, billionaire, brave, bubble, camera, chess, christmas, conductor, courage, cricket, deal, director, drive, driver, emperor, empire, fashion, feather, festival, ghost, hazel, indri, jade, kale, larch, launch, letter, lime, magenta, mako, manor, moonlight, museum, nappy, navy, olla, paris, pita, president, quaver, race, relax, ruby, sailboat, skunk, splash, stage, station, thorn, trophy, turquoise, uva, velvet, venice`。
+- **已补第 2 批（56 词 · I-16，补齐剩余全部缺口至 559/559）**：
+  - 实现方式：向源 JSON（`stories_en.json`、`results_stories.json`、`examples_en.json`、`results_examples.json`）补齐剩余 `56` 词英语原文与简体中文译文，并运行 `gen_ts.py` 重新生成 [lib/content/zh-translations.ts](../../lib/content/zh-translations.ts)（`503 → 559`，全部 `559/559` 覆齐，经 `tw-conversion-test.mjs` 复测 `87/87` 通过且繁体转换无 Rule B 残留）；未编造例句出处，无视频词（`cliff`、`lantern`）保持不建 `/words/[word]` 页、不造 `VideoObject`。
+  - 已补逐词清单（56）：`africa, avocado, bank, billionaire, brave, bubble, camera, chess, christmas, conductor, courage, cricket, deal, director, drive, driver, emperor, empire, fashion, feather, festival, ghost, hazel, indri, jade, kale, larch, launch, letter, lime, magenta, mako, manor, moonlight, museum, nappy, navy, olla, paris, pita, president, quaver, race, relax, ruby, sailboat, skunk, splash, stage, station, thorn, trophy, turquoise, uva, velvet, venice`。
+- **剩余待补（0 词）**：全部 `86` 词中文故事与例句译文缺口已清零（`559 / 559`）。
 
 ### 2. `word-videos.ts` 中 `meaning: null`（`e9d784d` 批次 35 词 / 全库 260 词，模板已有 `letter-words` 有效兜底）
 
 - `resolveWordVideoMeta`（[lib/videos.ts](../../lib/videos.ts) 第 191 行）已统一回退读取 `meaningForWord(entry.word)`（[lib/content/letter-words/part1.ts](../../lib/content/letter-words/part1.ts)–`part4.ts`），实查全库 `559/559` 词在 `letter-words` 均有准确中文释义（缺释义 `0` 词）。
-- `e9d784d` 批次 `35` 词中：**17 词**已纳入本轮第 1 批补齐故事与例句译文（`black, blue, brown, four, gray, green, nine, orange, peach, seven, silver, ten, three, two, white, yellow, zero`）；**18 词**属于剩余待补中文故事/例句清单（`hazel, indri, jade, kale, larch, magenta, mako, nappy, navy, olla, pita, quaver, ruby, skunk, thorn, turquoise, uva, velvet`）；注：`word-videos.ts` 为 `scripts/build-word-data.mjs` 读取仓库外 `queue.json` 生成，待上游发布台账补齐 `— 中文 (pinyin) —` 格式后重跑脚本同步即可，未手改生成文件。
+- `e9d784d` 批次 `35` 词中：**17 词**已于 I-15 补齐故事与例句译文（`black, blue, brown, four, gray, green, nine, orange, peach, seven, silver, ten, three, two, white, yellow, zero`）；其余 **18 词**（`hazel, indri, jade, kale, larch, magenta, mako, nappy, navy, olla, pita, quaver, ruby, skunk, thorn, turquoise, uva, velvet`）已于 I-16 全部补齐故事与例句译文（`35/35` 中文故事与例句译文已完整）；注：`word-videos.ts` 为 `scripts/build-word-data.mjs` 读取仓库外 `queue.json` 生成，上游发布台账若需回写 `— 中文 (pinyin) —` 释义待重跑脚本同步即可，当前模板层已无任何缺失。
 
 ### 3. 同时缺少 Unicode emoji 与词图（11 词，当前回退显示字母块）
 

@@ -6,7 +6,7 @@
 
 | 检查维度 | 结果 | 说明 |
 | :--- | :--- | :--- |
-| `sitemap.xml` 实际生成 URL 总数 | **4355** | 重复 URL 数：**0**（含字母页 26×3、词页 559×3、主题页 7×3、游戏页 780×3、问答 22×3 + `teach-english-words` 1、故事 15×2、CMS 视频 6×3 等） |
+| `sitemap.xml` 实际生成 URL 总数 | **4357** | 重复 URL 数：**0**（含字母页 26×3、词页 559×3、主题页 7×3、游戏页 780×3、问答 22×3 + `teach-english-words` 1、故事 15×2、CMS 视频 6×3 等） |
 | 本次逐 URL 核查总数 | **201** | 核心页 **129** + 家长问答三语 **66**（其中近期新问答 **12**）+ 护栏对照 **6** |
 | 全局 `robots` meta 策略 | **`index: true, follow: true`** | 来自 `app/[locale]/layout.tsx`，全站页面均未设置 `noindex` |
 | `robots.txt` 策略 | **Allow `/`，仅屏蔽 `/admin, /cms, /api`** | 已声明 `sitemap.xml` 与 `video-sitemap.xml`，全部主流搜索与 AI 爬虫均放行 |

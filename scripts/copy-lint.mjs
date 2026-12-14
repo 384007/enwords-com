@@ -97,6 +97,7 @@ Options:
   -h, --help          Show this help message and exit
   --out <path>        Output CSV path (default: seo-ops/reports/copy-lint-2026-12-14.csv)
   --allow <path>      Allowlist path (default: seo-ops/lint-allow.txt)
+  --no-fail           Exit 0 even when hits are found (report-only exit)
 
 Rules:
   Rule A (词量)       Flags concrete total counts of videos/words/stories in
@@ -110,11 +111,16 @@ Rules:
 function parseArgs(argv) {
   let outPath = DEFAULT_REPORT
   let allowPath = DEFAULT_ALLOWLIST
+  let noFail = false
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
     if (arg === '-h' || arg === '--help') {
-      return { help: true, outPath, allowPath }
+      return { help: true, outPath, allowPath, noFail }
+    }
+    if (arg === '--no-fail') {
+      noFail = true
+      continue
     }
     if (arg === '--out' && argv[i + 1]) {
       outPath = path.resolve(ROOT, argv[++i])
@@ -127,7 +133,7 @@ function parseArgs(argv) {
     throw new Error(`Unknown or incomplete argument: ${arg}`)
   }
 
-  return { help: false, outPath, allowPath }
+  return { help: false, outPath, allowPath, noFail }
 }
 
 function loadAllowlist(filePath) {
@@ -451,6 +457,9 @@ function main() {
     console.log(`  First ${preview.length} hit(s):`)
     for (const h of preview) {
       console.log(`    - ${h.location} | ${h.rule} | ${h.term}`)
+    }
+    if (!opts.noFail) {
+      process.exit(1)
     }
   }
 }

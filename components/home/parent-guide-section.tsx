@@ -65,7 +65,7 @@ export function ParentGuideSection({ locale, dict }: ParentGuideSectionProps) {
                     <h3 className="text-xl font-bold text-balance">{card.title}</h3>
                     <p className="mt-3 leading-7 text-muted-foreground text-pretty">{card.description}</p>
                   </div>
-                  <span className="text-sm font-semibold text-accent group-hover:underline">{parentGuides.cta}</span>
+                  <span className="text-sm font-semibold text-accent group-hover:underline">{parentGuides.cardCta}</span>
                 </Link>
               </li>
             )

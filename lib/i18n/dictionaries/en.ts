@@ -193,6 +193,7 @@ export const en: Dictionary = {
       description:
         'From first letters to daily routines, practical free guides are ready for families learning English at home.',
       cta: 'Go to parent guides',
+      cardCta: 'Read this guide',
       moreTitle: 'More by age, phonics, textbooks and cartoons',
       moreLabels: [
         'English for ages 3–4',
@@ -349,7 +350,7 @@ export const en: Dictionary = {
       eyebrow: 'Parent guides · How kids learn English',
       title: 'Parent guides',
       description:
-        'Practical, free guides for families with children aged 2 to 6 learning English at home: browse by where to start, age group, common parent questions, or videos and stories to watch together — no sign-up, no ads.',
+        'Practical, free guides for families with children aged 2 to 6 learning English at home: browse by where to start, age group, topics and tool comparisons, common parent questions, or videos and stories to watch together — no sign-up, no ads.',
       questionsHeading: 'Common parent questions',
       groups: {
         startHere: 'Start here',
