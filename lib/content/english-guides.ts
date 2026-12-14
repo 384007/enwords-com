@@ -2184,6 +2184,19 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
       ],
     },
     {
+      heading: '12 TPR listening commands to use at home',
+      paragraphs: [
+        'TPR (Total Physical Response) means “hear it, do it”: your child proves understanding with their body before they can say the words. Say each command and act it out first, then let your child copy; move on once they get it right, without translating line by line. Two or three minutes as a warm-up or finisher is plenty.',
+      ],
+      bullets: [
+        'Group 1 Body actions (from age 2–3): Stand up. Sit down. Clap your hands. Jump!',
+        'Group 2 Pointing and fetching (ages 3–4): Touch your nose. Point to the door. Show me the book. Give me the cup.',
+        'Group 3 Two-step commands (ages 4–6): Put the book on the table. Pick up the ball and throw it. Open the door, then close it. Wash your hands and sit down.',
+        'Level it up: first say it slowly with the action, then say it without acting; once familiar, play “silly teacher” — say “Jump!” but sit down, and let your child catch the mistake; finally, let your child give the commands and you follow them.',
+        'The test of understanding: doing it right on hearing alone, with no translation and no watching you first. If your child stalls, go back to demonstrating instead of repeating louder.',
+      ],
+    },
+    {
       heading: 'How to tell your child understands — without testing',
       bullets: [
         'Pointing: hearing a word and pointing to the picture or object, such as “banana”.',
@@ -2252,6 +2265,11 @@ export const ENGLISH_LISTENING_EN: GuideContent = {
       question: 'Does playing English audio in the background actually help listening?',
       answer:
         'Not when unfamiliar audio plays while your child is absorbed in blocks or toys—without pictures, objects or actions linking sound to meaning, children tune it out as room noise. Ten to fifteen minutes of focused, interactive listening works far better; only replay songs and stories your child already understands during car rides or playtime.',
+    },
+    {
+      question: 'At what age should we start TPR listening commands, and what if my child does not understand?',
+      answer:
+        'Start around age 2 with body actions like “Stand up” and “Clap your hands”, add pointing and fetching at 3–4, and two-step commands at 4–6. If your child does not understand, act it out for them to copy instead of translating; after a few days of the same command, moving from copying to responding on hearing alone is the sign it has landed.',
     },
     {
       question: 'If my child does not understand what they hear, should I translate it into Chinese right away?',

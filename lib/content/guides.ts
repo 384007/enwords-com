@@ -2226,6 +2226,19 @@ export const ENGLISH_LISTENING_GUIDE: GuideContent = {
       ],
     },
     {
+      heading: '在家可直接照念的 12 条 TPR 听力动作指令',
+      paragraphs: [
+        'TPR（全身反应法）就是“听指令、做动作”：孩子不用开口，先用身体证明听懂了。下面 12 条按难度分三组，家长照着念、自己先示范一遍，孩子跟着做；做对了就换下一条，不用逐句翻译成中文。每天在热身或收尾时玩 2 到 3 分钟即可。',
+      ],
+      bullets: [
+        '第一组 身体动作（2–3 岁起）：Stand up.（站起来）Sit down.（坐下）Clap your hands.（拍拍手）Jump!（跳一跳）',
+        '第二组 指认身体与物品（3–4 岁）：Touch your nose.（摸摸鼻子）Point to the door.（指一指门）Show me the book.（把书给我看）Give me the cup.（把杯子给我）',
+        '第三组 两步指令（4–6 岁）：Put the book on the table.（把书放在桌上）Pick up the ball and throw it.（捡起球，扔出去）Open the door, then close it.（打开门，再关上）Wash your hands and sit down.（洗洗手，然后坐下）',
+        '玩法升级：先慢念加动作示范，再只念不示范；孩子熟了可以“听错游戏”——家长念 Jump 却做坐下的动作，让孩子判断对不对；最后让孩子当小老师发指令，家长照做。',
+        '判断标准：不用翻译、不用看家长动作，听到就能做对，就是这条指令已经听懂。卡住时回到示范，不要连念三遍催促。',
+      ],
+    },
+    {
       heading: '怎么判断孩子听懂了？不用考试',
       bullets: [
         '指认：听到词能指出图片或实物，例如听到 banana 指香蕉。',
@@ -2294,6 +2307,11 @@ export const ENGLISH_LISTENING_GUIDE: GuideContent = {
       question: '平时给孩子放英文“磨耳朵”背景音有用吗？',
       answer:
         '孩子专心搭积木或玩玩具时，没配过画面和动作的陌生背景音效果很有限，耳朵容易直接当成环境噪音忽略。每天 10–15 分钟指图、做动作的专注听更有效；若要在坐车或玩耍时播放，优先放之前已经陪看、共读并听懂过的儿歌和故事。',
+    },
+    {
+      question: 'TPR 听力指令几岁开始？孩子听不懂指令怎么办？',
+      answer:
+        '2 岁左右就能从 Stand up、Clap your hands 这类身体动作开始，3–4 岁加指认和拿取物品，4–6 岁再上两步指令。听不懂时家长先自己做一遍让孩子模仿，不逐句翻译；同一条指令连玩几天，孩子从模仿变成听音直接做，就是听懂了。',
     },
     {
       question: '孩子听英文时听不懂，家长要不要马上翻译成中文？',
