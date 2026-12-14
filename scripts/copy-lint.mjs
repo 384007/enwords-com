@@ -284,12 +284,27 @@ function extractZhHantSlices(relPath, lines) {
   return slices
 }
 
-function scanRuleB(relPath, lines, hits) {
+function isRuleBTermAllowlisted(line, badTerm, allowEntries) {
+  const lowerTerm = badTerm.toLowerCase()
+  const lowerLine = line.toLowerCase()
+  for (const entry of allowEntries) {
+    if (entry.type === 'text') {
+      if (entry.text === lowerTerm) return true
+      if (entry.text.includes(lowerTerm) && lowerLine.includes(entry.text)) return true
+    } else if (entry.type === 'regex') {
+      const m = line.match(entry.regex)
+      if (m && m[0].includes(badTerm)) return true
+    }
+  }
+  return false
+}
+
+function scanRuleB(relPath, lines, allowEntries, hits) {
   const slices = extractZhHantSlices(relPath, lines)
   for (const [idx, texts] of slices.entries()) {
     const combined = texts.join(' ')
     for (const [badTerm, goodTerm] of RULE_B_MAP) {
-      if (combined.includes(badTerm)) {
+      if (combined.includes(badTerm) && !isRuleBTermAllowlisted(combined, badTerm, allowEntries)) {
         hits.push({
           location: `${relPath}:${idx + 1}`,
           rule: `规则B(繁體台灣用詞:${badTerm}→${goodTerm})`,
@@ -335,7 +350,7 @@ function main() {
     const relPath = toRel(file)
     const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
     scanRuleAOnLines(relPath, lines, allowEntries, hits)
-    scanRuleB(relPath, lines, hits)
+    scanRuleB(relPath, lines, allowEntries, hits)
   }
 
   // 2. app/llms.txt/route.ts and app/llms-full.txt/route.ts (Rule A + Rule B)
@@ -348,7 +363,7 @@ function main() {
     const relPath = toRel(file)
     const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
     scanRuleAOnLines(relPath, lines, allowEntries, hits)
-    scanRuleB(relPath, lines, hits)
+    scanRuleB(relPath, lines, allowEntries, hits)
   }
 
   // 3. app/ metadata / JSON-LD strings (Rule A) + all app/ & lib/seo/ & components/ zh-hant blocks (Rule B)
@@ -360,7 +375,7 @@ function main() {
     const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
     const mask = buildAppMetaLineMask(lines)
     scanRuleAOnLines(relPath, lines, allowEntries, hits, (_line, idx) => mask[idx])
-    scanRuleB(relPath, lines, hits)
+    scanRuleB(relPath, lines, allowEntries, hits)
   }
 
   const extraZhHantFiles = [
@@ -371,7 +386,7 @@ function main() {
   for (const file of extraZhHantFiles) {
     const relPath = toRel(file)
     const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
-    scanRuleB(relPath, lines, hits)
+    scanRuleB(relPath, lines, allowEntries, hits)
   }
 
   // Write CSV report (never modifies any scanned file)

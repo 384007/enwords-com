@@ -117,8 +117,9 @@ export const en: Dictionary = {
         'Short English stories with simple, repeated sentences for kids aged 2 to 6 learning English. Easy to read along with at bedtime or daily practice.',
     },
     parents: {
-      title: 'Parent Guides',
-      description: 'Guides for families helping children learn English at home, from first letters to daily routines.',
+      title: 'Parent Guides: Free Home English Roadmap (Ages 2–6)',
+      description:
+        'Free, ad-free home English guides for parents of kids aged 2 to 6: where to start, age roadmaps, common parent questions, and videos and stories to share.',
     },
     preschool: {
       title: 'Early English',
@@ -130,9 +131,9 @@ export const en: Dictionary = {
       description: '{storyTitle}: one letter, one word and one short English story for ages 2 to 6.',
     },
     about: {
-      title: 'About Us',
+      title: 'About Us: Free Kids English Videos & Guides (Ages 2–6)',
       description:
-        'EnWords is a free English early-learning site for children aged 2 to 6: hundreds of A–Z letter and word videos, word stories and parent guides. Free, no ads, no sign-up, run by an individual.',
+        'EnWords is an independent, free English learning site for kids aged 2 to 6: hundreds of A–Z word videos, short stories and parent guides with no ads or sign-up.',
     },
     contact: {
       title: 'Contact',

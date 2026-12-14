@@ -251,9 +251,9 @@ export const EARLY_ENGLISH_GUIDE: GuideContent = {
 
 export const PARENTS_GUIDE: GuideContent = {
   meta: {
-    title: '家长指南｜2–6 岁小孩学英语陪学路线与资源导航',
+    title: '家长指南｜2–6 岁小孩免费学英文路线与资源导航',
     description:
-      '小孩学英语指南：什么时候开始、零基础怎么陪、要学多久、要不要学自然拼读、孩子不愿意学怎么办，一篇讲清。',
+      '给 2–6 岁家长的免费学英文导航：免注册、无广告，整理入门起点、分龄方法、家长问答与亲子共读故事视频，零基础也能在家陪学。',
   },
   breadcrumbName: '家长指南',
   eyebrow: '家长指南 · 小孩学英语',

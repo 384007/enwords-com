@@ -42,3 +42,6 @@ all 300 words
 300-word
 300 个常用英文单词
 300 個常用英文單字
+
+# Taiwan traditional term retention (llms.txt 繁中「小學」为台湾通用说法，保留原文不改 llms 内容)
+小學

@@ -54,6 +54,7 @@ function buildGuide(copy: QuestionCopy, labels: typeof EN_LABELS): GuideContent 
 export const PARENT_QUESTIONS: ParentQuestion[] = [
   {
     slug: 'toddler-english-at-home',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'How to Teach a 2-Year-Old English at Home',
@@ -84,6 +85,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'At two, a child may only copy single words or answer with a gesture. That counts as progress. Repeat the correct word back naturally, such as “Yes, banana!”, without asking your child to say it again.',
             ],
           },
+          {
+            heading: 'Free resources and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), picture-word pages and listen-and-tap word games with no ads and no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise specific speaking timelines.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'What if my 2-year-old only listens and does not repeat words yet?',
+            answer:
+              'Listening silently is normal at age two. Keep short songs and picture words relaxed; most toddlers need plenty of listening before speaking comes naturally.',
+          },
+          {
+            question: 'How many English words should we introduce to a 2-year-old?',
+            answer:
+              'Stick to one or two concrete everyday words a day—such as cup, ball or banana—and repeat them across the week rather than rushing through long lists.',
+          },
+          {
+            question: 'Should a 2-year-old learn ABC letters or everyday spoken words first?',
+            answer:
+              'Start with everyday spoken words, songs and actions. Letter shapes and sounds become much easier later around ages 3 to 4 once English sounds feel familiar.',
+          },
+          {
+            question: 'Do we need paid classes or flashcards for a 2-year-old?',
+            answer:
+              'No. Everyday objects at home, a few repeated songs, and short picture-word videos watched together are enough to build comfort with English sounds.',
+          },
         ],
         related: [
           { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
@@ -92,6 +121,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -125,6 +155,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '两岁的孩子可能只会模仿单词，或用手势回答，这已经是进步。家长可以自然地重复正确的说法，例如说“对，香蕉！”，不必要求孩子再说一遍。',
             ],
           },
+          {
+            heading: '免费资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及看图认词和听音点选小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺开口时间或学习成果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '两岁宝宝只听不开口，需要催着跟读吗？',
+            answer:
+              '不需要。两岁孩子处于大量听音积累期，先听懂、用手指或点头回应就已经在学，不用催促开口。',
+          },
+          {
+            question: '两岁宝宝每天适合接触几个新英文词？',
+            answer:
+              '每天 1 到 2 个具体生活词（例如 cup、ball、banana）就够了，一周里在不同场景反复出现，比一次看很多词更轻松。',
+          },
+          {
+            question: '两岁应该先学 ABC 字母，还是先听生活单词？',
+            answer:
+              '先听儿歌和生活常见词。等三四岁对英文声音熟悉了，再慢慢认识字母形状和发音会更顺。',
+          },
+          {
+            question: '两岁学英文需要报班或买全套卡片吗？',
+            answer:
+              '不一定。用家里现成的物品、几首常听的儿歌，加上陪看的短单词视频，就已经很适合两岁宝宝启蒙。',
+          },
         ],
         related: [
           { path: '/kids-learn-english', label: '小孩学英语入门指南' },
@@ -133,12 +191,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'preschool-english-routine',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'A Daily English Routine for a 4-Year-Old',
@@ -170,6 +230,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'If your child loses interest, stop early and try again the next day. A steady routine over several weeks matters more than the length of any one session.',
             ],
           },
+          {
+            heading: 'Free routine tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), letter sound pages and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise fixed learning speeds.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'What time of day works best for a 4-year-old’s English routine?',
+            answer:
+              'Choose a calm, consistent moment—such as after breakfast or before dinner—when your child is rested rather than overtired.',
+          },
+          {
+            question: 'What if we miss a day or two in our weekly schedule?',
+            answer:
+              'Simply resume the next day at your normal 10 to 15 minutes without doubling the time to catch up.',
+          },
+          {
+            question: 'Can we repeat the same letter sound and song for several days?',
+            answer:
+              'Yes. Repeating the same song and sound across several days helps four-year-olds feel confident before moving on.',
+          },
+          {
+            question: 'Should a 4-year-old’s daily routine include writing or spelling?',
+            answer:
+              'Keep writing optional at age four. Focus on listening, saying short phrases aloud and matching letter sounds to big shapes.',
+          },
         ],
         related: [
           { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
@@ -178,6 +266,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
           { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -212,6 +301,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '如果孩子失去兴趣，可以提前结束，隔天再试。坚持几周的规律，比单次时间的长短更重要。',
             ],
           },
+          {
+            heading: '免费日常工具与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及字母发音页和听音点选小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺特定学习进度或成绩。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '四岁孩子每天什么时间学英文最合适？',
+            answer:
+              '挑孩子精神平稳、不困不饿的固定时段（例如早饭后或晚饭前）即可，习惯稳定了比具体几点更重要。',
+          },
+          {
+            question: '如果中间漏了一两天没学，需要补课吗？',
+            answer:
+              '不需要加倍补时间。隔天照常做 10 到 15 分钟的小流程就好，轻松坚持比连续打卡更重要。',
+          },
+          {
+            question: '同一首儿歌或同一个字母可以连续几天重复吗？',
+            answer:
+              '非常推荐。四岁孩子正需要通过连续几天重复来熟悉节奏和发音，熟了再换下一个新内容。',
+          },
+          {
+            question: '四岁的英文日常需要安排抄写或默写单词吗？',
+            answer:
+              '不需要。四岁重点放在多听、开口跟读和认识字母发音，描红可以当成游戏，不强求写字或拼写。',
+          },
         ],
         related: [
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
@@ -220,12 +337,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'letter-names-or-sounds-first',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Letter Names or Letter Sounds: Which Comes First?',
@@ -256,6 +375,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Letter names help with alphabet songs, spelling and talking about letters with teachers. Introduce names once a child knows several common sounds, and link each name to its sound.',
             ],
           },
+          {
+            heading: 'Free A–Z sound resources and content note',
+            paragraphs: [
+              'EnWords offers 26 A–Z letter pages, hundreds of free letter and word videos (still growing) and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise fixed reading outcomes.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Will learning letter sounds first confuse my child during the ABC song?',
+            answer:
+              'No. Singing the ABC song for fun and linking letters to sounds with picture words work well side by side—just use letter sounds when sounding out words.',
+          },
+          {
+            question: 'At what age should children start learning letter sounds?',
+            answer:
+              'Most children begin linking letters to single sounds comfortably between ages 3 and 5, once they already enjoy songs and everyday spoken words.',
+          },
+          {
+            question: 'Should we pair letter sounds with uppercase or lowercase letters?',
+            answer:
+              'Lowercase letters appear most often in books, though big uppercase shapes are easy to spot at ages 3 to 4. Introducing uppercase clearly and pairing lowercase around age 4 works smoothly.',
+          },
+          {
+            question: 'How many letter sounds should we teach each week?',
+            answer:
+              'One or two letter sounds a week is plenty at the start. Pair each sound with one familiar example word and review earlier sounds briefly before moving on.',
+          },
         ],
         related: [
           { path: '/letters', label: 'Letters A–Z: sounds and example words' },
@@ -264,6 +411,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -297,6 +445,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '字母名称在唱字母歌、拼写，以及和老师讨论字母时很有用。等孩子熟悉几个常见发音后，再引入字母名称，并把名称和发音连起来。',
             ],
           },
+          {
+            heading: '免费字母发音资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供 26 个字母发音页、几百支免费字母与单词短视频（还在不断增加）以及听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺特定阅读水平或效果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '先学字母发音，孩子听 ABC 字母歌会不会搞混？',
+            answer:
+              '不会。字母歌用来熟悉顺序和旋律，平时看图认词重点说字母发音，只要在拼读时提醒用字母音，孩子很快就能分开。',
+          },
+          {
+            question: '几岁开始学字母发音比较合适？',
+            answer:
+              '多数孩子在 3 到 5 岁、已经听过一些英文儿歌和生活词汇后，就能自然开始把字母和常见发音连起来。',
+          },
+          {
+            question: '学字母发音时要先认大写还是小写字母？',
+            answer:
+              '3–4 岁可以先认笔画清楚的大写，4 岁以后因为绘本和单词里主要是小写，建议慢慢做大小写配对。',
+          },
+          {
+            question: '每周学几个字母发音合适？',
+            answer:
+              '起步阶段每周 1 到 2 个字母发音就够了，每次搭配一个常见例词，并在学新发音前花一分钟复习旧发音。',
+          },
         ],
         related: [
           { path: '/letters', label: '字母 A–Z 发音与例词' },
@@ -305,12 +481,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'how-long-english-session',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'How Long Should a Preschool English Session Be?',
@@ -341,6 +519,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Finish while your child still wants more. If you have time later in the day, add a second short session rather than stretching the first one.',
             ],
           },
+          {
+            heading: 'Short free resources and content note',
+            paragraphs: [
+              'EnWords offers hundreds of short A–Z letter and word videos (still growing), short stories and quick word games designed for 10-minute home sessions—all free, ad-free and with no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise fixed fluency timelines.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Is 10 minutes a day really enough for a preschooler?',
+            answer:
+              'Yes. For ages 2 to 6, 10 to 15 focused minutes three to five times a week matches preschool attention spans and builds a steady habit.',
+          },
+          {
+            question: 'Is one 15-minute session or two 5-minute sessions better?',
+            answer:
+              'If your child gets restless quickly, two five-minute sessions—such as a song in the morning and one word video later—often work better than one longer block.',
+          },
+          {
+            question: 'Does background English audio count toward daily study time?',
+            answer:
+              'Background songs keep English sounds familiar, while a short active session where you point, sing or play together builds meaning.',
+          },
+          {
+            question: 'When can we make sessions slightly longer?',
+            answer:
+              'Around ages 5 to 6, if your child enjoys the story or game and asks to continue, stretching gently to 15 or 20 minutes is fine.',
+          },
         ],
         related: [
           { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
@@ -349,6 +555,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
           { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -382,6 +589,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '在孩子还想继续时结束。如果当天还有时间，可以在下午或晚上另外安排一次短的学习，而不是把第一次拉长。',
             ],
           },
+          {
+            heading: '短时段免费资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加）、短篇故事和听音小游戏，方便家长按每天 10 分钟的节奏陪学，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺固定成效或考级结果。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '每天只学 10 分钟英文，真的够吗？',
+            answer:
+              '够的。2–6 岁孩子专注时间有限，每周 3 到 5 次、每次 10–15 分钟高专注互动，比偶尔一次硬学半小时更容易长期坚持。',
+          },
+          {
+            question: '一次学 15 分钟，还是拆成两次各 5 分钟更好？',
+            answer:
+              '如果孩子坐不住，拆成早上听一首儿歌、晚上看一支短单词视频（各 5 分钟），往往比一次拉长效果更轻松。',
+          },
+          {
+            question: '平时背景放英文音频，算每天的学习时间吗？',
+            answer:
+              '背景播放能增加声音熟悉度，但真正让孩子把词和意思连起来，还是需要每天 10 分钟左右家长陪着指图、跟唱或做动作的互动时间。',
+          },
+          {
+            question: '什么时候可以把单次时间延到 20 分钟？',
+            answer:
+              '通常到了 5–6 岁、孩子自己对故事或拼读小游戏意犹未尽时，再自然延长到 15–20 分钟即可，不必强拉时长。',
+          },
         ],
         related: [
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
@@ -390,12 +625,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'too-late-to-start-english',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Is It Too Late to Start English at Age 6?',
@@ -426,6 +663,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Children reach the same stage at different times. What matters most is regular practice and a positive attitude toward English.',
             ],
           },
+          {
+            heading: 'Free starter tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), short stories, theme word lists and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise fixed school grades or test results.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Should a 6-year-old beginner start with toddler songs or age-6 materials?',
+            answer:
+              'Choose clear beginner A–Z sound videos, short picture stories and simple word games suited to a six-year-old’s interests rather than babyish rhymes.',
+          },
+          {
+            question: 'Can a 6-year-old beginner start phonics right away?',
+            answer:
+              'Spend a few weeks pairing everyday spoken words with single letter sounds first, then move smoothly into simple blending.',
+          },
+          {
+            question: 'How many minutes a day should a 6-year-old beginner practise?',
+            answer:
+              'Around 15 minutes a day, four to five days a week, keeps practice steady without feeling like extra homework.',
+          },
+          {
+            question: 'What if a 6-year-old feels shy because classmates already know some English?',
+            answer:
+              'Keep home sessions warm and low-pressure, praise small steps and let your child get comfortable hearing and saying familiar words at home first.',
+          },
         ],
         related: [
           { path: '/kids-learn-english', label: 'How kids learn English at home' },
@@ -434,6 +699,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics and echo-reading' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -467,6 +733,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '每个孩子达到同一个阶段的时间不同。最重要的是规律练习，以及孩子对英语保持正面的态度。',
             ],
           },
+          {
+            heading: '免费启蒙资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加）、短篇故事、主题词表与听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺考级或固定进步速度。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '六岁零基础还要听低幼宝宝儿歌吗？',
+            answer:
+              '不必勉强看太低幼的内容。可以直接选清晰的 A–Z 字母发音短视频、简短图文故事和听音小游戏，更贴合六岁孩子的理解力。',
+          },
+          {
+            question: '六岁零基础可以直接开始学自然拼读吗？',
+            answer:
+              '先花几周累积常见生活词汇和单个字母的发音，等听熟、认稳后再接简单拼读，会顺得多。',
+          },
+          {
+            question: '六岁才开始学英文，每天练多久比较合适？',
+            answer:
+              '每周 4 到 5 天、每次 15 分钟左右就够了，重在持续跟读与复现，不要一次堆成额外作业压力。',
+          },
+          {
+            question: '如果同龄孩子已经学了一阵子，六岁孩子觉得害羞怎么办？',
+            answer:
+              '在家保持轻松、不对比的氛围，先从听懂和指认做起，让孩子对熟悉的词建立把握后再自然开口。',
+          },
         ],
         related: [
           { path: '/kids-learn-english', label: '小孩学英语入门指南' },
@@ -475,12 +769,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'child-refuses-to-speak-english',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'My Child Refuses to Speak English: What to Do',
@@ -512,6 +808,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'If your child shows no interest in English for several months, or has trouble understanding simple instructions in any language, talk with a teacher or a speech-language professional.',
             ],
           },
+          {
+            heading: 'Low-pressure free tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing) and listen-and-tap word games where children can respond by tapping pictures without forced speaking—all free, ad-free and with no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'How long can a child stay in a silent listening phase?',
+            answer:
+              'Many beginners listen quietly for weeks or months before speaking spontaneously. Pointing, nodding and acting out words still show real comprehension.',
+          },
+          {
+            question: 'Should I use stickers or rewards to get my child to speak English?',
+            answer:
+              'Playful games and relaxed attention usually work better than rewarding every spoken word, which can make speaking feel like a test.',
+          },
+          {
+            question: 'What if my child understands English but always replies in Chinese?',
+            answer:
+              'That is very common. Accept their answer warmly and keep English input gentle; understanding always comes before speaking.',
+          },
+          {
+            question: 'Should we pause English for a few days if my child resists?',
+            answer:
+              'Taking a brief break or switching to low-pressure songs and tap-to-match picture games for a few days often resets the mood.',
+          },
         ],
         related: [
           { path: '/parents/how-long-english-session', label: 'How long should a session be?' },
@@ -520,6 +844,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
           { path: '/game', label: 'Word games: listen and tap' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -554,6 +879,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '如果孩子几个月来对英语完全没有兴趣，或在任何语言里都难以理解简单指令，建议和老师或语言治疗师谈一谈。',
             ],
           },
+          {
+            heading: '低压力免费资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及只需听音点图的单词小游戏，不强迫跟读开口，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '孩子只听不说的“沉默期”会持续多久？',
+            answer:
+              '很多零基础孩子会先听上几周甚至几个月才主动开口。只要能听懂指令、愿意指图或做动作，就已经在积累。',
+          },
+          {
+            question: '可以用贴纸或奖励让孩子开口说英文吗？',
+            answer:
+              '偶尔鼓励可以，但比起用奖励换开口，把英文放进听音指认和角色扮演游戏里，更能让孩子觉得开口是好玩而不是被考核。',
+          },
+          {
+            question: '孩子听得懂英文，但总是用中文回答怎么办？',
+            answer:
+              '这说明输入已经起作用了。温柔接住孩子的意思，不打断也不强逼复述，通常等词汇和安全感够了就会慢慢开口。',
+          },
+          {
+            question: '孩子明显抗拒时，可以先暂停几天吗？',
+            answer:
+              '可以。先停几天或只留轻松的英文儿歌和看图小游戏，把紧张感降下来再重新开始，比硬拉着学更有效。',
+          },
         ],
         related: [
           { path: '/parents/how-long-english-session', label: '学习时间多长比较合适？' },
@@ -562,12 +915,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/game', label: '单词小游戏：听音选图' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'parent-english-not-perfect',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Do I Need Perfect English to Teach My Child?',
@@ -598,6 +953,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Speaking your home language with your child is valuable. Children who hear rich language at home usually build stronger vocabulary in every language they use.',
             ],
           },
+          {
+            heading: 'Free audio-first tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing) and listen-and-tap word games with clear beginner audio so parents never have to guess pronunciations—free, ad-free and with no sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Will my accent hurt my child’s English pronunciation?',
+            answer:
+              'When your child also hears clear beginner audio from videos, songs or read-aloud clips every day, their ears tune naturally to standard sounds while enjoying your company.',
+          },
+          {
+            question: 'What if I forget or mispronounce a word while reading with my child?',
+            answer:
+              'Look it up and play the audio together. Showing curiosity teaches your child that checking and learning are normal at any age.',
+          },
+          {
+            question: 'Can I explain activities in Chinese and let audio handle the English words?',
+            answer:
+              'Yes. Keeping warm guidance in your home language while letting clear English audio model each word works very well for beginner families.',
+          },
+          {
+            question: 'Do parents need to speak full English sentences at home?',
+            answer:
+              'No. Single everyday words, short phrases and shared listening sessions are plenty for ages 2 to 6.',
+          },
         ],
         related: [
           { path: '/parents/bilingual-home-balance', label: 'Balancing English and a home language' },
@@ -606,6 +989,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
           { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -639,6 +1023,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '用家里的语言和孩子交流很有价值。在家里接触丰富语言的孩子，通常在每一种语言的词汇量上都会更扎实。',
             ],
           },
+          {
+            heading: '免费音频资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及带清晰发音的听音小游戏，家长不用自己硬念也能带孩子听标准读音，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '家长的口音不标准，会把孩子带偏吗？',
+            answer:
+              '只要平时陪孩子一起看清晰发音的短视频、听标准音频和儿歌，孩子的耳朵会自然记住标准读音，家长陪伴的安全感更重要。',
+          },
+          {
+            question: '陪学时遇到不认识或读不准的词怎么办？',
+            answer:
+              '直接和孩子一起点开音频听一遍，再跟着读。让孩子看到大人也会查、也会学，反而能培养好的学习态度。',
+          },
+          {
+            question: '可以用中文讲规则，只靠音频和视频输出英文吗？',
+            answer:
+              '完全可以。用中文安抚情绪、说明游戏规则，让清晰的英文音频负责词汇示范，是非常适合零基础家庭的方式。',
+          },
+          {
+            question: '家长一定要在家里和孩子说整句英文对话吗？',
+            answer:
+              '不需要。在 2–6 岁阶段，每天陪看短片、指认生活里的常见单词和短语，就已经是很好的支持。',
+          },
         ],
         related: [
           { path: '/parents/bilingual-home-balance', label: '双语家庭怎么平衡' },
@@ -647,12 +1059,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'bilingual-home-balance',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Balancing English and a Home Language at Home',
@@ -683,6 +1097,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Children who grow up with two languages often switch within one sentence. This is a normal skill, not a sign of confusion. Keep both languages rich, and avoid correcting the mix in the moment.',
             ],
           },
+          {
+            heading: 'Free bilingual-friendly tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing) alongside trilingual guides and word pages with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Will learning English early delay my child’s home language?',
+            answer:
+              'Keeping daily chats, stories and meals rich in your home language supports strong home-language growth alongside beginner English.',
+          },
+          {
+            question: 'Do we have to follow the “one parent, one language” rule?',
+            answer:
+              'No. Time-based or activity-based routines—such as 10 minutes of English songs and stories in the evening—also work well when both parents share one home language.',
+          },
+          {
+            question: 'Should I correct my child when they mix English and Chinese in one sentence?',
+            answer:
+              'No. Mixing languages is normal for young learners; respond warmly to what they mean rather than stopping the flow.',
+          },
+          {
+            question: 'How much daily time should go to English vs the home language at ages 2 to 6?',
+            answer:
+              'Let your home language remain the main everyday language at home, paired with 10 to 15 relaxed minutes of English most days.',
+          },
         ],
         related: [
           { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English?' },
@@ -691,6 +1133,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -724,6 +1167,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '从小接触两种语言的孩子，常常会在一句话里切换。这是正常的能力，不是混乱的表现。让两种语言都有足够的输入，当场不必纠正混用的句子。',
             ],
           },
+          {
+            heading: '免费三语资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及配套三语指南和单词页，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '早早接触英文，会影响孩子中文表达的发展吗？',
+            answer:
+              '只要日常生活里和孩子依然用丰富的中文聊天、讲故事，家庭主语言会继续稳步发展，不会因为每天十来分钟英文而受拖累。',
+          },
+          {
+            question: '一定要严格采用“一人一种语言”的方法吗？',
+            answer:
+              '不一定。很多家庭按“固定时段或固定活动”（例如每天晚饭后 10 分钟英文儿歌和故事）来安排，同样很自然。',
+          },
+          {
+            question: '孩子一句话里中英文混着说，要马上纠正吗？',
+            answer:
+              '不用当场纠正。中英文夹杂说明孩子在积极调动已有的词汇，家长顺着意思温柔回应即可。',
+          },
+          {
+            question: '2–6 岁每天中文和英文的时间比例怎么安排合适？',
+            answer:
+              '家里日常互动继续以中文为主，每天留出 10–15 分钟轻松听看英文短片、绘本或小游戏就已经足够。',
+          },
         ],
         related: [
           { path: '/parents/parent-english-not-perfect', label: '家长英文不好，还能教吗？' },
@@ -732,12 +1203,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'screen-time-toddler-english',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Are English Videos Okay for Toddlers?',
@@ -769,6 +1242,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Toddlers learn most from people and everyday objects. Use the video as a starting point, then name the same things at home, in the kitchen or on a walk.',
             ],
           },
+          {
+            heading: 'Short, ad-free videos and content note',
+            paragraphs: [
+              'EnWords offers hundreds of calm, short A–Z letter and word videos (still growing) with no ads and no sign-up, designed for parents and children to watch together briefly. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'How many minutes of English video is right for a 2-year-old?',
+            answer:
+              'Keep viewing brief—around 5 to 10 minutes at a time—and always sit together to point, pause and repeat a word.',
+          },
+          {
+            question: 'Are slow word videos better than fast-paced cartoons for toddlers?',
+            answer:
+              'Yes. Slow clips with one clear spoken word and matching image give toddlers time to hear sounds without fast visual overstimulation.',
+          },
+          {
+            question: 'Should we watch English videos right before bedtime?',
+            answer:
+              'Active screens right before sleep can make winding down harder. Earlier in the day works better for videos, saving songs or picture books for bedtime.',
+          },
+          {
+            question: 'Can audio songs replace videos on screen-free days?',
+            answer:
+              'Yes. Audio-only songs and naming real objects during bath or mealtime keep English going smoothly without any screen.',
+          },
         ],
         related: [
           { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
@@ -777,6 +1278,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -811,6 +1313,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '两岁宝宝主要从人和日常物品中学习。用视频作为起点，然后在家里、厨房或散步时说出同样的东西。',
             ],
           },
+          {
+            heading: '无广告短视频与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支节奏慢、无广告、免注册的 A–Z 字母与单词短视频（还在不断增加），方便家长陪宝宝短时间观看并指认日常物品。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '两岁宝宝看英文视频，每次几分钟合适？',
+            answer:
+              '控制在 5 到 10 分钟内比较合适，并且尽量家长坐在旁边一起看、随时暂停互动。',
+          },
+          {
+            question: '慢速单词短视频和快节奏英文动画，两岁更适合哪一种？',
+            answer:
+              '两岁宝宝更适合画面干净、语速慢、一个画面只讲一个词的短视频，不容易被频繁切换刺激到注意力。',
+          },
+          {
+            question: '睡前适合让宝宝看英文视频吗？',
+            answer:
+              '睡前看屏幕容易让孩子兴奋。视频尽量安排在白天或傍晚，睡前换成轻柔的英文儿歌音频或纸质绘本更合适。',
+          },
+          {
+            question: '不想开屏幕的日子，用纯音频儿歌可以替代吗？',
+            answer:
+              '可以。吃饭、洗澡或坐车时听英文儿歌，再顺手拿身边的实物念一次单词，同样能稳步积累听力。',
+          },
         ],
         related: [
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
@@ -819,12 +1349,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'prepare-primary-1-english-singapore',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'Preparing for Primary 1 English in Singapore',
@@ -856,6 +1388,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Schools teach the formal curriculum. Heavy early drilling can make children dislike English. A few short sessions each week, plus reading together, usually build the right confidence.',
             ],
           },
+          {
+            heading: 'Free readiness tools and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), 300 themed starter words, short stories and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise school placement or assessment scores.',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: 'Does my child need to read whole storybooks independently before Primary 1?',
+            answer:
+              'No. Understanding simple spoken instructions, knowing letter sounds, recognising common sight words and enjoying read-aloud time give a strong start.',
+          },
+          {
+            question: 'Should we focus on phonics or spelling lists before Primary 1?',
+            answer:
+              'Focus on letter sounds, listening and relaxed speaking first; formal spelling lists are much easier once school begins and sound-letter links are clear.',
+          },
+          {
+            question: 'How can parents who mostly speak Chinese at home help before Primary 1?',
+            answer:
+              'Use read-along audio for picture books, play 10-minute listen-and-tap word games and talk warmly about story pictures in whichever language feels natural.',
+          },
+          {
+            question: 'What if my 6-year-old still mixes up a few letter sounds?',
+            answer:
+              'Short, gentle review with A–Z sound videos and picture words a few times a week helps those last few sounds settle without turning home into a classroom.',
+          },
         ],
         related: [
           { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
@@ -864,6 +1424,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics and echo-reading' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
         ],
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -898,6 +1459,34 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '学校会教授正式课程。过早大量机械练习，可能让孩子反感英文。每周几次短时间的学习，加上一起阅读，通常更能建立孩子的信心。',
             ],
           },
+          {
+            heading: '免费学前准备资源与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加）、儿童英文 300 词清单、短篇故事和听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺入学测试成绩或水平。',
+            ],
+          },
+        ],
+        faq: [
+          {
+            question: '升小一前，孩子必须能自己独立读完英文绘本吗？',
+            answer:
+              '不需要。能听懂简单课堂指令、认识常见字母发音和部分高频词、喜欢跟读故事，就已经是很好的衔接准备。',
+          },
+          {
+            question: '升小一前要先背听写表，还是先练自然拼读？',
+            answer:
+              '先稳住字母发音、听力和开口信心。把字母和声音的对应打稳，升小一后再学学校拼写会轻松很多。',
+          },
+          {
+            question: '家里平时主要讲中文，升小一前怎么陪练英文？',
+            answer:
+              '可以借助带音频的绘本或短视频做每天 10 分钟的听读和指图游戏，看完用中文聊聊故事内容也能帮助理解。',
+          },
+          {
+            question: '孩子快六岁了还有几个字母音容易混怎么办？',
+            answer:
+              '挑混淆的那两三个字母，每周看几遍对应发音短视频并找身边例词指认，不用整套重新抄写或反复考。',
+          },
         ],
         related: [
           { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
@@ -906,13 +1495,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
         ],
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'how-many-english-words-per-day',
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'How Many English Words Should a Child Learn a Day? (Ages 2–6)',
@@ -956,6 +1546,12 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Adjustment: keep the next two or three sessions to familiar words only, then resume with fewer new words.',
             ],
           },
+          {
+            heading: 'Free word lists, videos and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing), 300 themed starter words and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written word lists and guides are checked by a person, and we do not promise fixed vocabulary counts or test outcomes.',
+            ],
+          },
         ],
         faq: [
           {
@@ -973,6 +1569,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             answer:
               'No single total applies to every child. Comfortably understanding a few hundred everyday words by ear across familiar themes gives beginners a solid starting base without chasing a fixed total count.',
           },
+          {
+            question: 'Should we choose theme words or A–Z alphabetical order first?',
+            answer:
+              'Starting with everyday themes—such as animals, food and body parts—helps younger kids use words right away, while A–Z order pairs nicely once they explore letter sounds around ages 4 to 6.',
+          },
         ],
         related: [
           { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
@@ -981,7 +1582,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
         ],
-        updatedLabel: 'Last updated: December 13, 2026',
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -1028,6 +1629,12 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '调整方式：连续 2–3 天只复习 1–2 个熟悉的词，等孩子轻松了、指对了再慢慢往后加。',
             ],
           },
+          {
+            heading: '免费词表、视频与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加）、儿童英文 300 词清单与听音小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，词表与文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺固定词汇量或考核结果。',
+            ],
+          },
         ],
         faq: [
           {
@@ -1045,6 +1652,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             answer:
               '没有统一的固定总数要求。启蒙阶段能通过听音和看图熟悉几百个日常高频词（如动物、食物、颜色、身体部位和生活用品），就已经是很好的基础，站内单词视频与词表也在持续补充中。',
           },
+          {
+            question: '先按生活主题挑词，还是按 A–Z 字母顺序学更好？',
+            answer:
+              '2–4 岁先按动物、食物、身体部位等生活主题挑词，孩子更容易在日常指认；4–6 岁开始认识字母发音后，可以结合 A–Z 顺序一起巩固。',
+          },
         ],
         related: [
           { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
@@ -1053,14 +1665,14 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
         ],
-        updatedLabel: '最后更新：2026 年 12 月 13 日',
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
   },
   {
     slug: 'english-songs-or-videos-for-kids',
-    updatedAt: '2026-12-13',
+    updatedAt: '2026-12-14',
     en: buildGuide(
       {
         title: 'English Songs or Word Videos for Kids: Which Works Better First?',
@@ -1112,6 +1724,12 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Minutes 10–12 (connect and play): find one matching object in the room or play a two-minute listen-and-tap game before stopping on a happy note.',
             ],
           },
+          {
+            heading: 'Free word videos, games and content note',
+            paragraphs: [
+              'EnWords offers hundreds of free A–Z letter and word videos (still growing) and listen-and-tap word games with no ads or sign-up. Videos and game visuals are made with AI assistance and labelled as such; written guides are checked by a person, and we do not promise fixed learning outcomes.',
+            ],
+          },
         ],
         faq: [
           {
@@ -1129,6 +1747,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             answer:
               'Look for slow, clear pronunciation, calm visuals matching one word at a time, and minimal background noise. EnWords offers hundreds of short A–Z letter and word videos (still growing), each built around one letter, one word and one tiny story.',
           },
+          {
+            question: 'Can we watch the same short word video or sing the same song all week?',
+            answer:
+              'Yes. Young children rely on repetition to lock in sounds and rhythm—repeating one song and a couple of short word videos across several days works better than switching every day.',
+          },
         ],
         related: [
           { path: '/kids-english-songs', label: 'Kids English songs: how to choose and use them' },
@@ -1137,7 +1760,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
         ],
-        updatedLabel: 'Last updated: December 13, 2026',
+        updatedLabel: 'Last updated: December 14, 2026',
       },
       EN_LABELS,
     ),
@@ -1192,6 +1815,12 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '第 10–12 分钟（游戏或指认）：在家里找找刚才看到的物品，或者打开听音点选小游戏玩一两分钟，愉快结束。',
             ],
           },
+          {
+            heading: '免费单词视频、游戏与内容制作说明',
+            paragraphs: [
+              'EnWords 站内提供几百支免费的 A–Z 字母与单词短视频（还在不断增加），以及听音点选小游戏，全免费、无广告、免注册。站内视频与游戏配图由 AI 辅助生成并已标注，文字指南经人工整理核对，内容仅覆盖零基础启蒙，不承诺固定成效或学习速度。',
+            ],
+          },
         ],
         faq: [
           {
@@ -1209,6 +1838,11 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             answer:
               '重点看三点：发音是否清楚慢速、画面是否和当前单词一对一匹配、背景音乐是否不会盖过人声。EnWords 站内已有几百支 A–Z 字母与单词短视频（还在不断增加），每支专注一个字母、一个单词和一个小故事，适合和儿歌搭配使用。',
           },
+          {
+            question: '同一首英文儿歌或同一支单词视频，可以连看几天吗？',
+            answer:
+              '非常适合。幼儿正是靠重复来熟悉发音和节奏，同一首歌和几支单词视频连着听看几天，比每天换新内容更容易记住。',
+          },
         ],
         related: [
           { path: '/kids-english-songs', label: '儿童英文歌曲怎么选、怎么听' },
@@ -1217,7 +1851,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
         ],
-        updatedLabel: '最后更新：2026 年 12 月 13 日',
+        updatedLabel: '最后更新：2026 年 12 月 14 日',
       },
       ZH_LABELS,
     ),
