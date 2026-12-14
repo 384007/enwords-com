@@ -200,6 +200,7 @@ function guideContent(): GuideContent {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/stories/park-picnic-mystery', label: '公园草地上，野餐垫上少了一样东西，长椅边的小印子是谁的？' },
       { path: '/stories/morning-market-footprints-mystery', label: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？' },
       { path: '/stories/snow-cabin-footprints-mystery', label: '雪地小木屋过夜，门口一串小脚印是谁的？' },
       { path: '/stories/breakfast-table-mystery', label: '清晨厨房，早餐桌上少了一样东西，到底去哪了？' },
