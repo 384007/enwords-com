@@ -82,6 +82,20 @@ export default async function LettersPage({ params }: LettersPageProps) {
           : locale === 'zh-hant'
             ? '——全部單字按字母和主題整理，配音標和例句。'
             : '——全部单词按字母和主题整理，配音标和例句。'}
+        {' · '}
+        <Link
+          href={localePath(locale, '/phonics-for-kids')}
+          className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          {locale === 'en' ? 'Phonics for kids' : locale === 'zh-hant' ? '兒童自然拼讀入門' : '儿童自然拼读入门'}
+        </Link>
+        {' · '}
+        <Link
+          href={localePath(locale, '/kids-learn-english')}
+          className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          {locale === 'en' ? 'Kids learn English at home' : locale === 'zh-hant' ? '小孩學英文入門指南' : '小孩学英文入门指南'}
+        </Link>
       </p>
       <div className="mt-14">
         <LetterGrid locale={locale} tileLabel={dict.home.letters.tileLabel} />

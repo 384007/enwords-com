@@ -3,14 +3,39 @@ import Link from 'next/link'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
 import {
+  AGE_6_PLUS_EN,
+  ENWORDS_COMPARISON_EN,
+  GRADED_READERS_EN,
+  PARENT_PHRASES_EN,
+  TOOLS_COMPARISON_EN,
+} from '@/lib/content/compare-guides-en'
+import {
+  AGE_6_PLUS_GUIDE,
+  ENWORDS_COMPARISON_GUIDE,
+  GRADED_READERS_GUIDE,
+  PARENT_PHRASES_GUIDE,
+  TOOLS_COMPARISON_GUIDE,
+} from '@/lib/content/compare-guides'
+import {
   AGE_GUIDE_EN,
   AGE_3_4_EN,
   AGE_4_5_EN,
   AGE_5_6_EN,
+  CHILDREN_ENGLISH_CARTOONS_EN,
+  CHILDREN_ENGLISH_ENLIGHTENMENT_EN,
+  CHILDREN_ENGLISH_LEARNING_EN,
+  CHILDREN_ENGLISH_TEXTBOOKS_EN,
+  CVC_WORDS_EN,
+  ENGLISH_GAMES_EN,
+  ENGLISH_LISTENING_EN,
+  FREE_RESOURCES_EN,
   KIDS_ENGLISH_METHODS_EN,
+  KIDS_ENGLISH_SONGS_EN,
   KIDS_LEARN_ENGLISH_EN,
   PARENTS_FAQ_EN,
+  PHONICS_FOR_KIDS_EN,
   PRESCHOOL_ENGLISH_EN,
+  SIGHT_WORDS_EN,
   TODDLER_ENGLISH_EN,
 } from '@/lib/content/english-guides'
 import { FIRST_300_PAGE_META } from '@/lib/content/first-300-words'
@@ -19,11 +44,22 @@ import {
   AGE_3_4_GUIDE,
   AGE_4_5_GUIDE,
   AGE_5_6_GUIDE,
+  CHILDREN_ENGLISH_CARTOONS_GUIDE,
+  CHILDREN_ENGLISH_ENLIGHTENMENT_GUIDE,
+  CHILDREN_ENGLISH_LEARNING_GUIDE,
+  CHILDREN_ENGLISH_TEXTBOOKS_GUIDE,
+  CVC_WORDS_GUIDE,
   EARLY_ENGLISH_GUIDE,
+  ENGLISH_GAMES_GUIDE,
+  ENGLISH_LISTENING_GUIDE,
+  FREE_RESOURCES,
   KIDS_ENGLISH_METHODS_GUIDE,
+  KIDS_ENGLISH_SONGS_GUIDE,
   KIDS_LEARN_ENGLISH_GUIDE,
   PARENTS_FAQ_GUIDE,
   PARENTS_GUIDE,
+  PHONICS_FOR_KIDS_GUIDE,
+  SIGHT_WORDS_GUIDE,
   type GuideContent,
 } from '@/lib/content/guides'
 import { PARENT_QUESTIONS } from '@/lib/content/parent-questions'
@@ -88,7 +124,31 @@ function buildGroups(locale: Locale): HubGroup[] {
       guideEntry('/english-for-age-3-4', AGE_3_4_EN),
       guideEntry('/english-for-age-4-5', AGE_4_5_EN),
       guideEntry('/english-for-age-5-6', AGE_5_6_EN),
+      guideEntry('/english-for-age-6-plus', AGE_6_PLUS_EN),
       guideEntry('/preschool-english', PRESCHOOL_ENGLISH_EN),
+    ]
+
+    const topicsAndTools: HubLinkItem[] = [
+      guideEntry('/children-english-learning', CHILDREN_ENGLISH_LEARNING_EN),
+      guideEntry('/children-english-enlightenment', CHILDREN_ENGLISH_ENLIGHTENMENT_EN),
+      guideEntry('/phonics-for-kids', PHONICS_FOR_KIDS_EN),
+      guideEntry('/sight-words-for-kids', SIGHT_WORDS_EN),
+      guideEntry('/cvc-words-for-kids', CVC_WORDS_EN),
+      guideEntry('/english-listening-for-kids', ENGLISH_LISTENING_EN),
+      guideEntry('/kids-english-songs', KIDS_ENGLISH_SONGS_EN),
+      guideEntry('/children-english-cartoons', CHILDREN_ENGLISH_CARTOONS_EN),
+      guideEntry('/children-english-textbooks', CHILDREN_ENGLISH_TEXTBOOKS_EN),
+      guideEntry('/english-games-for-kids', ENGLISH_GAMES_EN),
+      guideEntry('/free-resources', FREE_RESOURCES_EN),
+      guideEntry('/parent-child-english-phrases', PARENT_PHRASES_EN),
+      guideEntry('/english-learning-tools-comparison', TOOLS_COMPARISON_EN),
+      guideEntry('/graded-readers-comparison', GRADED_READERS_EN),
+      guideEntry('/enwords-vs-other-platforms', ENWORDS_COMPARISON_EN),
+      {
+        path: '/english-words-for-kids',
+        title: dict.meta.englishWordsForKids.title,
+        description: dict.meta.englishWordsForKids.description,
+      },
     ]
 
     const questions: HubLinkItem[] = PARENT_QUESTIONS.map((q) => ({
@@ -106,6 +166,7 @@ function buildGroups(locale: Locale): HubGroup[] {
     return [
       { id: 'start-here', heading: groups.startHere, items: startHere },
       { id: 'by-age', heading: groups.byAge, items: byAge },
+      { id: 'topics-and-tools', heading: groups.topicsAndTools, items: topicsAndTools },
       { id: 'parent-questions', heading: groups.questions, items: questions },
       { id: 'watch-together', heading: groups.watchTogether, items: watchTogether },
     ]
@@ -133,6 +194,25 @@ function buildGroups(locale: Locale): HubGroup[] {
     guideEntry('/english-for-age-3-4', locGuide(AGE_3_4_GUIDE)),
     guideEntry('/english-for-age-4-5', locGuide(AGE_4_5_GUIDE)),
     guideEntry('/english-for-age-5-6', locGuide(AGE_5_6_GUIDE)),
+    guideEntry('/english-for-age-6-plus', locGuide(AGE_6_PLUS_GUIDE)),
+  ]
+
+  const topicsAndTools: HubLinkItem[] = [
+    guideEntry('/children-english-learning', locGuide(CHILDREN_ENGLISH_LEARNING_GUIDE)),
+    guideEntry('/children-english-enlightenment', locGuide(CHILDREN_ENGLISH_ENLIGHTENMENT_GUIDE)),
+    guideEntry('/phonics-for-kids', locGuide(PHONICS_FOR_KIDS_GUIDE)),
+    guideEntry('/sight-words-for-kids', locGuide(SIGHT_WORDS_GUIDE)),
+    guideEntry('/cvc-words-for-kids', locGuide(CVC_WORDS_GUIDE)),
+    guideEntry('/english-listening-for-kids', locGuide(ENGLISH_LISTENING_GUIDE)),
+    guideEntry('/kids-english-songs', locGuide(KIDS_ENGLISH_SONGS_GUIDE)),
+    guideEntry('/children-english-cartoons', locGuide(CHILDREN_ENGLISH_CARTOONS_GUIDE)),
+    guideEntry('/children-english-textbooks', locGuide(CHILDREN_ENGLISH_TEXTBOOKS_GUIDE)),
+    guideEntry('/english-games-for-kids', locGuide(ENGLISH_GAMES_GUIDE)),
+    guideEntry('/free-resources', locGuide(FREE_RESOURCES)),
+    guideEntry('/parent-child-english-phrases', locGuide(PARENT_PHRASES_GUIDE)),
+    guideEntry('/english-learning-tools-comparison', locGuide(TOOLS_COMPARISON_GUIDE)),
+    guideEntry('/graded-readers-comparison', locGuide(GRADED_READERS_GUIDE)),
+    guideEntry('/enwords-vs-other-platforms', locGuide(ENWORDS_COMPARISON_GUIDE)),
   ]
 
   const sharedQuestions: HubLinkItem[] = PARENT_QUESTIONS.map((q) => {
@@ -155,6 +235,7 @@ function buildGroups(locale: Locale): HubGroup[] {
   return [
     { id: 'start-here', heading: groups.startHere, items: startHere },
     { id: 'by-age', heading: groups.byAge, items: byAge },
+    { id: 'topics-and-tools', heading: groups.topicsAndTools, items: topicsAndTools },
     { id: 'parent-questions', heading: groups.questions, items: questions },
     { id: 'watch-together', heading: groups.watchTogether, items: watchTogether },
   ]

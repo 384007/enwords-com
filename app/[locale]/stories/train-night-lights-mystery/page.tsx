@@ -208,6 +208,8 @@ function guideContent(): GuideContent {
       { path: '/letters', label: '字母 A–Z 发音与例词' },
       { path: '/words', label: '单词总表' },
       { path: '/kids-learn-english', label: '小孩学英文入门指南' },
+      { path: '/children-english-learning', label: '儿童英语学习：阶段目标与免费资源' },
+      { path: '/phonics-for-kids', label: '儿童自然拼读入门' },
       { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
       { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
     ],

@@ -140,6 +140,7 @@ export const KIDS_LEARN_ENGLISH_GUIDE: GuideContent = {
     { path: '/letters', label: '字母 A–Z 发音与例词' },
     { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
     { path: '/parents', label: '家长指南：常见问题与做法' },
+    { path: '/parent-child-english-phrases', label: '亲子日常英语口语：7 大场景句库' },
     { path: '/words', label: '单词视频' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
@@ -149,15 +150,15 @@ export const KIDS_LEARN_ENGLISH_GUIDE: GuideContent = {
 
 export const EARLY_ENGLISH_GUIDE: GuideContent = {
   meta: {
-    title: '早教英语｜2–3 岁与 4–6 岁英语启蒙指南',
+    title: '幼儿英语与早教英语｜2–3 岁与 4–6 岁分龄启蒙指南',
     description:
-      '早教英语怎么学？按 2–3 岁和 4–6 岁分段，说明每个年龄段的学习重点、每次时长、适合的内容，以及幼儿园前的英语准备。',
+      '幼儿英语与早教英语怎么学？按 2–3 岁和 4–6 岁分段说明学习重点、每次时长、免费启蒙内容与幼儿园前准备，与分龄总览分工衔接。',
   },
-  breadcrumbName: '早教英语',
+  breadcrumbName: '幼儿英语与早教英语',
   eyebrow: '早教英语 · 幼儿英语',
-  h1: '早教英语怎么学？2–3 岁与 4–6 岁分段入门',
+  h1: '幼儿英语与早教英语怎么学？2–3 岁与 4–6 岁分段入门',
   summary:
-    '简短回答：早教英语的重点是“听音”和“认图”，不是“背单词”。2–3 岁以英文儿歌、动作指令和图片为主，每次 5 到 10 分钟；4–6 岁可以开始认识字母、学习字母发音和简单句，每次 10 到 15 分钟。',
+    '简短回答：2–6 岁幼儿英语（早教英语）的重点是先“听音”和“认图”，而不是“背单词”。2–3 岁以英文儿歌、动作指令和看图认词为主，每次 5 到 10 分钟；4–6 岁可以开始认识字母发音、简单拼读和短句，每次 10 到 15 分钟。',
   sections: [
     {
       heading: '早教英语适合几岁开始？',
@@ -231,9 +232,22 @@ export const EARLY_ENGLISH_GUIDE: GuideContent = {
       answer:
         '两者的目标相近，都是让孩子接触英语。早教英语更强调按年龄段安排内容；小孩学英语是更广义的说法，包括日常的英语环境。',
     },
+    {
+      question: '幼儿英语和早教英语有什么区别？本页和分龄指南怎么分工？',
+      answer:
+        '在 2–6 岁启蒙语境下，幼儿英语与早教英语指向同一阶段。本页聚焦 2–3 岁与 4–6 岁两大阶段的对比和幼儿园前准备；如果要看 3–4、4–5、5–6 岁逐岁每日流程，可接着看 2–6 岁分龄指南。',
+    },
+    {
+      question: '2–6 岁幼儿英语启蒙用免费资源够吗？',
+      answer:
+        '够用。EnWords 提供几百支免费的 A–Z 字母单词短视频（还在不断增加）、听音小游戏和短故事，无广告、免注册，足够完成幼儿英语日常听音与认词启蒙。',
+    },
   ],
   relatedHeading: '继续阅读',
   related: [
+    { path: '/age-guide', label: '按年龄学英语：2–6 岁逐岁分龄指南' },
+    { path: '/english-listening-for-kids', label: '儿童英文听力怎么练：2–6 岁听音起步' },
+    { path: '/parent-child-english-phrases', label: '亲子日常英语口语：7 大场景日常短句' },
     { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础怎么开始' },
     { path: '/children-english-textbooks', label: '儿童英文教材怎么选：类型对比与免费替代' },
     { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看' },
@@ -378,6 +392,8 @@ export const PARENTS_GUIDE: GuideContent = {
     { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
     { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
     { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
+    { path: '/english-for-age-6-plus', label: '6 岁+、7 岁小学零基础学英语衔接计划' },
+    { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁和 4–6 岁' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
     { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
@@ -681,11 +697,12 @@ export const CHILDREN_ENGLISH_LEARNING_GUIDE: GuideContent = {
   ],
   relatedHeading: '继续阅读',
   related: [
-    { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础怎么开始' },
+    { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础概念与第一周实操' },
     { path: '/children-english-textbooks', label: '儿童英文教材怎么选：类型对比与免费替代' },
     { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看' },
     { path: '/kids-english-learning-methods', label: '小孩学英文方法：6 种学法与每天流程' },
-    { path: '/kids-learn-english', label: '小孩学英文入门指南' },
+    { path: '/kids-learn-english', label: '小孩学英文入门指南：零基础家庭起步' },
+    { path: '/english-listening-for-kids', label: '儿童英文听力怎么练：每天 10–15 分钟' },
     { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
     { path: '/letters', label: '字母 A–Z 发音与例词' },
@@ -825,7 +842,9 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_GUIDE: GuideContent = {
     { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
     { path: '/children-english-textbooks', label: '儿童英文教材怎么选：类型对比与免费替代' },
     { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看' },
-    { path: '/children-english-learning', label: '儿童英语学习：阶段、资源与家庭环境' },
+    { path: '/children-english-learning', label: '儿童英语学习：阶段目标与免费资源筛选' },
+    { path: '/english-listening-for-kids', label: '儿童英文听力怎么练：先听懂再开口' },
+    { path: '/stories', label: '儿童英文故事：睡前亲子共读' },
     { path: '/kids-english-learning-methods', label: '小孩学英文方法：6 种学法与每天流程' },
     { path: '/kids-learn-english', label: '小孩学英文入门指南' },
     { path: '/letters', label: '字母 A–Z 发音与例词' },
@@ -963,6 +982,9 @@ export const CHILDREN_ENGLISH_TEXTBOOKS_GUIDE: GuideContent = {
   ],
   relatedHeading: '继续阅读',
   related: [
+    { path: '/graded-readers-comparison', label: '牛津阅读树、RAZ、海尼曼、红火箭分级读物怎么选' },
+    { path: '/english-learning-tools-comparison', label: '免费网站、App、点读笔还是网课：启蒙工具对比' },
+    { path: '/enwords-vs-other-platforms', label: 'EnWords 与 Super Simple Songs、Starfall、收费 App 对比' },
     { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础怎么开始' },
     { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看' },
     { path: '/children-english-learning', label: '儿童英语学习：阶段、资源与家庭环境' },
@@ -987,7 +1009,7 @@ export const CHILDREN_ENGLISH_CARTOONS_GUIDE: GuideContent = {
   eyebrow: '儿童英文动画 · 选片与陪看',
   h1: '儿童英文动画：怎么选、怎么看才学得到',
   summary:
-    '简短回答：英文动画是很好的听力输入，但效果取决于选片和看法。选语速慢、台词重复、画面和词语对应的动画；2–3 岁看儿歌和单词类短片，4–6 岁可以看简单剧情动画。每次 10 到 15 分钟，家长陪看、指认关键词，看完用游戏复现里面的词，效果远好于孩子独自长时间观看。',
+    '简短回答：儿童英文动画是很好的听力输入，但效果取决于选片和看法。选语速慢、台词重复、画面和词语对应的动画；2–3 岁看儿歌和单词类短片，4–6 岁可以看简单剧情动画。每次 10 到 15 分钟，家长陪看、指认关键词，看完用游戏复现里面的词，效果远好于孩子独自长时间观看。',
   sections: [
     {
       heading: '什么样的英文动画适合学英语？',
@@ -1103,6 +1125,8 @@ export const CHILDREN_ENGLISH_CARTOONS_GUIDE: GuideContent = {
   ],
   relatedHeading: '继续阅读',
   related: [
+    { path: '/parents/english-cartoon-subtitles-for-kids', label: '看英文动画片字幕开还是关？' },
+    { path: '/english-listening-for-kids', label: '儿童英文听力怎么练：2–6 岁分龄听力' },
     { path: '/kids-english-songs', label: '儿童英文歌曲怎么选、怎么听' },
     { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础怎么开始' },
     { path: '/children-english-textbooks', label: '儿童英文教材怎么选：类型对比与免费替代' },
@@ -1239,6 +1263,8 @@ export const AGE_GUIDE: GuideContent = {
     { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
     { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
     { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
+    { path: '/english-for-age-6-plus', label: '6 岁+、7 岁小学零基础学英语衔接计划' },
+    { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁和 4–6 岁' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
     { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
@@ -1351,6 +1377,8 @@ export const FREE_RESOURCES: GuideContent = {
     { path: '/stories', label: '英文故事' },
     { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
     { path: '/kids-english-learning-methods', label: '小孩学英文方法：6 种学法与每天流程' },
+    { path: '/english-learning-tools-comparison', label: '免费网站、App、点读笔还是网课：启蒙工具对比' },
+    { path: '/enwords-vs-other-platforms', label: 'EnWords 与其他儿童英语平台对比' },
     { path: '/parents', label: '家长指南' },
     { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
@@ -1491,7 +1519,7 @@ export const PHONICS_FOR_KIDS_GUIDE: GuideContent = {
   },
   breadcrumbName: '自然拼读',
   eyebrow: '自然拼读 · phonics',
-  h1: '自然拼读是什么？几岁开始、26 个字母发音怎么练',
+  h1: '儿童自然拼读是什么？几岁开始、26 个字母发音怎么练',
   summary:
     '简短回答：自然拼读（phonics）就是学字母和声音的对应关系，让孩子看到字母能读出声音、把声音拼起来读出单词，例如 c-a-t 拼成 cat。通常 4 岁以后、已经听过不少英文再开始：先学每个字母最常见的发音，再学字母名称，最后拼读简单词。每天 10 分钟，用字母页和单词视频就能练，不用先买教材。',
   sections: [
@@ -1613,6 +1641,8 @@ export const PHONICS_FOR_KIDS_GUIDE: GuideContent = {
     { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
     { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
     { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
+    { path: '/english-for-age-6-plus', label: '6 岁+、7 岁小学零基础学英语衔接计划' },
+    { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁和 4–6 岁' },
     { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
     { path: '/parents', label: '家长指南：常见问题与做法' },
   ],

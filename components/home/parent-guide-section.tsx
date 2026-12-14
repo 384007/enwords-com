@@ -15,6 +15,7 @@ const MORE_HREFS = [
   '/english-for-age-3-4',
   '/english-for-age-4-5',
   '/english-for-age-5-6',
+  '/phonics-for-kids',
   '/faq',
   '/first-300-english-words',
   '/children-english-learning',

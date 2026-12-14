@@ -117,6 +117,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         related: [
           { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
           { path: '/kids-learn-english', label: 'How kids learn English at home' },
+          { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
           { path: '/parents/screen-time-toddler-english', label: 'Are English videos okay for toddlers?' },
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
@@ -186,7 +187,8 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/kids-learn-english', label: '小孩学英文入门指南' },
-          { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
+          { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁与 4–6 岁' },
+          { path: '/children-english-enlightenment', label: '儿童英语启蒙：0 基础从哪里开始' },
           { path: '/parents/screen-time-toddler-english', label: '宝宝看英文视频可以吗？' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
@@ -261,6 +263,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
+          { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
           { path: '/letters', label: 'Letters A–Z: sounds and example words' },
           { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
           { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
@@ -331,7 +334,8 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           },
         ],
         related: [
-          { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
+          { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁与 4–6 岁' },
+          { path: '/children-english-learning', label: '儿童英语学习：阶段目标与免费资源' },
           { path: '/letters', label: '字母 A–Z 发音与例词' },
           { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
           { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
@@ -406,6 +410,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+          { path: '/phonics-for-kids', label: 'Phonics for kids: letter sounds and blending' },
           { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
           { path: '/parents/toddler-english-at-home', label: 'How do I teach my 2-year-old English?' },
           { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
@@ -476,6 +481,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/letters', label: '字母 A–Z 发音与例词' },
+          { path: '/phonics-for-kids', label: '儿童自然拼读是什么？26 个字母发音怎么练' },
           { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
           { path: '/parents/toddler-english-at-home', label: '两岁宝宝在家怎么学英语？' },
           { path: '/english-for-age-4-5', label: '4–5 岁小孩学英文方法：字母和单词一起认' },
@@ -694,6 +700,8 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/kids-learn-english', label: 'How kids learn English at home' },
+          { path: '/english-for-age-6-plus', label: 'Starting English from scratch at age 6–7' },
+          { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
           { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
           { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
           { path: '/english-for-age-5-6', label: 'English for 5–6 year olds: early phonics and echo-reading' },
@@ -764,7 +772,9 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/kids-learn-english', label: '小孩学英文入门指南' },
-          { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
+          { path: '/english-for-age-6-plus', label: '6 岁+、7 岁小学零基础学英语衔接计划' },
+          { path: '/children-english-learning', label: '儿童英语学习：阶段目标与免费资源' },
+          { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁与 4–6 岁' },
           { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
           { path: '/english-for-age-5-6', label: '5–6 岁小孩学英文方法：拼读入门' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
@@ -1275,6 +1285,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
+          { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
           { path: '/parents/toddler-english-at-home', label: 'How do I teach my 2-year-old English?' },
           { path: '/words', label: 'Word videos' },
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
@@ -1345,7 +1356,8 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           },
         ],
         related: [
-          { path: '/early-english', label: '早教英语：2–3 岁与 4–6 岁' },
+          { path: '/early-english', label: '幼儿英语与早教英语：2–3 岁与 4–6 岁' },
+          { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看才学得到' },
           { path: '/parents/toddler-english-at-home', label: '两岁宝宝在家怎么学英语？' },
           { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
@@ -1825,6 +1837,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/kids-english-songs', label: 'Kids English songs: how to choose and use them' },
+          { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
           { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
           { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
@@ -1916,6 +1929,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         ],
         related: [
           { path: '/kids-english-songs', label: '儿童英文歌曲怎么选、怎么听' },
+          { path: '/children-english-cartoons', label: '儿童英文动画怎么选、怎么看才学得到' },
           { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
           { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
@@ -2171,6 +2185,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
           { path: '/printable-flashcards', label: 'Free printable A–Z flashcards (no sign-up)' },
           { path: '/printable-worksheets', label: 'Free printable A–Z tracing worksheets' },
+          { path: '/phonics-for-kids', label: 'Phonics for kids: letter sounds and blending' },
           { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
         ],
         updatedLabel: 'Last updated: December 13, 2026',
@@ -2253,6 +2268,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/first-300-english-words', label: '儿童英文 300 词清单（按主题）' },
           { path: '/printable-flashcards', label: '免费可打印 A–Z 英文闪卡' },
           { path: '/printable-worksheets', label: '免费儿童英文描红练习（A–Z）' },
+          { path: '/phonics-for-kids', label: '儿童自然拼读是什么？26 个字母发音怎么练' },
           { path: '/parents/letter-names-or-sounds-first', label: '字母名还是字母音先学？' },
         ],
         updatedLabel: '最后更新：2026 年 12 月 13 日',
@@ -2809,6 +2825,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/kids-learn-english', label: 'Kids learn English at home: starter guide' },
           { path: '/age-guide', label: 'English by age: what to do at ages 2 to 6' },
           { path: '/graded-readers-comparison', label: 'Graded readers compared: ORT, Raz-Kids, Heinemann, Red Rocket' },
+          { path: '/children-english-textbooks', label: 'Children English textbooks: how to choose by type' },
           { path: '/parents/should-parents-translate-english', label: 'Should I translate English words into Chinese for my child?' },
           { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English to teach my child?' },
         ],
@@ -2884,6 +2901,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/kids-learn-english', label: '小孩学英文入门指南（2–6 岁）' },
           { path: '/age-guide', label: '按年龄学英语：2–6 岁分龄指南' },
           { path: '/graded-readers-comparison', label: '牛津阅读树、RAZ、海尼曼、红火箭分级读物怎么选' },
+          { path: '/children-english-textbooks', label: '儿童英文教材怎么选：先看类型，再看品牌' },
           { path: '/parents/should-parents-translate-english', label: '小孩学英文需要一句一句翻译成中文吗？' },
           { path: '/parents/parent-english-not-perfect', label: '家长英文不好还能教孩子吗？' },
         ],
@@ -3116,6 +3134,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/phonics-for-kids', label: 'What is phonics? Letter sounds and 10-minute routine' },
           { path: '/sight-words-for-kids', label: 'Sight words for kids: first 40 words and sentence practice' },
           { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter blending lists' },
+          { path: '/children-english-textbooks', label: 'Children English textbooks: phonics and graded readers' },
           { path: '/parents/when-to-start-phonics', label: 'When should kids start phonics? Letters or phonics first?' },
           { path: '/letters', label: 'Letters A–Z: sounds, example words and videos' },
           { path: '/stories', label: 'Short English stories for kids' },
@@ -3191,6 +3210,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/phonics-for-kids', label: '自然拼读是什么？26 个字母发音怎么练' },
           { path: '/sight-words-for-kids', label: '儿童英文高频词：4–6 岁先认哪 40 个' },
           { path: '/cvc-words-for-kids', label: 'CVC 单词是什么？拼读入门词表' },
+          { path: '/children-english-textbooks', label: '儿童英文教材怎么选：自然拼读与分级读物' },
           { path: '/parents/when-to-start-phonics', label: '孩子几岁开始学自然拼读？先认字母还是先拼读？' },
           { path: '/letters', label: '字母 A–Z 发音、例词与视频' },
           { path: '/stories', label: '儿童英文短篇故事与睡前推理故事' },

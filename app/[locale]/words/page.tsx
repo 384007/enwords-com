@@ -184,6 +184,31 @@ export default async function WordsPage({ params }: WordsPageProps) {
           >
             {dict.nav.game}
           </Link>
+          {' · '}
+          <Link
+            href={localePath(locale, '/phonics-for-kids')}
+            className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {locale === 'en' ? 'Phonics for kids' : locale === 'zh-hant' ? '兒童自然拼讀' : '儿童自然拼读'}
+          </Link>
+          {' · '}
+          <Link
+            href={localePath(locale, '/kids-learn-english')}
+            className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {locale === 'en' ? 'Kids learn English at home' : locale === 'zh-hant' ? '小孩學英文入門指南' : '小孩学英文入门指南'}
+          </Link>
+          {locale === 'en' ? (
+            <>
+              {' · '}
+              <Link
+                href={localePath(locale, '/english-words-for-kids')}
+                className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-ring"
+              >
+                English words for kids
+              </Link>
+            </>
+          ) : null}
         </p>
       </section>
 

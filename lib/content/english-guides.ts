@@ -10,7 +10,7 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
   eyebrow: 'Kids learn English · ESL and bilingual families',
   h1: 'How Kids Learn English at Home',
   summary:
-    'Short answer: children learn English best when they hear it, see it and use it every day, in short and regular sessions. Start with listening and pictures, then add speaking, letter sounds and reading as the child grows. Ten to fifteen minutes a day, a few times a week, builds the habit more reliably than occasional long lessons.',
+    'Short answer: kids learn English best when they hear it, see it and use it every day, in short and regular sessions. Start with listening and pictures, then add speaking, letter sounds and reading as the child grows. Ten to fifteen minutes a day, a few times a week, builds the habit more reliably than occasional long lessons.',
   sections: [
     {
       heading: 'Who this guide is for',
@@ -112,6 +112,8 @@ export const KIDS_LEARN_ENGLISH_EN: GuideContent = {
     { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
     { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/english-words-for-kids', label: 'English words for kids: first words by letter and theme' },
+    { path: '/parent-child-english-phrases', label: 'Daily English phrases for parents and kids' },
     { path: '/stories', label: 'English stories' },
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
     { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
@@ -222,6 +224,8 @@ export const PRESCHOOL_ENGLISH_EN: GuideContent = {
     { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
     { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/english-words-for-kids', label: 'English words for kids: first words by letter and theme' },
+    { path: '/parent-child-english-phrases', label: 'Daily English phrases for parents and kids' },
     { path: '/stories', label: 'English stories' },
   ],
   updatedLabel: 'Last updated: December 9, 2026',
@@ -332,6 +336,9 @@ export const TODDLER_ENGLISH_EN: GuideContent = {
     { path: '/kids-learn-english', label: 'How kids learn English at home' },
     { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
     { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
+    { path: '/english-for-age-6-plus', label: 'Starting English from scratch at age 6–7' },
+    { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
+    { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
     { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
     { path: '/words', label: 'Word videos' },
     { path: '/stories', label: 'English stories' },
@@ -633,11 +640,12 @@ export const CHILDREN_ENGLISH_LEARNING_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
-    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
+    { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero and week one' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
-    { path: '/kids-learn-english', label: 'How kids learn English at home' },
+    { path: '/kids-learn-english', label: 'How kids learn English at home: starter guide' },
+    { path: '/english-listening-for-kids', label: 'English listening for kids: daily 10–15 minute practice' },
     { path: '/english-for-age-4-5', label: 'English for 4–5 year olds: letters and words together' },
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
@@ -777,7 +785,9 @@ export const CHILDREN_ENGLISH_ENLIGHTENMENT_EN: GuideContent = {
     { path: '/printable-worksheets', label: 'Free printable alphabet tracing worksheets' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
-    { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
+    { path: '/children-english-learning', label: 'Children English learning: stages and free resource criteria' },
+    { path: '/english-listening-for-kids', label: 'English listening for kids: listen first, then speak' },
+    { path: '/stories', label: 'Short English stories for kids' },
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
     { path: '/kids-learn-english', label: 'How kids learn English at home' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
@@ -797,7 +807,7 @@ export const CHILDREN_ENGLISH_TEXTBOOKS_EN: GuideContent = {
   eyebrow: 'Children English textbooks · Buying guide',
   h1: 'Children English Textbooks: Choose the Type Before the Brand',
   summary:
-    'Short answer: choose children English materials by type first, brand second. Ages 2 to 3 need only picture books and songs. Ages 4 to 6 run on graded readers plus a phonics program, with flashcards as a game aid and workbooks last. Free resources cover the early stage; before buying, make sure your child will actually use it daily — an unused textbook teaches nothing.',
+    'Short answer: choose children English textbooks and materials by type first, brand second. Ages 2 to 3 need only picture books and songs. Ages 4 to 6 run on graded readers plus a phonics program, with flashcards as a game aid and workbooks last. Free resources cover the early stage; before buying, make sure your child will actually use it daily — an unused textbook teaches nothing.',
   sections: [
     {
       heading: 'The five types of children English materials',
@@ -915,6 +925,9 @@ export const CHILDREN_ENGLISH_TEXTBOOKS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/graded-readers-comparison', label: 'Graded readers compared: ORT, Raz-Kids, Heinemann, Red Rocket' },
+    { path: '/english-learning-tools-comparison', label: 'Websites, apps, reading pens or online classes compared' },
+    { path: '/enwords-vs-other-platforms', label: 'EnWords vs Super Simple Songs, Starfall and paid apps' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/children-english-cartoons', label: 'Children English cartoons: choosing and watching well' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
@@ -939,7 +952,7 @@ export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
   eyebrow: 'Children English cartoons · Choosing and watching',
   h1: 'Children English Cartoons: Choosing and Watching Well',
   summary:
-    'Short answer: English cartoons are excellent listening input, but results depend on the choice and the watching. Pick slow speech, repeated lines and pictures that match the words. Ages 2 to 3 suit songs and word shorts; ages 4 to 6 can follow simple story cartoons. Ten to fifteen minutes, watched together with pointing and naming, then replayed in a game, beats long solo viewing every time.',
+    'Short answer: children English cartoons are excellent listening input, but results depend on the choice and the watching. Pick slow speech, repeated lines and pictures that match the words. Ages 2 to 3 suit songs and word shorts; ages 4 to 6 can follow simple story cartoons. Ten to fifteen minutes, watched together with pointing and naming, then replayed in a game, beats long solo viewing every time.',
   sections: [
     {
       heading: 'What makes a cartoon good for learning English?',
@@ -1055,6 +1068,8 @@ export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/parents/english-cartoon-subtitles-for-kids', label: 'Should kids watch English cartoons with subtitles?' },
+    { path: '/english-listening-for-kids', label: 'English listening for kids: ages 2–6 practice' },
     { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them' },
     { path: '/children-english-enlightenment', label: 'Children English enlightenment: starting from zero' },
     { path: '/children-english-textbooks', label: 'Children English textbooks: types compared, free alternatives' },
@@ -1064,6 +1079,8 @@ export const CHILDREN_ENGLISH_CARTOONS_EN: GuideContent = {
     { path: '/game', label: 'Word games: listen and tap' },
     { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/english-words-for-kids', label: 'English words for kids: first words by letter and theme' },
+    { path: '/parent-child-english-phrases', label: 'Daily English phrases for parents and kids' },
     { path: '/stories', label: 'English stories' },
     { path: '/parents', label: 'Parent guides' },
   ],
@@ -1189,6 +1206,9 @@ export const AGE_GUIDE_EN: GuideContent = {
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
     { path: '/children-english-learning', label: 'Children English learning: stages and free resources' },
     { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
+    { path: '/english-for-age-6-plus', label: 'Starting English from scratch at age 6–7' },
+    { path: '/toddler-english', label: 'Toddler English for ages 2 to 3' },
+    { path: '/preschool-english', label: 'Preschool English for ages 4 to 6' },
     { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
   ],
   updatedLabel: 'Last updated: December 12, 2026',
@@ -1299,6 +1319,8 @@ export const FREE_RESOURCES_EN: GuideContent = {
     { path: '/stories', label: 'English stories' },
     { path: '/age-guide', label: 'English by age: ages 2 to 6' },
     { path: '/kids-english-learning-methods', label: 'Kids English learning methods that work at home' },
+    { path: '/english-learning-tools-comparison', label: 'Websites, apps, reading pens or online classes compared' },
+    { path: '/enwords-vs-other-platforms', label: 'EnWords vs Super Simple Songs, Starfall and paid apps' },
     { path: '/parents', label: 'Parent guides' },
     { path: '/first-300-english-words', label: 'First 300 English words for kids, by theme' },
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
@@ -1439,9 +1461,9 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   },
   breadcrumbName: 'Phonics for kids',
   eyebrow: 'Phonics for kids · Letter sounds',
-  h1: 'What is phonics? When to start and how to practise letter sounds',
+  h1: 'Phonics for Kids: What It Is, When to Start and Letter Sounds',
   summary:
-    'Short answer: phonics teaches the link between letters and sounds, so children can read a word by blending its sounds — c-a-t becomes cat. Most children start around age 4, after plenty of listening: first each letter most common sound, then letter names, then blending simple words. Ten minutes a day with letter pages and word videos is enough to begin; no textbook needed.',
+    'Short answer: phonics for kids teaches the link between letters and sounds so children aged 4 to 6 can read a word by blending its sounds — c-a-t becomes cat. Most children start around age 4, after plenty of listening: first each letter\'s most common sound, then letter names, then blending simple words. Ten minutes a day with letter pages and word videos is enough to begin; no textbook needed.',
   sections: [
     {
       heading: 'What does phonics actually teach?',
@@ -1520,9 +1542,9 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   faqHeading: 'Frequently asked questions',
   faq: [
     {
-      question: 'What is phonics in one sentence?',
+      question: 'What is phonics for kids in one sentence?',
       answer:
-        'Phonics teaches the link between letters and sounds so children can read words by blending sounds, like c-a-t becoming cat.',
+        'Phonics for kids teaches the link between letters and sounds so children can read words by blending sounds, like c-a-t becoming cat.',
     },
     {
       question: 'What age should kids start phonics?',

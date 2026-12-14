@@ -44,6 +44,10 @@ export const zh = {
     learnParents: '家长指南',
     learnPreschool: '早教英语',
     learnKidsEnglish: '小孩学英文',
+    learnChildrenLearning: '儿童英语学习',
+    learnChildrenEnlightenment: '儿童英语启蒙',
+    learnTextbooks: '儿童英文教材',
+    learnCartoons: '儿童英文动画',
     learnMethods: '小孩学英文方法',
     learnAgeGuide: '分龄指南（2–6岁）',
     learnFlashcards: '免费打印闪卡',
@@ -148,10 +152,10 @@ export const zh = {
   home: {
     hero: {
       chip: '2–6 岁 · 全免费 · 无广告 · 免注册',
-      titleStart: '免费 ',
+      titleStart: '小孩学英文：免费 ',
       titleHighlight: 'ABC 英语视频',
-      titleEnd: '，陪孩子从第一个字母开始',
-      lead: '每个视频只教一个字母、一个单词和一个小故事，时长短、节奏慢，适合 2–6 岁孩子在家跟着学。中文讲解，英文内容，为在家陪孩子学英语的家庭而设计。',
+      titleEnd: '，从第一个字母开始',
+      lead: '适合 2–6 岁小孩学英文的免费 ABC 启蒙站：每个视频只教一个字母、一个单词和一个小故事，时长短、节奏慢，中文讲解、英文内容，无广告、免注册即可在家开启儿童英语启蒙。',
       primaryCta: '从字母 A 开始学习',
       secondaryCta: '浏览 A–Z 全部字母',
       trust: ['全免费', '无广告', '免注册免登录', '中文讲解 · 英文内容', '几百支视频，还在不断增加'],
@@ -184,11 +188,12 @@ export const zh = {
       title: '小孩学英文，家长先学会怎么陪',
       description: '从零基础到日常习惯，我们会陆续整理适合全球家庭的英语启蒙指南。',
       cta: '前往家长指南',
-      moreTitle: '按年龄、教材与动画继续看',
+      moreTitle: '按年龄、拼读、教材与动画继续看',
       moreLabels: [
         '3–4 岁学英文方法',
         '4–5 岁学英文方法',
         '5–6 岁学英文方法',
+        '儿童自然拼读',
         '家长常见问题',
         '儿童英文 300 词清单',
         '儿童英语学习指南',
@@ -205,8 +210,35 @@ export const zh = {
           description: '短时间、高频率的家庭英语习惯，比一次学很久更容易长久。',
         },
         {
-          title: '中文环境里的英语启蒙',
-          description: '在中文环境里，如何平衡中英文输入。',
+          title: '儿童英语启蒙：0 基础从哪里开始',
+          description: '2–6 岁启蒙顺序、中文环境里的双语平衡与第一周做法。',
+        },
+      ],
+    },
+    faq: {
+      eyebrow: '常见问题 · 小孩学英文',
+      title: '小孩学英文与 EnWords 常见问题',
+      description: '给 2–6 岁零基础家庭的简短回答，先了解再按年龄和指南开始。',
+      items: [
+        {
+          question: '小孩几岁可以在 EnWords 开始学英文？',
+          answer:
+            'EnWords 面向 2–6 岁零基础启蒙阶段的孩子：2–3 岁以儿歌、听音和看图认词为主，4–6 岁逐步加入字母发音、自然拼读和简单句。',
+        },
+        {
+          question: '小孩学英文在家每天怎么开始？',
+          answer:
+            '建议每天固定 10 到 15 分钟，先从字母页和一支单词短视频开始，看完搭配短篇故事或听音小游戏复现同一批词，重复比赶进度有效。',
+        },
+        {
+          question: 'EnWords 全站免费吗？需要注册或看广告吗？',
+          answer:
+            '全免费、无广告、免注册免登录。站内视频、单词表、小游戏、可打印闪卡与描红、故事和家长指南都可以直接打开使用。',
+        },
+        {
+          question: '站内有多少单词视频？和指南怎么配合？',
+          answer:
+            '站内已有几百支 A–Z 字母与单词短视频，数量还在不断增加；家长可以先看分龄与启蒙指南确定节奏，再按字母或主题选视频和游戏陪学。',
         },
       ],
     },
@@ -313,6 +345,7 @@ export const zh = {
       groups: {
         startHere: '从这里开始',
         byAge: '按年龄',
+        topicsAndTools: '核心专题、免费资源与工具对比',
         questions: '家长常问',
         watchTogether: '和孩子一起看',
       },

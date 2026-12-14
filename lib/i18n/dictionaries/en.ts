@@ -46,6 +46,10 @@ export const en: Dictionary = {
     learnParents: 'Parent guides',
     learnPreschool: 'Early English',
     learnKidsEnglish: 'Kids learn English',
+    learnChildrenLearning: 'Children English learning',
+    learnChildrenEnlightenment: 'Children English enlightenment',
+    learnTextbooks: 'Children English textbooks',
+    learnCartoons: 'Children English cartoons',
     learnMethods: 'Kids English learning methods',
     learnAgeGuide: 'Age guide (ages 2–6)',
     learnFlashcards: 'Free printable flashcards',
@@ -74,9 +78,9 @@ export const en: Dictionary = {
   meta: {
     keywords: ['kids learn English', 'kids English', 'ABC letters', 'early English', 'English for toddlers', 'ABC videos'],
     home: {
-      title: 'Kids Learn English: Free A–Z Alphabet Videos | EnWords',
+      title: 'English for Kids: Free A–Z Alphabet Videos | EnWords',
       description:
-        'Kids learn English with free ABC videos for ages 2 to 6. Each video teaches one letter, one word and one short story, with parent guides for learning English at home.',
+        'Free English for kids aged 2 to 6: hundreds of ABC alphabet videos (still growing), each teaching one letter, one word and one short story for learning at home.',
     },
     letters: {
       title: 'A–Z Alphabet Videos for Kids Learning English',
@@ -153,9 +157,9 @@ export const en: Dictionary = {
     hero: {
       chip: 'Ages 2–6 · Free · No ads · No sign-up',
       titleStart: 'Free ',
-      titleHighlight: 'ABC English videos',
-      titleEnd: ' to start your child with the very first letter',
-      lead: 'Each short video teaches one letter, one word and one tiny story. Easy to repeat at home, designed for ages 2 to 6, and simple enough for parents to join in.',
+      titleHighlight: 'English for kids',
+      titleEnd: ': ABC videos to start with the very first letter',
+      lead: 'Free English for kids aged 2 to 6 with no ads and no sign-up: each short ABC video teaches one letter, one word and one tiny story, easy for parents and children to repeat at home.',
       primaryCta: 'Start with the letter A',
       secondaryCta: 'Browse all letters',
       trust: ['Completely free', 'No ads', 'No sign-up or login', 'Simple, repeatable English', 'Hundreds of videos, still growing'],
@@ -189,16 +193,17 @@ export const en: Dictionary = {
       description:
         'From first letters to daily routines, we are putting together practical guides for families learning English at home.',
       cta: 'Go to parent guides',
-      moreTitle: 'More by age, textbooks and cartoons',
+      moreTitle: 'More by age, phonics, textbooks and cartoons',
       moreLabels: [
         'English for ages 3–4',
         'English for ages 4–5',
         'English for ages 5–6',
+        'Phonics for kids',
         'Parent FAQ',
         'First 300 English words',
         'Children English learning guide',
-        'How to choose English textbooks for kids',
-        'English cartoons for kids: how to choose',
+        'Children English textbooks: how to choose',
+        'Children English cartoons: how to choose',
       ],
       cards: [
         {
@@ -210,9 +215,36 @@ export const en: Dictionary = {
           description: 'Short, frequent routines work better than occasional long sessions.',
         },
         {
-          title: 'Growing English in a multilingual home',
+          title: 'Children English enlightenment from zero',
           description:
-            'Balancing English with Chinese or other languages in families around the world.',
+            'How ages 2–6 start listening, recognizing words and balancing English at home.',
+        },
+      ],
+    },
+    faq: {
+      eyebrow: 'FAQ · English for kids',
+      title: 'Common questions about English for kids on EnWords',
+      description: 'Quick answers for parents starting English at home with children aged 2 to 6.',
+      items: [
+        {
+          question: 'What age is EnWords English for kids designed for?',
+          answer:
+            'EnWords is built for children aged 2 to 6 at the zero-base early stage: ages 2 to 3 focus on listening, songs and picture words, while ages 4 to 6 add letter sounds, phonics and simple sentences.',
+        },
+        {
+          question: 'How do kids learn English at home with EnWords?',
+          answer:
+            'Start with one A–Z letter page and watch one short word video together, then repeat the word in a short story or listen-and-tap game for 10 to 15 minutes a day.',
+        },
+        {
+          question: 'Is EnWords free? Are there any ads or sign-ups?',
+          answer:
+            'Yes, everything on EnWords is free, with no ads, no sign-up and no login. All videos, word lists, word games, printable flashcards and parent guides open directly.',
+        },
+        {
+          question: 'How many ABC word videos are there and how do guides fit in?',
+          answer:
+            'EnWords has hundreds of short A–Z letter and word videos and keeps adding more. Each video pairs with word lists, games, short stories and age-by-age parent guides.',
         },
       ],
     },
@@ -322,6 +354,7 @@ export const en: Dictionary = {
       groups: {
         startHere: 'Start here',
         byAge: 'By age',
+        topicsAndTools: 'Topics, free resources and comparisons',
         questions: 'Common parent questions',
         watchTogether: 'Watch and read together',
       },

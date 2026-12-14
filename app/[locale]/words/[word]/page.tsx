@@ -408,6 +408,16 @@ export default async function WordPage({ params }: WordPageProps) {
               {locale === 'en' ? 'All word games' : t('全部单词小游戏')}
             </Link>
           </li>
+          <li>
+            <Link href={localePath(locale, '/phonics-for-kids')} className={chipClass}>
+              {locale === 'en' ? 'Phonics for kids' : locale === 'zh-hant' ? '兒童自然拼讀' : '儿童自然拼读'}
+            </Link>
+          </li>
+          <li>
+            <Link href={localePath(locale, '/kids-learn-english')} className={chipClass}>
+              {locale === 'en' ? 'Kids learn English at home' : locale === 'zh-hant' ? '小孩學英文入門指南' : '小孩学英文入门指南'}
+            </Link>
+          </li>
         </ul>
         {siblingWords.length > 0 ? (
           <>

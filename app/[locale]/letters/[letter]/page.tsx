@@ -199,6 +199,14 @@ export default async function LetterPage({ params }: LetterPageProps) {
           ))}
           <li>
             <Link
+              href={localePath(locale, '/phonics-for-kids')}
+              className="inline-block rounded-full border border-border px-5 py-2.5 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              {locale === 'en' ? 'Phonics for kids' : locale === 'zh-hant' ? '兒童自然拼讀入門' : '儿童自然拼读入门'}
+            </Link>
+          </li>
+          <li>
+            <Link
               href={
                 locale === 'zh'
                   ? localePath(locale, '/parents/teach-english-words')

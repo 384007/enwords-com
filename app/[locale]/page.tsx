@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { FeaturedWordsSection } from '@/components/home/featured-words-section'
 import { HeroSection } from '@/components/home/hero-section'
+import { HomeFaqSection } from '@/components/home/faq-section'
 import { LettersSection } from '@/components/home/letters-section'
 import { ParentGuideSection } from '@/components/home/parent-guide-section'
 import { PreschoolSection } from '@/components/home/preschool-section'
@@ -40,6 +41,7 @@ export default async function HomePage({ params }: HomePageProps) {
           name: dict.meta.home.title,
           description: dict.meta.home.description,
           crumbs: [{ name: dict.nav.home, path: localePath(locale) }],
+          faq: [...dict.home.faq.items],
           learningResourceType: 'LearningResource',
         })}
       />
@@ -49,6 +51,7 @@ export default async function HomePage({ params }: HomePageProps) {
       <StoriesSection locale={locale} dict={dict} />
       <ParentGuideSection locale={locale} dict={dict} />
       <PreschoolSection locale={locale} dict={dict} />
+      <HomeFaqSection dict={dict} />
     </>
   )
 }

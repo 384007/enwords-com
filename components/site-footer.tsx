@@ -39,6 +39,10 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/parents'), label: footer.learnParents },
     { href: earlyEnglishPath(locale), label: footer.learnPreschool },
     { href: localePath(locale, '/kids-learn-english'), label: footer.learnKidsEnglish },
+    { href: localePath(locale, '/children-english-learning'), label: footer.learnChildrenLearning },
+    { href: localePath(locale, '/children-english-enlightenment'), label: footer.learnChildrenEnlightenment },
+    { href: localePath(locale, '/children-english-textbooks'), label: footer.learnTextbooks },
+    { href: localePath(locale, '/children-english-cartoons'), label: footer.learnCartoons },
     { href: localePath(locale, '/kids-english-learning-methods'), label: footer.learnMethods },
     { href: localePath(locale, '/age-guide'), label: footer.learnAgeGuide },
     { href: localePath(locale, '/printable-flashcards'), label: footer.learnFlashcards },
@@ -59,9 +63,10 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/parent-child-english-phrases'), label: footer.learnParentPhrases },
     { href: localePath(locale, '/english-for-age-6-plus'), label: footer.learnAge6Plus },
     { href: localePath(locale, '/enwords-vs-other-platforms'), label: footer.learnEnwordsComparison },
-    // Learn-Chinese hub pages exist in English only.
+    // Learn-Chinese & English-words hub pages exist in English only.
     ...(locale === 'en'
       ? [
+          { href: localePath(locale, '/english-words-for-kids'), label: 'English words for kids' },
           { href: localePath(locale, '/kids-learn-chinese'), label: 'Kids learn Chinese' },
           { href: localePath(locale, '/chinese-words-for-kids'), label: 'Chinese words for kids' },
           { href: localePath(locale, '/pinyin-for-kids'), label: 'Pinyin for kids' },
