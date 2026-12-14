@@ -121,6 +121,13 @@ const nextConfig = {
       { source: '/zh/phonemes/:path*', destination: '/zh/phonics-for-kids', permanent: true },
       { source: '/zh-hant/phonemes', destination: '/zh-hant/phonics-for-kids', permanent: true },
       { source: '/zh-hant/phonemes/:path*', destination: '/zh-hant/phonics-for-kids', permanent: true },
+      // Root IPA paths (/ˈskut/, /ˈsæks/, ... — all 21 URLs in the Search
+      // Console 404 report 2026-12-14) crawled from an earlier version;
+      // land any stress-marked IPA slug on the phonics guide.
+      { source: '/:ipa(ˈ[^/]*)', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/en/:ipa(ˈ[^/]*)', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/zh/:ipa(ˈ[^/]*)', destination: '/zh/phonics-for-kids', permanent: true },
+      { source: '/zh-hant/:ipa(ˈ[^/]*)', destination: '/zh-hant/phonics-for-kids', permanent: true },
       { source: '/videos', destination: '/en/videos', permanent: true },
       { source: '/videos/:path*', destination: '/en/videos/:path*', permanent: true },
       { source: '/parents/teach-english-words', destination: '/zh/parents/teach-english-words', permanent: true },
