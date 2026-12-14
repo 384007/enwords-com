@@ -1601,6 +1601,22 @@ export const SIGHT_WORDS_EN: GuideContent = {
       ],
     },
     {
+      heading: 'The 40 sight words with example sentences',
+      paragraphs: [
+        'Read the sentence first, then cover it and read the word alone, then hunt for the word inside a story. A word counts as learned when a child reads it in a sentence and points to the right picture.',
+      ],
+      bullets: [
+        'Group 1: the — I see the cat. and — You and I. I — I can run. you — I see you. is — It is big.',
+        'Group 1 continued: in — It is in the box. it — It is red. on — The cat is on the mat. we — We can play. my — My ball is blue.',
+        'Group 2: see — I see a dog. look — Look at me. go — Let us go. can — We can jump. play — We play here.',
+        'Group 2 continued: run — I can run fast. jump — Jump up. come — Come here. like — I like apples. want — I want water.',
+        'Group 3: here — Come here. there — It is over there. this — This is my ball. that — That is big. up — Look up.',
+        'Group 3 continued: down — Sit down. out — Go out. over — The ball is over the box. under — The cat is under the chair. where — Where is my ball?',
+        'Group 4: big — It is big. little — A little cat. red — My ball is red. blue — The sky is blue. good — Good job.',
+        'Group 4 continued: happy — I am happy. hot — It is hot today. cold — The water is cold. fast — Run fast. slow — Go slow.',
+      ],
+    },
+    {
       heading: 'How to practise: inside sentences, not bare lists',
       bullets: [
         'Flashcard recognition: big cards, read on sight within about 3 seconds to count as known.',
@@ -1661,6 +1677,11 @@ export const SIGHT_WORDS_EN: GuideContent = {
       question: 'Do we need a special sight words textbook?',
       answer:
         'No. Handwritten cards plus free EnWords stories, word videos and printable flashcards for sentence building, 10 minutes a day, are enough at this stage.',
+    },
+    {
+      question: 'How should we use the 40 example sentences?',
+      answer:
+        'Work group by group: read each sentence aloud, cover it and read the word alone, then find the word inside a story. Move on only when all ten words are read inside sentences.',
     },
   ],
   relatedHeading: 'Keep reading',

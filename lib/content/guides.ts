@@ -1653,6 +1653,22 @@ export const SIGHT_WORDS_GUIDE: GuideContent = {
       ],
     },
     {
+      heading: '40 个高频词释义与例句（逐组照着读）',
+      paragraphs: [
+        '下面每个词给中文意思和一句最短例句。练的时候先读例句，再遮住例句只认词，最后在故事里找这个词；意思不用背中文翻译，能在句子里读出并指对图就算过关。',
+      ],
+      bullets: [
+        '第一组：the（这/那）I see the cat. 我看见那只猫。and（和）You and I. 你和我。I（我）I can run. 我会跑。you（你）I see you. 我看见你。is（是）It is big. 它很大。',
+        '第一组续：in（在……里）It is in the box. 它在盒子里。it（它）It is red. 它是红色的。on（在……上）The cat is on the mat. 猫在垫子上。we（我们）We can play. 我们可以玩。my（我的）My ball is blue. 我的球是蓝色的。',
+        '第二组：see（看见）I see a dog. 我看见一只狗。look（看）Look at me. 看着我。go（去/走）Let us go. 我们走吧。can（能/会）We can jump. 我们会跳。play（玩）We play here. 我们在这里玩。',
+        '第二组续：run（跑）I can run fast. 我跑得快。jump（跳）Jump up. 跳起来。come（来）Come here. 过来这里。like（喜欢）I like apples. 我喜欢苹果。want（想要）I want water. 我想喝水。',
+        '第三组：here（这里）Come here. 过来这里。there（那里）It is over there. 它在那边。this（这个）This is my ball. 这是我的球。that（那个）That is big. 那个很大。up（上/起来）Look up. 向上看。',
+        '第三组续：down（下）Sit down. 坐下。out（出来/外面）Go out. 出去。over（在……上方）The ball is over the box. 球在盒子上方。under（在……下面）The cat is under the chair. 猫在椅子下面。where（哪里）Where is my ball? 我的球在哪里？',
+        '第四组：big（大的）It is big. 它很大。little（小的）A little cat. 一只小猫。red（红色的）My ball is red. 我的球是红色的。blue（蓝色的）The sky is blue. 天空是蓝色的。good（好的）Good job. 做得好。',
+        '第四组续：happy（开心的）I am happy. 我很开心。hot（热的）It is hot today. 今天很热。cold（冷的/凉的）The water is cold. 水是凉的。fast（快的）Run fast. 跑快点。slow（慢的）Go slow. 慢一点。',
+      ],
+    },
+    {
       heading: '怎么练？放进短句，不要孤立背',
       bullets: [
         '闪卡认读：把词写在大卡片上（或打印闪卡背面写），看一眼读出来，3 秒内读出算认熟。',
@@ -1713,6 +1729,11 @@ export const SIGHT_WORDS_GUIDE: GuideContent = {
       question: '认高频词需要买专门教材吗？',
       answer:
         '不用。把词写在卡片上，配合 EnWords 免费故事、单词视频和可打印闪卡拼短句，每天 10 分钟就够了。',
+    },
+    {
+      question: '40 个高频词例句怎么用？',
+      answer:
+        '按四组逐组读本页例句：先整句读，再遮住例句只认词，最后去故事里找这个词。一组 10 个能在句子里读出再进下一组，不用背中文翻译。',
     },
   ],
   relatedHeading: '继续阅读',
