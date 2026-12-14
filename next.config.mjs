@@ -128,6 +128,12 @@ const nextConfig = {
       { source: '/en/:ipa(ˈ[^/]*)', destination: '/en/phonics-for-kids', permanent: true },
       { source: '/zh/:ipa(ˈ[^/]*)', destination: '/zh/phonics-for-kids', permanent: true },
       { source: '/zh-hant/:ipa(ˈ[^/]*)', destination: '/zh-hant/phonics-for-kids', permanent: true },
+      // Same slugs percent-encoded (ˈ = %CB%88): routing matches the
+      // encoded pathname, so the literal-ˈ rules above never fire live.
+      { source: '/:ipa(%CB%88[^/]*)', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/en/:ipa(%CB%88[^/]*)', destination: '/en/phonics-for-kids', permanent: true },
+      { source: '/zh/:ipa(%CB%88[^/]*)', destination: '/zh/phonics-for-kids', permanent: true },
+      { source: '/zh-hant/:ipa(%CB%88[^/]*)', destination: '/zh-hant/phonics-for-kids', permanent: true },
       { source: '/videos', destination: '/en/videos', permanent: true },
       { source: '/videos/:path*', destination: '/en/videos/:path*', permanent: true },
       { source: '/parents/teach-english-words', destination: '/zh/parents/teach-english-words', permanent: true },
