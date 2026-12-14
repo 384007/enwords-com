@@ -34,12 +34,20 @@ export function ParentGuideSection({ locale, dict }: ParentGuideSectionProps) {
   return (
     <section aria-labelledby="parent-guide-title" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
-        <SectionHeading
-          id="parent-guide-title"
-          eyebrow={parentGuides.eyebrow}
-          title={parentGuides.title}
-          description={parentGuides.description}
-        />
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <SectionHeading
+            id="parent-guide-title"
+            eyebrow={parentGuides.eyebrow}
+            title={parentGuides.title}
+            description={parentGuides.description}
+          />
+          <Link
+            href={localePath(locale, '/parents')}
+            className="rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            {parentGuides.cta}
+          </Link>
+        </div>
 
         <ul className="mt-12 grid gap-5 md:grid-cols-3">
           {parentGuides.cards.map((card, index) => {

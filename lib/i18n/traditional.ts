@@ -42,13 +42,37 @@ const TAIWAN_PHRASE_REPLACEMENTS: readonly [RegExp, string][] = [
   [/併為/g, '並為'],
   [/併購買/g, '並購買'],
   [/(別|不是|貪多|還是)隻/g, '$1只'],
+  // Empirical OpenCC over-corrections & idempotency fixes (2026-12-15):
+  // - 头发+出/音/光 (e.g. 石头发出, 木头发出, 开头发音, 长长发光) mis-parsed as hair 髮
+  // - 2nd-pass OpenCC phrase re-matches on Traditional text (適合家, 低級別, 雙詞組合, 發光盤子)
+  [/髮(出|音|光)/g, '發$1'],
+  [/適閤家/g, '適合家'],
+  [/低階別/g, '低級別'],
+  [/雙片語合/g, '雙詞組合'],
+  [/發光碟子/g, '發光盤子'],
 ]
 
+const MAX_CACHE_SIZE = 10_000
+const conversionCache = new Map<string, string>()
+const convertedOutputs = new Set<string>()
+
 export function toTraditional(text: string) {
+  if (!text) return text
+  if (convertedOutputs.has(text)) return text
+  const cached = conversionCache.get(text)
+  if (cached !== undefined) return cached
+
   let result = simplifiedToTaiwan(text)
   for (const [pattern, replacement] of TAIWAN_PHRASE_REPLACEMENTS) {
     result = result.replace(pattern, replacement)
   }
+
+  if (conversionCache.size >= MAX_CACHE_SIZE) {
+    conversionCache.clear()
+    convertedOutputs.clear()
+  }
+  conversionCache.set(text, result)
+  convertedOutputs.add(result)
   return result
 }
 

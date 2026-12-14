@@ -186,7 +186,7 @@ export const zh = {
     parentGuides: {
       eyebrow: '家长指南 · 小孩学英文',
       title: '小孩学英文，家长先学会怎么陪',
-      description: '从零基础到日常习惯，我们会陆续整理适合全球家庭的英语启蒙指南。',
+      description: '从零基础到日常习惯，已整理好分龄方法、常见问题与免费英语启蒙指南，适合全球家庭直接陪学。',
       cta: '前往家长指南',
       moreTitle: '按年龄、拼读、教材与动画继续看',
       moreLabels: [
