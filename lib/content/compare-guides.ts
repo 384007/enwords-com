@@ -484,6 +484,7 @@ export const AGE_6_PLUS_GUIDE: GuideContent = {
     { path: '/sight-words-for-kids', label: '常见高频词 Sight Words 入门' },
     { path: '/children-english-textbooks', label: '儿童英语教材与分级读物选择' },
     { path: '/game', label: '免费儿童英文单词小游戏（2–6 岁）' },
+    { path: '/parents/prepare-primary-1-english-singapore', label: '新加坡升小一英文怎么准备？' },
     { path: '/faq', label: '家长常见问题解答' },
   ],
   updatedLabel: '更新于 2026 年 12 月 13 日',

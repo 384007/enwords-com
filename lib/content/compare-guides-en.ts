@@ -484,6 +484,7 @@ export const AGE_6_PLUS_EN: GuideContent = {
     { path: '/sight-words-for-kids', label: 'Sight words for kids: starter guide' },
     { path: '/children-english-textbooks', label: 'Choosing kids English textbooks and readers' },
     { path: '/game', label: 'Free English word games for kids (ages 2 to 6)' },
+    { path: '/parents/prepare-primary-1-english-singapore', label: 'Preparing for Primary 1 English in Singapore' },
     { path: '/faq', label: 'Parent FAQ' },
   ],
   updatedLabel: 'Updated December 13, 2026',

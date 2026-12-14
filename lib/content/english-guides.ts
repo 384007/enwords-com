@@ -2010,6 +2010,7 @@ export const AGE_5_6_EN: GuideContent = {
     { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
     { path: '/stories', label: 'English stories to echo-read' },
     { path: '/game', label: 'Word games' },
+    { path: '/parents/prepare-primary-1-english-singapore', label: 'Preparing for Primary 1 English in Singapore' },
     { path: '/parents', label: 'Guides for parents' },
   ],
   updatedLabel: 'Last updated: December 13, 2026',

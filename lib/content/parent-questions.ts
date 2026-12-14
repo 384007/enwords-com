@@ -1130,6 +1130,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/parents/parent-english-not-perfect', label: 'Do I need perfect English?' },
           { path: '/kids-learn-english', label: 'How kids learn English at home' },
           { path: '/parents/child-refuses-to-speak-english', label: 'My child refuses to speak English' },
+          { path: '/parents/prepare-primary-1-english-singapore', label: 'Preparing for Primary 1 English in Singapore' },
           { path: '/faq', label: 'Parent FAQ: when to start, how long, which materials' },
           { path: '/english-for-age-3-4', label: 'English for 3–4 year olds: a 10-minute daily routine' },
         ],
@@ -1200,6 +1201,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
           { path: '/parents/parent-english-not-perfect', label: '家长英文不好，还能教吗？' },
           { path: '/kids-learn-english', label: '小孩学英文入门指南' },
           { path: '/parents/child-refuses-to-speak-english', label: '孩子不肯说英文怎么办' },
+          { path: '/parents/prepare-primary-1-english-singapore', label: '新加坡升小一英文怎么准备？' },
           { path: '/faq', label: '家长常见问题：几岁开始、每天多久、选什么教材' },
           { path: '/english-for-age-3-4', label: '3–4 岁小孩学英文方法：每天 10 分钟' },
         ],
@@ -1365,7 +1367,7 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
         breadcrumbName: 'Preparing for Primary 1',
         h1: 'How can I prepare my child for Primary 1 English in Singapore?',
         summary:
-          'Focus on listening to instructions, speaking confidence, letter sounds and a reading habit. Primary 1 English is taught through the school curriculum, so the goal at home is readiness and interest rather than early formal lessons.',
+          'Preparing for Primary 1 English in Singapore starts with listening to classroom instructions, speaking confidence, steady letter sounds and a daily reading habit. Primary 1 English is taught through the school curriculum, so the goal at home for ages 2–6 is readiness and interest rather than heavy early drilling.',
         sections: [
           {
             heading: 'What helps most before Primary 1',
@@ -1374,6 +1376,30 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               'Speaking in full sentences about daily life.',
               'Knowing common letter sounds and some high-frequency words.',
               'Enjoying books and being willing to read aloud.',
+            ],
+          },
+          {
+            heading: 'Four practical skills before Primary 1 and sample classroom instructions',
+            paragraphs: [
+              'Within the ages 2–6 window—especially in the year before Primary 1—turning broad readiness goals into concrete daily moments makes school entry feel familiar without turning home into a test-prep room.',
+            ],
+            bullets: [
+              '1. Following classroom instructions: turn common phrases into short action games at home, such as “Take out your book”, “Line up quietly”, “Put up your hand”, “Sit in a circle” and “Pack your bag”.',
+              '2. Speaking in short complete sentences: encourage simple everyday answers like “I want water, please.” or “My bag is blue.” instead of single words alone.',
+              '3. Letter sounds and early decoding: steady the common sounds of the 26 letters, blend simple CVC words like cat and dog, and recognise high-frequency sight words such as the, and, you and see.',
+              '4. Daily shared reading: sit together with a short picture story, point to illustrations and invite your child to finish repeated lines aloud.',
+            ],
+          },
+          {
+            heading: 'A gentle K2 second-half weekly rhythm (no placement or assessment guarantees)',
+            paragraphs: [
+              'During the second half of K2, 10 to 15 relaxed minutes four or five days a week is plenty for beginners. Home practice aims to build listening familiarity and speaking comfort before Primary 1, and does not promise school placement or assessment outcomes.',
+            ],
+            bullets: [
+              'Monday & Wednesday (classroom prompts + word videos): spend 5 minutes acting out 2–3 classroom instructions, then watch 1–2 free EnWords A–Z word videos and reinforce them with a listen-and-tap game.',
+              'Tuesday & Thursday (letter sounds + simple blending): spend 10 minutes reviewing tricky letter sounds, blending 3–5 simple CVC words and reading high-frequency sight words inside short sentences.',
+              'Friday (full-sentence speaking + echo-reading): share one short EnWords story, echo-reading lines together and chatting warmly about the pictures in your home language.',
+              'Weekend (light review): replay favourite songs or stories with no new words and no spelling drills; families who mainly speak Chinese at home can keep everyday home conversation rich as usual.',
             ],
           },
           {
@@ -1416,6 +1442,16 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             answer:
               'Short, gentle review with A–Z sound videos and picture words a few times a week helps those last few sounds settle without turning home into a classroom.',
           },
+          {
+            question: 'Which classroom English instructions are helpful before Primary 1 in Singapore, and how can we practise?',
+            answer:
+              'Everyday instructions include “Take out your book”, “Put up your hand”, “Line up quietly”, “Open your book” and “Pack your bag”. Play a two-minute “I say, you act” game at home by demonstrating once and letting your child do the action rather than translating word by word.',
+          },
+          {
+            question: 'Is it too late to start preparing in K2 for Primary 1 English in Singapore?',
+            answer:
+              'No. Even starting in K2, 10–15 minutes a day of classroom listening games, letter sounds, simple CVC blending and shared short stories helps most children feel comfortable with Primary 1 routines. Every child moves at a different pace, so home readiness does not guarantee specific placement or assessment results.',
+          },
         ],
         related: [
           { path: '/parents/letter-names-or-sounds-first', label: 'Letter names or letter sounds first?' },
@@ -1430,13 +1466,13 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
     ),
     zh: buildGuide(
       {
-        title: '孩子升小一前，英文怎么准备？',
+        title: '新加坡升小一英文怎么准备？K2 衔接重点与免费在家方法',
         description:
-          '新加坡孩子升小一前最有帮助的准备：听懂指令、敢于开口、认识字母发音，以及养成阅读习惯。',
-        breadcrumbName: '升小一前的英文准备',
-        h1: '新加坡孩子升小一前，英文应该怎么准备？',
+          '新加坡孩子升小一前最有帮助的准备：听懂课堂英文指令、敢于开口、稳住字母发音与简单拼读，以及 K2 下半年每周衔接节奏与免费在家练习方法。',
+        breadcrumbName: '新加坡升小一英文怎么准备',
+        h1: '新加坡升小一英文怎么准备？家长衔接重点',
         summary:
-          '重点放在听懂英文指令、愿意开口、认识字母发音和养成阅读习惯。小一的英文课通过学校课程教授，所以在家里的目标是准备好、有兴趣，而不是提前上大量正式课。',
+          '新加坡升小一英文怎么准备？重点在 2–6 岁打好四项基础：听懂英文课堂指令、敢用完整短句开口、稳住字母发音与简单拼读、养成每天共读习惯，而不是提前大量刷题。家长可免费搭配 EnWords 几百支还在增加的 A–Z 单词短视频、短故事与听音小游戏，每天 10–15 分钟轻松准备。',
         sections: [
           {
             heading: '小一前最有帮助的能力',
@@ -1445,6 +1481,30 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
               '能用完整的句子谈论日常生活。',
               '认识常见字母发音和一些高频词。',
               '喜欢看书，愿意大声朗读。',
+            ],
+          },
+          {
+            heading: '新加坡升小一（P1）前 4 项实用能力与课堂英文指令示例',
+            paragraphs: [
+              '在 2–6 岁学前阶段（尤其是升小一前一年），把目标拆成每天能做的小动作，孩子进课堂时会更从容，也不用把家里变成补习班。',
+            ],
+            bullets: [
+              '1. 听懂常见课堂英文指令：在家就能用动作游戏练 “Take out your book”（拿出书本）、“Line up quietly”（安静排队）、“Put up your hand”（举手）、“Sit in a circle”（围坐一圈）、“Pack your bag”（收拾书包）。',
+              '2. 用简单完整短句开口：鼓励孩子用完整短句回应日常需求，例如 “I want water, please.” 或 “My bag is blue.”，慢慢从单个单词过渡到短句。',
+              '3. 字母发音与简单拼读：稳住 26 个字母常见发音，能拼读 cat、dog 这类简单 CVC 单词，并认熟 the、and、you、see 等常见高频词。',
+              '4. 每天共读习惯：愿意和家长坐下来听一篇英文短故事，指着图接出关键词，把英文阅读当成轻松互动。',
+            ],
+          },
+          {
+            heading: 'K2 下半年每周衔接节奏（不承诺分班或评估结果）',
+            paragraphs: [
+              '大班（K2）下半年不用每天做套题，保持每天 10–15 分钟、每周 4–5 天的固定节奏即可。以下安排适合零基础或刚起步家庭在家巩固兴趣与课堂熟悉感，不承诺任何学校分班或入学评估结果。',
+            ],
+            bullets: [
+              '周一、周三（课堂指令 + 单词短视频）：用 5 分钟边做动作边听 2–3 句课堂英文指令，再看 1–2 支 EnWords 免费 A–Z 单词短视频并用听音小游戏巩固。',
+              '周二、周四（字母发音 + 简单拼读）：用 10 分钟复习容易混的字母音，拼 3–5 个常见 CVC 单词，并放进短句里认读高频词。',
+              '周五（短句开口 + 故事跟读）：共读一篇 EnWords 英文短故事，家长读一句、孩子跟一句，再用中文聊一聊画面里的内容。',
+              '周末（轻松复现）：重听本周最喜欢的儿歌或短故事，不加新词也不做听写考试；家里平时主要讲中文的家庭，继续保持丰富的中文交流即可。',
             ],
           },
           {
@@ -1486,6 +1546,16 @@ export const PARENT_QUESTIONS: ParentQuestion[] = [
             question: '孩子快六岁了还有几个字母音容易混怎么办？',
             answer:
               '挑混淆的那两三个字母，每周看几遍对应发音短视频并找身边例词指认，不用整套重新抄写或反复考。',
+          },
+          {
+            question: '新加坡升小一课堂常用哪些英文指令，在家怎么先练？',
+            answer:
+              '常用指令包括 Take out your book、Put up your hand、Line up quietly、Open your book、Pack your bag 等。在家可以把它们变成每天 2 分钟的“我说你做”小游戏，家长先示范动作再说英文，孩子做对就鼓励，比逐词背中文翻译记得更牢。',
+          },
+          {
+            question: '大班（K2）才开始准备新加坡升小一英文来得及吗？',
+            answer:
+              '来得及。K2 下半年每天固定 10–15 分钟练听懂指令、字母发音、简单 CVC 拼读和短故事共读，大多数孩子在入学前都能更熟悉课堂英文节奏；不过每个孩子起步与学校安排不同，家庭准备重在打好兴趣与听说基础，不保证具体分班或评估结果。',
           },
         ],
         related: [
