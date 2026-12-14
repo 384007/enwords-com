@@ -174,6 +174,7 @@ const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
   { label: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/morning-market-footprints-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 apple、fish、melon、box、kiwi、onion。' },
   { label: '放学后的幼儿园，教室里少了一样东西，窗边的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/kindergarten-classroom-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 cap、pen、glue、decal、ball、toy。' },
   { label: '公园草地上，野餐垫上少了一样东西，长椅边的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/park-picnic-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 mat、feather、fern、shrub、hare、snack。' },
+  { label: '图书馆里，书架边少了一封信，窗边的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/library-letter-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 book、globe、fable、diary、quiet、letter。' },
 ]
 
 const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((item) => ({

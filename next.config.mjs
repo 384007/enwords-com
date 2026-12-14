@@ -152,6 +152,8 @@ const nextConfig = {
       { source: '/stories/snow-cabin-footprints-mystery', destination: '/zh/stories/snow-cabin-footprints-mystery', permanent: true },
       { source: '/stories/morning-market-footprints-mystery', destination: '/zh/stories/morning-market-footprints-mystery', permanent: true },
       { source: '/stories/kindergarten-classroom-mystery', destination: '/zh/stories/kindergarten-classroom-mystery', permanent: true },
+      { source: '/stories/park-picnic-mystery', destination: '/zh/stories/park-picnic-mystery', permanent: true },
+      { source: '/stories/library-letter-mystery', destination: '/zh/stories/library-letter-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
