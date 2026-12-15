@@ -1,13 +1,13 @@
 # EnWords 全模板索引健康检查报告（2026-12-15）
 
-> 本次检查 **343** / sitemap 总数 **4366** 个 URL（覆盖全站全部 **11 类模板**，另含非 sitemap 护栏对照 **8** 条；本地只读检查路由、`sitemap.ts`、`robots.ts`、`next.config.mjs`、`metadata.ts` 与内容模块，不联网、不改写 `sitemap`、不编造 `lastmod`）。
+> 本次检查 **347** / sitemap 总数 **4370** 个 URL（覆盖全站全部 **11 类模板**，另含非 sitemap 护栏对照 **8** 条；本地只读检查路由、`sitemap.ts`、`robots.ts`、`next.config.mjs`、`metadata.ts` 与内容模块，不联网、不改写 `sitemap`、不编造 `lastmod`）。
 
 ## 一、总体摘要与基线计数
 
 | 检查维度 | 结果 | 说明 |
 | :--- | :--- | :--- |
-| `sitemap.xml` 实际生成 URL 总数 | **4366** | 重复 URL 数：**0**（较 4357 新增 **9** 条为 `cba71c9` 三篇三语指南；此前 4355→4357 为 `fc38b18` 第 16 篇故事 `swimming-pool-mystery`） |
-| 本次逐 URL 核查覆盖 | **343 / 4366** + **8** 护栏 | 8 类核心/长文模板本地 100% 全量 + 3 类大规模动态模板分层代表抽样（`cba71c9` 新增 9 URL 本地已核验，09:15 线上仍 404 待部署完成复验） |
+| `sitemap.xml` 实际生成 URL 总数 | **4370** | 重复 URL 数：**0**（较 4357 新增 **9** 条为 `cba71c9` 三篇三语指南；此前 4355→4357 为 `fc38b18` 第 16 篇故事 `swimming-pool-mystery`） |
+| 本次逐 URL 核查覆盖 | **347 / 4370** + **8** 护栏 | 8 类核心/长文模板本地 100% 全量 + 3 类大规模动态模板分层代表抽样（`cba71c9` 新增 9 URL 本地已核验，09:15 线上仍 404 待部署完成复验） |
 | 全局 `robots` meta 策略 | **`index: true, follow: true`** | 来自 `app/[locale]/layout.tsx`，全站页面均未设置 `noindex` |
 | `robots.txt` 策略 | **Allow `/`，仅屏蔽 `/admin, /cms, /api`** | 已声明 `sitemap.xml` 与 `video-sitemap.xml`，全部主流搜索与 AI 爬虫均放行 |
 | JSON-LD `Organization @id` 唯一性 | **PASS** | `https://enwords.com/#organization` 仅在 `layout.tsx` 注入一次，11/11 模板源码核验无重复定义 |
@@ -27,7 +27,7 @@
 | 单词详情页 | 1677 | 30 | 0 | 分层抽样 10 词 × 3 语（覆盖早期CMS词、1-2批补译词、故事关联词、无图无emoji词） | 口播稿中位 128 英文词（区间 3–373）；中文故事译文中位 192 汉字（559/559 齐备） | 核心故事 4-word 抽样(63词)近似重复中位 0.0%（最高 3.4%）；模板引导语共用未计入 |
 | 主题词表页 | 21 | 21 | 0 | 全量 100%（7 主题 × 3 语，含新补齐 app/[locale]/words/colors/page.tsx） | 数据由各主题词表行动态汇总，正文字段较短 | 共享 ThemeWordPage 表格与 3 条模板 FAQ；未渲染 HTML 不编整页重复率 |
 | 游戏详情页 | 2340 | 24 | 0 | 分层抽样 8 词 × 3 语（覆盖有词页词、仅 game-words 词 hello/star、无视频兜底词 cliff/lantern、无图词） | 主界面为客户端 9 模式交互组件（PlayAdventureGame），仅每词释义+1 句例句随词变化 | 交互模板高度复用，受限于未执行浏览器渲染与文本极短，不估算整页重复率 |
-| 睡前故事页 | 32 | 32 | 0 | 全量 100%（16 篇 × zh/zh-hant，含 fc38b18 第 16 篇 swimming-pool-mystery） | 中文源文正文中位 3580 汉字（区间 3267–5175） | 4-gram 字符近似重复中位 19.4%（最高 29.1%，主要来自共用的「小侦探口诀」句式） |
+| 睡前故事页 | 36 | 36 | 0 | 全量 100%（18 篇 × zh/zh-hant，含 fc38b18 第 16 篇 swimming-pool-mystery） | 中文源文正文中位 3424 汉字（区间 3229–5175） | 4-gram 字符近似重复中位 19.5%（最高 31.7%，主要来自共用的「小侦探口诀」句式） |
 | 家长问答页 | 67 | 67 | 0 | 全量 100%（22 篇三语 + 1 篇 /zh/parents/teach-english-words） | en 中位 657 词 / zh 中位 1011 汉字（22 篇） | en 4-word 重复中位 2.9%（最高 8.3%）；zh 4-gram 重复中位 4.0%（最高 9.9%） |
 | 指南与专题页 | 97 | 97 | 0 | 本地全量 100%（28 三语指南 + 2 双语 early-english + 11 英文单语页 = 97/97；注：cba71c9 新增 9 URL 于 09:15 线上实测仍 404，待部署完成后复验） | zh 指南(28篇)中位 1660 汉字；en 指南(36篇)中位 1059 词 | zh 4-gram 重复中位 1.9%（最高 10.2%）；en 4-word 中位 0.4%（最高 7.4%） |
 | 信任与信息页 | 12 | 12 | 0 | 全量 100%（about / contact / privacy / disclosure × 3 语） | 无法仅从数据模块精确统计（声明与联系信息主要在页面 TSX 与字典） | 4 个独立功能页，未渲染 HTML 不计算重复率 |
@@ -158,38 +158,42 @@
 | `/en/play/star` | 游戏详情页 | 分层抽样 8 词(有视频/仅game-words/无视频兜底/无图)×3=24/2340 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /en/play/star (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
 | `/zh/play/star` | 游戏详情页 | 分层抽样 8 词(有视频/仅game-words/无视频兜底/无图)×3=24/2340 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/play/star (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
 | `/zh-hant/play/star` | 游戏详情页 | 分层抽样 8 词(有视频/仅game-words/无视频兜底/无图)×3=24/2340 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/play/star (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/breakfast-table-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/breakfast-table-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/breakfast-table-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/breakfast-table-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/farm-barn-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/farm-barn-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/farm-barn-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/farm-barn-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/forest-overnight-shadow` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/forest-overnight-shadow (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/forest-overnight-shadow` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/forest-overnight-shadow (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/garden-nest-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/garden-nest-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/garden-nest-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/garden-nest-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/kindergarten-classroom-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/kindergarten-classroom-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/kindergarten-classroom-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/kindergarten-classroom-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/kitchen-cookie-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/kitchen-cookie-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/kitchen-cookie-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/kitchen-cookie-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/library-letter-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/library-letter-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/library-letter-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/library-letter-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/morning-market-footprints-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/morning-market-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/morning-market-footprints-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/morning-market-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/park-picnic-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/park-picnic-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/park-picnic-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/park-picnic-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/rainy-window-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/rainy-window-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/rainy-window-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/rainy-window-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/rooftop-starlight-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/rooftop-starlight-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/rooftop-starlight-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/rooftop-starlight-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/seaside-overnight-footprints` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/seaside-overnight-footprints (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/seaside-overnight-footprints` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/seaside-overnight-footprints (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/snow-cabin-footprints-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/snow-cabin-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/snow-cabin-footprints-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/snow-cabin-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/swimming-pool-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/swimming-pool-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/swimming-pool-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/swimming-pool-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/train-night-lights-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/train-night-lights-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/train-night-lights-mystery` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/train-night-lights-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh/stories/zoo-overnight-roar` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/zoo-overnight-roar (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
-| `/zh-hant/stories/zoo-overnight-roar` | 睡前故事页 | 全量 16×2=32 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/zoo-overnight-roar (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/aquarium-bucket-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/aquarium-bucket-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/aquarium-bucket-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/aquarium-bucket-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/bakery-cake-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/bakery-cake-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/bakery-cake-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/bakery-cake-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/breakfast-table-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/breakfast-table-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/breakfast-table-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/breakfast-table-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/farm-barn-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/farm-barn-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/farm-barn-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/farm-barn-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/forest-overnight-shadow` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/forest-overnight-shadow (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/forest-overnight-shadow` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/forest-overnight-shadow (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/garden-nest-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/garden-nest-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/garden-nest-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/garden-nest-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/kindergarten-classroom-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/kindergarten-classroom-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/kindergarten-classroom-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/kindergarten-classroom-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/kitchen-cookie-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/kitchen-cookie-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/kitchen-cookie-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/kitchen-cookie-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/library-letter-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/library-letter-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/library-letter-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/library-letter-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/morning-market-footprints-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/morning-market-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/morning-market-footprints-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/morning-market-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/park-picnic-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/park-picnic-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/park-picnic-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/park-picnic-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/rainy-window-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/rainy-window-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/rainy-window-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/rainy-window-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/rooftop-starlight-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/rooftop-starlight-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/rooftop-starlight-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/rooftop-starlight-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/seaside-overnight-footprints` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/seaside-overnight-footprints (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/seaside-overnight-footprints` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/seaside-overnight-footprints (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/snow-cabin-footprints-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/snow-cabin-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/snow-cabin-footprints-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/snow-cabin-footprints-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/swimming-pool-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/swimming-pool-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/swimming-pool-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/swimming-pool-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/train-night-lights-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/train-night-lights-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/train-night-lights-mystery` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/train-night-lights-mystery (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh/stories/zoo-overnight-roar` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/stories/zoo-overnight-roar (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
+| `/zh-hant/stories/zoo-overnight-roar` | 睡前故事页 | 全量 18×2=36 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/stories/zoo-overnight-roar (自指) | zh-Hans, zh-Hant, x-default | **PASS** |
 | `/en/parents/toddler-english-at-home` | 家长问答页 | 全量 67/67 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /en/parents/toddler-english-at-home (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
 | `/zh/parents/toddler-english-at-home` | 家长问答页 | 全量 67/67 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh/parents/toddler-english-at-home (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
 | `/zh-hant/parents/toddler-english-at-home` | 家长问答页 | 全量 67/67 | 200 (静态页) | Allow | 允许 (index, follow) | Yes | /zh-hant/parents/toddler-english-at-home (自指) | en, zh-Hans, zh-Hant, x-default | **PASS** |
