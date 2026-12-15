@@ -32,10 +32,10 @@ const COPY = {
   en: {
     title: (w: PlayWord) => `Learn Chinese "${w.zh}" (${w.pinyin}) – ${w.word} | 9 Free Games for Kids Ages 2–6`,
     description: (w: PlayWord) =>
-      `Learn the Chinese word ${w.zh} (${w.pinyin}, sounds like "${w.enHomo}") for "${w.slug}". Play 9 free Chinese word games for ages 2–6: meet the characters, listen in Chinese, choose 汉字, spell the pinyin, memory match, sort it, rescue the crab, and beat the Sentence Boss.`,
+      `Learn the Chinese word ${w.zh} (${w.pinyin}${w.enHomo ? `, sounds like "${w.enHomo}"` : ''}) for "${w.slug}". Play 9 free Chinese word games for ages 2–6: meet the characters, listen in Chinese, choose 汉字, spell the pinyin, memory match, sort it, rescue the crab, and beat the Sentence Boss.`,
     h1: (w: PlayWord) => `Learn Chinese: ${w.zh} (${w.pinyin}) – ${w.word} Games for Ages 2–6`,
     definition: (w: PlayWord) =>
-      `In Chinese, "${w.slug}" is ${w.zh}, pronounced ${w.pinyin} — it sounds a bit like "${w.enHomo}" in English. ${w.enMnemonic} Play all nine games below in Chinese first: meet the characters ${w.zh}, listen and find, look and choose the 汉字, spell the pinyin ${w.pinyinPlain}, memory match, sort by pinyin, rescue time, word puzzle, and the Sentence Boss. Tap "Learn English" to flip every game back to English "${w.slug}" (${w.ipa}).`,
+      `In Chinese, "${w.slug}" is ${w.zh}, pronounced ${w.pinyin}${w.enHomo ? ` — it sounds a bit like "${w.enHomo}" in English.` : '.'}${w.enMnemonic ? ` ${w.enMnemonic}` : ''} Play all nine games below in Chinese first: meet the characters ${w.zh}, listen and find, look and choose the 汉字, spell the pinyin ${w.pinyinPlain}, memory match, sort by pinyin, rescue time, word puzzle, and the Sentence Boss. Tap "Learn English" to flip every game back to English "${w.slug}" (${w.ipa}).`,
     listen: 'Listen: "{word}"',
     hint: 'Tap Listen, then tap the picture for "{word}".',
     wrong: 'Almost! Tap the picture for "{word}".',
@@ -403,7 +403,8 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
             [copy.pronunciation, word.ipa],
             ...(word.phonics ? [[copy.phonics, word.phonics] as const] : []),
             [locale === 'en' ? 'Chinese word 学中文' : copy.meaning, zh],
-            ...(locale === 'en' ? [['Pinyin (with tones)', word.pinyin] as const, ['Sounds like (English)', word.enHomo] as const] : []),
+            ...(locale === 'en' && word.pinyin ? [['Pinyin (with tones)', word.pinyin] as const] : []),
+            ...(locale === 'en' && word.enHomo ? [['Sounds like (English)', word.enHomo] as const] : []),
             [copy.age, copy.ageValue],
           ].map(([label, value]) => (
             <div key={label} className="rounded-3xl border border-border bg-card p-5">
