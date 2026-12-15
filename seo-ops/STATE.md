@@ -1,5 +1,8 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
+> I-72（2026-12-15 · 第五十七轮审查 3c78ac8，Gemini 真读 .diff 2 P2、ChatGPT 真读仓+diff 2 P2、Claude 额度 18:00 零覆盖包留输入框、Grok 被拦零覆盖；企业 agy 高档 403 not eligible 工人补完）：story-consistency 门禁改 TypeScript AST 提取（只读指定数组 slug/path 属性，注释/字符串/note/label 不能替代记录或造重复，slug 冒号换行可解析、动态模板 fail-closed，llms 简繁分开、计数按范围说明行定位），selftest 18/18、故意漂移（zh orchard path 改 note 提及）exit=1 后还原 PASS、ops:check 绿、tsc 0；附家长 snippet 审计 reports/parent-snippet-audit-2026-12-15.md（parents/stories 简繁无 FAQPage、kids-learn-english 缺免注册字样）。未部署（12-18 周五批量登记最终 HEAD）、未发送。
+> I-63~I-71 补记（2026-12-15 · 台账此前只到 I-62，按 git log 回填）：I-63 3c59d0f TASKS 同步；I-64 0231c7e en play 谐音文案条件渲染；I-65 dc5ca5b 拼音文案条件闭合；story19 628bf2a 果园故事；I-66 95770e7 spell 拼音条件渲染+pending 登记；I-67 6503ceb pinyin-integrity 门禁；I-68 40dae4d cliff/lantern 谐音+四字段门禁；I-69 8d88513 llms-topics 篇数 17→19；I-70 0c8ad9c story-consistency 门禁入 ops:check；I-71 3c78ac8 门禁加固（数字 slug/简繁分开/重复检测）。均已 push，未部署排队 12-18 批量。
+
 > I-62（2026-12-15 · 第四十九轮审查 37753b8，ChatGPT 真读 1 P1+1 P2、Gemini 真读 diff 1 P2、Grok 自述真读 0、Claude 18:00 零覆盖）：deploys.csv 登记 b141191 pending resets_clock=true 使 pending-reset 保护生效；STATE I-60 补 hash、I-61 已提交已推送 37753b8；TASKS 同步 I-59~61；12-18 部署与否待主人拍板，未发送。
 > I-61（2026-12-15 · 第四十八轮审查 0d87d14，Gemini 真读 diff 1 P1+2 P2、ChatGPT/Grok 真读 0 缺陷、Claude 18:00 零覆盖）：STATE 补 I-59 行、I-58 补 e7175da、I-60 来源更正（Gemini 真读 diff）；d46a66e 故事页线上复测 zh/zh-hant 新篇+列表 4/4 200；sitemap 4370 含九指南 URL；Gemini P1「12-18 部署重置观察时钟」与主人周二/五批量部署令冲突，待主人拍板未擅自取消；等 12:17Z 首窗；已提交已推送 37753b8，未发送。
 > I-60（2026-12-15 · 第四十七轮审查 76695c6，Grok/ChatGPT 真读、Gemini 真读 diff、Claude 18:00 零覆盖）：stability 台账 346 请求旧周期标注（ChatGPT P2）；cba71c9 九指南 URL 线上实测 9/9 200；Actions 只读核查仅手动 run 05:18Z、无定时窗（12:17Z 首个候选）；已提交已推送 0d87d14，未部署（周二/五批量，下次 12-18）、未发送。

@@ -1,20 +1,24 @@
 #!/usr/bin/env node
 /**
- * Story-list consistency gate (I-70; hardened I-71, round56 Gemini+ChatGPT).
+ * Story-list consistency gate (I-70; hardened I-71 round56, I-72 round57).
  *
- * The bedtime stories are hand-listed in: bedtime-stories.ts (master),
- * stories index, sitemap, llms.txt (simplified + traditional sections,
- * checked separately), llms-full.txt, plus counts in llms-topics.ts.
- * I-69 caught the English count stale at 17 vs 19. This gate fails closed
- * when any list/count drifts from the master, a list repeats a slug, a
- * slug literal cannot be parsed (digit/quote variants must not be silently
- * skipped), or a listed story has no page.tsx.
+ * Bedtime stories are hand-listed in: bedtime-stories.ts (master), stories
+ * index, sitemap, llms.txt (simplified + traditional, checked separately),
+ * llms-full.txt, plus counts in llms-topics.ts. I-69 caught the English
+ * count stale at 17 vs 19.
+ *
+ * I-72 (round57 Gemini+ChatGPT P2): extraction is TypeScript-AST based, not
+ * regex over raw text. Only the designated array literals are read, and only
+ * their `slug` / `path` properties — comments, strings, note/label text can
+ * neither substitute for a deleted record nor fabricate duplicates/extras.
+ * Non-literal slug/path values fail closed.
  *
  * Usage: node scripts/story-consistency-check.mjs [--selftest]
  */
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
+import ts from 'typescript'
 import { ROOT } from './lib/sitemap-utils.mjs'
 
 export function checkStoryConsistency({ master, lists, counts, pageFiles, parseErrors = [] }) {
@@ -37,94 +41,209 @@ export function checkStoryConsistency({ master, lists, counts, pageFiles, parseE
 }
 
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8')
-const SLUG = '[a-z0-9][a-z0-9-]*'
-const storyPaths = (text) => [...text.matchAll(new RegExp(`/stories/(${SLUG})`, 'g'))].map((m) => m[1])
+const SLUG_RE = /^[a-z0-9][a-z0-9-]*$/
+const STORY_PATH_RE = /^\/stories\/([a-z0-9][a-z0-9-]*)$/
 
-/** Parse `slug: 'x'` literals (any quote, digits allowed). Any other
- *  `slug:` value (except the `slug: string` type) is a parse error, so a
- *  new story can never be silently invisible to this gate. */
-export function parseSlugs(text, source) {
+export function parseSource(text, fileName) {
+  return ts.createSourceFile(fileName, text, ts.ScriptTarget.Latest, true,
+    fileName.endsWith('.tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS)
+}
+
+function unwrap(node) {
+  while (node && (ts.isAsExpression(node) || ts.isSatisfiesExpression(node) || ts.isParenthesizedExpression(node))) {
+    node = node.expression
+  }
+  return node
+}
+
+/** Find `const NAME = [ ... ]` anywhere in the file; return the array literal. */
+export function findArrayLiteral(sf, name) {
+  let found = null
+  const visit = (node) => {
+    if (found) return
+    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer) {
+      const init = unwrap(node.initializer)
+      if (ts.isArrayLiteralExpression(init)) found = init
+    }
+    ts.forEachChild(node, visit)
+  }
+  visit(sf)
+  return found
+}
+
+function literalString(node) {
+  if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text
+  return null
+}
+
+function propValue(obj, prop) {
+  for (const p of obj.properties) {
+    if (ts.isPropertyAssignment(p) && p.name && p.name.text === prop) return p.initializer
+    if (ts.isShorthandPropertyAssignment(p) && p.name.text === prop) return p.name
+  }
+  return undefined
+}
+
+/** Slugs from the `slug` property of each object element. Fail closed. */
+export function slugsFromArray(arr, source) {
   const slugs = []
   const errors = []
-  for (const m of text.matchAll(/slug:\s*([^,\n}]+)/g)) {
-    const raw = m[1].trim()
-    if (raw === 'string') continue // type declaration
-    const quoted = raw.match(new RegExp(`^['"\`](${SLUG})['"\`]$`))
-    if (quoted) slugs.push(quoted[1])
-    else errors.push(`${source}: unparseable slug literal ${raw}`)
+  if (!arr) return { slugs, errors: [`${source}: designated array literal not found`] }
+  for (const el of arr.elements) {
+    const obj = unwrap(el)
+    if (!ts.isObjectLiteralExpression(obj)) {
+      errors.push(`${source}: non-object array element (${ts.SyntaxKind[obj.kind]})`)
+      continue
+    }
+    const value = propValue(obj, 'slug')
+    if (value === undefined) { errors.push(`${source}: array element without slug property`); continue }
+    const text = literalString(value)
+    if (text === null || !SLUG_RE.test(text)) {
+      errors.push(`${source}: unparseable slug literal ${value.getText()}`)
+      continue
+    }
+    slugs.push(text)
   }
   return { slugs, errors }
 }
 
-/** Slice a named const array section out of llms.txt route source. */
-export function section(text, name, nextNames) {
-  const start = text.indexOf(`const ${name}`)
-  if (start < 0) return null
-  let end = text.length
-  for (const next of nextNames) {
-    const i = text.indexOf(`const ${next}`, start + 1)
-    if (i > start && i < end) end = i
+/** Story slugs from the `path` property only (note/label/comment text ignored). */
+export function storyPathsFromArray(arr, source) {
+  const slugs = []
+  const errors = []
+  if (!arr) return { slugs, errors: [`${source}: designated array literal not found`] }
+  for (const el of arr.elements) {
+    const obj = unwrap(el)
+    if (!ts.isObjectLiteralExpression(obj)) continue // spread/map entries carry no literal path
+    const value = propValue(obj, 'path')
+    if (value === undefined) continue
+    const text = literalString(value)
+    if (text === null) {
+      // A computed path could hide a story link; fail closed only if its
+      // source text mentions /stories/ at all.
+      if (value.getText().includes('/stories/')) errors.push(`${source}: unparseable story path ${value.getText()}`)
+      continue
+    }
+    const m = text.match(STORY_PATH_RE)
+    if (m) slugs.push(m[1])
   }
-  return text.slice(start, end)
+  return { slugs, errors }
+}
+
+/** Counts from CORE_TOPICS_SECTION_LINES string literals [en, zh, zh-hant]. */
+export function topicCounts(sf) {
+  const arr = findArrayLiteral(sf, 'CORE_TOPICS_SECTION_LINES')
+  const lines = arr ? arr.elements.map((el) => literalString(unwrap(el))).filter(Boolean) : []
+  const en = lines.find((l) => l.includes('bedtime mystery stories'))?.match(/(\d+) bedtime mystery stories/)
+  const zh = lines.find((l) => l.startsWith('范围说明'))?.match(/睡前推理故事\s*(\d+)\s*篇/)
+  const zht = lines.find((l) => l.startsWith('範圍說明'))?.match(/睡前推理故事\s*(\d+)\s*篇/)
+  return {
+    'llms-topics en': en ? Number(en[1]) : -1,
+    'llms-topics zh': zh ? Number(zh[1]) : -1,
+    'llms-topics zh-hant': zht ? Number(zht[1]) : -1,
+  }
 }
 
 function loadInputs() {
-  const masterParsed = parseSlugs(read('lib/content/bedtime-stories.ts'), 'bedtime-stories')
-  const indexParsed = parseSlugs(read('app/[locale]/stories/page.tsx'), 'stories index')
-  const llms = read('app/llms.txt/route.ts')
-  const simplified = section(llms, 'SIMPLIFIED_LINKS', ['TRADITIONAL_LINKS', 'SECTIONS'])
-  const traditional = section(llms, 'TRADITIONAL_LINKS', ['SECTIONS'])
-  const parseErrors = [...masterParsed.errors, ...indexParsed.errors]
-  if (!simplified) parseErrors.push('llms.txt: SIMPLIFIED_LINKS section not found')
-  if (!traditional) parseErrors.push('llms.txt: TRADITIONAL_LINKS section not found')
-  const topics = read('lib/content/llms-topics.ts')
-  const en = topics.match(/(\d+) bedtime mystery stories/)
-  const zh = [...topics.matchAll(/睡前推理故事\s*(\d+)\s*篇/g)].map((m) => Number(m[1]))
+  const master = slugsFromArray(
+    findArrayLiteral(parseSource(read('lib/content/bedtime-stories.ts'), 'bedtime-stories.ts'), 'BEDTIME_STORIES'),
+    'bedtime-stories')
+  const index = slugsFromArray(
+    findArrayLiteral(parseSource(read('app/[locale]/stories/page.tsx'), 'page.tsx'), 'ZH_BEDTIME_STORIES'),
+    'stories index')
+  const sitemap = storyPathsFromArray(
+    findArrayLiteral(parseSource(read('app/sitemap.ts'), 'sitemap.ts'), 'pages'), 'sitemap')
+  const llmsSf = parseSource(read('app/llms.txt/route.ts'), 'route.ts')
+  const llmsZh = storyPathsFromArray(findArrayLiteral(llmsSf, 'SIMPLIFIED_LINKS'), 'llms.txt zh')
+  const llmsZht = storyPathsFromArray(findArrayLiteral(llmsSf, 'TRADITIONAL_LINKS'), 'llms.txt zh-hant')
+  // llms-full traditional links are derived by .map over ZH_BEDTIME_STORY_LINKS,
+  // so the zh array is the single hand-listed source to check.
+  const llmsFull = storyPathsFromArray(
+    findArrayLiteral(parseSource(read('app/llms-full.txt/route.ts'), 'route.ts'), 'ZH_BEDTIME_STORY_LINKS'),
+    'llms-full.txt')
   const storiesDir = path.join(ROOT, 'app/[locale]/stories')
   return {
-    master: masterParsed.slugs,
+    master: master.slugs,
     lists: {
-      'stories index': indexParsed.slugs,
-      sitemap: storyPaths(read('app/sitemap.ts')),
-      'llms.txt zh': simplified ? storyPaths(simplified) : [],
-      'llms.txt zh-hant': traditional ? storyPaths(traditional) : [],
-      'llms-full.txt': storyPaths(read('app/llms-full.txt/route.ts')),
+      'stories index': index.slugs,
+      sitemap: sitemap.slugs,
+      'llms.txt zh': llmsZh.slugs,
+      'llms.txt zh-hant': llmsZht.slugs,
+      'llms-full.txt': llmsFull.slugs,
     },
-    counts: {
-      'llms-topics en': en ? Number(en[1]) : -1,
-      'llms-topics zh': zh[0] ?? -1,
-      'llms-topics zh-hant': zh[1] ?? -1,
-    },
+    counts: topicCounts(parseSource(read('lib/content/llms-topics.ts'), 'llms-topics.ts')),
     pageFiles: fs.readdirSync(storiesDir).filter((d) => fs.existsSync(path.join(storiesDir, d, 'page.tsx'))),
-    parseErrors,
+    parseErrors: [...master.errors, ...index.errors, ...sitemap.errors, ...llmsZh.errors, ...llmsZht.errors, ...llmsFull.errors],
   }
 }
 
 function selftest() {
+  let n = 0
   const ok = {
     master: ['a-story', 'b-story'],
     lists: { sitemap: ['a-story', 'b-story'], 'llms.txt zh': ['a-story', 'b-story'], 'llms.txt zh-hant': ['a-story', 'b-story'] },
     counts: { 'llms-topics en': 2 },
     pageFiles: ['a-story', 'b-story'],
   }
-  assert.deepEqual(checkStoryConsistency(ok), [])
-  assert.equal(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story'] } }).length, 1)
-  assert.equal(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story', 'b-story', 'c-story'] } }).length, 1)
-  assert.equal(checkStoryConsistency({ ...ok, counts: { 'llms-topics en': 17 } }).length, 1)
-  assert.equal(checkStoryConsistency({ ...ok, counts: { 'llms-topics en': -1 } }).length, 1)
-  assert.equal(checkStoryConsistency({ ...ok, pageFiles: ['a-story'] }).length, 1)
-  // I-71: duplicate in a list, zh missing while zh-hant complete
-  assert.ok(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story', 'b-story', 'b-story'] } }).length >= 1)
-  assert.ok(checkStoryConsistency({ ...ok, lists: { 'llms.txt zh': ['a-story'], 'llms.txt zh-hant': ['a-story', 'b-story'] } }).length >= 1)
-  // I-71: digit slug + double/back quotes parse; unparseable fails closed
-  assert.deepEqual(parseSlugs(`slug: 'story-19',\nslug: "b-story",\nslug: \`c-story\`,`, 't').slugs, ['story-19', 'b-story', 'c-story'])
-  assert.equal(parseSlugs('slug: SomeConst,', 't').errors.length, 1)
-  assert.deepEqual(parseSlugs('slug: string\nslug: \'a-story\',', 't').slugs, ['a-story'])
-  // I-71: section slicing keeps zh/zh-hant separate
-  const src = "const SIMPLIFIED_LINKS = [{path:'/stories/a-story'}]\nconst TRADITIONAL_LINKS = [{path:'/stories/b-story'}]\nconst SECTIONS = []"
-  assert.deepEqual(storyPaths(section(src, 'SIMPLIFIED_LINKS', ['TRADITIONAL_LINKS', 'SECTIONS'])), ['a-story'])
-  assert.deepEqual(storyPaths(section(src, 'TRADITIONAL_LINKS', ['SECTIONS'])), ['b-story'])
-  console.log('story-consistency-check selftest: 13/13 passed')
+  assert.deepEqual(checkStoryConsistency(ok), []); n++
+  assert.equal(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story'] } }).length, 1); n++
+  assert.equal(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story', 'b-story', 'c-story'] } }).length, 1); n++
+  assert.equal(checkStoryConsistency({ ...ok, counts: { 'llms-topics en': 17 } }).length, 1); n++
+  assert.equal(checkStoryConsistency({ ...ok, counts: { 'llms-topics en': -1 } }).length, 1); n++
+  assert.equal(checkStoryConsistency({ ...ok, pageFiles: ['a-story'] }).length, 1); n++
+  assert.ok(checkStoryConsistency({ ...ok, lists: { sitemap: ['a-story', 'b-story', 'b-story'] } }).length >= 1); n++
+  assert.ok(checkStoryConsistency({ ...ok, lists: { 'llms.txt zh': ['a-story'], 'llms.txt zh-hant': ['a-story', 'b-story'] } }).length >= 1); n++
+
+  // I-72 AST extraction: comments/strings/other objects cannot substitute.
+  const masterSrc = `// removed entry: slug: 'story-99'
+    const NOTE = "slug: 'fake-story'"
+    export const BEDTIME_STORIES = [
+      { slug: 'a-story' },
+      { slug
+        : "story-19" },
+      { slug: \`b-story\` },
+    ]
+    const OTHER = [{ slug: 'other-story' }]`
+  const parsed = slugsFromArray(findArrayLiteral(parseSource(masterSrc, 't.ts'), 'BEDTIME_STORIES'), 't')
+  assert.deepEqual(parsed.slugs, ['a-story', 'story-19', 'b-story']); n++
+  assert.deepEqual(parsed.errors, []); n++
+  // Dynamic template / identifier / escaped-quote slugs fail closed.
+  for (const bad of ['slug: `x-${y}`', 'slug: SomeConst', "slug: 'a\\'b'"]) {
+    const r = slugsFromArray(findArrayLiteral(parseSource(`const A = [{ ${bad} }]`, 't.ts'), 'A'), 't')
+    assert.equal(r.errors.length, 1, bad); n++
+  }
+  // Missing designated array fails closed.
+  assert.equal(slugsFromArray(findArrayLiteral(parseSource('const A = []', 't.ts'), 'NOPE'), 't').errors.length, 1); n++
+
+  // I-72: note/label/comment /stories/ mentions neither count nor duplicate.
+  const linksSrc = `// const SIMPLIFIED_LINKS = [{ path: '/stories/comment-story' }]
+    const SIMPLIFIED_LINKS = [
+      { label: 'A', path: '/stories/a-story', note: 'see /stories/a-story and /stories/b-story' },
+      { label: '/stories/label-story', path: '/stories/b-story', note: 'x' },
+      { label: 'Home', path: '', note: '/stories/note-story' },
+    ]
+    const TRADITIONAL_LINKS = [
+      { label: 'A', path: '/stories/a-story', note: 'x' },
+    ]`
+  const sf = parseSource(linksSrc, 'route.ts')
+  assert.deepEqual(storyPathsFromArray(findArrayLiteral(sf, 'SIMPLIFIED_LINKS'), 't').slugs, ['a-story', 'b-story']); n++
+  assert.deepEqual(storyPathsFromArray(findArrayLiteral(sf, 'TRADITIONAL_LINKS'), 't').slugs, ['a-story']); n++
+  // Computed story path fails closed; computed non-story path is ignored.
+  const computed = storyPathsFromArray(findArrayLiteral(parseSource(
+    'const A = [{ path: `/stories/${x}` }, { path: `/words/${y}` }]', 't.ts'), 'A'), 't')
+  assert.equal(computed.errors.length, 1); n++
+
+  // Counts read per-language literal position; a comment cannot fake them.
+  const counts = topicCounts(parseSource(
+    `// 99 bedtime mystery stories 睡前推理故事 99 篇
+     export const CORE_TOPICS_SECTION_LINES = [
+       'Scope: x 19 bedtime mystery stories y',
+       '范围说明：睡前推理故事 19 篇',
+       '範圍說明：睡前推理故事 18 篇',
+     ]`, 't.ts'))
+  assert.deepEqual(counts, { 'llms-topics en': 19, 'llms-topics zh': 19, 'llms-topics zh-hant': 18 }); n++
+
+  console.log(`story-consistency-check selftest: ${n}/${n} passed`)
 }
 
 if (process.argv.includes('--selftest')) {
