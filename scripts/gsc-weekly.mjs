@@ -27,6 +27,15 @@
  * unmarked files is of unknown provenance and errors out; unmarked data is
  * treated as real and validated strictly.
  *
+ * I-25 hardening: the synthetic marker counts ONLY in head comment lines
+ * before the table header (a data row or trailing comment containing the
+ * string never labels real data synthetic); metric semantics are validated
+ * (Clicks/Impressions non-negative integers, CTR within 0-100%, Position
+ * > 0 when present); duplicate columns after header normalization (e.g.
+ * "Clicks" + "点击次数") are rejected. The default --out report path
+ * (seo-ops/reports/gsc-weekly-<date>.md) is gitignored so a real weekly
+ * report can never be committed to the public repo by accident.
+ *
  * Usage:
  *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--synthetic] [--strict] [--selftest] [--help]
  */
@@ -51,7 +60,7 @@ Options:
   -h, --help          Show this help message and exit
   --dir <path>        Directory containing GSC CSV files (default: seo-ops/data/gsc)
   --prev-dir <path>   Optional directory containing previous week's GSC CSV files
-  --out <path>        Output Markdown path (default: seo-ops/reports/gsc-weekly-<date>.md)
+  --out <path>        Output Markdown path (default: seo-ops/reports/gsc-weekly-<date>.md, gitignored so real reports are never committed)
   --date <YYYY-MM-DD> Report date tag (default: today UTC YYYY-MM-DD)
   --keyword-map <path> Keyword map CSV (default: seo-ops/keyword-map.csv)
   --synthetic         Explicitly declare input CSVs synthetic test data (never inferred from paths/names)
@@ -149,7 +158,7 @@ function normalizeHeaderKey(raw) {
 // Fail-closed metric parsing (I-24): empty / non-numeric / NaN / negative
 // metric cells throw instead of being coerced to 0, which would fabricate
 // plausible-looking zeroes in the report.
-function parseNumber(val, ctx = 'metric', { allowPercent = false } = {}) {
+function parseNumber(val, ctx = 'metric', { allowPercent = false, integer = false } = {}) {
   if (val === undefined || val === null || String(val).trim() === '') {
     throw new Error(`${ctx}: empty metric value (refusing to default 0)`)
   }
@@ -168,6 +177,12 @@ function parseNumber(val, ctx = 'metric', { allowPercent = false } = {}) {
   if (!Number.isFinite(num) || num < 0) {
     throw new Error(`${ctx}: invalid metric value "${val}"`)
   }
+  // I-25 semantic check: Clicks/Impressions are counts, so a fractional
+  // value (or a decimal representation like "18.0") means the export is
+  // malformed or the columns are misaligned; refuse instead of rounding.
+  if (integer && (s.includes('.') || !Number.isInteger(num))) {
+    throw new Error(`${ctx}: must be a non-negative integer, got "${val}"`)
+  }
   return num
 }
 
@@ -176,28 +191,67 @@ function parseCtr(val, ctx = 'ctr') {
     throw new Error(`${ctx}: empty CTR value (refusing to default 0)`)
   }
   const s = String(val).trim()
-  if (s.endsWith('%')) return parseNumber(s, ctx, { allowPercent: true }) / 100
-  const n = parseNumber(s, ctx)
-  return n > 1 ? n / 100 : n
+  let ratio
+  if (s.endsWith('%')) {
+    ratio = parseNumber(s, ctx, { allowPercent: true }) / 100
+  } else {
+    const n = parseNumber(s, ctx)
+    ratio = n > 1 ? n / 100 : n
+  }
+  // I-25 semantic check: CTR is a rate, 0-100% inclusive. "150%" or a bare
+  // "101" is malformed/misaligned data, never a real click-through rate.
+  if (ratio > 1) {
+    throw new Error(`${ctx}: CTR out of range 0-100%, got "${val}"`)
+  }
+  return ratio
 }
 
 // Explicit synthetic marker: a leading comment line such as
 // "# SYNTHETIC ..." or "# FAKE SYNTHETIC TEST DATA ...". Nothing else
 // (directory names, file names) counts as a synthetic declaration.
+// I-25: the marker counts ONLY in head comment lines before the table
+// header. The same string inside a data row or in a trailing comment must
+// never relabel real data as synthetic.
 const SYNTHETIC_MARKER_RE = /^#\s*(FAKE\s+)?SYNTHETIC\b/i
 
 function readGscCsv(filePath) {
   const fileName = path.basename(filePath)
   const raw = fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, '')
   const allLines = raw.split(/\r?\n/).map((l) => l.trim())
-  const syntheticMarker = allLines.some((l) => SYNTHETIC_MARKER_RE.test(l))
-  const lines = allLines.filter((l) => l && !l.startsWith('#'))
+  const headerIdx = allLines.findIndex((l) => l && !l.startsWith('#'))
+  const headLines = headerIdx === -1 ? allLines : allLines.slice(0, headerIdx)
+  const syntheticMarker = headLines.some((l) => SYNTHETIC_MARKER_RE.test(l))
+  if (headerIdx === -1) {
+    return { type: 'empty', rows: [], fileName, syntheticMarker }
+  }
+  // After the header, a "#" line with no commas is a comment and is skipped
+  // (but never counts as a synthetic marker, see above); a "#" line WITH
+  // commas is a data row whose key happens to start with "#" and is parsed
+  // and validated like any other row.
+  const lines = [
+    allLines[headerIdx],
+    ...allLines.slice(headerIdx + 1).filter((l) => l && !(l.startsWith('#') && !l.includes(','))),
+  ]
 
   if (lines.length < 2) {
     return { type: 'empty', rows: [], fileName, syntheticMarker }
   }
 
-  const headers = parseCsvLine(lines[0], `${fileName} header`).map(normalizeHeaderKey)
+  const rawHeaders = parseCsvLine(lines[0], `${fileName} header`)
+  const headers = rawHeaders.map(normalizeHeaderKey)
+  // I-25: duplicate columns after normalization (e.g. "Clicks" alongside
+  // "点击次数", or "Top queries" alongside "Query") would silently shadow
+  // each other in the index map; reject instead of guessing which wins.
+  const seenHeaders = new Map()
+  headers.forEach((h, i) => {
+    if (!h) throw new Error(`${fileName} header: empty column name at position ${i + 1}`)
+    if (seenHeaders.has(h)) {
+      throw new Error(
+        `${fileName} header: duplicate column "${rawHeaders[i]}" (normalizes to "${h}", already present as "${rawHeaders[seenHeaders.get(h)]}")`,
+      )
+    }
+    seenHeaders.set(h, i)
+  })
   const hasQuery = headers.includes('query')
   const hasPage = headers.includes('page')
   const hasClicks = headers.includes('clicks')
@@ -217,12 +271,20 @@ function readGscCsv(filePath) {
     }
     const key = cols[hasQuery ? idx.query : idx.page] ?? ''
     if (!key) throw new Error(`${rowCtx}: empty ${hasQuery ? 'query' : 'page'} key`)
+    const position =
+      idx.position !== undefined ? parseNumber(cols[idx.position], `${rowCtx} position`) : 0
+    // I-25 semantic check: an average position, when the column is present,
+    // is always > 0 in a real GSC export; 0 means malformed/misaligned data
+    // (the 0 above is only the internal sentinel for a missing column).
+    if (idx.position !== undefined && !(position > 0)) {
+      throw new Error(`${rowCtx} position: must be > 0, got "${cols[idx.position]}"`)
+    }
     rows.push({
       key,
-      clicks: parseNumber(cols[idx.clicks], `${rowCtx} clicks`),
-      impressions: parseNumber(cols[idx.impressions], `${rowCtx} impressions`),
+      clicks: parseNumber(cols[idx.clicks], `${rowCtx} clicks`, { integer: true }),
+      impressions: parseNumber(cols[idx.impressions], `${rowCtx} impressions`, { integer: true }),
       ctr: idx.ctr !== undefined ? parseCtr(cols[idx.ctr], `${rowCtx} ctr`) : 0,
-      position: idx.position !== undefined ? parseNumber(cols[idx.position], `${rowCtx} position`) : 0,
+      position,
     })
   })
 
@@ -570,7 +632,108 @@ function runSelftest() {
     assert.ok(`${mixed.stdout}${mixed.stderr}`.includes('provenance unknown'))
     console.log('  [PASS] mixed synthetic/real provenance rejected')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (5/5)')
+    // 6. I-25 marker position: "# SYNTHETIC" only counts in head comments
+    //    before the header. In a data row or a trailing comment it must NOT
+    //    relabel real data as synthetic.
+    const tailDir = path.join(tmpDir, 'tail-marker')
+    fs.mkdirSync(tailDir)
+    fs.writeFileSync(
+      path.join(tailDir, 'queries.csv'),
+      `${header}\nlearn # SYNTHETIC words,18,120,15.0%,2.1\n# SYNTHETIC\n`,
+      'utf8',
+    )
+    const tailOut = path.join(tmpDir, 'tail-marker.md')
+    const tail = runCli(['--dir', tailDir, '--out', tailOut])
+    assert.equal(tail.status, 0, tail.stderr)
+    assert.ok(!tail.stdout.includes('SYNTHETIC FAKE'), 'tail/data-row marker must not label data synthetic')
+    assert.ok(!fs.readFileSync(tailOut, 'utf8').includes('假数据'), 'tail-marker report must not carry synthetic banner')
+    const midDir = path.join(tmpDir, 'mid-marker')
+    fs.mkdirSync(midDir)
+    fs.writeFileSync(
+      path.join(midDir, 'queries.csv'),
+      `${header}\n# SYNTHETIC TEST DATA\nenwords,18,120,15.0%,2.1\n`,
+      'utf8',
+    )
+    const midOut = path.join(tmpDir, 'mid-marker.md')
+    const mid = runCli(['--dir', midDir, '--out', midOut])
+    assert.equal(mid.status, 0, mid.stderr)
+    assert.ok(!mid.stdout.includes('SYNTHETIC FAKE'), 'marker after header must not label data synthetic')
+    console.log('  [PASS] synthetic marker head-only (data row / after header / file tail never mislabel)')
+
+    // 7. I-25 metric semantics: fractional counts, CTR > 100% and
+    //    position 0 are malformed; boundary values (0 counts, 100% CTR,
+    //    fractional position > 0) are legal.
+    const semanticBad = [
+      ['fractional clicks', 'enwords,1.5,120,15.0%,2.1'],
+      ['decimal clicks', 'enwords,18.0,120,15.0%,2.1'],
+      ['fractional impressions', 'enwords,18,120.5,15.0%,2.1'],
+      ['CTR over 100%', 'enwords,18,120,150%,2.1'],
+      ['bare CTR over 100', 'enwords,18,120,101,2.1'],
+      ['position zero', 'enwords,18,120,15.0%,0'],
+      ['position 0.0', 'enwords,18,120,15.0%,0.0'],
+    ]
+    semanticBad.forEach(([name, row], i) => {
+      const badDir = path.join(tmpDir, `semantic-${i}`)
+      fs.mkdirSync(badDir)
+      fs.writeFileSync(path.join(badDir, 'queries.csv'), `${header}\n${row}\n`, 'utf8')
+      const res = runCli(['--dir', badDir, '--out', path.join(tmpDir, `semantic-${i}.md`)])
+      assert.notEqual(res.status, 0, `${name} must fail closed, got exit 0\n${res.stdout}`)
+    })
+    const edgeDir = path.join(tmpDir, 'semantic-edge')
+    fs.mkdirSync(edgeDir)
+    fs.writeFileSync(
+      path.join(edgeDir, 'queries.csv'),
+      `${header}\nenwords,0,0,0%,1\nfull,10,10,100%,0.5\n`,
+      'utf8',
+    )
+    const edge = runCli(['--dir', edgeDir, '--out', path.join(tmpDir, 'semantic-edge.md')])
+    assert.equal(edge.status, 0, `boundary metrics must pass: ${edge.stderr}\n${edge.stdout}`)
+    console.log(`  [PASS] metric semantics (${semanticBad.length} malformed rejected, boundary values accepted)`)
+
+    // 8. I-25 duplicate normalized headers are rejected, exact or cross-language
+    const dupHeaders = [
+      'Top queries,Clicks,Clicks,Impressions,CTR,Position',
+      'Top queries,Clicks,点击次数,Impressions,CTR,Position',
+      'Top queries,Query,Clicks,Impressions,CTR,Position',
+    ]
+    dupHeaders.forEach((dupHeader, i) => {
+      const dupDir = path.join(tmpDir, `dup-${i}`)
+      fs.mkdirSync(dupDir)
+      const cells = dupHeader.split(',').length
+      const row = ['enwords', ...Array(cells - 1).fill('1')].join(',')
+      fs.writeFileSync(path.join(dupDir, 'queries.csv'), `${dupHeader}\n${row}\n`, 'utf8')
+      const res = runCli(['--dir', dupDir, '--out', path.join(tmpDir, `dup-${i}.md`)])
+      assert.notEqual(res.status, 0, `duplicate header "${dupHeader}" must fail closed`)
+      assert.ok(`${res.stdout}${res.stderr}`.includes('duplicate column'), 'error must name the duplicate column')
+    })
+    console.log(`  [PASS] duplicate normalized headers rejected (${dupHeaders.length} cases)`)
+
+    // 9. I-25 default --out lands in a gitignored path so a real weekly
+    //    report cannot be committed to the public repo by accident
+    const gitignore = fs.readFileSync(path.join(ROOT, '.gitignore'), 'utf8')
+    assert.ok(
+      gitignore.split(/\r?\n/).some((l) => l.trim() === '/seo-ops/reports/gsc-weekly-*.md'),
+      '.gitignore must shield seo-ops/reports/gsc-weekly-*.md',
+    )
+    const defaultOut = path.join(ROOT, 'seo-ops', 'reports', 'gsc-weekly-2099-01-01.md')
+    assert.ok(!fs.existsSync(defaultOut), 'selftest default-out target must not pre-exist')
+    try {
+      const def = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--date', '2099-01-01'])
+      assert.equal(def.status, 0, def.stderr)
+      assert.ok(fs.existsSync(defaultOut), 'default --out must write seo-ops/reports/gsc-weekly-<date>.md')
+      if (fs.existsSync(path.join(ROOT, '.git'))) {
+        const ignored = spawnSync('git', ['check-ignore', '-q', 'seo-ops/reports/gsc-weekly-2099-01-01.md'], {
+          cwd: ROOT,
+          encoding: 'utf8',
+        })
+        assert.equal(ignored.status, 0, 'default weekly report path must be gitignored')
+      }
+    } finally {
+      fs.rmSync(defaultOut, { force: true })
+    }
+    console.log('  [PASS] default --out report path is gitignored (real GSC report cannot be committed)')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (9/9)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
