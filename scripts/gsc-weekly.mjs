@@ -42,6 +42,7 @@
 
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -361,11 +362,44 @@ function discoverCsvFiles(dir) {
     .map((f) => path.join(dir, f))
 }
 
+/**
+ * Compute a deterministic order-independent fingerprint of normalized GSC rows
+ * so byte-identical exports and cross-language/reordered duplicates match.
+ */
+function fingerprintGscRows(rows) {
+  const canonical = rows
+    .map((r) => JSON.stringify([r.key, r.clicks, r.impressions, Number(r.ctr.toFixed(8)), r.position]))
+    .sort()
+  return crypto.createHash('sha256').update(canonical.join('\n')).digest('hex')
+}
+
+/** Deduplicate CSVs within a single (dimension, period) bucket while keeping skip provenance. */
+function dedupeBucket(items, dimension, period) {
+  const kept = []
+  const duplicates = []
+  const seen = new Map()
+  for (const item of items) {
+    const fp = fingerprintGscRows(item.rows)
+    if (seen.has(fp)) {
+      duplicates.push({
+        fileName: item.fileName,
+        duplicateOf: seen.get(fp),
+        dimension,
+        period,
+      })
+    } else {
+      seen.set(fp, item.fileName)
+      kept.push(item)
+    }
+  }
+  return { kept, duplicates }
+}
+
 function classifyFiles(files, explicitPrevDir) {
-  const currentQueries = []
-  const currentPages = []
-  const prevQueries = []
-  const prevPages = []
+  const rawCurrentQueries = []
+  const rawCurrentPages = []
+  const rawPrevQueries = []
+  const rawPrevPages = []
   const skipped = []
 
   const isPrevName = (name) => /(?:prev|last|prior|上周|上週)/i.test(name)
@@ -378,22 +412,36 @@ function classifyFiles(files, explicitPrevDir) {
     }
     const bucketPrev = !explicitPrevDir && isPrevName(parsed.fileName)
     if (parsed.type === 'queries') {
-      ;(bucketPrev ? prevQueries : currentQueries).push(parsed)
+      ;(bucketPrev ? rawPrevQueries : rawCurrentQueries).push(parsed)
     } else {
-      ;(bucketPrev ? prevPages : currentPages).push(parsed)
+      ;(bucketPrev ? rawPrevPages : rawCurrentPages).push(parsed)
     }
   }
 
   if (explicitPrevDir) {
     for (const file of discoverCsvFiles(explicitPrevDir)) {
       const parsed = readGscCsv(file)
-      if (parsed.type === 'queries') prevQueries.push(parsed)
-      else if (parsed.type === 'pages') prevPages.push(parsed)
+      if (parsed.type === 'queries') rawPrevQueries.push(parsed)
+      else if (parsed.type === 'pages') rawPrevPages.push(parsed)
       else skipped.push(parsed.fileName)
     }
   }
 
-  return { currentQueries, currentPages, prevQueries, prevPages, skipped }
+  const allParsed = [...rawCurrentQueries, ...rawCurrentPages, ...rawPrevQueries, ...rawPrevPages]
+  const cq = dedupeBucket(rawCurrentQueries, 'queries', 'curr')
+  const cp = dedupeBucket(rawCurrentPages, 'pages', 'curr')
+  const pq = dedupeBucket(rawPrevQueries, 'queries', 'prev')
+  const pp = dedupeBucket(rawPrevPages, 'pages', 'prev')
+
+  return {
+    currentQueries: cq.kept,
+    currentPages: cp.kept,
+    prevQueries: pq.kept,
+    prevPages: pp.kept,
+    skipped,
+    duplicates: [...cq.duplicates, ...cp.duplicates, ...pq.duplicates, ...pp.duplicates],
+    allParsed,
+  }
 }
 
 function summarizeSet(queryFiles, pageFiles) {
@@ -516,7 +564,7 @@ function keywordCoverage(mapRows, queryRows, pageRows) {
   }
 }
 
-function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, coverage, noRealData, periods }) {
+function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, duplicates = [], coverage, noRealData, periods }) {
   const isWeek = !periods || periods.curr.days === 7
   const curLabel = isWeek ? '本周' : '本期'
   const prevLabel = isWeek ? '上周' : '上期'
@@ -533,12 +581,23 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
       ? '> **⚠️ 测试声明：本报告基于明确标注假数据的测试 CSV 生成，仅用于验证 `scripts/gsc-weekly.mjs` 逻辑与格式，非真实 GSC 线上数据。**\n\n'
       : ''
 
+  const dedupeLines =
+    duplicates.length > 0
+      ? [
+          `> 去重跳过文件（内容与同维度同周期已读文件相同，仅计一份）：${duplicates
+            .map((d) => `\`${d.fileName}\`（与 \`${d.duplicateOf}\` 重复，${d.dimension}/${d.period === 'prev' ? prevLabel : curLabel}）`)
+            .join('、')}`,
+          '',
+        ]
+      : []
+
   const lines = [
     `# EnWords GSC ${isWeek ? '周报' : '周期报告'}（${date}）`,
     '',
     banner +
       `> 数据目录：\`${path.relative(ROOT, sourceDir)}\` ｜ 读取文件：${sourceFiles.map((f) => `\`${f}\``).join(', ')} ｜ 观察期原则：**只监控记录，不改核心页**。`,
     '',
+    ...dedupeLines,
     ...(periods ? [`> 周期（人工声明的导出范围，CSV 内无法核实）：${curLabel} ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ ${prevLabel} ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
     `## 一、${curLabel}核心指标与${prevLabel}对比`,
     '',
@@ -874,7 +933,83 @@ function runSelftest() {
     assert.ok(md28.includes('本期 2026-11-17') && md28.includes('上期') && !md28.includes('本周') && !md28.includes('上周'), '28d report must use本期/上期 wording with no week wording left')
     console.log('  [PASS] missing CTR/Position fail closed; WoW period+dimension validation')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (13/13)')
+    // 12. Duplicate CSV deduplication within same (dimension, period):
+    //     both byte-identical bilingual pairs and cross-language/reordered-row pairs
+    //     count once, and skipped duplicate filenames + kept targets are reported.
+    const dupSameDir = path.join(tmpDir, 'dedupe-same')
+    fs.mkdirSync(dupSameDir)
+    const qBody = 'enwords,5,100,5.0%,2.1\nphonics,2,40,5.0%,6.5\n'
+    fs.writeFileSync(path.join(dupSameDir, 'Queries.csv'), `${header}\n${qBody}`, 'utf8')
+    fs.writeFileSync(path.join(dupSameDir, '查询数.csv'), `${header}\n${qBody}`, 'utf8')
+    fs.writeFileSync(
+      path.join(dupSameDir, 'Pages.csv'),
+      'Top pages,Clicks,Impressions,CTR,Position\nhttps://enwords.com/en,5,100,5%,2.1\nhttps://enwords.com/zh,2,40,5.0%,6.5\n',
+      'utf8',
+    )
+    fs.writeFileSync(
+      path.join(dupSameDir, '网页.csv'),
+      '热门网页,点击次数,展示次数,点击率,平均排名\nhttps://enwords.com/zh,2,40,0.05,6.50\nhttps://enwords.com/en,5,100,5.00%,2.1\n',
+      'utf8',
+    )
+    const dupSameOut = path.join(tmpDir, 'dedupe-same.md')
+    const dupSameRes = runCli(['--dir', dupSameDir, '--out', dupSameOut])
+    assert.equal(dupSameRes.status, 0, `dedupe same run failed: ${dupSameRes.stderr}\n${dupSameRes.stdout}`)
+    assert.ok(dupSameRes.stdout.includes('Clicks=7, Impressions=140'), `metrics must not double-count, got:\n${dupSameRes.stdout}`)
+    assert.ok(
+      dupSameRes.stdout.includes('查询数.csv') && dupSameRes.stdout.includes('Queries.csv') &&
+        dupSameRes.stdout.includes('网页.csv') && dupSameRes.stdout.includes('Pages.csv'),
+      `stdout must list deduplicated files and their originals:\n${dupSameRes.stdout}`,
+    )
+    const dupSameMd = fs.readFileSync(dupSameOut, 'utf8')
+    assert.ok(dupSameMd.includes('| 总点击次数（Clicks） | 7 |'), 'report clicks must be 7 (not 14)')
+    assert.ok(dupSameMd.includes('| 总展示次数（Impressions） | 140 |'), 'report impressions must be 140 (not 280)')
+    assert.ok(
+      dupSameMd.includes('去重跳过文件') &&
+        dupSameMd.includes('`查询数.csv`（与 `Queries.csv` 重复') &&
+        dupSameMd.includes('`网页.csv`（与 `Pages.csv` 重复'),
+      'report must explicitly state which duplicate files were skipped and which originals they match',
+    )
+    console.log('  [PASS] duplicate CSVs deduped once (byte-identical & cross-header/reordered; skipped list reported)')
+
+    // 13. Non-duplicate CSVs must NOT be falsely deduplicated:
+    //     distinct files in same bucket sum together; identical content across
+    //     current/prev periods stays separate; mixed synthetic/real duplicates still fail closed.
+    const distinctDir = path.join(tmpDir, 'dedupe-distinct')
+    fs.mkdirSync(distinctDir)
+    fs.writeFileSync(path.join(distinctDir, 'queries-a.csv'), `${header}\nenwords,5,100,5.0%,2.1\n`, 'utf8')
+    fs.writeFileSync(path.join(distinctDir, 'queries-b.csv'), `${header}\nenwords,6,100,6.0%,2.1\n`, 'utf8')
+    const distinctOut = path.join(tmpDir, 'dedupe-distinct.md')
+    const distinctRes = runCli(['--dir', distinctDir, '--out', distinctOut])
+    assert.equal(distinctRes.status, 0, `distinct run failed: ${distinctRes.stderr}\n${distinctRes.stdout}`)
+    assert.ok(distinctRes.stdout.includes('Clicks=11, Impressions=200'), `distinct files must both sum, got:\n${distinctRes.stdout}`)
+    assert.ok(!distinctRes.stdout.includes('Deduplicated duplicates:'), 'distinct files must not be marked duplicate')
+    assert.ok(!fs.readFileSync(distinctOut, 'utf8').includes('去重跳过文件'), 'report must not list dedupe skip for distinct files')
+
+    const crossPeriodDir = path.join(tmpDir, 'dedupe-cross-period')
+    fs.mkdirSync(crossPeriodDir)
+    fs.writeFileSync(path.join(crossPeriodDir, 'queries.csv'), `${header}\nenwords,5,100,5.0%,2.1\n`, 'utf8')
+    fs.writeFileSync(path.join(crossPeriodDir, 'queries-prev.csv'), `${header}\nenwords,5,100,5.0%,2.1\n`, 'utf8')
+    const crossPeriodOut = path.join(tmpDir, 'dedupe-cross-period.md')
+    const crossPeriodRes = runCli([
+      '--dir', crossPeriodDir,
+      '--out', crossPeriodOut,
+      '--curr-period', '2026-12-08:2026-12-14',
+      '--prev-period', '2026-12-01:2026-12-07',
+    ])
+    assert.equal(crossPeriodRes.status, 0, `identical curr/prev must pass: ${crossPeriodRes.stderr}\n${crossPeriodRes.stdout}`)
+    assert.ok(!crossPeriodRes.stdout.includes('Deduplicated duplicates:'), 'curr/prev identical files must not dedupe each other')
+    assert.ok(fs.readFileSync(crossPeriodOut, 'utf8').includes('| 总展示次数（Impressions） | 100 | 100 | 0 (0.0%) |'), 'WoW must preserve identical prev period')
+
+    const mixedDupDir = path.join(tmpDir, 'dedupe-mixed-prov')
+    fs.mkdirSync(mixedDupDir)
+    fs.writeFileSync(path.join(mixedDupDir, 'Queries.csv'), `# SYNTHETIC TEST DATA\n${header}\nenwords,5,100,5.0%,2.1\n`, 'utf8')
+    fs.writeFileSync(path.join(mixedDupDir, '查询数.csv'), `${header}\nenwords,5,100,5.0%,2.1\n`, 'utf8')
+    const mixedDupRes = runCli(['--dir', mixedDupDir, '--out', path.join(tmpDir, 'dedupe-mixed-prov.md')])
+    assert.notEqual(mixedDupRes.status, 0, 'mixed synthetic/real duplicate files must still fail closed')
+    assert.ok(`${mixedDupRes.stdout}${mixedDupRes.stderr}`.includes('provenance unknown'))
+    console.log('  [PASS] distinct files & curr/prev periods preserved; mixed-provenance duplicates rejected')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (15/15)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
@@ -940,7 +1075,7 @@ function main() {
     console.error(`ERROR: invalid GSC CSV data (fail-closed, refusing to report): ${err.message}`)
     process.exit(1)
   }
-  const { currentQueries, currentPages, prevQueries, prevPages, skipped } = classified
+  const { currentQueries, currentPages, prevQueries, prevPages, skipped, duplicates, allParsed } = classified
   if (currentQueries.length === 0 && currentPages.length === 0) {
     console.error(
       `ERROR: Found CSV file(s) in ${path.relative(ROOT, opts.dir)}, but none matched GSC query/page columns (skipped: ${skipped.join(', ')}).`,
@@ -975,7 +1110,6 @@ function main() {
   // explicit "# SYNTHETIC" marker in EVERY input file. Never guessed from
   // directory/file names. Mixed marked/unmarked input is of unknown
   // provenance -> hard error instead of silently labelling either way.
-  const allParsed = [...currentQueries, ...currentPages, ...prevQueries, ...prevPages]
   const markedCount = allParsed.filter((f) => f.syntheticMarker).length
   if (!opts.synthetic && markedCount > 0 && markedCount < allParsed.length) {
     console.error(
@@ -1004,6 +1138,7 @@ function main() {
     currentPages,
     prevQueries,
     prevPages,
+    duplicates,
     coverage,
     periods,
   })
@@ -1012,8 +1147,11 @@ function main() {
   fs.writeFileSync(opts.outPath, md, 'utf8')
 
   console.log('=== gsc-weekly ===')
+  const dupSummary = duplicates.length
+    ? ` | Deduplicated duplicates: ${duplicates.length} (${duplicates.map((d) => `${d.fileName} duplicate of ${d.duplicateOf}`).join(', ')})`
+    : ''
   console.log(
-    `Source: ${path.relative(ROOT, opts.dir)} (${isSynthetic ? `SYNTHETIC FAKE TEST DATA via ${syntheticBasis}` : 'real GSC CSV'}) | Skipped files: ${skipped.length}${skipped.length ? ` (${skipped.join(', ')})` : ''}`,
+    `Source: ${path.relative(ROOT, opts.dir)} (${isSynthetic ? `SYNTHETIC FAKE TEST DATA via ${syntheticBasis}` : 'real GSC CSV'}) | Skipped files: ${skipped.length}${skipped.length ? ` (${skipped.join(', ')})` : ''}${dupSummary}`,
   )
   console.log(
     `Clicks=${curr.totalClicks}, Impressions=${curr.totalImpressions}, Brand(enwords)Impr=${curr.brandImpressions}, Pos<=10=${curr.posLe10}, Pos<=20=${curr.posLe20}, Opp(8-25)=${curr.opportunities.length}`,
