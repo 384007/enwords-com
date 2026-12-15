@@ -33,7 +33,7 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Christmas songs for kids', path: '/christmas-songs-for-kids', note: 'Christmas songs for kids by age: Jingle Bells actions at 2 to 3, We Wish You a Merry Christmas keywords at 3 to 5, full verses at 5 to 6, with 10 holiday words.' },
   { label: 'Phonics song for kids', path: '/phonics-song-for-kids', note: 'Phonics song vs ABC song: letter sounds with example words for ages 3 to 6, listen-point-join-hunt routine before CVC blending.' },
   { label: 'English stories for kids', path: '/english-stories-for-kids', note: 'English stories for kids by age: picture words at 2 to 3, repetitive short sentences to join in at 3 to 5, finger-reading at 5 to 6, bedtime routine.' },
-  { label: 'Free websites, apps, reading pens or online classes compared', path: '/english-learning-tools-comparison', note: 'Objective comparison of free English websites, learning apps, reading pens and live online classes for young children: age fit, cost model, parent involvement, interactivity and screen comfort.' },
+  { label: 'Free websites, apps, reading pens or online classes compared', path: '/english-learning-tools-comparison', note: 'Objective comparison of free English websites, learning apps, reading pens and live online classes for young children: age fit, cost model, parent involvement, interactivity and screen time, with AAP 2026 screen guidance and source limits.' },
   { label: 'Graded readers compared: ORT, Raz-Kids, Heinemann, Red Rocket', path: '/graded-readers-comparison', note: 'How Oxford Reading Tree (ORT), Raz-Kids (RAZ), Heinemann and Red Rocket differ, and how complete beginners can pick one set and read it with audio.' },
   { label: 'Daily English phrases for parents and kids', path: '/parent-child-english-phrases', note: 'Daily English phrases for waking up, meals, bath time, bedtime, going out, playtime and encouragement: repeat daily with actions, no translation quizzes.' },
   { label: 'Starting English from scratch at age 6-7', path: '/english-for-age-6-plus', note: 'A catch-up plan for a 6 or 7 year old starting primary school with zero English: letters, core words and phonics alongside school textbooks, 15-20 minutes a day.' },
@@ -82,7 +82,7 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Nature words', path: '/words/nature', note: 'Nature words for kids with pronunciation, examples and videos.' },
   { label: 'Vehicle words', path: '/words/transport', note: 'Vehicle words for kids with pronunciation, examples and videos.' },
   { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), plus links to hundreds of short A–Z word videos at /words/<word> (still growing).' },
-  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
+  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (19, ages 3 to 6) are in the zh/zh-hant sections.' },
 ]
 
 const SIMPLIFIED_LINKS: LinkItem[] = [
@@ -111,13 +111,13 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '儿童圣诞英文歌', path: '/christmas-songs-for-kids', note: '儿童圣诞歌曲英文按年龄选：2–3 岁 Jingle Bells 副歌动作、3–5 岁关键词接唱、5–6 岁跟唱整段，附 10 个节日词。' },
   { label: '自然拼读歌', path: '/phonics-song-for-kids', note: '自然拼读歌与字母歌区别：3–6 岁字母发音加例词，听、指、接、找四步陪练，衔接 CVC 拼读。' },
   { label: '儿童英文故事', path: '/english-stories-for-kids', note: '儿童英文故事按年龄选：2–3 岁看图听词、3–5 岁短句接关键词、5–6 岁指读简单句，睡前共读做法。' },
-  { label: '免费网站、App、点读笔还是网课：幼儿英语启蒙方式对比', path: '/english-learning-tools-comparison', note: '儿童英语启蒙用免费网站、启蒙 App、点读笔还是网课：适合年龄、费用类型、家长陪伴、互动性与护眼角度客观对比。' },
+  { label: '免费网站、App、点读笔还是网课：幼儿英语启蒙方式对比', path: '/english-learning-tools-comparison', note: '儿童英语启蒙用免费网站、启蒙 App、点读笔还是网课：适合年龄、费用类型、家长陪伴、互动性与屏幕使用角度客观对比，附 AAP 2026 屏幕指南来源与边界。' },
   { label: '牛津阅读树、RAZ、海尼曼、红火箭分级读物怎么选', path: '/graded-readers-comparison', note: '牛津阅读树 ORT、Raz-Kids（RAZ）、海尼曼、红火箭四套英文分级读物区别，零基础先买哪套、怎么配合音频听读。' },
   { label: '亲子日常英语口语句库（7 大场景）', path: '/parent-child-english-phrases', note: '起床、吃饭、洗澡、睡觉、出门、玩耍、鼓励 7 个场景的亲子英语口语，每天固定重复一句、配合动作、不翻译不考试。' },
   { label: '6 岁+、7 岁小学零基础学英语衔接计划', path: '/english-for-age-6-plus', note: '6 岁以上或 7 岁上小学才零基础学英语怎么补：字母、单词与拼读打底，结合小学教材，每天 15–20 分钟。' },
   { label: 'EnWords 与 Super Simple Songs、Starfall、收费 App 对比', path: '/enwords-vs-other-platforms', note: 'EnWords 和 Super Simple Songs、Starfall、收费英语启蒙 App 各自定位、适用场景与 EnWords 目前的局限，客观对比。' },
   { label: '早教英语：2–3 岁与 4–6 岁', path: '/early-english', note: '按年龄段说明早教英语的学习重点。' },
-  { label: '家长指南', path: '/parents', note: '给 2–6 岁家庭的五组学英文总导航：从这里开始、按年龄、核心专题与工具对比、家长常问、和孩子一起看。' },
+  { label: '家长指南', path: '/parents', note: '给 2–6 岁家庭的五组学英文总导航：从这里开始、按年龄、核心专题与工具对比、家长常问、和孩子一起看，附导航常见问题（从哪开始、按年龄还是按问题、故事配单词、免注册）。' },
   { label: '小孩学英文常见问题', path: '/faq', note: '几岁开始学英文、每天学多久、选什么教材、家长英语不好怎么办：10 个家长最高频问题一次说清，适合 2–6 岁家庭。' },
   { label: '儿童英文 300 词清单', path: '/first-300-english-words', note: '2–6 岁先学哪些单词：300 个基础英文词按主题分组、按顺序学，每词链到发音和视频。' },
   { label: '小孩如何学英文单词', path: '/parents/teach-english-words', note: '从多少词开始、先学哪些、每天几个词、要不要背，给家长的实用指南。' },
@@ -170,7 +170,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '自然英文单词', path: '/words/nature', note: '自然英文单词表，配音标、中文意思、例句和视频。' },
   { label: '交通工具英文单词', path: '/words/transport', note: '交通工具英文单词表，配音标、中文意思、例句和视频。' },
   { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
-  { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
+  { label: '英文故事', path: '/stories', note: '19 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
 ]
 
 const TRADITIONAL_LINKS: LinkItem[] = [
@@ -199,13 +199,13 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '兒童聖誕英文歌', path: '/christmas-songs-for-kids', note: '兒童聖誕歌曲英文按年齡選：2–3 歲 Jingle Bells 副歌動作、3–5 歲關鍵單字接唱、5–6 歲跟唱整段，附 10 個節日單字。' },
   { label: '自然拼讀歌', path: '/phonics-song-for-kids', note: '自然拼讀歌與字母歌區別：3–6 歲字母發音加例詞，聽、指、接、找四步陪練，銜接 CVC 拼讀。' },
   { label: '兒童英文故事', path: '/english-stories-for-kids', note: '兒童英文故事按年齡選：2–3 歲看圖聽單字、3–5 歲短句接關鍵字、5–6 歲指讀簡單句，睡前共讀做法。' },
-  { label: '免費網站、App、點讀筆還是網課：幼兒英語啟蒙方式對比', path: '/english-learning-tools-comparison', note: '兒童英語啟蒙用免費網站、啟蒙 App、點讀筆還是網課：適合年齡、費用類型、家長陪伴、互動性與護眼角度客觀對比。' },
+  { label: '免費網站、App、點讀筆還是網課：幼兒英語啟蒙方式對比', path: '/english-learning-tools-comparison', note: '兒童英語啟蒙用免費網站、啟蒙 App、點讀筆還是網課：適合年齡、費用類型、家長陪伴、互動性與螢幕使用角度客觀對比，附 AAP 2026 螢幕指南來源與邊界。' },
   { label: '牛津閱讀樹、RAZ、海尼曼、紅火箭分級讀物怎麼選', path: '/graded-readers-comparison', note: '牛津閱讀樹 ORT、Raz-Kids（RAZ）、海尼曼、紅火箭四套英文分級讀物區別，零基礎先買哪套、怎麼配合音訊聽讀。' },
   { label: '親子日常英文口語句庫（7 大場景）', path: '/parent-child-english-phrases', note: '起床、吃飯、洗澡、睡覺、出門、玩耍、鼓勵 7 個場景的親子英文口語，每天固定重複一句、配合動作、不翻譯不考試。' },
   { label: '6 歲+、7 歲小學零基礎學英文銜接計劃', path: '/english-for-age-6-plus', note: '6 歲以上或 7 歲上小學才零基礎學英文怎麼補：字母、單字與拼讀打底，結合小學教材，每天 15–20 分鐘。' },
   { label: 'EnWords 與 Super Simple Songs、Starfall、收費 App 對比', path: '/enwords-vs-other-platforms', note: 'EnWords 和 Super Simple Songs、Starfall、收費英語啟蒙 App 各自定位、適用場景與 EnWords 目前的局限，客觀對比。' },
   { label: '早教英語：2–3 歲與 4–6 歲', path: '/early-english', note: '按年齡段說明早教英語的學習重點。' },
-  { label: '家長指南', path: '/parents', note: '給 2–6 歲家庭的五組學英文總導航：從這裡開始、按年齡、核心專題與工具對比、家長常問、和孩子一起看。' },
+  { label: '家長指南', path: '/parents', note: '給 2–6 歲家庭的五組學英文總導航：從這裡開始、按年齡、核心專題與工具對比、家長常問、和孩子一起看，附導航常見問題（從哪開始、按年齡還是按問題、故事配單字、免註冊）。' },
   { label: '兩歲寶寶在家怎麼學英文', path: '/parents/toddler-english-at-home', note: '2 歲寶寶在家用兒歌、圖片單字和動作每天 5–10 分鐘啟蒙，不催促開口。' },
   { label: '四歲孩子的英文日常怎麼安排', path: '/parents/preschool-english-routine', note: '4 歲孩子 10–15 分鐘英文日常流程：每次圍繞一個字母發音、一個常見單字或一個短句。' },
   { label: '字母名還是字母音先學', path: '/parents/letter-names-or-sounds-first', note: '為什麼先學字母發音再學字母名稱，以及如何把聲音與例詞對應。' },
@@ -257,7 +257,7 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '自然英文單字', path: '/words/nature', note: '自然英文單字表，配音標、中文意思、例句和影片。' },
   { label: '交通工具英文單字', path: '/words/transport', note: '交通工具英文單字表，配音標、中文意思、例句和影片。' },
   { label: '全部影片', path: '/videos', note: '精選 ABC 字母故事影片頁（/videos/<slug>），並串聯站內幾百支 A–Z 單字短影片（/words/<word>，還在不斷增加）。' },
-  { label: '英文故事', path: '/stories', note: '句子簡單、反覆出現的短篇英文故事。' },
+  { label: '英文故事', path: '/stories', note: '19 篇睡前推理故事（3–6 歲、每篇 6 個英文單字）與短篇英文故事，附選篇、跟讀與複習常見問題；免費免註冊。' },
 ]
 
 function formatLink(locale: Locale, { label, path, note }: LinkItem) {

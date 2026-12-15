@@ -191,7 +191,7 @@ function guideContent(): GuideContent {
       {
         question: '故事里的词都有视频吗？',
         answer:
-          '目前 apron、dip、eat 有已确认公开的真实视频链接；jar、cup、judge 的 10 秒视频还在制作中，上线后会在对应关卡补上链接。',
+          '有。jar、cup、apron、dip、eat、judge 六个词在本站单词页都有可直接播放的发音视频（站内播放，不依赖外部平台链接）；点故事页的单词链接即可打开对应单词页观看。',
       },
       {
         question: '故事是真实经历吗？',

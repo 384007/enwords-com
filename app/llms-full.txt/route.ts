@@ -121,7 +121,7 @@ const CORE_ENGLISH_LINKS: readonly LinkItem[] = [
   { label: 'First 300 English words for kids by theme', path: '/first-300-english-words', note: 'The first 300 English words for ages 2 to 6 grouped by theme, each linking to pronunciation and video.' },
   { label: 'Word videos', path: '/words', note: 'Word video index by letter and theme: hundreds of per-word video pages at /words/<word> (e.g. /words/apple, still growing) with IPA, examples, transcripts and word stories.' },
   { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), linking to hundreds of short A–Z word videos at /words/<word> (still growing).' },
-  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences.' },
+  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (19, ages 3 to 6) are in the zh/zh-hant sections.' },
 ]
 
 const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
@@ -152,16 +152,16 @@ const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '儿童圣诞英文歌', path: '/christmas-songs-for-kids', note: '圣诞英文歌按年龄选，附节日词。' },
   { label: '自然拼读歌', path: '/phonics-song-for-kids', note: '字母发音儿歌陪练四步。' },
   { label: '儿童英文故事', path: '/english-stories-for-kids', note: '英文故事按年龄选与睡前共读。' },
-  { label: '幼儿英语启蒙方式对比', path: '/english-learning-tools-comparison', note: '免费网站、启蒙 App、点读笔与网课客观对比。' },
+  { label: '幼儿英语启蒙方式对比', path: '/english-learning-tools-comparison', note: '免费网站、启蒙 App、点读笔与网课客观对比，附 AAP 2026 屏幕指南来源与边界。' },
   { label: '分级读物怎么选', path: '/graded-readers-comparison', note: '牛津阅读树 ORT、RAZ、海尼曼、红火箭区别与听读做法。' },
   { label: '亲子日常英语口语句库（7 大场景）', path: '/parent-child-english-phrases', note: '起床、吃饭、洗澡、睡觉、出门、玩耍、鼓励 7 个场景亲子口语。' },
   { label: 'EnWords 与其他平台对比', path: '/enwords-vs-other-platforms', note: 'EnWords 与 Super Simple Songs、Starfall、收费 App 对比与局限。' },
-  { label: '家长指南', path: '/parents', note: '给 2–6 岁家庭的五组学英文总导航：从这里开始、按年龄、核心专题与工具对比、家长常问、和孩子一起看。' },
+  { label: '家长指南', path: '/parents', note: '给 2–6 岁家庭的五组学英文总导航：从这里开始、按年龄、核心专题与工具对比、家长常问、和孩子一起看，附导航常见问题（从哪开始、按年龄还是按问题、故事配单词、免注册）。' },
   { label: '小孩学英文常见问题', path: '/faq', note: '10 个家长最高频问题一次说清，适合 2–6 岁家庭。' },
   { label: '儿童英文 300 词清单', path: '/first-300-english-words', note: '2–6 岁首批高频词按主题分组、按顺序学。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词视频与总表：按字母和主题列出几百个基础英文单词（还在不断增加），每词独立页 /words/<word>（如 /words/apple）配短视频、音标、中文意思、例句和文字稿。' },
   { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
-  { label: '英文故事', path: '/stories', note: '句子简单、反复出现的短篇英文故事。' },
+  { label: '英文故事', path: '/stories', note: '19 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
 ]
 
 /** Chinese bedtime mystery stories (zh + zh-hant, 6 English words each). */
