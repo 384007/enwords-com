@@ -1,0 +1,29 @@
+name: live-probe
+# Stability observation probe from an independent GitHub-hosted egress.
+# Every 6h so windows are naturally spaced (no minute-level clustering).
+# Read-only against production; results stay in run artifacts, never committed back.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run strict live probe
+        run: node scripts/live-probe.mjs --strict --serial-rounds 2 --rounds 5 --concurrency 10 --no-history --json-out probe-result.json
+      - name: Upload probe result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-probe-${{ github.run_id }}
+          path: probe-result.json
+          if-no-files-found: ignore
+          retention-days: 30

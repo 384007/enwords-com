@@ -47,3 +47,4 @@
 统一标准：①繁体/华语家长或教师受众；②近半年更新证据；③官网公开联系方式或投稿/合作入口；④会收录/推荐外部免费资源（资源页/清单/推荐文形态）；⑤非本站同类产品竞品（卖同类儿童英语产品/教材者排除）。
 重判：埃森美語为補習班但自营免费讀本资源页、非卖同类线上产品，暂留待核实（缺③④证据，补齐前不联系）；Lingokids 台灣/寰宇家庭/Twinkl 卖同类产品/教材，按⑤排除；Jungle Lion 同埃森逻辑暂留（缺③）；人师协会④成立、②③待确认。第一批外联（Babblies/Kidsbooksholic）未发前不新增候选。
 - 六社媒只读核查汇总（2026-12-15 浏览器实读）：YouTube @dytsui-b9i 与 Pinterest abclearningkids 简介链接指向 enwords.com；Instagram suitsui72、TikTok @bitcoinlion 简介无 enwords.com 链接（IG 链接需主人在手机 App 加，TikTok 无链接字段）；X @bitetf 403、Facebook fang.tsui.165 报错页，均读不到记零覆盖不作结论。未改任何简介。
+- I-41 第一批按五条标准复核：Babblies ①繁体受众②近半年更新待发送前复核③官网公开 email④下载页明示商业用途先写信、会收外部联系⑤免费字母资源非同类产品竞品 → 维持首选待主人批准；Kidsbooksholic ①繁体亲子②2026-10/11 团购与新集③IG+Podcast 信箱公开④绘本共读推荐形态⑤非同类产品 → 维持待主人批准。两封均未发送。
