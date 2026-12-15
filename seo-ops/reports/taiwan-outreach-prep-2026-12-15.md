@@ -113,3 +113,20 @@ EnWords 站長（hello@enwords.com）
 | 日期 | 對象（站名／窗口） | 聯繫方式出處 URL | 使用模板版本 | 推薦資產頁 | 寄出狀態 | 對方回覆與後續處理 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `YYYY-MM-DD` | *（待人工實測填入）* | *（待填入）* | `親子部落格版` / `教師資源站版` / `幼兒園教師版` | `free-resources` / `phonics-for-kids` / `stories` | `未寄出` / `已寄出` | *（如：無回覆不追問／已回覆婉拒／已自由引用）* |
+
+---
+
+## 五、2026-12-15 08:15 首批逐站核实结果（只备料，未发任何信）
+
+核实方式：逐个打开对方官网页面实读（非凭记忆）；联系方式只记官网公开出处的，查不到就写查不到，不猜邮箱。本站资产页 https://enwords.com/zh-hant/phonics-for-kids 、/zh-hant/free-resources 、/zh-hant/stories 本轮实测全 200。
+
+| 站名 | 官网/相关页 URL | 联系方式（官网公开出处） | 最近更新证据 | 相关内容 | 适合推荐资产 | 状态 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Babblies | https://babblies.com/download/ ；关于 https://babblies.com/about/ | babbliesenglish@gmail.com（下载页明示「補習班或其他商業用途，請先寫信問我們」） | 下载页讲义图档为 2026/11–12 上传（H～N 讲义 2026/12） | 家长陪孩子学英文起家、自然发音系列免费 PDF 讲义（A/E/I/O/U/B～G/H～N）、免注册下载、家庭与学校可用 | phonics-for-kids（26 字母发音表+例词影片，与其讲义互补） | 待联系（首选；发前先读其一集字母文章，信中具体呼应；不索链） |
+| Jungle Lion（高雄三民区儿童英文学校） | https://www.junglelion.net/resources-1?lang=en | 官网只见 LINE @junglelion 与电话，未见公开 email | 资源页自述 2026-10 整理、站内课表更新至 2026-12-14 | 54 个儿童免费自学资源清单（A0–A1 含 Cool English/Super Simple Songs/Oxford Owl 等），会收录免费资源 | free-resources 或 phonics-for-kids | 待核实（次选：补习班商业主体、只有 LINE 无 email；如联系走 LINE 一对一短讯，不群发） |
+| 彰化县人师教育协会 | https://twrses.org/resources/ | 本轮未在资源页找到公开 email/表单 | 页面可读，未见日期标注 | 免费英语学习资源按阅读/基础（自然发音）/听说/生活分类 | phonics-for-kids | 待核实（缺公开联系方式与更新日期证据，补齐前不联系） |
+| Lingokids 台湾（先锋教育，lingotw.com） | https://lingotw.com/guide/free-english-printables-kids | 商业客服（序號销售） | 文章更新 2026-12-06 | 幼儿英文学习单整理，但主体是 Lingokids 付费序號销售、直接竞品 | — | 已排除（商业竞品，不外联） |
+| 袋鼠妈妈（痞客邦 kangaroomamma） | https://kangaroomamma.pixnet.net/blog/posts/16092686048 | 未核 | 相关文 2023-03-24，逾半年无更新证据 | 亲子互动英文免费闪卡/桌游（旧文） | — | 已排除（更新太旧） |
+| 宜兰县国教辅导团国小英语领域部落格 | https://2blog.ilc.edu.tw/28/ | 政府辅导团 | 近期有文 | 国小英语教师共备（非 2–6 岁家长向） | — | 已排除（政府单位+年龄段不符） |
+
+结论：首批只有 Babblies 一家同时满足「台湾繁体、2–6 岁相关、近半年更新、官网公开 email」四条，可作第一封一对一外联（每周 3–5 封节奏内）；其余或缺联系方式、或商业竞品/旧站/政府站，已如实标注，不凑数。下轮继续找台湾亲子部落格与幼儿园教师站补第二批，仍逐站开官网核实。
