@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> I-50（2026-12-15 · 第三十七轮审查 c94703f，ChatGPT 真读 0 缺陷转测量+站外、其余三家零覆盖包留原对话；本行即待审查条目）：定时探针 06:17Z 未到、无新 run，clean-windows=1，12:17Z 首个可能新独立窗；六社媒实体核验汇总（YT/Pinterest 指向官网、IG/TikTok 简介无链接、FB/X 无法确认），T-07 部分完成不推定对齐。未部署未发送。
+> I-51（2026-12-15 · 第三十八轮审查 86b64ea，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：六社媒逐平台凭证表入 offsite-tracking（links_to_enwords×2/no_external_link_visible×2/inaccessible×2）；Actions 无新窗 clean-windows=1。未部署未发送。
+> I-50（2026-12-15 · 第三十七轮审查 c94703f，ChatGPT 真读 0 缺陷转测量+站外、其余三家零覆盖包留原对话；本行即待审查条目）：定时探针 06:17Z 未到、无新 run，clean-windows=1，12:17Z 首个可能新独立窗；六社媒实体核验汇总（YT/Pinterest 指向官网、IG/TikTok 简介无链接、FB/X 无法确认），T-07 部分完成不推定对齐。**已提交已推送 86b64ea**，未部署未发送。
 > I-49（2026-12-15 · 第三十六轮审查 2e812df，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：Babblies「字母 A 的 5 種常見唸法」浏览器通读（letter-a），草稿呼应句改实、阅读记录填妥，仍 DRAFT 待主人批准未发送；公开台账后续只记必要结果。**已提交已推送 c94703f**，未部署未发送。
 > I-48（2026-12-15 · 第三十五轮审查 b7ed5de，ChatGPT 真读 0 缺陷、Gemini 14:33/Claude 18:00/Grok 被拦零覆盖包留原对话；suitsui72 agy 周额度耗尽，企业 agy admin@enwords.com 独立 HOME 已启用超高工作，本行即待审查条目）：Babblies 字母文章页 ?p=20 抓取仍网络错误、未读不冒充，发送前须浏览器人工通读；Actions 无新窗 clean-windows=1。**已提交已推送 2e812df**，未部署未发送。
 > I-47（2026-12-15 · 第三十四轮审查 96ab419，ChatGPT 真读 0 缺陷判通过转测量+站外、Gemini 14:33/Claude 18:00/Grok 被拦零覆盖包留原对话；agy 超高同对话 429 工人补完，本行即待审查条目）：Actions 截至 05:45Z 无新 run，12:17Z 首个可能计入窗口，clean-windows=1；Babblies 下载页实读 2026/11-12 更新、五条全齐维持首选待主人批准未发送。**已提交已推送 b7ed5de**，未部署未发送。
