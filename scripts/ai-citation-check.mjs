@@ -2,6 +2,10 @@
 /**
  * AI citation monitoring log validator/summarizer for EnWords (I-23 P1).
  *
+ * Strict validation (I-24): dates must be real calendar dates (2026-02-31
+ * is rejected, no Date.parse rollover), unclosed CSV quotes and wrong
+ * column counts are errors.
+ *
  * Tool only: it NEVER asks any AI model. It validates
  * seo-ops/data/ai-citation-log.csv (starts as an empty header-only table)
  * and summarizes recorded manual audit rows per seo-ops/citation-audit-template.md.
@@ -56,8 +60,20 @@ function parseCsvLine(line) {
       current += ch
     }
   }
+  if (inQuotes) throw new Error(`unclosed quote in CSV line: ${line.slice(0, 120)}`)
   fields.push(current.trim())
   return fields
+}
+
+// Real calendar-date check: format plus UTC round-trip, so overflow dates
+// like 2026-02-31 / 2026-04-31 / 2026-02-29 (non-leap) are rejected even
+// where Date.parse would silently roll them into the next month.
+export function isValidCalendarDate(value) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value ?? ''))
+  if (!m) return false
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])]
+  const dt = new Date(Date.UTC(y, mo - 1, d))
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d
 }
 
 export function validateCitationLog(raw) {
@@ -67,21 +83,32 @@ export function validateCitationLog(raw) {
     .split(/\r?\n/)
     .filter((l) => l.trim())
   if (lines.length === 0) return { rows: [], errors: ['log is empty (no header)'] }
-  const headers = parseCsvLine(lines[0])
+  let headers
+  try {
+    headers = parseCsvLine(lines[0])
+  } catch (err) {
+    return { rows: [], errors: [`header: ${err.message}`] }
+  }
   if (JSON.stringify(headers) !== JSON.stringify(CITATION_COLUMNS)) {
     errors.push(`header mismatch: got [${headers.join(',')}], expected [${CITATION_COLUMNS.join(',')}]`)
     return { rows: [], errors }
   }
   const rows = lines.slice(1).map((line, i) => {
-    const cols = parseCsvLine(line)
     const rowNum = i + 2
+    let cols
+    try {
+      cols = parseCsvLine(line)
+    } catch (err) {
+      errors.push(`row ${rowNum}: ${err.message}`)
+      return null
+    }
     if (cols.length !== CITATION_COLUMNS.length) {
       errors.push(`row ${rowNum}: ${cols.length} cells, expected ${CITATION_COLUMNS.length}`)
       return null
     }
     const row = Object.fromEntries(CITATION_COLUMNS.map((c, idx) => [c, cols[idx]]))
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(row.date) || Number.isNaN(Date.parse(row.date))) {
-      errors.push(`row ${rowNum}: bad date "${row.date}"`)
+    if (!isValidCalendarDate(row.date)) {
+      errors.push(`row ${rowNum}: bad date "${row.date}" (must be a real YYYY-MM-DD calendar date)`)
     }
     if (!row.engine) errors.push(`row ${rowNum}: empty engine`)
     if (!row.prompt_id) errors.push(`row ${rowNum}: empty prompt_id`)
@@ -136,9 +163,21 @@ function runSelftest() {
   assert.equal(summary.byEngine.Claude.mentioned, 0)
   console.log('  [PASS] valid rows summarize per engine')
 
+  // Quoted commas are legal CSV; leap-day in a leap year is a real date
+  const quoted = validateCitationLog(
+    `${header}\n2024-02-29,ChatGPT,web,GP-Q01,zh,yes,no,,"summary, with comma",y`,
+  )
+  assert.deepEqual(quoted.errors, [])
+  console.log('  [PASS] quoted-comma field + leap day 2024-02-29 accepted')
+
   const badCases = [
     'wrong,header\n1,2',
     `${header}\n2026-13-99,ChatGPT,web,GP-Q01,zh,yes,no,,x,y`,
+    `${header}\n2026-02-31,ChatGPT,web,GP-Q01,zh,yes,no,,x,y`,
+    `${header}\n2026-02-29,ChatGPT,web,GP-Q01,zh,yes,no,,x,y`,
+    `${header}\n2026-04-31,ChatGPT,web,GP-Q01,zh,yes,no,,x,y`,
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,"unclosed summary,y`,
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,x,y,extra-cell`,
     `${header}\n2026-12-15,ChatGPT,web,GP-Q01,fr,yes,no,,x,y`,
     `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,maybe,no,,x,y`,
     `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,https://example.com,x,y`,
@@ -149,7 +188,7 @@ function runSelftest() {
     assert.ok(validateCitationLog(bad).errors.length > 0, `must reject: ${bad.split('\n')[1] ?? bad}`)
   }
   console.log(`  [PASS] ${badCases.length} malformed log cases rejected`)
-  console.log('ai-citation-check --selftest: ALL PASSED (3/3)')
+  console.log('ai-citation-check --selftest: ALL PASSED (4/4)')
 }
 
 function main() {

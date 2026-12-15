@@ -16,10 +16,19 @@
  * Also reads seo-ops/keyword-map.csv (I-23) and reports target keyword/page
  * coverage: how many mapped rows have matching GSC query/page data. When no
  * real GSC CSV is present it prints NO REAL GSC DATA and never fabricates
- * metrics; fake fixtures under scripts/fixtures/ are labelled synthetic.
+ * metrics.
+ *
+ * Fail-closed (I-24): metric cells that are empty / non-numeric / NaN /
+ * negative, rows with a wrong column count, and unclosed CSV quotes are hard
+ * errors, never silently coerced to 0 or skipped. Synthetic data is recognised
+ * ONLY by explicit declaration: the --synthetic flag, or an explicit
+ * "# SYNTHETIC" / "# FAKE SYNTHETIC" marker comment at the top of every GSC
+ * CSV. Directory/file names are never used to guess. A mix of marked and
+ * unmarked files is of unknown provenance and errors out; unmarked data is
+ * treated as real and validated strictly.
  *
  * Usage:
- *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--strict] [--selftest] [--help]
+ *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--synthetic] [--strict] [--selftest] [--help]
  */
 
 import assert from 'node:assert/strict'
@@ -45,6 +54,7 @@ Options:
   --out <path>        Output Markdown path (default: seo-ops/reports/gsc-weekly-<date>.md)
   --date <YYYY-MM-DD> Report date tag (default: today UTC YYYY-MM-DD)
   --keyword-map <path> Keyword map CSV (default: seo-ops/keyword-map.csv)
+  --synthetic         Explicitly declare input CSVs synthetic test data (never inferred from paths/names)
   --strict            Exit 1 when no GSC CSV files are found
   --selftest          Run fake-fixture + NO REAL GSC DATA self-tests
 `)
@@ -57,6 +67,7 @@ function parseArgs(argv) {
   let date = new Date().toISOString().slice(0, 10)
   let strict = false
   let selftest = false
+  let synthetic = false
   let keywordMapPath = DEFAULT_KEYWORD_MAP
   let outExplicit = false
 
@@ -65,6 +76,7 @@ function parseArgs(argv) {
     if (arg === '-h' || arg === '--help') return { help: true }
     if (arg === '--strict') strict = true
     else if (arg === '--selftest') selftest = true
+    else if (arg === '--synthetic') synthetic = true
     else if (arg === '--keyword-map' && argv[i + 1]) keywordMapPath = path.resolve(ROOT, argv[++i])
     else if (arg === '--dir' && argv[i + 1]) dir = path.resolve(ROOT, argv[++i])
     else if (arg === '--prev-dir' && argv[i + 1]) prevDir = path.resolve(ROOT, argv[++i])
@@ -79,10 +91,10 @@ function parseArgs(argv) {
   if (!outPath) {
     outPath = path.join(ROOT, 'seo-ops', 'reports', `gsc-weekly-${date}.md`)
   }
-  return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, keywordMapPath }
+  return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, synthetic, keywordMapPath }
 }
 
-function parseCsvLine(line) {
+function parseCsvLine(line, ctx = 'CSV') {
   const fields = []
   let current = ''
   let inQuotes = false
@@ -106,6 +118,7 @@ function parseCsvLine(line) {
       current += ch
     }
   }
+  if (inQuotes) throw new Error(`${ctx}: unclosed quote in CSV line: ${line.slice(0, 120)}`)
   fields.push(current.trim())
   return fields
 }
@@ -133,60 +146,91 @@ function normalizeHeaderKey(raw) {
   return s
 }
 
-function parseNumber(val) {
-  if (val === undefined || val === null || val === '') return 0
-  const cleaned = String(val).replace(/[,%\s]/g, '')
-  const num = Number(cleaned)
-  return Number.isFinite(num) ? num : 0
+// Fail-closed metric parsing (I-24): empty / non-numeric / NaN / negative
+// metric cells throw instead of being coerced to 0, which would fabricate
+// plausible-looking zeroes in the report.
+function parseNumber(val, ctx = 'metric', { allowPercent = false } = {}) {
+  if (val === undefined || val === null || String(val).trim() === '') {
+    throw new Error(`${ctx}: empty metric value (refusing to default 0)`)
+  }
+  let s = String(val).trim()
+  if (s.endsWith('%')) {
+    if (!allowPercent) throw new Error(`${ctx}: unexpected percent value "${val}"`)
+    s = s.slice(0, -1).trim()
+  }
+  if (/^-/.test(s)) throw new Error(`${ctx}: negative metric value "${val}"`)
+  const plain = /^\d+(\.\d+)?$/.test(s) || /^\.\d+$/.test(s)
+  const grouped = /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)
+  if (!plain && !grouped) {
+    throw new Error(`${ctx}: non-numeric metric value "${val}" (refusing to default 0)`)
+  }
+  const num = Number(s.replace(/,/g, ''))
+  if (!Number.isFinite(num) || num < 0) {
+    throw new Error(`${ctx}: invalid metric value "${val}"`)
+  }
+  return num
 }
 
-function parseCtr(val) {
-  if (val === undefined || val === null || val === '') return 0
+function parseCtr(val, ctx = 'ctr') {
+  if (val === undefined || val === null || String(val).trim() === '') {
+    throw new Error(`${ctx}: empty CTR value (refusing to default 0)`)
+  }
   const s = String(val).trim()
-  if (s.endsWith('%')) return parseNumber(s) / 100
-  const n = parseNumber(s)
+  if (s.endsWith('%')) return parseNumber(s, ctx, { allowPercent: true }) / 100
+  const n = parseNumber(s, ctx)
   return n > 1 ? n / 100 : n
 }
 
+// Explicit synthetic marker: a leading comment line such as
+// "# SYNTHETIC ..." or "# FAKE SYNTHETIC TEST DATA ...". Nothing else
+// (directory names, file names) counts as a synthetic declaration.
+const SYNTHETIC_MARKER_RE = /^#\s*(FAKE\s+)?SYNTHETIC\b/i
+
 function readGscCsv(filePath) {
+  const fileName = path.basename(filePath)
   const raw = fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, '')
-  const lines = raw
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .filter((l) => l && !l.startsWith('#'))
+  const allLines = raw.split(/\r?\n/).map((l) => l.trim())
+  const syntheticMarker = allLines.some((l) => SYNTHETIC_MARKER_RE.test(l))
+  const lines = allLines.filter((l) => l && !l.startsWith('#'))
 
   if (lines.length < 2) {
-    return { type: 'empty', rows: [], fileName: path.basename(filePath) }
+    return { type: 'empty', rows: [], fileName, syntheticMarker }
   }
 
-  const headers = parseCsvLine(lines[0]).map(normalizeHeaderKey)
+  const headers = parseCsvLine(lines[0], `${fileName} header`).map(normalizeHeaderKey)
   const hasQuery = headers.includes('query')
   const hasPage = headers.includes('page')
   const hasClicks = headers.includes('clicks')
   const hasImpr = headers.includes('impressions')
 
   if ((!hasQuery && !hasPage) || !hasClicks || !hasImpr) {
-    return { type: 'unknown', headers, rows: [], fileName: path.basename(filePath) }
+    return { type: 'unknown', headers, rows: [], fileName, syntheticMarker }
   }
 
   const idx = Object.fromEntries(headers.map((h, i) => [h, i]))
   const rows = []
-  for (const line of lines.slice(1)) {
-    const cols = parseCsvLine(line)
-    if (cols.length < 3) continue
+  lines.slice(1).forEach((line, i) => {
+    const rowCtx = `${fileName} data row ${i + 1}`
+    const cols = parseCsvLine(line, rowCtx)
+    if (cols.length !== headers.length) {
+      throw new Error(`${rowCtx}: ${cols.length} cell(s), expected ${headers.length} (missing/extra column)`)
+    }
+    const key = cols[hasQuery ? idx.query : idx.page] ?? ''
+    if (!key) throw new Error(`${rowCtx}: empty ${hasQuery ? 'query' : 'page'} key`)
     rows.push({
-      key: cols[hasQuery ? idx.query : idx.page] ?? '',
-      clicks: parseNumber(cols[idx.clicks]),
-      impressions: parseNumber(cols[idx.impressions]),
-      ctr: idx.ctr !== undefined ? parseCtr(cols[idx.ctr]) : 0,
-      position: idx.position !== undefined ? parseNumber(cols[idx.position]) : 0,
+      key,
+      clicks: parseNumber(cols[idx.clicks], `${rowCtx} clicks`),
+      impressions: parseNumber(cols[idx.impressions], `${rowCtx} impressions`),
+      ctr: idx.ctr !== undefined ? parseCtr(cols[idx.ctr], `${rowCtx} ctr`) : 0,
+      position: idx.position !== undefined ? parseNumber(cols[idx.position], `${rowCtx} position`) : 0,
     })
-  }
+  })
 
   return {
     type: hasQuery ? 'queries' : 'pages',
     rows,
-    fileName: path.basename(filePath),
+    fileName,
+    syntheticMarker,
   }
 }
 
@@ -285,19 +329,27 @@ function formatDelta(curr, prev, suffix = '') {
 
 function parseKeywordMap(mapPath) {
   if (!fs.existsSync(mapPath)) return { rows: [], error: `keyword-map missing: ${mapPath}` }
+  try {
+    return parseKeywordMapInner(mapPath)
+  } catch (err) {
+    return { rows: [], error: `keyword-map parse failed: ${err.message}` }
+  }
+}
+
+function parseKeywordMapInner(mapPath) {
   const lines = fs
     .readFileSync(mapPath, 'utf8')
     .replace(/^\uFEFF/, '')
     .split(/\r?\n/)
     .filter((l) => l.trim())
   if (lines.length < 2) return { rows: [], error: `keyword-map empty: ${mapPath}` }
-  const headers = parseCsvLine(lines[0]).map((h) => h.trim().toLowerCase())
+  const headers = parseCsvLine(lines[0], 'keyword-map header').map((h) => h.trim().toLowerCase())
   const idx = Object.fromEntries(headers.map((h, i) => [h, i]))
   for (const col of ['locale', 'path', 'primary_keyword']) {
     if (idx[col] === undefined) return { rows: [], error: `keyword-map missing column: ${col}` }
   }
-  const rows = lines.slice(1).map((line) => {
-    const cols = parseCsvLine(line)
+  const rows = lines.slice(1).map((line, i) => {
+    const cols = parseCsvLine(line, `keyword-map row ${i + 2}`)
     const locale = cols[idx.locale] ?? ''
     const pagePath = cols[idx.path] ?? ''
     const primaryKeyword = cols[idx.primary_keyword] ?? ''
@@ -459,7 +511,66 @@ function runSelftest() {
     assert.notEqual(noDataStrict.status, 0, '--strict with no CSV must fail')
     console.log('  [PASS] no CSV -> NO REAL GSC DATA (strict exit=1)')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (2/2)')
+    // 3. Fail-closed metrics: empty / non-numeric / NaN / negative / bad CTR /
+    //    wrong column count / unclosed quote all exit non-zero, never 0-filled
+    const header = 'Top queries,Clicks,Impressions,CTR,Position'
+    const badRows = [
+      ['empty clicks', 'enwords,,120,15.0%,2.1'],
+      ['non-numeric clicks', 'enwords,abc,120,15.0%,2.1'],
+      ['NaN impressions', 'enwords,18,NaN,15.0%,2.1'],
+      ['negative impressions', 'enwords,18,-5,15.0%,2.1'],
+      ['empty ctr', 'enwords,18,120,,2.1'],
+      ['negative position', 'enwords,18,120,15.0%,-1'],
+      ['missing column', 'enwords,18,120,15.0%'],
+      ['extra column', 'enwords,18,120,15.0%,2.1,extra'],
+      ['unclosed quote', '"enwords,18,120,15.0%,2.1'],
+      ['empty query key', ',18,120,15.0%,2.1'],
+    ]
+    badRows.forEach(([name, row], i) => {
+      const badDir = path.join(tmpDir, `bad-${i}`)
+      fs.mkdirSync(badDir)
+      fs.writeFileSync(path.join(badDir, 'queries.csv'), `${header}\n${row}\n`, 'utf8')
+      const res = runCli(['--dir', badDir, '--out', path.join(tmpDir, `bad-${i}.md`)])
+      assert.notEqual(res.status, 0, `${name} must fail closed, got exit 0\n${res.stdout}`)
+    })
+    console.log(`  [PASS] fail-closed metrics (${badRows.length} malformed cases all exit non-zero)`)
+
+    // 4. Synthetic is explicit-only: a "fake"-named dir/file without marker or
+    //    flag is treated as REAL data (no guessing from names)
+    const lookalikeDir = path.join(tmpDir, 'fake-fixture-lookalike')
+    fs.mkdirSync(lookalikeDir)
+    fs.writeFileSync(
+      path.join(lookalikeDir, 'queries-FAKE.csv'),
+      `${header}\nenwords,18,120,15.0%,2.1\n`,
+      'utf8',
+    )
+    const lookalikeOut = path.join(tmpDir, 'lookalike.md')
+    const lookalike = runCli(['--dir', lookalikeDir, '--out', lookalikeOut])
+    assert.equal(lookalike.status, 0, lookalike.stderr)
+    assert.ok(!lookalike.stdout.includes('SYNTHETIC'), 'unmarked data must not be labelled synthetic by name')
+    assert.ok(!fs.readFileSync(lookalikeOut, 'utf8').includes('假数据'), 'unmarked report must not carry synthetic banner')
+    const flaggedOut = path.join(tmpDir, 'flagged.md')
+    const flagged = runCli(['--dir', lookalikeDir, '--synthetic', '--out', flaggedOut])
+    assert.equal(flagged.status, 0, flagged.stderr)
+    assert.ok(flagged.stdout.includes('SYNTHETIC FAKE TEST DATA via --synthetic flag'))
+    assert.ok(fs.readFileSync(flaggedOut, 'utf8').includes('假数据'))
+    console.log('  [PASS] synthetic explicit-only (name lookalike=real, --synthetic flag labels)')
+
+    // 5. Mixed marked/unmarked provenance errors; all-marked is synthetic
+    const mixedDir = path.join(tmpDir, 'mixed')
+    fs.mkdirSync(mixedDir)
+    fs.writeFileSync(path.join(mixedDir, 'a.csv'), `# SYNTHETIC TEST DATA\n${header}\nenwords,1,10,10.0%,3.0\n`, 'utf8')
+    fs.writeFileSync(
+      path.join(mixedDir, 'b.csv'),
+      'Top pages,Clicks,Impressions,CTR,Position\nhttps://enwords.com/zh,2,20,10.0%,4.0\n',
+      'utf8',
+    )
+    const mixed = runCli(['--dir', mixedDir, '--out', path.join(tmpDir, 'mixed.md')])
+    assert.notEqual(mixed.status, 0, 'mixed provenance must fail closed')
+    assert.ok(`${mixed.stdout}${mixed.stderr}`.includes('provenance unknown'))
+    console.log('  [PASS] mixed synthetic/real provenance rejected')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (5/5)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
@@ -492,7 +603,7 @@ function main() {
         `keyword-map 映射行数：${keywordMap.rows.length}（覆盖统计需真实 CSV 才能计算）。\n` +
         `请从 Google Search Console 导出英文或中文版 CSV（如 Queries.csv / Pages.csv 或 热门查询.csv / 热门网页.csv）放入 ${path.relative(ROOT, opts.dir) || opts.dir}/ 后重试。\n` +
         `提示：该目录已加入 .gitignore，不会提交至公开仓库；如需用测试假数据验收，请执行：\n` +
-        `  node scripts/gsc-weekly.mjs --dir scripts/fixtures/gsc-fake --out /tmp/gsc-weekly-fake-test.md`,
+        `  node scripts/gsc-weekly.mjs --dir scripts/fixtures/gsc-fake --synthetic --out /tmp/gsc-weekly-fake-test.md`,
     )
     if (opts.outExplicit) {
       const empty = summarizeSet([], [])
@@ -518,7 +629,14 @@ function main() {
     process.exit(0)
   }
 
-  const { currentQueries, currentPages, prevQueries, prevPages, skipped } = classifyFiles(files, opts.prevDir)
+  let classified
+  try {
+    classified = classifyFiles(files, opts.prevDir)
+  } catch (err) {
+    console.error(`ERROR: invalid GSC CSV data (fail-closed, refusing to report): ${err.message}`)
+    process.exit(1)
+  }
+  const { currentQueries, currentPages, prevQueries, prevPages, skipped } = classified
   if (currentQueries.length === 0 && currentPages.length === 0) {
     console.error(
       `ERROR: Found CSV file(s) in ${path.relative(ROOT, opts.dir)}, but none matched GSC query/page columns (skipped: ${skipped.join(', ')}).`,
@@ -529,10 +647,22 @@ function main() {
   const curr = summarizeSet(currentQueries, currentPages)
   const hasPrev = prevQueries.length > 0 || prevPages.length > 0
   const prev = hasPrev ? summarizeSet(prevQueries, prevPages) : null
-  const isSynthetic =
-    opts.dir.includes('fake') ||
-    opts.dir.includes('fixture') ||
-    [...currentQueries, ...currentPages].some((f) => /fake/i.test(f.fileName))
+  // Synthetic only by explicit declaration (I-24): --synthetic flag, or an
+  // explicit "# SYNTHETIC" marker in EVERY input file. Never guessed from
+  // directory/file names. Mixed marked/unmarked input is of unknown
+  // provenance -> hard error instead of silently labelling either way.
+  const allParsed = [...currentQueries, ...currentPages, ...prevQueries, ...prevPages]
+  const markedCount = allParsed.filter((f) => f.syntheticMarker).length
+  if (!opts.synthetic && markedCount > 0 && markedCount < allParsed.length) {
+    console.error(
+      `ERROR: mixed synthetic-marked (${markedCount}) and unmarked (${allParsed.length - markedCount}) GSC CSVs: ` +
+        'provenance unknown, refusing to guess. Mark every synthetic file with a "# SYNTHETIC" header comment, ' +
+        'pass --synthetic to declare all input synthetic, or remove the markers for real data.',
+    )
+    process.exit(1)
+  }
+  const isSynthetic = opts.synthetic || markedCount === allParsed.length
+  const syntheticBasis = opts.synthetic ? '--synthetic flag' : isSynthetic ? 'file-header marker' : 'real GSC CSV'
 
   const coverage = keywordCoverage(
     keywordMap.rows,
@@ -558,7 +688,7 @@ function main() {
 
   console.log('=== gsc-weekly ===')
   console.log(
-    `Source: ${path.relative(ROOT, opts.dir)} (${isSynthetic ? 'SYNTHETIC FAKE TEST DATA' : 'real GSC CSV'}) | Skipped files: ${skipped.length}`,
+    `Source: ${path.relative(ROOT, opts.dir)} (${isSynthetic ? `SYNTHETIC FAKE TEST DATA via ${syntheticBasis}` : 'real GSC CSV'}) | Skipped files: ${skipped.length}${skipped.length ? ` (${skipped.join(', ')})` : ''}`,
   )
   console.log(
     `Clicks=${curr.totalClicks}, Impressions=${curr.totalImpressions}, Brand(enwords)Impr=${curr.brandImpressions}, Pos<=10=${curr.posLe10}, Pos<=20=${curr.posLe20}, Opp(8-25)=${curr.opportunities.length}`,

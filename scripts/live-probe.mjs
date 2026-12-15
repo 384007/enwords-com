@@ -18,8 +18,17 @@
  *   - concurrent-first-on-pop:    first wave on that POP (overlaps the first request, none completed before it)
  *   - sequential-warm-on-pop:     issued after >=1 completed same URL+POP request, none in-flight
  *   - concurrent-same-url-on-pop: issued after >=1 completed AND >=1 in-flight same URL+POP request
- *   - unknown:                    no cf-ray header, POP cannot be determined
+ *   - unknown:                    no cf-ray header, or malformed cf-ray (I-24:
+ *                                 not "<id>-<3-letter POP>"), POP undetermined
  * Each request records start/headers/complete epoch ms + cf-ray; body_transfer_ms = body - TTFB.
+ *
+ * Probe JSON archive convention (I-24, documentation only, no behaviour
+ * change): when archiving a run, pass
+ *   --json-out seo-ops/data/probe-runs/probe-<YYYYMMDDTHHMMSSZ>.json
+ * (UTC timestamp, see probeJsonArchivePath() and
+ * seo-ops/data/probe-runs/README.md). Without --json-out nothing extra is
+ * written; the summary row still appends to seo-ops/data/probe-history.csv
+ * on the production base as before.
  * P95 reported when n>=50, P99 when n>=100. Perf thresholds (--max-*-p95) are
  * warnings by default; --strict-perf turns exceedance/omission into a strict
  * failure. No production threshold is built in (operator must supply values).
@@ -44,6 +53,14 @@ const DEFAULT_BASE = 'https://enwords.com'
 const DEFAULT_EXPECTED_ORIGIN = 'https://enwords.com'
 const DEFAULT_QUESTIONS_PATH = path.join(ROOT, 'seo-ops', 'geo-probe', 'questions.md')
 const DEFAULT_HISTORY_CSV = path.join(ROOT, 'seo-ops', 'data', 'probe-history.csv')
+// Fixed archive location convention for probe JSON reports (I-24). The probe
+// does NOT write here automatically; the operator passes --json-out with a
+// path from probeJsonArchivePath() when a run should be archived.
+export const PROBE_JSON_ARCHIVE_DIR = path.join(ROOT, 'seo-ops', 'data', 'probe-runs')
+export function probeJsonArchivePath(date = new Date()) {
+  const stamp = date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z')
+  return path.join(PROBE_JSON_ARCHIVE_DIR, `probe-${stamp}.json`)
+}
 const FIXED_PATHS = ['/en', '/zh', '/zh-hant/play/apex', '/zh/play/eek']
 const LETTER_SAMPLE_PATHS = ['/en/letters/a', '/zh/letters/m', '/zh-hant/letters/z']
 const PRESCHOOL_PATHS = ['/en/preschool-english']
@@ -91,7 +108,7 @@ Options:
   --max-cold-p95 <ms>           Warn if first-observed body P95 (when n>=50) exceeds threshold
   --max-warm-p95 <ms>           Warn if sequential-warm body P95 (when n>=50) exceeds threshold
   --strict-perf                 Make --max-*-p95 exceedance (or P95 omission, n<50) a strict failure; default is warning only, no built-in production threshold
-  --json-out <path>             Write machine-readable JSON report to <path>
+  --json-out <path>             Write machine-readable JSON report to <path> (archive convention: seo-ops/data/probe-runs/probe-<YYYYMMDDTHHMMSSZ>.json)
   --history-out <path>          Append run summary CSV row to <path> (default on prod base: seo-ops/data/probe-history.csv)
   --no-history                  Skip appending probe-history.csv
   --strict                      Exit 1 on 0 requests, GEO/target parse failures, network/timeout errors, 5xx, status/canonical mismatch, or prerendered non-HIT
@@ -248,12 +265,14 @@ function headerOrAbsent(headers, name) {
   return v && v.trim() ? v.trim() : 'absent'
 }
 
+// Strict cf-ray shape (I-24): "<alphanumeric id>-<3-letter POP code>".
+// Anything else (no dash, empty id, POP tail not exactly 3 letters, extra
+// dashes/punctuation/spaces) is malformed and classifies as 'unknown'
+// instead of inventing a POP from the last 3 characters.
 function extractPop(cfRay) {
   if (!cfRay || cfRay === 'absent') return 'unknown'
-  const idx = cfRay.lastIndexOf('-')
-  const tail = idx >= 0 ? cfRay.slice(idx + 1) : cfRay
-  const cleaned = tail.replace(/[^A-Za-z0-9]/g, '').slice(-3).toUpperCase()
-  return cleaned || 'unknown'
+  const m = /^[A-Za-z0-9]+-([A-Za-z]{3})$/.exec(cfRay.trim())
+  return m ? m[1].toUpperCase() : 'unknown'
 }
 
 /**
@@ -1409,7 +1428,38 @@ async function runSelfTest() {
     assert.equal(migrated[2].split(',').length, colCount)
     console.log('  [PASS] probe-history legacy header migration + P95 columns')
 
-    console.log('live-probe --selftest: ALL PASSED (16/16)')
+    // 8. extractPop strictness (I-24): malformed cf-ray -> unknown, never a
+    //    fabricated POP; archive-path convention format is stable
+    const popCases = [
+      ['8f3a1b2c3d4e5f60-ORD', 'ORD'],
+      ['selftest01-ord', 'ORD'],
+      ['abc-SJC', 'SJC'],
+      [null, 'unknown'],
+      ['', 'unknown'],
+      ['absent', 'unknown'],
+      ['noDashAtAll', 'unknown'],
+      ['-ORD', 'unknown'],
+      ['abc-', 'unknown'],
+      ['abc-OR', 'unknown'],
+      ['abc-ORDX', 'unknown'],
+      ['abc-O1D', 'unknown'],
+      ['abc-123', 'unknown'],
+      ['a-b-ORD', 'unknown'],
+      ['abc-ORD!', 'unknown'],
+      ['abc - ORD', 'unknown'],
+      ['abc-OR D', 'unknown'],
+    ]
+    for (const [input, expected] of popCases) {
+      assert.equal(extractPop(input), expected, `extractPop(${JSON.stringify(input)})`)
+    }
+    const archivePath = probeJsonArchivePath(new Date('2026-12-15T03:04:05.000Z'))
+    assert.ok(
+      archivePath.endsWith(path.join('seo-ops', 'data', 'probe-runs', 'probe-20261215T030405Z.json')),
+      `archive convention path: ${archivePath}`,
+    )
+    console.log(`  [PASS] extractPop strict (${popCases.length} cases, malformed -> unknown) + probe-runs archive convention`)
+
+    console.log('live-probe --selftest: ALL PASSED (17/17)')
   } finally {
     if (server) await new Promise((resolve) => server.close(resolve))
     fs.rmSync(tmpDir, { recursive: true, force: true })

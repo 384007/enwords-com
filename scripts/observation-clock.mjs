@@ -17,8 +17,9 @@
  *     v0-cms.config.*, pnpm-lock.yaml, pnpm-workspace.yaml, or package.json
  *     dependencies/devDependencies/peer/optional/overrides or scripts.prebuild/build.
  *
- * Strict CSV validation (I-23, no false pass): required columns must exist; required
- * numeric cells must be non-empty non-negative integers; timestamps must parse.
+ * Strict CSV validation (I-23/I-24, no false pass): required columns must exist; required
+ * numeric cells must be non-empty non-negative integers; timestamps must parse;
+ * unclosed CSV quotes throw instead of swallowing the rest of the file.
  * Missing column / empty / non-numeric / bad timestamp throws instead of defaulting 0.
  * Exit criteria require a consecutive streak of fully clean probe runs: count_5xx,
  * network_errors, status_failures, canon_issues AND prerendered_non_hit all 0.
@@ -134,7 +135,7 @@ function parseArgs(argv) {
   return opts
 }
 
-function parseCsv(filePath, requiredColumns = []) {
+export function parseCsv(filePath, requiredColumns = []) {
   if (!fs.existsSync(filePath)) throw new Error(`CSV file missing: ${filePath}`)
   const raw = fs.readFileSync(filePath, 'utf8').trim()
   if (!raw) throw new Error(`CSV file empty (no header): ${filePath}`)
@@ -159,6 +160,7 @@ function parseCsv(filePath, requiredColumns = []) {
       cur += ch
     }
   }
+  if (inQuotes) throw new Error(`CSV unclosed quote in ${filePath} (reached end of file inside a quoted field)`)
   if (cur.trim()) lines.push(cur)
   if (lines.length === 0) return []
 
@@ -182,6 +184,7 @@ function parseCsv(filePath, requiredColumns = []) {
         cell += ch
       }
     }
+    if (q) throw new Error(`CSV unclosed quote in ${filePath}: ${line.slice(0, 120)}`)
     cells.push(cell)
     return cells
   }
@@ -549,6 +552,23 @@ function runSelftest() {
     'deployed reset without deployed_at_utc must throw',
   )
   console.log('  [PASS] malformed CSV (missing col/empty/non-numeric/negative/bad timestamp) all throw')
+
+  // 7. Unclosed CSV quotes throw (I-24); quoted commas still parse
+  const tmpDir = fs.mkdtempSync(path.join('/tmp', 'enwords-obs-clock-selftest-'))
+  try {
+    const unclosedPath = path.join(tmpDir, 'unclosed.csv')
+    fs.writeFileSync(unclosedPath, 'timestamp,total_requests\n"2026-12-02T00:00:00Z,10\n', 'utf8')
+    assert.throws(() => parseCsv(unclosedPath, ['timestamp', 'total_requests']), /unclosed quote/)
+    const unclosedMidPath = path.join(tmpDir, 'unclosed-mid.csv')
+    fs.writeFileSync(unclosedMidPath, 'a,b\n"x,y\n1,2\n', 'utf8')
+    assert.throws(() => parseCsv(unclosedMidPath, ['a', 'b']), /unclosed quote/)
+    const quotedPath = path.join(tmpDir, 'quoted.csv')
+    fs.writeFileSync(quotedPath, 'a,b\n"x,y",2\n', 'utf8')
+    assert.deepEqual(parseCsv(quotedPath, ['a', 'b']), [{ a: 'x,y', b: '2' }])
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true })
+  }
+  console.log('  [PASS] unclosed CSV quote throws; quoted comma parses')
 
   console.log('observation-clock --selftest: ALL PASSED (7/7)')
 }
