@@ -48,3 +48,5 @@
 重判：埃森美語为補習班但自营免费讀本资源页、非卖同类线上产品，暂留待核实（缺③④证据，补齐前不联系）；Lingokids 台灣/寰宇家庭/Twinkl 卖同类产品/教材，按⑤排除；Jungle Lion 同埃森逻辑暂留（缺③）；人师协会④成立、②③待确认。第一批外联（Babblies/Kidsbooksholic）未发前不新增候选。
 - 六社媒只读核查汇总（2026-12-15 浏览器实读）：YouTube @dytsui-b9i 与 Pinterest abclearningkids 简介链接指向 enwords.com；Instagram suitsui72、TikTok @bitcoinlion 简介无 enwords.com 链接（IG 链接需主人在手机 App 加，TikTok 无链接字段）；X @bitetf 403、Facebook fang.tsui.165 报错页，均读不到记零覆盖不作结论。未改任何简介。
 - I-41 第一批按五条标准复核：Babblies ①繁体受众②近半年更新待发送前复核③官网公开 email④下载页明示商业用途先写信、会收外部联系⑤免费字母资源非同类产品竞品 → 维持首选待主人批准；Kidsbooksholic ①繁体亲子②2026-10/11 团购与新集③IG+Podcast 信箱公开④绘本共读推荐形态⑤非同类产品 → 维持待主人批准。两封均未发送。
+- I-47 Babblies 近半年更新证据补核（2026-12-15 实读 https://babblies.com/download/）：自然發音講義 A/E/I/O/U/B～G/H～N 共 7 份免费下载，图片上传路径含 2026/11 与 2026/12，近半年更新成立；商业用途先写信 babbliesenglish@gmail.com 明示。五条全齐，维持首选待主人批准，未发送。
+- I-47 Actions 窗口：截至 2026-12-15T05:45Z 仅 run 49469892644（手动，不算窗），下一定时 06:17Z 不足 4h 间隔亦不算窗，12:17Z 起首个可能计入窗口；clean-windows=1（本机聚集窗）维持。
