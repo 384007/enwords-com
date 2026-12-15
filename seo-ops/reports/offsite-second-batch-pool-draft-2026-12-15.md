@@ -31,3 +31,8 @@
 ## I-32 实读核实（2026-12-15 12:20 CST，未发送）
 - 彰化县人师教育协会 https://twrses.org/resources/ 实读：英语学习资源按阅读/基础（自然发音）/听说/生活分类、全部免费；资源页本身未见 email/日期；官网首页公开联系邮箱 luke@mycultureconnect.org（捐款收据及来信询问/交流/加入；I-34 补全），是否接受外部资源推荐待确认。状态不变：确认适配与近半年更新证据前不联系、不发送。
 - Jungle Lion https://www.junglelion.net/resources-1?lang=en 实读：54 个免费自学资源按 CEFR A0–A1/A1–A2/A2–B1/B1–B2 分级，页内自述 2026-10 整理；A0–A1 段含 Cool English（教育部）、Super Simple Songs、Oxford Owl 等具体条目与使用建议，可作草稿具体呼应素材；页尾仅见电话，未见公开 email（不猜）。状态不变：LINE 一对一路线待主人另行批准，不群发、未发送。
+
+## I-36 实读核实（2026-12-15 12:43 CST，未发送）
+- 彰化县人师教育协会：https://twrses.org/resources/ 实读，资源按阅读/基础（自然发音）/听说/生活四类、全部免费、收录外部免费资源（适配方向成立）；基础页 https://twrses.org/resources/basics/ 仅见分类说明、无日期；官网首页 https://twrses.org/ 实读：非营利、免费教材/影片/外师课，公开邮箱 luke@mycultureconnect.org 出现在捐款收据语境，全站实读页面均未见近半年更新日期。结论：适配方向成立但近半年更新证据仍缺、是否接受外部资源推荐未确认，维持待核实、不联系、不发送。
+- 台湾新候选搜寻（2026-12-15）：翻转教育「2024編輯嚴選：高國中小英語學習免費資源50+」资源清单最后更新逾 700 天，不满足近半年更新门槛，不入池；其余结果为商业教材/竞品（寰宇家庭、Lingokids 台灣）与政府/机构站，本轮无新合格候选，不凑数。
+- 六社媒只读核查：Pinterest https://www.pinterest.com/abclearningkids/ 文本抓取 403、X https://x.com/bitetf/ 域名策略拦截，本轮文本路线零覆盖，待浏览器只读核查；未改任何简介。
