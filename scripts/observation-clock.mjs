@@ -345,7 +345,7 @@ export function computeObservationStatus(deploys, history, nowIso) {
       ms,
       total: requireNonNegativeInt(h, 'total_requests', ctx),
       errors,
-      clean: HISTORY_ERROR_COLUMNS.every((c) => errors[c] === 0),
+      clean: h.disqualified !== 'true' && HISTORY_ERROR_COLUMNS.every((c) => errors[c] === 0),
     }
   })
 
@@ -572,6 +572,34 @@ function runSelftest() {
   }
   console.log('  [PASS] exit criteria: clean passes; each of 5xx/network/status/canon/non-HIT alone blocks')
 
+  // 5b. Actions evidence fail-closed: zero-request / strict-failed / target-load
+  // rows never count as clean windows; conflicting duplicates throw.
+  const goodAction = {
+    run_id: '123', run_attempt: '1', timestamp: '2026-12-02T01:00:00Z',
+    workflow_conclusion: 'success', strict_exit_code: '0', target_load_errors: '0',
+    zero_requests_error: '0', total_requests: '154', prerendered_requests: '140',
+    prerendered_hit: '140', prerendered_non_hit: '0', count_5xx: '0',
+    network_errors: '0', status_failures: '0', canon_issues: '0',
+  }
+  assert.equal(actionsRowsToHistory([goodAction])[0].disqualified, 'false')
+  for (const bad of [
+    { ...goodAction, total_requests: '0', prerendered_requests: '0', prerendered_hit: '0' },
+    { ...goodAction, workflow_conclusion: 'failure', strict_exit_code: '1' },
+    { ...goodAction, target_load_errors: '2' },
+    { ...goodAction, zero_requests_error: '1' },
+    { ...goodAction, prerendered_hit: '139' },
+  ]) {
+    assert.equal(actionsRowsToHistory([bad])[0].disqualified, 'true', 'unqualified Actions row must not count')
+  }
+  assert.equal(actionsRowsToHistory([goodAction, { ...goodAction }]).length, 1, 'identical duplicate dedupes')
+  assert.throws(
+    () => actionsRowsToHistory([goodAction, { ...goodAction, count_5xx: '1' }]),
+    /conflicting duplicate/,
+    'conflicting duplicate must throw',
+  )
+  assert.throws(() => actionsRowsToHistory([{ ...goodAction, run_id: '' }]), /positive integers/)
+  console.log('  [PASS] actions evidence fail-closed (zero/strict/target-load/conflict)')
+
   // 6. Malformed CSV data throws, never defaults to 0 / false pass
   const badHistories = [
     ['missing column', [{ timestamp: '2026-12-02T00:00:00Z', total_requests: '10', count_5xx: '0' }]],
@@ -647,6 +675,35 @@ function runSelftest() {
   console.log('observation-clock --selftest: ALL PASSED (10/10)')
 }
 
+export function actionsRowsToHistory(rows) {
+  const seen = new Map()
+  const out = []
+  for (const a of rows) {
+    if (!/^[1-9]\d*$/.test(a.run_id ?? '') || !/^[1-9]\d*$/.test(a.run_attempt ?? '')) {
+      throw new Error(`actions-probe-runs: run_id/run_attempt must be positive integers (got ${a.run_id}#${a.run_attempt})`)
+    }
+    const key = `${a.run_id}#${a.run_attempt}`
+    const fingerprint = JSON.stringify(a)
+    if (seen.has(key)) {
+      if (seen.get(key) !== fingerprint) {
+        throw new Error(`actions-probe-runs: conflicting duplicate records for ${key}, refusing to compute`)
+      }
+      continue
+    }
+    seen.set(key, fingerprint)
+    const total = Number(a.total_requests)
+    const qualified =
+      a.workflow_conclusion === 'success' &&
+      a.strict_exit_code === '0' &&
+      a.target_load_errors === '0' &&
+      a.zero_requests_error === '0' &&
+      Number.isInteger(total) && total > 0 &&
+      Number(a.prerendered_hit) + Number(a.prerendered_non_hit) === Number(a.prerendered_requests)
+    out.push({ ...a, disqualified: qualified ? 'false' : 'true' })
+  }
+  return out
+}
+
 function main() {
   let opts
   try {
@@ -684,13 +741,12 @@ function main() {
     const history = parseCsv(opts.historyCsv, HISTORY_REQUIRED_COLUMNS)
     // Merge GitHub Actions probe evidence (deduped by run_id+run_attempt).
     if (fs.existsSync(DEFAULT_ACTIONS_CSV)) {
-      const seen = new Set()
-      for (const a of parseCsv(DEFAULT_ACTIONS_CSV, ['run_id', 'run_attempt', 'timestamp', 'total_requests'])) {
-        const key = `${a.run_id}#${a.run_attempt}`
-        if (seen.has(key)) continue
-        seen.add(key)
-        history.push(a)
-      }
+      const actions = parseCsv(DEFAULT_ACTIONS_CSV, [
+        'run_id', 'run_attempt', 'timestamp', 'workflow_conclusion', 'strict_exit_code',
+        'target_load_errors', 'zero_requests_error', 'total_requests',
+        'prerendered_requests', 'prerendered_hit',
+      ])
+      history.push(...actionsRowsToHistory(actions))
     }
     st = computeObservationStatus(deploys, history, opts.nowIso)
   } catch (err) {
