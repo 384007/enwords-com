@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { GuideArticle } from '@/components/guide-article'
 import { JsonLd } from '@/components/json-ld'
-import { ENGLISH_STORIES_GUIDE, type GuideContent } from '@/lib/content/guides'
+import { CONTENT_UPDATED, ENGLISH_STORIES_GUIDE, type GuideContent } from '@/lib/content/guides'
 import { ENGLISH_STORIES_EN } from '@/lib/content/english-guides'
 import { getDictionary, localizeContent, resolveLocale } from '@/lib/i18n'
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
@@ -13,7 +13,6 @@ type EnglishStoriesPageProps = {
 }
 
 const PAGE_PATH = '/english-stories-for-kids'
-const PAGE_UPDATED = '2026-12-15'
 
 function guideFor(locale: Locale): GuideContent {
   return locale === 'en'
@@ -42,6 +41,7 @@ export default async function EnglishStoriesPage({ params }: EnglishStoriesPageP
   const locale = await resolveLocale(params)
   const { nav } = getDictionary(locale)
   const guide = guideFor(locale)
+  const updatedDate = guide.updatedAt ?? CONTENT_UPDATED
 
   return (
     <>
@@ -56,8 +56,9 @@ export default async function EnglishStoriesPage({ params }: EnglishStoriesPageP
             { name: guide.breadcrumbName, path: localePath(locale, PAGE_PATH) },
           ],
           faq: guide.faq,
+          dateModified: updatedDate,
           learningResourceType: 'Guide',
-          article: { headline: guide.h1, datePublished: PAGE_UPDATED },
+          article: { headline: guide.h1, datePublished: updatedDate },
         })}
       />
       <GuideArticle guide={guide} locale={locale} />

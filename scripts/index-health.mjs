@@ -268,7 +268,7 @@ function extractGuideProse(blockSrc) {
   return texts.join('\n')
 }
 
-function computeTemplateContentStats(data) {
+function computeTemplateContentStats(data, trilingualGuideCount, guideTargetsCount) {
   // 1. Stories (16 zh source files)
   const storiesDir = path.join(ROOT, 'app', '[locale]', 'stories')
   const storySlugs = fs
@@ -389,7 +389,7 @@ function computeTemplateContentStats(data) {
       dupText: `en 4-word 重复中位 ${pqEnSim?.medianPct ?? 'N/A'}（最高 ${pqEnSim?.maxPct ?? 'N/A'}）；zh 4-gram 重复中位 ${pqZhSim?.medianPct ?? 'N/A'}（最高 ${pqZhSim?.maxPct ?? 'N/A'}）`,
     },
     指南与专题页: {
-      countUnit: '88（25 三语 + 2 双语 + 11 单语）',
+      countUnit: `${guideTargetsCount}（${trilingualGuideCount} 三语 + 2 双语 + 11 单语）`,
       medianText: `zh 指南(${zhGuideCounts.length}篇)中位 ${median(zhGuideCounts)} 汉字；en 指南(${enGuideCounts.length}篇)中位 ${median(enGuideCounts)} 词`,
       dupText: `zh 4-gram 重复中位 ${zhGuideSim?.medianPct ?? 'N/A'}（最高 ${zhGuideSim?.maxPct ?? 'N/A'}）；en 4-word 中位 ${enGuideSim?.medianPct ?? 'N/A'}（最高 ${enGuideSim?.maxPct ?? 'N/A'}）`,
     },
@@ -498,7 +498,7 @@ async function main() {
     samplingNote: '全量 67/67(简体专属)',
   })
 
-  // 9. 指南与专题页 (全量 88/88)
+  // 9. 指南与专题页 (全量 97/97)
   const trilingualGuides = [
     '/kids-learn-english',
     '/kids-english-learning-methods',
@@ -516,6 +516,9 @@ async function main() {
     '/english-listening-for-kids',
     '/cvc-words-for-kids',
     '/english-games-for-kids',
+    '/christmas-songs-for-kids',
+    '/phonics-song-for-kids',
+    '/english-stories-for-kids',
     '/english-for-age-3-4',
     '/english-for-age-4-5',
     '/english-for-age-5-6',
@@ -526,8 +529,9 @@ async function main() {
     '/parent-child-english-phrases',
     '/enwords-vs-other-platforms',
   ]
+  const totalGuideUrls = trilingualGuides.length * 3 + 13
   for (const p of trilingualGuides) {
-    addTrilingual(p, '指南与专题页', '全量 88/88')
+    addTrilingual(p, '指南与专题页', `本地全量 ${totalGuideUrls}/${totalGuideUrls}`)
   }
   for (const [locale, basePath] of [
     ['en', '/preschool-english'],
@@ -544,7 +548,7 @@ async function main() {
     ['zh', '/early-english'],
     ['zh-hant', '/early-english'],
   ]) {
-    targets.push({ url: `/${locale}${basePath}`, basePath, locale, template: '指南与专题页', samplingNote: '全量 88/88' })
+    targets.push({ url: `/${locale}${basePath}`, basePath, locale, template: '指南与专题页', samplingNote: `本地全量 ${totalGuideUrls}/${totalGuideUrls}` })
   }
 
   // 10. 信任与信息页 (全量 12/12)
@@ -662,7 +666,7 @@ async function main() {
     if (r.status !== 'PASS') issuesByTemplate.set(r.template, (issuesByTemplate.get(r.template) ?? 0) + 1)
   }
 
-  const contentStats = computeTemplateContentStats(data)
+  const contentStats = computeTemplateContentStats(data, trilingualGuides.length, totalGuideUrls)
   const jsonld = runJsonLdCheck()
 
   const templateOrder = [
@@ -688,7 +692,7 @@ async function main() {
     游戏详情页: `分层抽样 8 词 × 3 语（覆盖有词页词、仅 game-words 词 ${gameOnlySamples.join('/')}、无视频兜底词 cliff/lantern、无图词）`,
     睡前故事页: `全量 100%（${allStorySlugs.length} 篇 × zh/zh-hant，含 fc38b18 第 16 篇 swimming-pool-mystery）`,
     家长问答页: '全量 100%（22 篇三语 + 1 篇 /zh/parents/teach-english-words）',
-    指南与专题页: '全量 100%（25 三语指南 + 2 双语 early-english + 11 英文单语页）',
+    指南与专题页: `本地全量 100%（${trilingualGuides.length} 三语指南 + 2 双语 early-english + 11 英文单语页 = ${totalGuideUrls}/${totalGuideUrls}；注：cba71c9 新增 9 URL 于 09:15 线上实测仍 404，待部署完成后复验）`,
     信任与信息页: '全量 100%（about / contact / privacy / disclosure × 3 语）',
     CMS视频详情页: `全量 100%（${data.publishedCmsSlugs.length} 支已发布视频 × 3 语）`,
   }
@@ -703,8 +707,8 @@ async function main() {
     '',
     '| 检查维度 | 结果 | 说明 |',
     '| :--- | :--- | :--- |',
-    `| \`sitemap.xml\` 实际生成 URL 总数 | **${urlMap.size}** | 重复 URL 数：**${duplicates.length}**（较上轮 4355 新增 **2** 条为 commit \`fc38b18\` 第 16 篇故事 \`swimming-pool-mystery\` 的 \`zh\`/\`zh-hant\`） |`,
-    `| 本次逐 URL 核查覆盖 | **${targets.length} / ${urlMap.size}** + **${guardrails.length}** 护栏 | 8 类核心/长文模板 100% 全量 + 3 类大规模动态模板分层代表抽样 |`,
+    `| \`sitemap.xml\` 实际生成 URL 总数 | **${urlMap.size}** | 重复 URL 数：**${duplicates.length}**（较 4357 新增 **9** 条为 \`cba71c9\` 三篇三语指南；此前 4355→4357 为 \`fc38b18\` 第 16 篇故事 \`swimming-pool-mystery\`） |`,
+    `| 本次逐 URL 核查覆盖 | **${targets.length} / ${urlMap.size}** + **${guardrails.length}** 护栏 | 8 类核心/长文模板本地 100% 全量 + 3 类大规模动态模板分层代表抽样（\`cba71c9\` 新增 9 URL 本地已核验，09:15 线上仍 404 待部署完成复验） |`,
     `| 全局 \`robots\` meta 策略 | **\`index: true, follow: true\`** | 来自 \`app/[locale]/layout.tsx\`，全站页面均未设置 \`noindex\` |`,
     `| \`robots.txt\` 策略 | **Allow \`/\`，仅屏蔽 \`/admin, /cms, /api\`** | 已声明 \`sitemap.xml\` 与 \`video-sitemap.xml\`，全部主流搜索与 AI 爬虫均放行 |`,
     `| JSON-LD \`Organization @id\` 唯一性 | **${jsonld.allOk ? 'PASS' : 'FAIL'}** | \`https://enwords.com/#organization\` 仅在 \`layout.tsx\` 注入一次，11/11 模板源码核验无重复定义 |`,

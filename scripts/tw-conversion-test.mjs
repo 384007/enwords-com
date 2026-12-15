@@ -18,6 +18,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { toTraditional, toTraditionalDeep } from '../lib/i18n/traditional.ts'
+import {
+  CHRISTMAS_SONGS_GUIDE,
+  ENGLISH_STORIES_GUIDE,
+  PHONICS_SONG_GUIDE,
+} from '../lib/content/guides.ts'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
@@ -177,7 +182,7 @@ const RULE_B_BAD_TERMS = [
   '優盤', '光盤', '打印', '屏幕', '音頻', '反饋', '賬號', '賬戶', '分辨率', '寬帶',
   '接口', '菜單', '設置', '登錄', '文件夾', '公交車', '出租車', '地鐵', '空調', '宇航員',
   '酸奶', '西紅柿', '土豆', '菠蘿', '單詞', '短語', '學英語', '輔音', '元音', '家長髮',
-  '連線詞', '復習',
+  '連線詞', '復習', '單曲迴圈',
 ]
 
 // Exclude zh-translations.ts '發光盤子' (a glowing plate, not 光盤 CD) and comment lines
@@ -191,6 +196,23 @@ for (const rel of ['lib/i18n/dictionaries/zh.ts', 'lib/content/guides.ts', 'lib/
       if (converted.includes(bad)) hits.push(bad)
     }
     assert.deepEqual(hits, [], `Found residual terms in ${rel}: ${hits.join(', ')}`)
+  })
+}
+
+for (const [name, guide] of [
+  ['CHRISTMAS_SONGS_GUIDE', CHRISTMAS_SONGS_GUIDE],
+  ['PHONICS_SONG_GUIDE', PHONICS_SONG_GUIDE],
+  ['ENGLISH_STORIES_GUIDE', ENGLISH_STORIES_GUIDE],
+]) {
+  test('全库转换残留', `3 new guides zh-hant scan 0 Rule B residuals: ${name}`, () => {
+    const tradJson = JSON.stringify(toTraditionalDeep(guide))
+    const hits = []
+    for (const bad of RULE_B_BAD_TERMS) {
+      if (bad === '小學') continue
+      if (tradJson.includes(bad)) hits.push(bad)
+    }
+    assert.ok(!/(?:^|[^例單字])詞影片/.test(tradJson), `Found 詞影片 in ${name}`)
+    assert.deepEqual(hits, [], `Found Rule B residuals in ${name}: ${hits.join(', ')}`)
   })
 }
 

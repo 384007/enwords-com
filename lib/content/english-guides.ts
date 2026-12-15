@@ -2692,7 +2692,7 @@ export const CHRISTMAS_SONGS_EN: GuideContent = {
   eyebrow: 'Christmas songs · Holiday singing',
   h1: 'Christmas songs for kids: a parent guide for ages 2–6',
   summary:
-    'Short answer: start with simple, repetitive Christmas songs — Jingle Bells chorus with bell-shaking actions at ages 2–3, We Wish You a Merry Christmas and Santa Claus Is Coming to Town keywords at 3–5, and full verses at 5–6. One song a day, repeated for a week, sticks far better than a ten-song playlist.',
+    'Short answer: start with simple, repetitive Christmas songs — Jingle Bells chorus with bell-shaking actions at ages 2–3, We Wish You a Merry Christmas and Santa Claus Is Coming to Town keywords at 3–5, and full verses at 5–6. Repeating one song daily for a week gives young children more familiar lines to join in on than cycling through a ten-song playlist.',
   sections: [
     {
       heading: 'Why Christmas songs work for early English',
@@ -2719,7 +2719,7 @@ export const CHRISTMAS_SONGS_EN: GuideContent = {
         'Deck the Halls and O Christmas Tree: decorating words like tree, green and star — sing while decorating the tree.',
       ],
       paragraphs: [
-        'Choose children’s choir versions: slow tempo, simple backing. Adult arrangements are dense and fast, and children cannot keep up. Stick to one version of each song; repetition is where the learning accumulates.',
+        'Choose children’s choir versions: slow tempo, simple backing. Adult arrangements are dense and fast, and children cannot keep up. Repeating the same version makes it easier for young children to join in.',
       ],
     },
     {
@@ -2738,17 +2738,17 @@ export const CHRISTMAS_SONGS_EN: GuideContent = {
       bullets: [
         'Fixed time slot: breakfast, bath or bedtime — the same song at the same time daily, and your child starts predicting the next line.',
         'Parent starts, child finishes: sing “We wish you a…” and pause for your child to add “Merry Christmas”. Celebrate the join-in loudly.',
-        'Actions for lyrics: shake hands for jingle, point up for star, flutter fingers down for snow. Movement is the memory hook.',
+        'Actions for lyrics: shake hands for jingle, point up for star, flutter fingers down for snow. Pairing a simple action with a word gives children an extra cue to recall it.',
         'Do not correct pronunciation: sing along however it comes out. Correct sounds come from repeated listening to the recording, not from mid-song correction.',
       ],
     },
     {
       heading: 'Common mistakes',
       bullets: [
-        'A Christmas playlist as background music all day: background sound does not register. Pick one song, listen actively, sing together.',
+        'A Christmas playlist as background music all day: unfamiliar English played purely as background music without interaction is easy for young children to tune out. Pick one song for a short, shared sing-along instead.',
         'Demanding full lyric memorisation: joining the chorus and keywords is enough at ages 2–6. Full-text memorising turns a holiday song into homework.',
-        'Only listening on Christmas Day: start two or three weeks ahead, a little daily, so by the holiday your child can sing along — that is when it feels best.',
-        'Translating line by line with subtitles: explain the gist once, then let pictures and actions carry the meaning. Do not split a song into a translation lesson.',
+        'Only listening on Christmas Day: start two or three weeks ahead, a little daily, so by the holiday your child can comfortably join in.',
+        'Translating line by line with subtitles: explain the gist once, then let pictures and actions carry the meaning rather than splitting a song into a translation lesson.',
       ],
     },
   ],
@@ -2772,7 +2772,7 @@ export const CHRISTMAS_SONGS_EN: GuideContent = {
     {
       question: 'Should Christmas songs have lyric subtitles?',
       answer:
-        'Not needed at ages 2–4; actions and pictures are enough. At 5–6, English lyric subtitles help match sound to text, but avoid line-by-line translation subtitles.',
+        'Not needed at ages 2–4; actions and pictures are enough. At 5–6, English lyric subtitles help match sound to text, and avoiding line-by-line translation subtitles keeps attention on the English.',
     },
     {
       question: 'Are these songs still useful after Christmas?',
@@ -2798,6 +2798,7 @@ export const CHRISTMAS_SONGS_EN: GuideContent = {
     { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
     { path: '/parents', label: 'Guides for parents' },
   ],
+  updatedAt: '2026-12-15',
   updatedLabel: 'Last updated: December 15, 2026',
 }
 
@@ -2811,24 +2812,24 @@ export const PHONICS_SONG_EN: GuideContent = {
   eyebrow: 'Phonics song · Letter sounds',
   h1: 'Phonics song for kids: a parent guide for ages 3–6',
   summary:
-    'Short answer: a phonics song sings each letter’s sound with an example word — “A says /æ/, apple” — while the ABC song sings letter names in order. Ages 3–4 learn letters with the ABC song; ages 4–6 add the phonics song for sounds. Listen once a day, point at letters while singing, then consolidate with listen-and-tap word games.',
+    'Short answer: a phonics song sings each letter’s sound with an example word — “A says /æ/, apple” — while the ABC song sings letter names (A, B, C). Children aged 3–6 can enjoy both alongside each other based on readiness signals rather than one rigid sequence: listen once a day, point at letters while singing, and consolidate with listen-and-tap word games.',
   sections: [
     {
       heading: 'Phonics song vs ABC song: what is the difference?',
       paragraphs: [
-        'The ABC song sings letter names in order — A, B, C, D — and teaches recognising letters and their sequence. A phonics song sings letter sounds: “A says /æ/, apple; B says /b/, ball.” It teaches hearing sounds and blending.',
-        'Children need both, in order: first what letters look like (ABC song), then what sound each letter makes (phonics song). A child who only knows the ABC song still cannot read “cat”; the phonics song is the bridge from naming letters to reading words.',
+        'The ABC song sings letter names — A, B, C, D — and helps children recognise letter names and alphabetical order. A phonics song sings letter sounds: “A says /æ/, apple; B says /b/, ball.” It connects letters to the sounds needed for blending.',
+        'Both are useful, and there is no evidence that one fixed sequence works better for every child. Some families start with letter sounds, others start with the ABC song, and many enjoy both side by side—just keep letter names and letter sounds clearly distinct rather than treating one order as the only rule.',
       ],
     },
     {
       heading: 'When should kids start a phonics song?',
       bullets: [
-        'Ages 2–3: ABC song and action songs first; a phonics song can play in the background without expecting sound sing-alongs.',
-        'Ages 3–4: once most letters are recognised, introduce the phonics song and focus on each line’s example word, pointing at pictures.',
-        'Ages 4–6: the main stage. Sing the sounds, point at letters, hunt for beginning sounds — groundwork for blending CVC words like cat and dog.',
+        'Ages 2–3: enjoy relaxed listening to action songs, the ABC song or simple phonics songs without expecting sound sing-alongs.',
+        'Ages 3–4: as your child enjoys singing along or points at pictures and letters, highlight each line’s example word.',
+        'Ages 4–6: the main stage. Sing the sounds, point at letters, and hunt for beginning sounds — groundwork for blending CVC words like cat and dog.',
       ],
       paragraphs: [
-        'Readiness signals matter more than age: recognising most capital letters and noticing beginning sounds (ball and bat start the same way) means it is time to use a phonics song properly.',
+        'Readiness signals matter more than a fixed order or age: noticing letter shapes or noticing beginning sounds (ball and bat start the same way) shows a child is ready to use a phonics song actively.',
       ],
     },
     {
@@ -2855,19 +2856,19 @@ export const PHONICS_SONG_EN: GuideContent = {
     {
       heading: 'Choosing a good phonics song',
       bullets: [
-        'Fixed line structure: letter, sound, example word — “C says /k/, cat”. The more fixed the pattern, the easier joining in becomes.',
+        'Fixed line structure: letter, sound, example word — “C says /k/, cat”. A consistent pattern makes it easier for children to anticipate and join in.',
         'Familiar example words: apple, ball, cat — words your child already knows, not obscure ones.',
         'Slow tempo, clear sounds: children’s choir or slow versions first; fast adult versions are hard to follow and blur the sounds.',
-        'One song, repeated: do not change songs daily. The same song, learned well, moves children from hearing the melody to hearing the sounds.',
+        'One song, repeated: do not change songs daily. The same song, heard regularly, helps children move from enjoying the melody to noticing the sounds.',
       ],
     },
     {
       heading: 'Common mistakes',
       bullets: [
-        'Listening without pointing: sound alone never connects to letter shapes. The pointing step is not optional.',
-        'Teaching letter names as sounds: A is named /eɪ/, but blending needs /æ/. Parents should separate the two first; the song models the right one.',
-        'Jumping straight to blending words: the phonics song is groundwork — hear sounds, join in, hunt beginning sounds first; CVC blending comes weeks later.',
-        'Correcting your child’s sounds: if a sound comes out wrong, naturally sing it correctly yourself and keep going. Do not stop to correct.',
+        'Listening without pointing: audio alone rarely connects sounds to letter shapes, so pointing at letters while singing is an important step to include.',
+        'Teaching letter names as sounds: A is named /eɪ/, but blending needs /æ/. Keep the two distinct; the song models the sound.',
+        'Jumping straight to blending words: the phonics song is groundwork — hear sounds, join in, hunt beginning sounds first; CVC blending can come later once sounds are familiar.',
+        'Correcting your child’s sounds: if a sound comes out wrong, naturally sing it correctly yourself and keep going rather than stopping to correct.',
       ],
     },
   ],
@@ -2876,12 +2877,12 @@ export const PHONICS_SONG_EN: GuideContent = {
     {
       question: 'ABC song or phonics song first?',
       answer:
-        'ABC song first for letter names and order; add a phonics song at ages 3–4 once letters are mostly recognised. From age 4, run both: ABC song for sequence, phonics song for sounds.',
+        'There is no evidence that one fixed order is better for every child, and children can be exposed to both side by side. Watch readiness signals instead: whether your child starts with the ABC song, starts with letter sounds, or sings both in the same week, simply keep letter names and letter sounds clearly distinct.',
     },
     {
       question: 'How long should kids listen to a phonics song each day?',
       answer:
-        'One or two full plays with pointing and joining in — about five minutes. Use it as a warm-up before word practice or games, not as looped background music.',
+        'One or two full plays with pointing and joining in — about five minutes. Use it as a warm-up before word practice or games rather than leaving it on as passive background music.',
     },
     {
       question: 'My child can sing it but does not know the letter sounds. What then?',
@@ -2901,7 +2902,7 @@ export const PHONICS_SONG_EN: GuideContent = {
     {
       question: 'Is age 5 or 6 too late for a phonics song?',
       answer:
-        'Not at all — older children understand faster and move quickly from song to blending practice. From age 6, skip the song format and use letter sound pages and CVC word lists directly.',
+        'Not at all — older children understand faster and move quickly from song to blending practice. From age 6, you can also use letter sound pages and CVC word lists directly.',
     },
   ],
   relatedHeading: 'Keep reading',
@@ -2917,6 +2918,7 @@ export const PHONICS_SONG_EN: GuideContent = {
     { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
     { path: '/parents', label: 'Guides for parents' },
   ],
+  updatedAt: '2026-12-15',
   updatedLabel: 'Last updated: December 15, 2026',
 }
 
@@ -2930,13 +2932,13 @@ export const ENGLISH_STORIES_EN: GuideContent = {
   eyebrow: 'English stories · Bedtime reading',
   h1: 'English stories for kids: a parent guide for ages 2–6',
   summary:
-    'Short answer: choose English stories with short, repetitive sentences, more pictures than text, and words your child can join in on — picture-and-word stories at ages 2–3, short-sentence stories at 3–5, finger-reading simple sentences at 5–6. One story repeated for a week, 5 to 10 minutes at bedtime, sticks far better than a new story every day.',
+    'Short answer: choose English stories with short, repetitive sentences, more pictures than text, and words your child can join in on — picture-and-word stories at ages 2–3, short-sentence stories at 3–5, finger-reading simple sentences at 5–6. Repeating one story for a week in 5 to 10 minute bedtime sessions gives children more chances to recognise patterns and join in than switching to a brand-new story every night.',
   sections: [
     {
       heading: 'What stories give that songs and words do not',
       paragraphs: [
-        'Songs give rhythm, words give names, stories give whole sentences and plot: children hear how words join into sentences and how sentences move a story forward. That is where speaking in full sentences comes from.',
-        'Stories also repeat structure: the same sentence pattern returns with one word changed, so after a few readings your child can predict the next line and join in on the key word. Joining in is the bridge from understanding to speaking.',
+        'Songs give rhythm, words give names, stories give whole sentences and plot: children hear how words join into sentences and how sentences move a story forward. That helps build familiarity with full sentences.',
+        'Stories also repeat structure: the same sentence pattern returns with one word changed, so after a few readings your child can predict the next line and join in on the key word. Joining in helps bridge understanding and speaking.',
       ],
     },
     {
@@ -2944,16 +2946,16 @@ export const ENGLISH_STORIES_EN: GuideContent = {
       bullets: [
         'Ages 2–3 Pictures and words: one picture per page, a few words per page. The parent points and names; the child points back. Simple plots, animals and daily-life themes first.',
         'Ages 3–5 Short sentences to join in: one or two short sentences per page with a repeating pattern. The parent reads the first half — “I see a…” — and the child adds “cat”.',
-        'Ages 5–6 Finger-reading: big text, short sentences, finger under the words while reading along. Once sight words like the, and and I are known, short sentences become readable alone.',
+        'Ages 5–6 Finger-reading: big text, short sentences, finger under the words while reading along. Once sight words like the, and and I are known, short sentences become easier to read independently.',
       ],
     },
     {
       heading: 'Four checks when choosing an English story',
       bullets: [
-        'Short, repetitive sentences: the same pattern many times, so your child can predict and join in. Longer sentences do not suit beginners.',
-        'Pictures that tell the story: the page makes sense from the picture alone, no translation needed. Skip stories where pictures and text do not match.',
+        'Short, repetitive sentences: the same pattern many times, so your child can predict and join in. Long, complex sentences are harder for beginners to follow.',
+        'Pictures that tell the story: the page makes sense from the picture alone, with less need to translate. Skip stories where pictures and text do not match.',
         'Words from your child’s life: animals, food, body, colours, daily actions — words that can be pointed out again after reading.',
-        'Right length: 3 to 5 minutes at ages 2–4, 5 to 10 minutes at 5–6. A story that cannot be finished will not be asked for again.',
+        'Right length: 3 to 5 minutes at ages 2–4, 5 to 10 minutes at 5–6. Shorter stories are easier to finish happily and revisit.',
       ],
     },
     {
@@ -2962,7 +2964,7 @@ export const ENGLISH_STORIES_EN: GuideContent = {
         'Listen: read it through once (or play the audio) without interrupting or quizzing; plot first.',
         'Join in: from the second reading, pause at the repeating pattern for your child to add the key word. Celebrate correct joins; supply missed ones naturally and keep reading.',
         'Point: from age 5, finger under the words to match sound to text; younger children point at pictures and name them.',
-        'Act: act out story actions — run means run, sleep means eyes closed. Acted words are remembered longest.',
+        'Act: act out story actions — run means run, sleep means eyes closed. Acting out words gives children a physical cue that helps them recall meaning.',
       ],
       paragraphs: [
         'Each EnWords bedtime story carries a few target words, and word pages have pronunciation videos and games: after reading, watch one word video and play a round of listen-and-tap, and story words move from heard to recognised. The site has hundreds of word videos and keeps adding more.',
@@ -2971,19 +2973,19 @@ export const ENGLISH_STORIES_EN: GuideContent = {
     {
       heading: 'Listening before reading, and repeating for a week',
       bullets: [
-        'Listen before reading: hear the audio or a parent reading first, then look at text. Finger-reading a brand-new story is too hard to follow.',
-        'Same book for a week: plot on day one, joining in mid-week, finger-reading or retelling by the end. Repetition is not laziness; it is the core method.',
-        'Old plus new: one familiar story and a short piece of a new one daily — the old gives confidence, the new gives freshness.',
-        'No quiz after reading: do not ask what words mean. Check through joining in and pointing instead; hide the test inside the interaction.',
+        'Listen before reading: hear the audio or a parent reading first, then look at text. Jumping straight to finger-reading an unfamiliar story can feel overwhelming for many beginners.',
+        'Same book for a week: plot on day one, joining in mid-week, finger-reading or retelling by the end. Repetition is a practical part of early familiarity.',
+        'Old plus new: one familiar story and a short piece of a new one daily — the old gives confidence, the new gives variety.',
+        'No quiz after reading: avoid quizzing what words mean. Check through joining in and pointing instead inside the interaction.',
       ],
     },
     {
       heading: 'Common mistakes',
       bullets: [
         'Stories that are too hard: long sentences and dense new words lose the child. Beginner stories should feel almost too simple to the parent.',
-        'Translating sentence by sentence: explain the gist once, then rely on pictures and repetition. Sentence translation teaches children to wait for the translation and stop listening to English.',
-        'A new story every day: freshness without repetition. A week with one story, ending in joining in and retelling, is real learning.',
-        'Audio only, no shared reading: audio gives standard pronunciation, shared reading gives interaction and join-in chances. Combine both; do not use audio as background.',
+        'Translating sentence by sentence: explain the gist once, then rely on pictures and repetition. Frequent line-by-line translation can lead children to wait for the Chinese explanation rather than attending to English cues.',
+        'A new story every day: variety without repetition. Spending a week on one story until your child can join in or retell parts shows steady familiarity.',
+        'Audio only, no shared reading: audio gives standard pronunciation, shared reading gives interaction and join-in chances. Pair audio with shared reading rather than leaving it on purely as background.',
       ],
     },
   ],
@@ -2997,7 +2999,7 @@ export const ENGLISH_STORIES_EN: GuideContent = {
     {
       question: 'How long should English story time be each day?',
       answer:
-        'Five to ten minutes at bedtime, one story repeated for a week. Ages 2–3 need only 3 to 5 minutes; stop while your child still wants more and tomorrow starts willingly.',
+        'Five to ten minutes at bedtime, one story repeated for a week. Ages 2–3 need only 3 to 5 minutes; stopping while your child is still engaged helps keep tomorrow’s reading enjoyable.',
     },
     {
       question: 'Can parents with weak English read English stories?',
@@ -3007,12 +3009,12 @@ export const ENGLISH_STORIES_EN: GuideContent = {
     {
       question: 'Do English stories need translation?',
       answer:
-        'Not sentence by sentence. Explain the gist once before the first reading, then let pictures, actions and repeating patterns carry meaning. Sentence translation teaches children to wait for the translation.',
+        'Not sentence by sentence. Explain the gist once before the first reading, then let pictures, actions and repeating patterns carry meaning. Frequent line-by-line translation can make children wait for the Chinese summary.',
     },
     {
       question: 'My child wants the same story every night. Is that OK?',
       answer:
-        'It is normal and good. Repeating one story moves your child from plot to joining in to retelling; every reading is progress. Change stories when they start telling it themselves.',
+        'It is normal and helpful. Repeating one story moves your child from plot to joining in to retelling; every reading builds familiarity. Change stories when they start telling it themselves.',
     },
     {
       question: 'Can stories replace word learning and phonics?',
@@ -3033,5 +3035,6 @@ export const ENGLISH_STORIES_EN: GuideContent = {
     { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
     { path: '/parents', label: 'Guides for parents' },
   ],
+  updatedAt: '2026-12-15',
   updatedLabel: 'Last updated: December 15, 2026',
 }
