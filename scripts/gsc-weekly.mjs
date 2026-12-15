@@ -37,7 +37,7 @@
  * report can never be committed to the public repo by accident.
  *
  * Usage:
- *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--synthetic] [--strict] [--selftest] [--help]
+ *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--curr-period <YYYY-MM-DD:YYYY-MM-DD>] [--prev-period <YYYY-MM-DD:YYYY-MM-DD>] [--synthetic] [--strict] [--selftest] [--help]
  */
 
 import assert from 'node:assert/strict'
@@ -63,6 +63,8 @@ Options:
   --out <path>        Output Markdown path (default: seo-ops/reports/gsc-weekly-<date>.md, gitignored so real reports are never committed)
   --date <YYYY-MM-DD> Report date tag (default: today UTC YYYY-MM-DD)
   --keyword-map <path> Keyword map CSV (default: seo-ops/keyword-map.csv)
+  --curr-period <A:B> Current period inclusive dates (required with prev data)
+  --prev-period <A:B> Previous period inclusive dates (required with prev data; equal length, earlier, non-overlapping)
   --synthetic         Explicitly declare input CSVs synthetic test data (never inferred from paths/names)
   --strict            Exit 1 when no GSC CSV files are found
   --selftest          Run fake-fixture + NO REAL GSC DATA self-tests
@@ -79,6 +81,8 @@ function parseArgs(argv) {
   let synthetic = false
   let keywordMapPath = DEFAULT_KEYWORD_MAP
   let outExplicit = false
+  let currPeriod = null
+  let prevPeriod = null
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
@@ -94,13 +98,39 @@ function parseArgs(argv) {
       outExplicit = true
     }
     else if (arg === '--date' && argv[i + 1]) date = argv[++i]
+    else if (arg === '--curr-period' && argv[i + 1]) currPeriod = argv[++i]
+    else if (arg === '--prev-period' && argv[i + 1]) prevPeriod = argv[++i]
     else throw new Error(`Unknown or incomplete argument: ${arg}`)
   }
 
   if (!outPath) {
     outPath = path.join(ROOT, 'seo-ops', 'reports', `gsc-weekly-${date}.md`)
   }
-  return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, synthetic, keywordMapPath }
+  return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, synthetic, keywordMapPath, currPeriod, prevPeriod }
+}
+
+// I-27 period validation: WoW comparison is only meaningful for equal-length,
+// correctly ordered, non-overlapping windows with real dates in the report.
+function parsePeriod(spec, flag) {
+  const m = /^(\d{4}-\d{2}-\d{2}):(\d{4}-\d{2}-\d{2})$/.exec(spec ?? '')
+  if (!m) throw new Error(`${flag} must be YYYY-MM-DD:YYYY-MM-DD, got "${spec}"`)
+  const start = Date.parse(`${m[1]}T00:00:00Z`)
+  const end = Date.parse(`${m[2]}T00:00:00Z`)
+  const roundTrip = (ms, s) => new Date(ms).toISOString().slice(0, 10) === s
+  if (!roundTrip(start, m[1]) || !roundTrip(end, m[2]) || end < start) {
+    throw new Error(`${flag} has invalid or reversed dates: "${spec}"`)
+  }
+  return { start: m[1], end: m[2], days: Math.round((end - start) / 86400000) + 1, startMs: start, endMs: end }
+}
+function validatePeriods(currSpec, prevSpec) {
+  if (!currSpec || !prevSpec) {
+    throw new Error('prev GSC data present: --curr-period and --prev-period are required (refusing WoW without real period dates)')
+  }
+  const curr = parsePeriod(currSpec, '--curr-period')
+  const prev = parsePeriod(prevSpec, '--prev-period')
+  if (curr.days !== prev.days) throw new Error(`period length mismatch: curr ${curr.days}d vs prev ${prev.days}d (WoW requires equal length)`)
+  if (prev.endMs >= curr.startMs) throw new Error(`period overlap/order error: prev ${prev.start}..${prev.end} must end before curr ${curr.start}..${curr.end}`)
+  return { curr, prev }
 }
 
 // Strict quote placement (I-26): a quote may only open a field (leading
@@ -278,6 +308,12 @@ function readGscCsv(filePath) {
   if ((!hasQuery && !hasPage) || !hasClicks || !hasImpr) {
     return { type: 'unknown', headers, rows: [], fileName, syntheticMarker }
   }
+  // I-27: a real GSC export always carries CTR + Position; missing either
+  // must fail closed instead of fabricating 0.00% / 0.0 in the report.
+  const missingMetrics = ['ctr', 'position'].filter((c) => !headers.includes(c))
+  if (missingMetrics.length > 0) {
+    throw new Error(`${fileName} header: missing required column(s) ${missingMetrics.join(', ')} (refusing to default 0)`)
+  }
 
   const idx = Object.fromEntries(headers.map((h, i) => [h, i]))
   const rows = []
@@ -289,19 +325,17 @@ function readGscCsv(filePath) {
     }
     const key = cols[hasQuery ? idx.query : idx.page] ?? ''
     if (!key) throw new Error(`${rowCtx}: empty ${hasQuery ? 'query' : 'page'} key`)
-    const position =
-      idx.position !== undefined ? parseNumber(cols[idx.position], `${rowCtx} position`) : 0
-    // I-25 semantic check: an average position, when the column is present,
-    // is always > 0 in a real GSC export; 0 means malformed/misaligned data
-    // (the 0 above is only the internal sentinel for a missing column).
-    if (idx.position !== undefined && !(position > 0)) {
+    const position = parseNumber(cols[idx.position], `${rowCtx} position`)
+    // I-25 semantic check: an average position is always > 0 in a real GSC
+    // export; 0 means malformed/misaligned data.
+    if (!(position > 0)) {
       throw new Error(`${rowCtx} position: must be > 0, got "${cols[idx.position]}"`)
     }
     rows.push({
       key,
       clicks: parseNumber(cols[idx.clicks], `${rowCtx} clicks`, { integer: true }),
       impressions: parseNumber(cols[idx.impressions], `${rowCtx} impressions`, { integer: true }),
-      ctr: idx.ctr !== undefined ? parseCtr(cols[idx.ctr], `${rowCtx} ctr`) : 0,
+      ctr: parseCtr(cols[idx.ctr], `${rowCtx} ctr`),
       position,
     })
   })
@@ -478,7 +512,7 @@ function keywordCoverage(mapRows, queryRows, pageRows) {
   }
 }
 
-function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, coverage, noRealData }) {
+function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, coverage, noRealData, periods }) {
   const sourceFiles = [
     ...currentQueries.map((f) => f.fileName),
     ...currentPages.map((f) => f.fileName),
@@ -498,6 +532,7 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
     banner +
       `> 数据目录：\`${path.relative(ROOT, sourceDir)}\` ｜ 读取文件：${sourceFiles.map((f) => `\`${f}\``).join(', ')} ｜ 观察期原则：**只监控记录，不改核心页**。`,
     '',
+    ...(periods ? [`> 周期：本周 ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ 上周 ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
     '## 一、本周核心指标与上周对比',
     '',
     '| 指标 | 本周 | 上周 | 较上周变化 |',
@@ -570,7 +605,7 @@ function runSelftest() {
 
     // 1. Fake fixture + real keyword-map: coverage must match known fake rows
     const fakeOut = path.join(tmpDir, 'fake.md')
-    const fake = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--out', fakeOut])
+    const fake = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--out', fakeOut, '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
     assert.equal(fake.status, 0, `fake fixture run failed: ${fake.stderr}\n${fake.stdout}`)
     const fakeMd = fs.readFileSync(fakeOut, 'utf8')
     assert.ok(fakeMd.includes('假数据'), 'fake report must be labelled synthetic')
@@ -736,7 +771,7 @@ function runSelftest() {
     const defaultOut = path.join(ROOT, 'seo-ops', 'reports', 'gsc-weekly-2099-01-01.md')
     assert.ok(!fs.existsSync(defaultOut), 'selftest default-out target must not pre-exist')
     try {
-      const def = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--date', '2099-01-01'])
+      const def = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--date', '2099-01-01', '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
       assert.equal(def.status, 0, def.stderr)
       assert.ok(fs.existsSync(defaultOut), 'default --out must write seo-ops/reports/gsc-weekly-<date>.md')
       if (fs.existsSync(path.join(ROOT, '.git'))) {
@@ -779,7 +814,39 @@ function runSelftest() {
     assert.equal(quoteGood.status, 0, `legal quoted fields must pass: ${quoteGood.stderr}\n${quoteGood.stdout}`)
     console.log(`  [PASS] strict quote placement (${quoteBad.length} illegal rejected, quoted-comma/escape/padded accepted)`)
 
-    console.log('gsc-weekly --selftest: ALL PASSED (10/10)')
+    // 11. I-27 missing CTR/Position columns fail closed (no fabricated 0);
+    //     WoW requires equal-length ordered non-overlapping real periods.
+    for (const [name, hdr, row] of [
+      ['no-ctr', 'Top queries,Clicks,Impressions,Position', 'enwords,18,120,2.1'],
+      ['no-pos', 'Top queries,Clicks,Impressions,CTR', 'enwords,18,120,15.0%'],
+      ['no-both', 'Top queries,Clicks,Impressions', 'enwords,18,120'],
+    ]) {
+      const d = path.join(tmpDir, name); fs.mkdirSync(d)
+      fs.writeFileSync(path.join(d, 'queries.csv'), `${hdr}\n${row}\n`, 'utf8')
+      const res = runCli(['--dir', d, '--out', path.join(tmpDir, `${name}.md`)])
+      assert.notEqual(res.status, 0, `${name} must fail closed`)
+      assert.ok(`${res.stdout}${res.stderr}`.includes('missing required column'), `${name} error must name missing column`)
+    }
+    const prevDir11 = path.join(tmpDir, 'periods'); fs.mkdirSync(prevDir11)
+    fs.writeFileSync(path.join(prevDir11, 'queries.csv'), `${header}\nenwords,18,120,15.0%,2.1\n`, 'utf8')
+    fs.writeFileSync(path.join(prevDir11, 'queries-prev.csv'), `${header}\nenwords,14,95,14.74%,2.4\n`, 'utf8')
+    for (const [name, args] of [
+      ['no-periods', []],
+      ['unequal', ['--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-06']],
+      ['overlap', ['--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-05:2026-12-11']],
+      ['reversed', ['--curr-period', '2026-12-01:2026-12-07', '--prev-period', '2026-12-08:2026-12-14']],
+    ]) {
+      const res = runCli(['--dir', prevDir11, '--out', path.join(tmpDir, `p-${name}.md`), ...args])
+      assert.notEqual(res.status, 0, `period case ${name} must fail closed`)
+    }
+    const okOut = path.join(tmpDir, 'p-ok.md')
+    const okRes = runCli(['--dir', prevDir11, '--out', okOut, '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
+    assert.equal(okRes.status, 0, `valid periods must pass: ${okRes.stderr}`)
+    const okMd = fs.readFileSync(okOut, 'utf8')
+    assert.ok(okMd.includes('2026-12-08') && okMd.includes('2026-12-01'), 'report must list both real period dates')
+    console.log('  [PASS] missing CTR/Position fail closed; WoW period validation (equal/ordered/non-overlap)')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (11/11)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
@@ -855,6 +922,15 @@ function main() {
 
   const curr = summarizeSet(currentQueries, currentPages)
   const hasPrev = prevQueries.length > 0 || prevPages.length > 0
+  let periods = null
+  if (hasPrev || opts.currPeriod || opts.prevPeriod) {
+    try {
+      periods = validatePeriods(opts.currPeriod, opts.prevPeriod)
+    } catch (err) {
+      console.error(`ERROR: invalid GSC period (fail-closed, refusing WoW): ${err.message}`)
+      process.exit(1)
+    }
+  }
   const prev = hasPrev ? summarizeSet(prevQueries, prevPages) : null
   // Synthetic only by explicit declaration (I-24): --synthetic flag, or an
   // explicit "# SYNTHETIC" marker in EVERY input file. Never guessed from
@@ -890,6 +966,7 @@ function main() {
     prevQueries,
     prevPages,
     coverage,
+    periods,
   })
 
   fs.mkdirSync(path.dirname(opts.outPath), { recursive: true })

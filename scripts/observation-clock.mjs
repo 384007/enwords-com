@@ -139,73 +139,52 @@ export function parseCsv(filePath, requiredColumns = []) {
   if (!fs.existsSync(filePath)) throw new Error(`CSV file missing: ${filePath}`)
   const raw = fs.readFileSync(filePath, 'utf8').trim()
   if (!raw) throw new Error(`CSV file empty (no header): ${filePath}`)
-  const lines = []
-  let cur = ''
+  // I-27 strict quote placement (same rule as gsc-weekly/ai-citation-check):
+  // a quote may only open a field (leading spaces tolerated); once closed,
+  // only spaces then a comma / newline / EOF may follow. abc"def and
+  // "abc"x fail closed. Quoted commas/newlines and "" escapes stay legal.
+  const rows = []
+  let row = []
+  let cell = ''
   let inQuotes = false
+  let afterQuote = false
+  const bad = (why) => new Error(`CSV ${why} (quote) in ${filePath}`)
+  const pushCell = () => { row.push(cell); cell = ''; afterQuote = false }
+  const pushRow = () => { pushCell(); if (row.some((c) => c.trim() !== '')) rows.push(row); row = [] }
   for (let i = 0; i < raw.length; i += 1) {
     const ch = raw[i]
-    if (ch === '"') {
-      if (inQuotes && raw[i + 1] === '"') {
-        cur += '"'
-        i += 1
-      } else {
-        inQuotes = !inQuotes
-      }
-      cur += ch
-    } else if ((ch === '\n' || ch === '\r') && !inQuotes) {
-      if (ch === '\r' && raw[i + 1] === '\n') i += 1
-      if (cur.trim()) lines.push(cur)
-      cur = ''
-    } else {
-      cur += ch
-    }
+    if (inQuotes) {
+      if (ch === '"' && raw[i + 1] === '"') { cell += '"'; i += 1 }
+      else if (ch === '"') { inQuotes = false; afterQuote = true }
+      else cell += ch
+    } else if (afterQuote) {
+      if (ch === ',') pushCell()
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && raw[i + 1] === '\n') i += 1; pushRow() }
+      else if (ch !== ' ' && ch !== '\t') throw bad('illegal characters after closing')
+    } else if (ch === '"') {
+      if (cell.trim() !== '') throw bad('quote inside unquoted field')
+      cell = ''; inQuotes = true
+    } else if (ch === ',') pushCell()
+    else if (ch === '\n' || ch === '\r') { if (ch === '\r' && raw[i + 1] === '\n') i += 1; pushRow() }
+    else cell += ch
   }
   if (inQuotes) throw new Error(`CSV unclosed quote in ${filePath} (reached end of file inside a quoted field)`)
-  if (cur.trim()) lines.push(cur)
-  if (lines.length === 0) return []
-
-  const splitRow = (line) => {
-    const cells = []
-    let cell = ''
-    let q = false
-    for (let i = 0; i < line.length; i += 1) {
-      const ch = line[i]
-      if (ch === '"') {
-        if (q && line[i + 1] === '"') {
-          cell += '"'
-          i += 1
-        } else {
-          q = !q
-        }
-      } else if (ch === ',' && !q) {
-        cells.push(cell)
-        cell = ''
-      } else {
-        cell += ch
-      }
-    }
-    if (q) throw new Error(`CSV unclosed quote in ${filePath}: ${line.slice(0, 120)}`)
-    cells.push(cell)
-    return cells
-  }
-
-  const headers = splitRow(lines[0]).map((h) => h.trim())
+  if (cell.trim() !== '' || row.length > 0) pushRow()
+  if (rows.length === 0) return []
+  const headers = rows[0].map((h) => h.trim())
   const dupHeaders = headers.filter((h, i) => headers.indexOf(h) !== i)
   if (dupHeaders.length > 0) throw new Error(`CSV duplicate column(s) in ${filePath}: ${[...new Set(dupHeaders)].join(', ')}`)
   const missingCols = requiredColumns.filter((c) => !headers.includes(c))
   if (missingCols.length > 0) throw new Error(`CSV missing required column(s) in ${filePath}: ${missingCols.join(', ')}`)
-  return lines.slice(1).map((line, rowIdx) => {
-    const values = splitRow(line)
+  return rows.slice(1).map((values, rowIdx) => {
     if (values.length !== headers.length) {
       throw new Error(
         `CSV row ${rowIdx + 2} in ${filePath} has ${values.length} cell(s), expected ${headers.length} (missing/extra column)`,
       )
     }
-    const row = {}
-    headers.forEach((h, idx) => {
-      row[h] = values[idx].trim()
-    })
-    return row
+    const out = {}
+    headers.forEach((h, idx) => { out[h] = values[idx].trim() })
+    return out
   })
 }
 
@@ -565,12 +544,21 @@ function runSelftest() {
     const quotedPath = path.join(tmpDir, 'quoted.csv')
     fs.writeFileSync(quotedPath, 'a,b\n"x,y",2\n', 'utf8')
     assert.deepEqual(parseCsv(quotedPath, ['a', 'b']), [{ a: 'x,y', b: '2' }])
+    // I-27 strict quote placement, same as gsc-weekly/ai-citation-check
+    for (const [name, body] of [['q1', 'a,b\nabc"def,2\n'], ['q2', 'a,b\n"abc"x,2\n'], ['q3', 'a,b\n"abc" "def",2\n']]) {
+      const badPath = path.join(tmpDir, `${name}.csv`)
+      fs.writeFileSync(badPath, body, 'utf8')
+      assert.throws(() => parseCsv(badPath, ['a', 'b']), /quote/, `${name} must fail closed`)
+    }
+    const escPath = path.join(tmpDir, 'esc.csv')
+    fs.writeFileSync(escPath, 'a,b\n"say ""hi"", kids",""\n', 'utf8')
+    assert.deepEqual(parseCsv(escPath, ['a', 'b']), [{ a: 'say "hi", kids', b: '' }])
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
-  console.log('  [PASS] unclosed CSV quote throws; quoted comma parses')
+  console.log('  [PASS] unclosed/strict quote placement throws; quoted comma/escape parses')
 
-  console.log('observation-clock --selftest: ALL PASSED (7/7)')
+  console.log('observation-clock --selftest: ALL PASSED (8/8)')
 }
 
 function main() {
