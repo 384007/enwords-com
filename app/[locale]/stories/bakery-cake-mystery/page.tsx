@@ -201,6 +201,7 @@ function guideContent(): GuideContent {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/stories/aquarium-bucket-mystery', label: '海洋馆里，大鱼缸边少了一样东西，玻璃上的小印子是谁的？' },
       { path: '/stories/swimming-pool-mystery', label: '游泳池边，蓝色游泳圈不见了，瓷砖上的湿印子是谁的？' },
       { path: '/stories/library-letter-mystery', label: '图书馆里，书架边少了一封信，窗边的小印子是谁的？' },
       { path: '/stories/park-picnic-mystery', label: '公园草地上，野餐垫上少了一样东西，长椅边的小印子是谁的？' },

@@ -121,6 +121,11 @@ const ZH_BEDTIME_STORIES = [
     title: '面包房里，草莓蛋糕不见了，柜台边的小印子是谁的？',
     words: 'bake、donut、pie、icing、strawberry、cake',
   },
+  {
+    slug: 'aquarium-bucket-mystery',
+    title: '海洋馆里，大鱼缸边少了一样东西，玻璃上的小印子是谁的？',
+    words: 'koi、eel、clam、urchin、tuna、orca',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
@@ -200,8 +205,8 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
             </h3>
             <p className="mt-3 text-base leading-7 text-muted-foreground">
               {locale === 'zh-hant'
-                ? '上方 17 篇睡前推理故事文末都附有專屬「可列印 6 單字複習表」，免註冊、無廣告。家長或老師只要打開任意一篇故事，用瀏覽器按 Ctrl+P（Mac 按 Cmd+P）或選「列印／另存為 PDF」，就能印出帶出門複習。'
-                : '上方 17 篇睡前推理故事文末都附有专属「可打印 6 词复习卡」，免注册、无广告。家长或老师只需打开任意一篇故事，用浏览器按 Ctrl+P（Mac 按 Cmd+P）或选「打印 / 另存为 PDF」，就能印出带在身边复习。'}
+                ? '上方 18 篇睡前推理故事文末都附有專屬「可列印 6 單字複習表」，免註冊、無廣告。家長或老師只要打開任意一篇故事，用瀏覽器按 Ctrl+P（Mac 按 Cmd+P）或選「列印／另存為 PDF」，就能印出帶出門複習。'
+                : '上方 18 篇睡前推理故事文末都附有专属「可打印 6 词复习卡」，免注册、无广告。家长或老师只需打开任意一篇故事，用浏览器按 Ctrl+P（Mac 按 Cmd+P）或选「打印 / 另存为 PDF」，就能印出带在身边复习。'}
             </p>
             <ul className="mt-4 space-y-2 text-sm leading-7 text-muted-foreground">
               <li>
