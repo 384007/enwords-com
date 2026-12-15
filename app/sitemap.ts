@@ -66,6 +66,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/stories/orchard-basket-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-15' },
     { path: '/stories/vegetable-garden-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-15' },
     { path: '/stories/dock-boat-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-15' },
+    { path: '/stories/mountain-cabin-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-16' },
     { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },
