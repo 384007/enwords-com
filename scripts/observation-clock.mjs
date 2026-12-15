@@ -148,6 +148,7 @@ export function parseCsv(filePath, requiredColumns = []) {
   let cell = ''
   let inQuotes = false
   let afterQuote = false
+  let rowHasStructure = false // I-29: quote/comma seen in current record
   const bad = (why) => new Error(`CSV ${why} (quote) in ${filePath}`)
   const pushCell = () => { row.push(cell); cell = ''; afterQuote = false }
   const pushRow = () => {
@@ -155,8 +156,9 @@ export function parseCsv(filePath, requiredColumns = []) {
     // I-28: a physical blank line is ignored, but a record with delimiters
     // (e.g. ",,,,,,") or quoted empty fields is a real (bad) record and must
     // reach validation instead of vanishing into a false clean streak.
-    if (row.length > 1 || row[0].trim() !== '') rows.push(row)
+    if (rowHasStructure || row[0].trim() !== '') rows.push(row)
     row = []
+    rowHasStructure = false
   }
   for (let i = 0; i < raw.length; i += 1) {
     const ch = raw[i]
@@ -165,13 +167,13 @@ export function parseCsv(filePath, requiredColumns = []) {
       else if (ch === '"') { inQuotes = false; afterQuote = true }
       else cell += ch
     } else if (afterQuote) {
-      if (ch === ',') pushCell()
+      if (ch === ',') { rowHasStructure = true; pushCell() }
       else if (ch === '\n' || ch === '\r') { if (ch === '\r' && raw[i + 1] === '\n') i += 1; pushRow() }
       else if (ch !== ' ' && ch !== '\t') throw bad('illegal characters after closing')
     } else if (ch === '"') {
       if (cell.trim() !== '') throw bad('quote inside unquoted field')
-      cell = ''; inQuotes = true
-    } else if (ch === ',') pushCell()
+      cell = ''; inQuotes = true; rowHasStructure = true
+    } else if (ch === ',') { rowHasStructure = true; pushCell() }
     else if (ch === '\n' || ch === '\r') { if (ch === '\r' && raw[i + 1] === '\n') i += 1; pushRow() }
     else cell += ch
   }
@@ -561,6 +563,9 @@ function runSelftest() {
     const emptyRecPath = path.join(tmpDir, 'empty-rec.csv')
     fs.writeFileSync(emptyRecPath, 'a,b\n1,2\n,\n3,4\n', 'utf8')
     assert.equal(parseCsv(emptyRecPath, ['a', 'b']).length, 3, 'delimiter empty record must not vanish (downstream validation rejects it)')
+    const singleEmptyPath = path.join(tmpDir, 'single-empty.csv')
+    fs.writeFileSync(singleEmptyPath, 'a\n""\n1\n', 'utf8')
+    assert.equal(parseCsv(singleEmptyPath, ['a']).length, 2, 'single quoted-empty record must not vanish')
     const blankPath = path.join(tmpDir, 'blank.csv')
     fs.writeFileSync(blankPath, 'a,b\n\n1,2\r\n\r\n3,4', 'utf8')
     assert.deepEqual(parseCsv(blankPath, ['a', 'b']), [{ a: '1', b: '2' }, { a: '3', b: '4' }])
@@ -572,7 +577,7 @@ function runSelftest() {
   }
   console.log('  [PASS] unclosed/strict quote placement throws; quoted comma/escape parses')
 
-  console.log('observation-clock --selftest: ALL PASSED (9/9)')
+  console.log('observation-clock --selftest: ALL PASSED (10/10)')
 }
 
 function main() {

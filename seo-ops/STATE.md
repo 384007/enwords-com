@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-"> I-28（2026-12-15 · 第十五轮审查 203e45d，Gemini+ChatGPT 真读、Claude 额度 13:00/Grok 被拦零覆盖；agy 周额度耗尽工人补完，待审查）：observation 空记录 fail-closed、gsc 维度/连续周期、ops:check、Kidsbooksholic 证据收紧、I-27 正式台账行。纯脚本/草稿/台账，不部署、不发外联。
+"> I-29（2026-12-15 · 第十六轮审查 6cb0d34，Gemini 转观察+站外、ChatGPT 2 P1+2 P2；Claude 13:00/Grok 零覆盖，ChatGPT Context full 下轮新开；agy 周额度耗尽工人补完，待审查）。
+> I-28（2026-12-15 · 第十五轮审查 203e45d，Gemini+ChatGPT 真读、Claude 额度 13:00/Grok 被拦零覆盖；agy 周额度耗尽工人补完，待审查）：observation 空记录 fail-closed、gsc 维度/连续周期、ops:check、Kidsbooksholic 证据收紧、I-27 正式台账行。纯脚本/草稿/台账，不部署、不发外联。
 > I-27（2026-12-15 · 第十四轮审查 a8c8dba，Gemini+ChatGPT 真读、Claude 额度 13:00 零覆盖、Grok 被拦零覆盖；HEAD 已前进词图 `f66c83a`；agy 周额度耗尽工人补完，待审查）：observation-clock 严格引号同步、gsc-weekly 缺 CTR/Position 列 fail-closed + WoW 周期校验、Kidsbooksholic 草稿改「讀了節目簡介」+IG 版、台账校正 I-23/I-25/I-26 已 push。纯脚本/草稿/台账，不部署、不发外联。
 > 待工人审查部署记录（`2026-12-15`）：
 > - **I-26**（2026-12-15 · 第十三轮审查 9c51302 派活，Gemini+ChatGPT 真读、Grok 违规派活全过滤、Claude 限额 13:00 零覆盖；agy 周额度耗尽工人补完，**已提交已推送 `a8c8dba`〔origin/main〕，无站点代码未部署**）：P1-1 gsc-weekly 与 ai-citation-check `parseCsvLine` 引号位置严格化（`abc"def`、`"abc"x`、闭合后第二引号块拒绝 fail-closed；引号内逗号/`""` 转义/空引号/空格垫引号合法，自测 gsc 10/10、ai-citation 5/5）；P1-2 Kidsbooksholic（閱讀馨聲）公开核实（官網/Podcast/IG @kidsbooksholic/簡介明示信箱、S2EP21 简介已读、近期團購更新证据），入第二批池+草稿 `reports/kidsbooksholic-outreach-draft-2026-12-15.md`（单链 zh-hant/stories，DRAFT 未发送待主人批准）；P1-3 Babblies 字母 A 文章再试抓取仍网络错误、**未读待人工**，下载页复读无变化，草稿仍待主人批准。

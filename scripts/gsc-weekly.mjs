@@ -530,16 +530,19 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
       ? '> **⚠️ 测试声明：本报告基于明确标注假数据的测试 CSV 生成，仅用于验证 `scripts/gsc-weekly.mjs` 逻辑与格式，非真实 GSC 线上数据。**\n\n'
       : ''
 
+  const isWeek = !periods || periods.curr.days === 7
+  const curLabel = isWeek ? '本周' : '本期'
+  const prevLabel = isWeek ? '上周' : '上期'
   const lines = [
-    `# EnWords GSC 周报（${date}）`,
+    `# EnWords GSC ${isWeek ? '周报' : '周期报告'}（${date}）`,
     '',
     banner +
       `> 数据目录：\`${path.relative(ROOT, sourceDir)}\` ｜ 读取文件：${sourceFiles.map((f) => `\`${f}\``).join(', ')} ｜ 观察期原则：**只监控记录，不改核心页**。`,
     '',
-    ...(periods ? [`> 周期（人工声明的导出范围，CSV 内无法核实）：本周 ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ 上周 ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
-    '## 一、本周核心指标与上周对比',
+    ...(periods ? [`> 周期（人工声明的导出范围，CSV 内无法核实）：${curLabel} ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ ${prevLabel} ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
+    `## 一、${curLabel}核心指标与${prevLabel}对比`,
     '',
-    '| 指标 | 本周 | 上周 | 较上周变化 |',
+    `| 指标 | ${curLabel} | ${prevLabel} | 较${prevLabel}变化 |`,
     '| :--- | ---: | ---: | :--- |',
     `| 总点击次数（Clicks） | ${curr.totalClicks} | ${prev ? prev.totalClicks : 'N/A'} | ${formatDelta(curr.totalClicks, prev?.totalClicks)} |`,
     `| 总展示次数（Impressions） | ${curr.totalImpressions} | ${prev ? prev.totalImpressions : 'N/A'} | ${formatDelta(curr.totalImpressions, prev?.totalImpressions)} |`,
@@ -856,9 +859,22 @@ function runSelftest() {
     const dimRes = runCli(['--dir', dimDir, '--out', path.join(tmpDir, 'dim.md'), '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
     assert.notEqual(dimRes.status, 0, 'dimension mismatch must fail closed')
     assert.ok(`${dimRes.stdout}${dimRes.stderr}`.includes('dimension mismatch'))
+    // asymmetric: curr queries+pages vs prev pages only also refuses
+    const asymDir = path.join(tmpDir, 'asym'); fs.mkdirSync(asymDir)
+    fs.writeFileSync(path.join(asymDir, 'queries.csv'), `${header}\nenwords,18,120,15.0%,2.1\n`, 'utf8')
+    fs.writeFileSync(path.join(asymDir, 'pages.csv'), 'Top pages,Clicks,Impressions,CTR,Position\nhttps://enwords.com/zh,22,420,5.24%,6.3\n', 'utf8')
+    fs.writeFileSync(path.join(asymDir, 'pages-prev.csv'), 'Top pages,Clicks,Impressions,CTR,Position\nhttps://enwords.com/zh,18,350,5.14%,7.1\n', 'utf8')
+    const asymRes = runCli(['--dir', asymDir, '--out', path.join(tmpDir, 'asym.md'), '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
+    assert.notEqual(asymRes.status, 0, 'asymmetric dimensions must fail closed')
+    // 28-day period must not be labelled a week
+    const out28 = path.join(tmpDir, 'p28.md')
+    const res28 = runCli(['--dir', prevDir11, '--out', out28, '--curr-period', '2026-11-17:2026-12-14', '--prev-period', '2026-10-20:2026-11-16'])
+    assert.equal(res28.status, 0, `28d periods must pass: ${res28.stderr}`)
+    const md28 = fs.readFileSync(out28, 'utf8')
+    assert.ok(md28.includes('本期 2026-11-17') && !md28.includes('本周'), '28d report must use本期/上期 wording')
     console.log('  [PASS] missing CTR/Position fail closed; WoW period+dimension validation')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (12/12)')
+    console.log('gsc-weekly --selftest: ALL PASSED (13/13)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
@@ -934,11 +950,12 @@ function main() {
 
   // I-28 dimension consistency: totals use Pages when present else Queries;
   // mixing dimensions across periods fabricates a WoW delta.
-  const currDim = currentPages.length > 0 ? 'pages' : 'queries'
-  const prevDim = prevPages.length > 0 ? 'pages' : prevQueries.length > 0 ? 'queries' : null
-  if (prevDim && prevDim !== currDim) {
+  // I-29 per-dimension symmetry: brand/rank metrics use Queries, totals may
+  // use Pages; a dimension present in one period only would read as zero.
+  const hasPrevAny = prevQueries.length > 0 || prevPages.length > 0
+  if (hasPrevAny && ((currentQueries.length > 0) !== (prevQueries.length > 0) || (currentPages.length > 0) !== (prevPages.length > 0))) {
     console.error(
-      `ERROR: GSC dimension mismatch (fail-closed, refusing mixed WoW): current totals dimension=${currDim}, prev dimension=${prevDim}; export the same dimension for both periods.`,
+      `ERROR: GSC dimension mismatch (fail-closed, refusing mixed WoW): current queries=${currentQueries.length} pages=${currentPages.length}, prev queries=${prevQueries.length} pages=${prevPages.length}; export the same dimensions for both periods.`,
     )
     process.exit(1)
   }
