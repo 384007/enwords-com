@@ -36,6 +36,7 @@ Options:
   --rounds <N>           Concurrent pass rounds across targets (default: 2)
   --timeout <ms>         Per-request timeout in ms (default: 12000)
   --strict               Exit 1 if any non-200 or missing/mismatched canonical occurs
+  --verbose              Log every individual request (5xx details always print)
 `)
 }
 
@@ -56,12 +57,14 @@ function parseArgs(argv) {
     rounds: 2,
     timeoutMs: 12_000,
     strict: false,
+    verbose: false,
   }
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
     if (arg === '-h' || arg === '--help') return { ...opts, help: true }
     if (arg === '--strict') opts.strict = true
+    else if (arg === '--verbose') opts.verbose = true
     else if (arg === '--base' && argv[i + 1]) opts.base = argv[++i].replace(/\/+$/, '')
     else if (arg === '--serial-rounds' && argv[i + 1]) opts.serialRounds = parsePositiveInt(argv[++i], '--serial-rounds', true)
     else if (arg === '--concurrency' && argv[i + 1]) opts.concurrency = parsePositiveInt(argv[++i], '--concurrency')
@@ -99,6 +102,15 @@ function extractCanonical(html) {
   return null
 }
 
+function headerOrAbsent(headers, name) {
+  const v = headers.get(name)
+  return v && v.trim() ? v.trim() : 'absent'
+}
+
+function summarizeSnippet(text) {
+  return text.replace(/\s+/g, ' ').trim().slice(0, 200)
+}
+
 async function probeOnce(baseUrl, pathName, timeoutMs) {
   const url = `${baseUrl}${pathName}`
   const t0 = performance.now()
@@ -113,12 +125,15 @@ async function probeOnce(baseUrl, pathName, timeoutMs) {
       signal: AbortSignal.timeout(timeoutMs),
     })
 
-    const html = res.status === 200 ? await res.text() : ''
-    if (res.status !== 200) {
+    const is5xx = res.status >= 500 && res.status <= 599
+    let bodyText = ''
+    if (res.status === 200 || is5xx) {
+      bodyText = await res.text()
+    } else {
       void res.body?.cancel().catch(() => {})
     }
     const ms = Math.round(performance.now() - t0)
-    const canonical = res.status === 200 ? extractCanonical(html) : null
+    const canonical = res.status === 200 ? extractCanonical(bodyText) : null
     const expectedCanonical = `https://enwords.com${pathName}`
     const canonicalMatch =
       res.status === 200 ? Boolean(canonical && (canonical === expectedCanonical || canonical === url)) : null
@@ -129,9 +144,11 @@ async function probeOnce(baseUrl, pathName, timeoutMs) {
       ms,
       canonical,
       canonicalMatch,
-      cacheControl: res.headers.get('cache-control') ?? '',
-      cfCacheStatus: res.headers.get('cf-cache-status') ?? '',
-      nextCache: res.headers.get('x-nextjs-cache') ?? '',
+      cacheControl: headerOrAbsent(res.headers, 'cache-control'),
+      cfRay: headerOrAbsent(res.headers, 'cf-ray'),
+      cfCacheStatus: headerOrAbsent(res.headers, 'cf-cache-status'),
+      nextCache: headerOrAbsent(res.headers, 'x-nextjs-cache'),
+      bodySnippet: is5xx ? summarizeSnippet(bodyText) : '',
     }
   } catch (err) {
     const ms = Math.round(performance.now() - t0)
@@ -141,9 +158,11 @@ async function probeOnce(baseUrl, pathName, timeoutMs) {
       ms,
       canonical: null,
       canonicalMatch: false,
-      cacheControl: '',
-      cfCacheStatus: '',
-      nextCache: '',
+      cacheControl: 'absent',
+      cfRay: 'absent',
+      cfCacheStatus: 'absent',
+      nextCache: 'absent',
+      bodySnippet: '',
       error: err?.message ?? 'fetch failed',
     }
   }
@@ -170,7 +189,16 @@ function percentile(sortedNums, p) {
   return sortedNums[idx]
 }
 
-function summarizePass(label, rows) {
+function countField(rows, key) {
+  const counts = {}
+  for (const r of rows) {
+    const v = r[key] ?? 'absent'
+    counts[v] = (counts[v] ?? 0) + 1
+  }
+  return counts
+}
+
+function summarizePass(label, rows, verbose = false) {
   const statusCounts = {}
   for (const r of rows) {
     statusCounts[r.status] = (statusCounts[r.status] ?? 0) + 1
@@ -183,15 +211,46 @@ function summarizePass(label, rows) {
   const ok200 = rows.filter((r) => r.status === '200')
   const canonMissing = ok200.filter((r) => !r.canonical)
   const canonMismatch = ok200.filter((r) => r.canonical && !r.canonicalMatch)
-  const count5xx = rows.filter((r) => r.status.startsWith('5')).length
+  const rows5xx = rows.filter((r) => r.status.startsWith('5'))
+  const count5xx = rows5xx.length
   const pct5xx = rows.length > 0 ? ((count5xx / rows.length) * 100).toFixed(1) : '0.0'
+  const breakdown5xx = {
+    500: statusCounts['500'] ?? 0,
+    502: statusCounts['502'] ?? 0,
+    503: statusCounts['503'] ?? 0,
+    504: statusCounts['504'] ?? 0,
+  }
+  const other5xx = count5xx - (breakdown5xx[500] + breakdown5xx[502] + breakdown5xx[503] + breakdown5xx[504])
+  if (other5xx > 0) breakdown5xx.other = other5xx
 
   console.log(`\n--- ${label} (${rows.length} requests) ---`)
   console.log(`Status distribution: ${JSON.stringify(statusCounts)} | 5xx rate: ${count5xx}/${rows.length} (${pct5xx}%)`)
+  console.log(`5xx breakdown: ${JSON.stringify(breakdown5xx)}`)
+  console.log(`Cache headers: cf-cache-status=${JSON.stringify(countField(rows, 'cfCacheStatus'))} | x-nextjs-cache=${JSON.stringify(countField(rows, 'nextCache'))}`)
   console.log(`Latency: P50=${p50}ms, P95=${p95}ms, Max=${max}ms`)
   console.log(
     `Canonical on 200 OK: ${ok200.length - canonMissing.length - canonMismatch.length}/${ok200.length} valid (missing=${canonMissing.length}, mismatch=${canonMismatch.length})`,
   )
+
+  if (verbose) {
+    for (const r of rows) {
+      console.log(
+        `  [REQ] ${r.path} status=${r.status} ms=${r.ms}ms cf-ray=${r.cfRay} cf-cache-status=${r.cfCacheStatus} x-nextjs-cache=${r.nextCache}`,
+      )
+    }
+  }
+
+  for (const r of rows5xx) {
+    console.log(
+      `  [5xx] ${r.path} status=${r.status} ms=${r.ms}ms cf-ray=${r.cfRay} cf-cache-status=${r.cfCacheStatus} x-nextjs-cache=${r.nextCache} body=${JSON.stringify(r.bodySnippet)}`,
+    )
+  }
+
+  for (const r of rows.filter((x) => x.status === 'ERR')) {
+    console.log(
+      `  [ERR] ${r.path} ms=${r.ms}ms error=${JSON.stringify(r.error)}`,
+    )
+  }
 
   for (const watchPath of ['/zh-hant/play/apex', '/zh/play/eek']) {
     const sample = rows.filter((r) => r.path === watchPath)
@@ -230,7 +289,7 @@ async function main() {
         serialRows.push(await probeOnce(opts.base, p, opts.timeoutMs))
       }
     }
-    const res = summarizePass('Serial pass', serialRows)
+    const res = summarizePass('Serial pass', serialRows, opts.verbose)
     issues += res.non200 + res.canonIssues
   }
 
@@ -240,7 +299,7 @@ async function main() {
       for (const p of paths) tasks.push(p)
     }
     const concRows = await runPool(tasks, opts.concurrency, (p) => probeOnce(opts.base, p, opts.timeoutMs))
-    const res = summarizePass(`Concurrent pass (c=${opts.concurrency}, rounds=${opts.rounds})`, concRows)
+    const res = summarizePass(`Concurrent pass (c=${opts.concurrency}, rounds=${opts.rounds})`, concRows, opts.verbose)
     issues += res.non200 + res.canonIssues
   }
 

@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
-# Deploy enwords-com to Cloudflare Workers via OpenNext, then purge the
-# zone cache. HTML is edge-cached for a day (cache rule on enwords.com)
-# because the Worker re-renders prerendered pages and intermittently
-# exceeds CPU limits (error 1102); the purge makes each deploy visible
-# immediately despite the long edge TTL.
+# Deploy enwords-com to Cloudflare Workers via OpenNext, populating
+# Workers Static Assets incremental cache (.open-next/assets/cdn-cgi/_next_cache)
+# before deploying and purging the zone cache.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && [ -f "$HOME/.config/cloudflare/api-token" ]; then
@@ -12,9 +10,9 @@ fi
 # Wrangler's fetch ignores proxy env vars and fails direct behind this
 # egress; preload undici env proxy.
 export NODE_OPTIONS="--import $PWD/scripts/proxy-preload.mjs ${NODE_OPTIONS:-}"
-# OPEN_NEXT_DEPLOY stops wrangler from detecting the OpenNext project and
-# delegating back to `opennextjs-cloudflare deploy` (which re-runs the
-# populate-cache scan over .open-next/cache before calling wrangler again).
+# Copy .open-next/cache into .open-next/assets/cdn-cgi/_next_cache for
+# StaticAssetsIncrementalCache, then run wrangler deploy.
+./node_modules/.bin/opennextjs-cloudflare populateCache remote
 OPEN_NEXT_DEPLOY=true ./node_modules/.bin/wrangler deploy
 ZONE_ID="$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   "https://api.cloudflare.com/client/v4/zones?name=enwords.com" \

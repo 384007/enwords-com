@@ -173,7 +173,7 @@ function main() {
     }
   }
 
-  // Check latest batch (most recent 20 images alphabetically: rook..tug in 67db468)
+  // Check latest batch (most recent 20 images alphabetically)
   const allImageSlugsSorted = [...jsonSlugs].sort()
   const latestBatch = allImageSlugsSorted.slice(-20)
 
@@ -195,7 +195,7 @@ function main() {
   const lines = [
     `# ${jsonSlugs.size} 词图与 ${wvEntries.length} 视频词页 \`VideoObject\` 核验报告（2026-12-15）`,
     '',
-    `> 抽检口径：基于仓库当前状态（commit \`67db468\` 累计 ${jsonSlugs.size} 张词图 + ${wvEntries.length} 词译文）通过只读脚本 [scripts/word-image-check.mjs](../../scripts/word-image-check.mjs) 全量扫描，并对最新批次（\`${latestBatch[0]}\`–\`${latestBatch[latestBatch.length - 1]}\` 共 ${latestBatch.length} 张）、\`alt\` 属性三语一致性与无视频拦截词（\`cliff\`、\`lantern\`）作逐项核实。不编造数据、不触发线上构建、不改 R2。`,
+    `> 抽检口径：基于仓库当前状态（累计 ${jsonSlugs.size} 张词图 + ${wvEntries.length} 词译文）通过只读脚本 [scripts/word-image-check.mjs](../../scripts/word-image-check.mjs) 全量扫描，并对最新批次（\`${latestBatch[0]}\`–\`${latestBatch[latestBatch.length - 1]}\` 共 ${latestBatch.length} 张）、\`alt\` 属性三语一致性与无视频拦截词（\`cliff\`、\`lantern\`）作逐项核实。不编造数据、不触发线上构建、不改 R2。`,
     '',
     '---',
     '',
@@ -203,7 +203,7 @@ function main() {
     '',
     '| 核查项目 | 实测结果 | 口径与说明 |',
     '| :--- | :--- | :--- |',
-    `| \`word-images.json\` 词图索引总数 | **${jsonSlugs.size}** | 累计已达 **${jsonSlugs.size}** 张（覆盖 \`${allImageSlugsSorted[0]}\`–\`${allImageSlugsSorted[allImageSlugsSorted.length - 1]}\`，含 \`67db468\` 新增 \`rook\`–\`tug\`） |`,
+    `| \`word-images.json\` 词图索引总数 | **${jsonSlugs.size}** | 累计已达 **${jsonSlugs.size}** 张（覆盖 \`${allImageSlugsSorted[0]}\`–\`${allImageSlugsSorted[allImageSlugsSorted.length - 1]}\`） |`,
     `| \`public/images/words/*.webp\` 磁盘文件数 | **${diskSlugs.size}**（非 webp：${nonWebp.length}） | 与 \`word-images.json\` **1:1 完全对齐**；缺失 ${missingOnDisk.length}、孤立文件 ${orphanOnDisk.length}、路径格式错误 ${badValuePath.length}、损坏 WebP 头 ${invalidWebp.length}；总体积 ${(totalBytes / 1024 / 1024).toFixed(2)} MiB |`,
     `| \`/play/[slug]\` 词图引用覆盖 | **${jsonSlugs.size - imgNotInPlay.length} / ${jsonSlugs.size}** | 缺失 ${imgNotInPlay.length}；由 \`lib/content/play-words.ts\` 写入 \`PlayWord.image\`，\`app/[locale]/play/[slug]/page.tsx\` 与 \`components/word-adventure-game.tsx\` 渲染 \`<img>\` |`,
     `| \`/words/[word]\` 词图引用覆盖 | **${imgInWords.length} / ${jsonSlugs.size}**（有意跳过 ${imgNotInWords.length}） | \`${imgNotInWords.join(', ')}\` 因暂无视频未建 \`/words/[word]\` 页；其余 ${imgInWords.length} 词均在 \`app/[locale]/words/[word]/page.tsx\` 第 184–192 行渲染 \`<img>\` |`,
@@ -231,7 +231,7 @@ function main() {
     '',
     '## 三、抽检样本明细（口径：最新批次 20 张 + 护栏对照词）',
     '',
-    `1. **最新批次 \`67db468\` 等末端 ${latestBatch.length} 张词图（\`${latestBatch[0]}\`–\`${latestBatch[latestBatch.length - 1]}\`）逐词核验（${latestBatch.length}/${latestBatch.length} PASS）**：`,
+    `1. **最新批次末端 ${latestBatch.length} 张词图（\`${latestBatch[0]}\`–\`${latestBatch[latestBatch.length - 1]}\`）逐词核验（${latestBatch.length}/${latestBatch.length} PASS）**：`,
     '',
     '| 词条 | 磁盘文件 | WebP 头校验 | `/play/[slug]` | `/words/[word]` | `b2File`+`b2Poster` | 中文故事/例句 |',
     '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
