@@ -41,3 +41,4 @@
 - 新候选入池待核实：埃森美語 American English（新北板橋立案補習班）https://americanenglish.com.tw/icrt/ 实读：36 本免費分級讀本（Chris and Cora，教育部 1200 字表、朗讀跟讀、免註冊無廣告）+ 寒假閱讀挑戰，頁面近期更新（搜尋索引標示約 9 天前更新）；頁尾僅見電話 0928-067-772 與地址，未見公開 email（不猜）。狀態：商業補習班主體、無 email，聯繫路線與是否收錄外部資源待核實，補齊前不聯繫、不發送。
 - 六社媒只读核查（浏览器实读）：Pinterest https://www.pinterest.com/abclearningkids/ 简介「ABC Learning | Learn English for Kids | ABC phonics」、主页链接 enwords.com，指向成立；X https://x.com/bitetf/ 三次 403 读不到，零覆盖不作结论。未改任何简介。
 - I-38 埃森美語官网 https://americanenglish.com.tw/ 实读：联系方式仅 LINE 官方帳號与电话 0928-067-772，未见公开 email、投稿或合作入口；维持待核实，不联系、不发送。
+- I-39 台湾教师/亲子候选转筛（2026-12-15 搜寻实读）：Lingokids 台灣（先鋒教育）、寰宇家庭、Twinkl Taiwan 均为商业教材竞品，不入池；无新合格候选，不凑数、不联系。
