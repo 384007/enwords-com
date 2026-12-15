@@ -3,3 +3,4 @@ commit_sha,batch_id,status,deployed_at_utc,worker_version_id,resets_clock,change
 cba71c9,Trends-2026-12-15,deployed,2026-12-15T01:23:00Z,unknown,true,app/;lib/;components/;next.config.mjs,新增 3 篇三语指南共 9 URL；线上9/9 URL已200（完成时间约值）；I-23复查本机 ~/.wrangler/logs 无此部署日志（无Current Version ID记录），Worker版本保持unknown不编造；随后c62bc6f部署重置
 c62bc6f,I-22,deployed,2026-12-15T02:09:43Z,bcc2216c-3b99-448d-adfb-2f8257782dd6,true,app/;lib/;scripts/deploy.sh,I-22部署完成 Zone cache purged 新purge校验通过 9URL验200；I-23从wrangler日志实取：~/.wrangler/logs/wrangler-2026-12-15_01-37-59_388.log 含 Current Version ID bcc2216c，日志末写 02:09:43Z
 d46a66e,story18-aquarium,deployed,2026-12-15T06:41:12Z,ec7cd6d1-01a6-4231-a697-f91392064cd9,true,app/;lib/;next.config.mjs,故事第18篇部署完成 wrangler日志06:25:55起06:41:12Z完成 Current Version ID ec7cd6d1 线上/zh/stories/aquarium-bucket-mystery 200 观察时钟重置
+b141191,en-play-learn-chinese,pending,,,true,app/;components/,en play默认学中文未部署；12-18批量部署或暂缓保观察时钟待主人拍板（I-62第四十九轮ChatGPT P1）
