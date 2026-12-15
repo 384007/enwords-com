@@ -17,3 +17,8 @@
 | X | https://x.com/bitetf/ | 2026-12-15 ~04:48Z | 三次 403 读不到 | inaccessible |
 | Facebook | https://www.facebook.com/fang.tsui.165 | 2026-12-15 ~05:00Z | 报错页读不到 | inaccessible |
 | Pinterest | https://www.pinterest.com/abclearningkids/ | 2026-12-15 ~04:48Z | 主页链接 enwords.com | links_to_enwords |
+
+### I-52 身份/链接状态拆分（2026-12-15）
+- identity_status：YouTube @dytsui-b9i / Instagram suitsui72 / TikTok @bitcoinlion / X @bitetf / Facebook fang.tsui.165 / Pinterest abclearningkids 均为站内 lib/site.ts 登记的官方链接账号，账号归属由站长维护记录确认（confirmed_by_site_registry）；公开页本身未做蓝标式独立身份验证，不冒充平台认证。
+- link_status：同上表（links_to_enwords×2 / no_external_link_visible×2 / inaccessible×2）；YouTube/Pinterest 实际 href 未逐一点击核最终 URL，记为显示链接待点击复核，不完全证明抵达。
+- Actions：06:17Z 定时截至 06:18Z 尚无新 run（GitHub cron 延迟常见），不手动刷窗，12:17Z 窗口以实际 run/artifact 为准。
