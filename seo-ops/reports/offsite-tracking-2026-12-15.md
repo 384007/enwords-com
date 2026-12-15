@@ -11,14 +11,14 @@
 ## 六社媒实体核验凭证（I-51，2026-12-15 浏览器只读实读，未改简介）
 | 平台 | 主页 URL（lib/site.ts） | 观察时间 UTC | 简介官网链接 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
-| YouTube | https://www.youtube.com/@dytsui-b9i/ | 2026-12-15 ~05:00Z | 链接显示 enwords.com | links_to_enwords |
-| Instagram | https://www.instagram.com/suitsui72/ | 2026-12-15 ~05:00Z | 简介无 enwords.com 文字/链接 | no_external_link_visible |
-| TikTok | https://www.tiktok.com/@bitcoinlion | 2026-12-15 ~05:00Z | 简介无 enwords.com | no_external_link_visible |
-| X | https://x.com/bitetf/ | 2026-12-15 ~04:48Z | 三次 403 读不到 | inaccessible |
-| Facebook | https://www.facebook.com/fang.tsui.165 | 2026-12-15 ~05:00Z | 报错页读不到 | inaccessible |
-| Pinterest | https://www.pinterest.com/abclearningkids/ | 2026-12-15 ~04:48Z | 主页链接 enwords.com | links_to_enwords |
+| YouTube | https://www.youtube.com/@dytsui-b9i/ | 2026-12-15 ~05:00Z (approximate) | 链接显示 enwords.com | link_target_unverified（显示 enwords.com，href/最终 URL 待点击核） |
+| Instagram | https://www.instagram.com/suitsui72/ | 2026-12-15 ~05:00Z (approximate) | 简介无 enwords.com 文字/链接 | no_external_link_visible |
+| TikTok | https://www.tiktok.com/@bitcoinlion | 2026-12-15 ~05:00Z (approximate) | 简介无 enwords.com | no_external_link_visible |
+| X | https://x.com/bitetf/ | 2026-12-15 ~04:48Z (approximate) | 三次 403 读不到 | inaccessible |
+| Facebook | https://www.facebook.com/fang.tsui.165 | 2026-12-15 ~05:00Z (approximate) | 报错页读不到 | inaccessible |
+| Pinterest | https://www.pinterest.com/abclearningkids/ | 2026-12-15 ~04:48Z (approximate) | 主页链接 enwords.com | link_target_unverified（显示 enwords.com，href/最终 URL 待点击核） |
 
 ### I-52 身份/链接状态拆分（2026-12-15）
 - identity_status：YouTube @dytsui-b9i / Instagram suitsui72 / TikTok @bitcoinlion / X @bitetf / Facebook fang.tsui.165 / Pinterest abclearningkids 均为站内 lib/site.ts 登记的官方链接账号，账号归属由站长维护记录确认（confirmed_by_site_registry）；公开页本身未做蓝标式独立身份验证，不冒充平台认证。
-- link_status：同上表（links_to_enwords×2 / no_external_link_visible×2 / inaccessible×2）；YouTube/Pinterest 实际 href 未逐一点击核最终 URL，记为显示链接待点击复核，不完全证明抵达。
+- link_status：link_target_unverified×2（YouTube/Pinterest 显示 enwords.com，href/最终 URL 待点击核）/ no_external_link_visible×2 / inaccessible×2。I-53：并行提交 d46a66e（故事第18篇）线上 /zh/stories/aquarium-bucket-mystery 404 未部署，观察锚点 c62bc6f 暂保持，部署后须登记 deploys.csv 重置时钟；固定 HEAD d46a66e 重跑 seo:check exit=0。
 - Actions：06:17Z 定时截至 06:18Z 尚无新 run（GitHub cron 延迟常见），不手动刷窗，12:17Z 窗口以实际 run/artifact 为准。

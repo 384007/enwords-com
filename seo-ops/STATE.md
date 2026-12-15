@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> I-52（2026-12-15 · 第三十九轮审查 32282eb，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：社媒 identity/link 状态拆分入 offsite-tracking，href 待点击复核；Actions 06:17Z 定时未跑（cron 延迟）不手动刷窗，clean-windows=1。未部署未发送。
+> I-53（2026-12-15 · 第四十轮审查 e6b0fee，ChatGPT 真读 2 P2、其余三家零覆盖包留原对话；本行即待审查条目）：YT/Pinterest 改 link_target_unverified、近似时间标 approximate；并行 d46a66e 故事页线上 404 未部署、锚点 c62bc6f 保持，部署后须登记重置；seo:check 固定 HEAD exit=0。未部署未发送。
+> I-52（2026-12-15 · 第三十九轮审查 32282eb，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：社媒 identity/link 状态拆分入 offsite-tracking，href 待点击复核；Actions 06:17Z 定时未跑（cron 延迟）不手动刷窗，clean-windows=1。**已提交已推送 e6b0fee**，未部署未发送。
 > I-51（2026-12-15 · 第三十八轮审查 86b64ea，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：六社媒逐平台凭证表入 offsite-tracking（links_to_enwords×2/no_external_link_visible×2/inaccessible×2）；Actions 无新窗 clean-windows=1。**已提交已推送 32282eb**，未部署未发送。
 > I-50（2026-12-15 · 第三十七轮审查 c94703f，ChatGPT 真读 0 缺陷转测量+站外、其余三家零覆盖包留原对话；本行即待审查条目）：定时探针 06:17Z 未到、无新 run，clean-windows=1，12:17Z 首个可能新独立窗；六社媒实体核验汇总（YT/Pinterest 指向官网、IG/TikTok 简介无链接、FB/X 无法确认），T-07 部分完成不推定对齐。**已提交已推送 86b64ea**，未部署未发送。
 > I-49（2026-12-15 · 第三十六轮审查 2e812df，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：Babblies「字母 A 的 5 種常見唸法」浏览器通读（letter-a），草稿呼应句改实、阅读记录填妥，仍 DRAFT 待主人批准未发送；公开台账后续只记必要结果。**已提交已推送 c94703f**，未部署未发送。
