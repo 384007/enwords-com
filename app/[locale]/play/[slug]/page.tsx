@@ -30,12 +30,12 @@ export function generateStaticParams() {
 
 const COPY = {
   en: {
-    title: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – 9 Free Word Adventure Games for Kids Ages 2–6`,
+    title: (w: PlayWord) => `Learn Chinese "${w.zh}" (${w.pinyin}) – ${w.word} | 9 Free Games for Kids Ages 2–6`,
     description: (w: PlayWord) =>
-      `The word "${w.slug}" (${w.ipa}) means ${w.zh} in Chinese. Play 9 free word adventure games for ages 2–6: meet the word, listen and find, spell it, memory match, sort it, rescue the crab, and beat the Sentence Boss with "${w.exampleEn}"`,
-    h1: (w: PlayWord) => `Learn "${w.word}" (${w.zh}) – Word Adventure Games for Ages 2–6`,
+      `Learn the Chinese word ${w.zh} (${w.pinyin}, sounds like "${w.enHomo}") for "${w.slug}". Play 9 free Chinese word games for ages 2–6: meet the characters, listen in Chinese, choose 汉字, spell the pinyin, memory match, sort it, rescue the crab, and beat the Sentence Boss.`,
+    h1: (w: PlayWord) => `Learn Chinese: ${w.zh} (${w.pinyin}) – ${w.word} Games for Ages 2–6`,
     definition: (w: PlayWord) =>
-      `The English word "${w.slug}" is pronounced ${w.ipa} and means ${w.zh} (${w.pinyin}) in Chinese. Young children learn it best by hearing it in a short sentence: "${w.exampleEn}" Play all nine adventure games below — meet the word, listen and find, look and choose, spell it, memory match, sort it, rescue time, word puzzle, and the Sentence Boss — and collect the "${w.slug}" word card. Tap "Learn Chinese 学中文" to flip every game around and learn the Chinese word ${w.zh} (${w.pinyin}) instead: hear Chinese, choose the characters, spell the pinyin, and build a Chinese sentence.`,
+      `In Chinese, "${w.slug}" is ${w.zh}, pronounced ${w.pinyin} — it sounds a bit like "${w.enHomo}" in English. ${w.enMnemonic} Play all nine games below in Chinese first: meet the characters ${w.zh}, listen and find, look and choose the 汉字, spell the pinyin ${w.pinyinPlain}, memory match, sort by pinyin, rescue time, word puzzle, and the Sentence Boss. Tap "Learn English" to flip every game back to English "${w.slug}" (${w.ipa}).`,
     listen: 'Listen: "{word}"',
     hint: 'Tap Listen, then tap the picture for "{word}".',
     wrong: 'Almost! Tap the picture for "{word}".',
@@ -389,6 +389,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           nextHref={localePath(locale, `/play/${next.slug}`)}
           labels={locale === 'zh-hant' ? getGameLabelsZhHant() : copy.game}
           allowChinese={locale === 'en'}
+          defaultDirection={locale === 'en' ? 'zh' : 'en'}
           labelsZh={locale === 'en' ? COPY.en.gameZh : undefined}
         />
       </div>
@@ -401,8 +402,8 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           {[
             [copy.pronunciation, word.ipa],
             ...(word.phonics ? [[copy.phonics, word.phonics] as const] : []),
-            [copy.meaning, zh],
-            ...(locale === 'en' ? [['Pinyin', word.pinyin] as const] : []),
+            [locale === 'en' ? 'Chinese word 学中文' : copy.meaning, zh],
+            ...(locale === 'en' ? [['Pinyin (with tones)', word.pinyin] as const, ['Sounds like (English)', word.enHomo] as const] : []),
             [copy.age, copy.ageValue],
           ].map(([label, value]) => (
             <div key={label} className="rounded-3xl border border-border bg-card p-5">
@@ -414,7 +415,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
         <h3 className="mt-8 text-lg font-bold">{t(copy.exampleTitle)}</h3>
         <div className="mt-3 rounded-3xl border border-border bg-card p-6">
           <p className="text-xl font-semibold">{word.exampleEn}</p>
-          {exampleZh && locale !== 'en' ? <p className="mt-2 text-muted-foreground">{exampleZh}</p> : null}
+          {exampleZh ? <p className="mt-2 text-muted-foreground">{exampleZh}</p> : null}
           {mnemonic && locale !== 'en' ? <p className="mt-3 leading-7">{mnemonic}</p> : null}
         </div>
       </section>

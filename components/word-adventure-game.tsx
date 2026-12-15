@@ -257,10 +257,12 @@ type Props = {
   /** En locale: offer the Learn Chinese direction with reversed modes. */
   allowChinese?: boolean
   labelsZh?: AdventureLabels
+  /** Initial direction; en locale defaults to Learn Chinese. */
+  defaultDirection?: Direction
 }
 
-export function WordAdventureGame({ target, pool: rawPool, nextWord, nextHref, labels: labelsEn, allowChinese = false, labelsZh }: Props) {
-  const [direction, setDirection] = useState<Direction>('en')
+export function WordAdventureGame({ target, pool: rawPool, nextWord, nextHref, labels: labelsEn, allowChinese = false, labelsZh, defaultDirection = 'en' }: Props) {
+  const [direction, setDirection] = useState<Direction>(defaultDirection)
   const labels = direction === 'zh' && labelsZh ? labelsZh : labelsEn
   const targetView = useMemo(() => toView(target, direction), [target, direction])
   const pool = useMemo(() => rawPool.map((w) => toView(w, direction)), [rawPool, direction])
@@ -357,7 +359,7 @@ export function WordAdventureGame({ target, pool: rawPool, nextWord, nextHref, l
   return (
     <section aria-label={fill(labels.meetHint)} className="rounded-3xl border border-border bg-card p-5 sm:p-8">
       {allowChinese ? (
-        <div className="mb-5 grid grid-cols-2 gap-3" role="group" aria-label="Learn English or Learn Chinese">
+        <div className="mb-5 grid grid-cols-2 gap-3" role="group" aria-label="Learn Chinese or Learn English">
           <button
             type="button"
             aria-pressed={direction === 'en'}
