@@ -130,6 +130,10 @@ function validatePeriods(currSpec, prevSpec) {
   const prev = parsePeriod(prevSpec, '--prev-period')
   if (curr.days !== prev.days) throw new Error(`period length mismatch: curr ${curr.days}d vs prev ${prev.days}d (WoW requires equal length)`)
   if (prev.endMs >= curr.startMs) throw new Error(`period overlap/order error: prev ${prev.start}..${prev.end} must end before curr ${curr.start}..${curr.end}`)
+  // I-28: WoW means consecutive windows; a gap period is a对照期, not上周.
+  if (curr.startMs - prev.endMs !== 86400000) {
+    throw new Error(`period gap error: prev ends ${prev.end}, curr starts ${curr.start}; WoW requires consecutive periods (gap periods must not be labelled上周)`)
+  }
   return { curr, prev }
 }
 
@@ -532,7 +536,7 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
     banner +
       `> 数据目录：\`${path.relative(ROOT, sourceDir)}\` ｜ 读取文件：${sourceFiles.map((f) => `\`${f}\``).join(', ')} ｜ 观察期原则：**只监控记录，不改核心页**。`,
     '',
-    ...(periods ? [`> 周期：本周 ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ 上周 ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
+    ...(periods ? [`> 周期（人工声明的导出范围，CSV 内无法核实）：本周 ${periods.curr.start} 至 ${periods.curr.end}（${periods.curr.days} 天）｜ 上周 ${periods.prev.start} 至 ${periods.prev.end}（${periods.prev.days} 天）`, ''] : []),
     '## 一、本周核心指标与上周对比',
     '',
     '| 指标 | 本周 | 上周 | 较上周变化 |',
@@ -835,6 +839,7 @@ function runSelftest() {
       ['unequal', ['--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-06']],
       ['overlap', ['--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-05:2026-12-11']],
       ['reversed', ['--curr-period', '2026-12-01:2026-12-07', '--prev-period', '2026-12-08:2026-12-14']],
+      ['gap', ['--curr-period', '2026-12-15:2026-12-21', '--prev-period', '2026-12-01:2026-12-07']],
     ]) {
       const res = runCli(['--dir', prevDir11, '--out', path.join(tmpDir, `p-${name}.md`), ...args])
       assert.notEqual(res.status, 0, `period case ${name} must fail closed`)
@@ -843,10 +848,17 @@ function runSelftest() {
     const okRes = runCli(['--dir', prevDir11, '--out', okOut, '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
     assert.equal(okRes.status, 0, `valid periods must pass: ${okRes.stderr}`)
     const okMd = fs.readFileSync(okOut, 'utf8')
-    assert.ok(okMd.includes('2026-12-08') && okMd.includes('2026-12-01'), 'report must list both real period dates')
-    console.log('  [PASS] missing CTR/Position fail closed; WoW period validation (equal/ordered/non-overlap)')
+    assert.ok(okMd.includes('本周 2026-12-08 至 2026-12-14（7 天）｜ 上周 2026-12-01 至 2026-12-07（7 天）'), 'report must list curr/prev periods in correct mapping')
+    // dimension mismatch: curr pages vs prev queries must refuse mixed WoW
+    const dimDir = path.join(tmpDir, 'dim'); fs.mkdirSync(dimDir)
+    fs.writeFileSync(path.join(dimDir, 'pages.csv'), 'Top pages,Clicks,Impressions,CTR,Position\nhttps://enwords.com/zh,22,420,5.24%,6.3\n', 'utf8')
+    fs.writeFileSync(path.join(dimDir, 'queries-prev.csv'), `${header}\nenwords,14,95,14.74%,2.4\n`, 'utf8')
+    const dimRes = runCli(['--dir', dimDir, '--out', path.join(tmpDir, 'dim.md'), '--curr-period', '2026-12-08:2026-12-14', '--prev-period', '2026-12-01:2026-12-07'])
+    assert.notEqual(dimRes.status, 0, 'dimension mismatch must fail closed')
+    assert.ok(`${dimRes.stdout}${dimRes.stderr}`.includes('dimension mismatch'))
+    console.log('  [PASS] missing CTR/Position fail closed; WoW period+dimension validation')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (11/11)')
+    console.log('gsc-weekly --selftest: ALL PASSED (12/12)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
@@ -920,6 +932,16 @@ function main() {
     process.exit(1)
   }
 
+  // I-28 dimension consistency: totals use Pages when present else Queries;
+  // mixing dimensions across periods fabricates a WoW delta.
+  const currDim = currentPages.length > 0 ? 'pages' : 'queries'
+  const prevDim = prevPages.length > 0 ? 'pages' : prevQueries.length > 0 ? 'queries' : null
+  if (prevDim && prevDim !== currDim) {
+    console.error(
+      `ERROR: GSC dimension mismatch (fail-closed, refusing mixed WoW): current totals dimension=${currDim}, prev dimension=${prevDim}; export the same dimension for both periods.`,
+    )
+    process.exit(1)
+  }
   const curr = summarizeSet(currentQueries, currentPages)
   const hasPrev = prevQueries.length > 0 || prevPages.length > 0
   let periods = null

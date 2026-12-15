@@ -150,7 +150,14 @@ export function parseCsv(filePath, requiredColumns = []) {
   let afterQuote = false
   const bad = (why) => new Error(`CSV ${why} (quote) in ${filePath}`)
   const pushCell = () => { row.push(cell); cell = ''; afterQuote = false }
-  const pushRow = () => { pushCell(); if (row.some((c) => c.trim() !== '')) rows.push(row); row = [] }
+  const pushRow = () => {
+    pushCell()
+    // I-28: a physical blank line is ignored, but a record with delimiters
+    // (e.g. ",,,,,,") or quoted empty fields is a real (bad) record and must
+    // reach validation instead of vanishing into a false clean streak.
+    if (row.length > 1 || row[0].trim() !== '') rows.push(row)
+    row = []
+  }
   for (let i = 0; i < raw.length; i += 1) {
     const ch = raw[i]
     if (inQuotes) {
@@ -169,7 +176,7 @@ export function parseCsv(filePath, requiredColumns = []) {
     else cell += ch
   }
   if (inQuotes) throw new Error(`CSV unclosed quote in ${filePath} (reached end of file inside a quoted field)`)
-  if (cell.trim() !== '' || row.length > 0) pushRow()
+  if (cell.trim() !== '' || row.length > 0 || afterQuote) pushRow()
   if (rows.length === 0) return []
   const headers = rows[0].map((h) => h.trim())
   const dupHeaders = headers.filter((h, i) => headers.indexOf(h) !== i)
@@ -550,6 +557,13 @@ function runSelftest() {
       fs.writeFileSync(badPath, body, 'utf8')
       assert.throws(() => parseCsv(badPath, ['a', 'b']), /quote/, `${name} must fail closed`)
     }
+    // I-28 empty record with delimiters must throw, blank lines ignored
+    const emptyRecPath = path.join(tmpDir, 'empty-rec.csv')
+    fs.writeFileSync(emptyRecPath, 'a,b\n1,2\n,\n3,4\n', 'utf8')
+    assert.equal(parseCsv(emptyRecPath, ['a', 'b']).length, 3, 'delimiter empty record must not vanish (downstream validation rejects it)')
+    const blankPath = path.join(tmpDir, 'blank.csv')
+    fs.writeFileSync(blankPath, 'a,b\n\n1,2\r\n\r\n3,4', 'utf8')
+    assert.deepEqual(parseCsv(blankPath, ['a', 'b']), [{ a: '1', b: '2' }, { a: '3', b: '4' }])
     const escPath = path.join(tmpDir, 'esc.csv')
     fs.writeFileSync(escPath, 'a,b\n"say ""hi"", kids",""\n', 'utf8')
     assert.deepEqual(parseCsv(escPath, ['a', 'b']), [{ a: 'say "hi", kids', b: '' }])
@@ -558,7 +572,7 @@ function runSelftest() {
   }
   console.log('  [PASS] unclosed/strict quote placement throws; quoted comma/escape parses')
 
-  console.log('observation-clock --selftest: ALL PASSED (8/8)')
+  console.log('observation-clock --selftest: ALL PASSED (9/9)')
 }
 
 function main() {
