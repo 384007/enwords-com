@@ -10,7 +10,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
   eyebrow: 'Tool comparison · Early English',
   h1: 'Free Websites, Apps, Reading Pens or Online Classes: Which Fits Your Child?',
   summary:
-    'Short answer: you do not need to buy everything at the start. Begin with a free, ad-free English website to test your child’s interest and build a daily 10-minute habit. Once the routine sticks, add a reading pen, an app or live classes only if your family actually needs them. The boundaries: free websites cost nothing but need parent co-viewing; apps offer a structured path but are usually subscriptions and screen-based; reading pens add no screen time but give no live feedback; live classes give real interaction at the highest ongoing cost and screen time.',
+    'Short answer: you do not need to buy everything at the start. Begin with a free, ad-free English website to test your child’s interest and build a daily 10-minute habit. Once the routine sticks, add a reading pen, an app or live classes only if your family actually needs them. The boundaries: free websites cost nothing but need parent co-viewing; apps offer a structured path but are usually subscriptions and screen-based; reading pens add no screen time but give no live feedback; live classes give real interaction, charged per lesson with full-session screen use.',
   sections: [
     {
       heading: 'Why start with a free website first?',
@@ -68,7 +68,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
       ],
       bullets: [
         'Age fit: usually better for ages 4 and up, once a child can sit for a short class and follow basic prompts.',
-        'Cost type: per-lesson fees or prepaid class packages, making it the highest ongoing cost among the four options.',
+        'Cost type: per-lesson or course-package pricing; actual cost depends on provider, frequency and package — no price ranking here.',
         'Parent involvement: medium to high at first to handle tech and help shy children settle in; lower once they know the routine.',
         'Interactivity: very high. Live dialogue, gestures and instant encouragement help turn passive listening into speaking.',
         'Screen time: the whole class is screen time and counts toward the daily total; trim other recreational screen time that day.',
@@ -90,8 +90,8 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
     {
       heading: 'Sources and limits',
       paragraphs: [
-        'Evidence: the American Academy of Pediatrics policy statement Media and Young Minds (Pediatrics, 2016) advises limiting screen use for ages 2 to 5 to 1 hour per day of high-quality programming, co-viewed with a parent, and avoiding screens in the hour before bed. Source: https://publications.aap.org/pediatrics/article/138/5/e20162591/60503/Media-and-Young-Minds (checked 2026-12-15).',
-        'Advice vs fact: the age-fit ranges, parent-involvement notes and sequencing above are our general guidance based on tool type, not medical or educational conclusions; check each vendor official product details, pricing and terms before buying.',
+        'Evidence: the American Academy of Pediatrics updated policy Digital Ecosystems, Children, and Adolescents (Pediatrics, 20 Jan 2026) emphasises family-routine-based limits, high-quality content, and protecting sleep, play and reading, with under 1 hour per day as the reference range for toddlers and preschoolers; co-viewing and avoiding screens in the hour before bed from its 2016 Media and Young Minds statement remain useful reference. Source: https://publications.aap.org/pediatrics/article/157/2/e2025075320/206129/Digital-Ecosystems-Children-and-Adolescents-Policy (checked 2026-12-15).',
+        'Advice vs fact: the age-fit ranges, parent-involvement notes, sequencing, and interactivity ratings (a qualitative comparison by feedback type — fixed audio, touch feedback, live human response) are our general guidance based on tool type, not medical or educational conclusions or a market-wide ranking; check each vendor official product details, pricing and terms before buying.',
       ],
     },
   ],
