@@ -100,6 +100,32 @@ const TEACH_ENGLISH_WORDS_ZH: HubLinkItem = {
     '小孩如何学英文单词：从多少词开始、先学哪些、字母还是单词先、怎么用图片视频教、每天几个词、怎么复习，给 2–6 岁家长的实用指南。',
 }
 
+
+/** Hub-navigation FAQ (I-77): deliberately distinct from /faq's general
+ *  ten questions — these answer how to use this navigation page itself. */
+const PARENTS_HUB_FAQ_ZH = [
+  {
+    question: '家长指南页应该从哪里开始看？',
+    answer:
+      '先看「从这里开始」组的入门指南，再按孩子年龄进入分龄页；已经有具体疑问的，直接到家长问答组按问题找对应篇目，不必从头读完。',
+  },
+  {
+    question: '按年龄选内容和按问题选内容，哪个优先？',
+    answer:
+      '零基础先按年龄选，内容难度更贴合；孩子已经在学、卡在某个具体问题时，按问题选更直接。两组可以交叉看，同一主题在分龄页和问答页的深度不同。',
+  },
+  {
+    question: '睡前故事和单词视频怎么配合使用？',
+    answer:
+      '先看单词视频认识当天的新词，睡前再读带这些词的故事，在句子里再遇一次。站内故事页会链回对应的单词页，可以顺着链接复习。',
+  },
+  {
+    question: '家长指南里的资源需要注册或付费吗？',
+    answer:
+      '不需要。本站全免费、无广告、免注册免登录，指南、视频、单词小游戏、故事和可打印资源都可以直接打开使用。',
+  },
+]
+
 function guideEntry(path: string, guide: GuideContent): HubLinkItem {
   return {
     path,
@@ -303,7 +329,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
             { name: crumbName, path: localePath(locale, PAGE_PATH) },
           ],
           webPageType: 'CollectionPage',
-          faq: zhGuide?.faq,
+          faq: isEnglish ? undefined : PARENTS_HUB_FAQ_ZH.map((item) => locale === 'zh-hant' ? { question: toTraditional(item.question), answer: toTraditional(item.answer) } : item),
           mainEntityId: itemListId,
           learningResourceType: 'Collection',
           extraNodes: [
@@ -330,18 +356,18 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
         description={dict.pages.parents.description}
       />
 
-      {zhGuide && zhGuide.faq.length > 0 && (
+      {!isEnglish && (
         <section aria-labelledby="parents-faq" className="mt-14">
           <h2 id="parents-faq" className="text-2xl font-bold text-balance">
-            {zhGuide.faqHeading}
+            {locale === 'zh-hant' ? toTraditional('常见问题') : '常见问题'}
           </h2>
           <div className="mt-6 space-y-4">
-            {zhGuide.faq.map((item) => (
+            {PARENTS_HUB_FAQ_ZH.map((raw) => { const item = locale === 'zh-hant' ? { question: toTraditional(raw.question), answer: toTraditional(raw.answer) } : raw; return (
               <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
                 <h3 className="text-lg font-bold text-balance">{item.question}</h3>
                 <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
               </div>
-            ))}
+            ) })}
           </div>
         </section>
       )}

@@ -62,14 +62,16 @@ function unwrap(node) {
  *  Multiple candidates in scope fail closed. Returns { arr, error }. */
 export function findArrayLiteral(sf, name, { inFunction = null } = {}) {
   const candidates = []
-  const visit = (node, fnName) => {
+  const visit = (node, fnName, fnDepth = 0) => {
     // Any function boundary resets scope; only a named function
     // declaration establishes it (nested arrows cannot inherit 'sitemap').
     const isFn = ts.isFunctionDeclaration(node) || ts.isFunctionExpression(node) ||
       ts.isArrowFunction(node) || ts.isMethodDeclaration(node) ||
       ts.isGetAccessorDeclaration(node) || ts.isSetAccessorDeclaration(node) ||
       ts.isConstructorDeclaration(node)
-    const fn = ts.isFunctionDeclaration(node) && node.name ? node.name.text : isFn ? null : fnName
+    // Only the outermost function declaration establishes scope; a nested
+    // same-name function cannot impersonate it.
+    const fn = ts.isFunctionDeclaration(node) && node.name && fnDepth === 0 ? node.name.text : isFn ? null : fnName
     if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer) {
       const init = unwrap(node.initializer)
       if (ts.isArrayLiteralExpression(init)) {
@@ -77,7 +79,7 @@ export function findArrayLiteral(sf, name, { inFunction = null } = {}) {
         if (inFunction ? fn === inFunction : topLevel) candidates.push(init)
       }
     }
-    node.forEachChild((child) => visit(child, fn))
+    node.forEachChild((child) => visit(child, fn, fnDepth + (isFn ? 1 : 0)))
   }
   visit(sf, null)
   if (candidates.length === 0) return { arr: null, error: `${name}: designated array literal not found` }
@@ -167,8 +169,10 @@ export function storyPathsFromArray(found, source) {
           const findReturns = (n) => {
             // Direct returns only: never descend into nested functions,
             // whose returns are not the map callback's output.
-            if (ts.isFunctionDeclaration(n) || ts.isFunctionExpression(n) || ts.isArrowFunction(n)) return
-            if (ts.isReturnStatement(n) && n.expression) { bodies.push(unwrap(n.expression)); return }
+            if (ts.isFunctionDeclaration(n) || ts.isFunctionExpression(n) || ts.isArrowFunction(n) ||
+                ts.isMethodDeclaration(n) || ts.isGetAccessorDeclaration(n) ||
+                ts.isSetAccessorDeclaration(n) || ts.isConstructorDeclaration(n)) return
+            if (ts.isReturnStatement(n) && n.expression) bodies.push(unwrap(n.expression))
             n.forEachChild(findReturns)
           }
           findReturns(body)
@@ -363,6 +367,20 @@ function selftest() {
   const constPath = storyPathsFromArray(findArrayLiteral(parseSource(
     'const A = [{ path: OLD_STORY_PATH }]', 't.ts'), 'A'), 't')
   assert.equal(constPath.errors.length, 1); n++
+
+
+  // I-77: nested same-name sitemap cannot impersonate; class method return
+  // ignored; multiple direct returns all collected.
+  const nestedSitemap = findArrayLiteral(parseSource(
+    'function sitemap() { function sitemap() { const pages = [{ path: "/stories/old" }]; return pages } return sitemap }', 't.ts'),
+    'pages', { inFunction: 'sitemap' })
+  assert.ok(nestedSitemap.error); n++
+  const methodReturn = storyPathsFromArray(findArrayLiteral(parseSource(
+    "const A = [...X.map((x) => { class C { m() { return { path: '/stories/fake' } } } return { path: '/letters/a' } })]", 't.ts'), 'A'), 't')
+  assert.deepEqual(methodReturn.slugs, []); n++
+  const multiReturn = storyPathsFromArray(findArrayLiteral(parseSource(
+    "const A = [...X.map((x) => { if (x) return { path: '/letters/a' }; return { path: '/stories/b-story' } })]", 't.ts'), 'A'), 't')
+  assert.deepEqual(multiReturn.slugs, ['b-story']); n++
 
   console.log(`story-consistency-check selftest: ${n}/${n} passed`)
 }
