@@ -21,6 +21,11 @@
    "file": "posters/addax.jpg",
    "sha1": "73a7064e980d8073247e18baa71aca89ce4d660a"
   },
+  "adventure": {
+   "bytes": 107754,
+   "file": "posters/adventure.jpg",
+   "sha1": "7a3e5e6514ca01d8d908a7052256607593b41fad"
+  },
   "africa": {
    "bytes": 103476,
    "file": "posters/africa.jpg",
@@ -95,6 +100,11 @@
    "bytes": 92816,
    "file": "posters/apron.jpg",
    "sha1": "39d1a7b70eecedb1b9eb52c49ea65f5a18802ef4"
+  },
+  "aquarium": {
+   "bytes": 105452,
+   "file": "posters/aquarium.jpg",
+   "sha1": "f37a6863d84fd611a867da864a0aad9b95b54c06"
   },
   "arbor": {
    "bytes": 292412,
@@ -266,6 +276,11 @@
    "file": "posters/brave.jpg",
    "sha1": "ca18749d01eea2f74a00f9d6b5a147c63635a37f"
   },
+  "broccoli": {
+   "bytes": 112325,
+   "file": "posters/broccoli.jpg",
+   "sha1": "5f3847dcc91d0b6bb1beea21b035d5bf1cd44998"
+  },
   "brown": {
    "bytes": 108180,
    "file": "posters/brown.jpg",
@@ -326,10 +341,20 @@
    "file": "posters/cape.jpg",
    "sha1": "fcd24730c3a21f48f10fb37e089b2fc7fa1e7227"
   },
+  "captain": {
+   "bytes": 106155,
+   "file": "posters/captain.jpg",
+   "sha1": "000d50b726bf0c30c3f036991d4f67514f38f79f"
+  },
   "car": {
    "bytes": 134683,
    "file": "posters/car.jpg",
    "sha1": "064ec37a188d263e4cb5abd968108b4eb8012f30"
+  },
+  "catapult": {
+   "bytes": 127061,
+   "file": "posters/catapult.jpg",
+   "sha1": "7795fd2f092b92ee1696028e54e0aca8925de751"
   },
   "cave": {
    "bytes": 210066,
@@ -340,6 +365,16 @@
    "bytes": 125024,
    "file": "posters/caw.jpg",
    "sha1": "0dad98003cd3a8d532015809b6712eab8901e8f4"
+  },
+  "cello": {
+   "bytes": 120846,
+   "file": "posters/cello.jpg",
+   "sha1": "6cd5fa60d18232d4aa574c32c052b3a470fe1022"
+  },
+  "champion": {
+   "bytes": 114689,
+   "file": "posters/champion.jpg",
+   "sha1": "bdd623db26d4cde805b5ea7987ce7f63f02f691f"
   },
   "chef": {
    "bytes": 280832,
@@ -365,6 +400,11 @@
    "bytes": 78333,
    "file": "posters/clam.jpg",
    "sha1": "9054e9f87254779ff55309ef9c0a2873c65d0882"
+  },
+  "clockwork": {
+   "bytes": 108712,
+   "file": "posters/clockwork.jpg",
+   "sha1": "e77395b94363d57a9854fef1c196038001cd2af2"
   },
   "clown": {
    "bytes": 125187,
@@ -420,6 +460,11 @@
    "bytes": 331137,
    "file": "posters/cow.jpg",
    "sha1": "c7f776eb0c309b904d7e65516cdf84e97149331b"
+  },
+  "cowboy": {
+   "bytes": 120834,
+   "file": "posters/cowboy.jpg",
+   "sha1": "616e59ab5ebbbafc4171ec72d118238968a37ca6"
   },
   "cricket": {
    "bytes": 101115,
@@ -531,6 +576,11 @@
    "file": "posters/dolphin.jpg",
    "sha1": "eb7fbbf61c92416f230699f5f65529fe4baaa3a5"
   },
+  "donkey": {
+   "bytes": 113749,
+   "file": "posters/donkey.jpg",
+   "sha1": "4528da33fcc071f2a16fde70005f37e811b3fabd"
+  },
   "donut": {
    "bytes": 277172,
    "file": "posters/donut.jpg",
@@ -555,6 +605,11 @@
    "bytes": 112507,
    "file": "posters/drizzle.jpg",
    "sha1": "bef4d0aacb1d9bf7c4a7615981b355bd497fc7e0"
+  },
+  "drummer": {
+   "bytes": 104247,
+   "file": "posters/drummer.jpg",
+   "sha1": "2f399311f2fc42c7d015dff8d50f4be666d70c03"
   },
   "duck": {
    "bytes": 116017,
@@ -691,6 +746,11 @@
    "file": "posters/fable.jpg",
    "sha1": "6f60e59ea3201fa2473d5a73062b3d40658421f6"
   },
+  "family": {
+   "bytes": 131180,
+   "file": "posters/family.jpg",
+   "sha1": "53b7d1e7ed5e0244a206a047567f5a391bdc55f1"
+  },
   "fang": {
    "bytes": 257499,
    "file": "posters/fang.jpg",
@@ -740,6 +800,11 @@
    "bytes": 209505,
    "file": "posters/fish.jpg",
    "sha1": "b5caebf981c15c29305b50e0006a023d244dabdb"
+  },
+  "fisherman": {
+   "bytes": 95676,
+   "file": "posters/fisherman.jpg",
+   "sha1": "ae47046eb18d8458926143370f656752d81f7458"
   },
   "fist": {
    "bytes": 103969,
@@ -876,6 +941,11 @@
    "file": "posters/gift.jpg",
    "sha1": "508d061d704765dacf632ec75dc7be13803f2a85"
   },
+  "glacier": {
+   "bytes": 83287,
+   "file": "posters/glacier.jpg",
+   "sha1": "539a9c2ce3bde31ed7450e56f803a851ff49d32b"
+  },
   "glade": {
    "bytes": 123737,
    "file": "posters/glade.jpg",
@@ -906,6 +976,11 @@
    "file": "posters/golf.jpg",
    "sha1": "5bb765b2129477913fc86bc4b12f0823f3d4b101"
   },
+  "gondola": {
+   "bytes": 119164,
+   "file": "posters/gondola.jpg",
+   "sha1": "7187dc752837f65ec0fe85565603a26cacd124a0"
+  },
   "gong": {
    "bytes": 126571,
    "file": "posters/gong.jpg",
@@ -935,6 +1010,11 @@
    "bytes": 106737,
    "file": "posters/grandma.jpg",
    "sha1": "863b204b37016dcccfee02e8b0dee55627dc089f"
+  },
+  "gravity": {
+   "bytes": 107476,
+   "file": "posters/gravity.jpg",
+   "sha1": "481b5e7c10af506e81af9bbb7b0ab74a4f050811"
   },
   "gravy": {
    "bytes": 173901,
@@ -1416,6 +1496,11 @@
    "file": "posters/loom.jpg",
    "sha1": "202e36d8664b3d14c18947adb62daffe99f72c54"
   },
+  "lotus": {
+   "bytes": 115966,
+   "file": "posters/lotus.jpg",
+   "sha1": "50cb49d5eda504b72bd9c340fbc22ff919159b70"
+  },
   "love": {
    "bytes": 99995,
    "file": "posters/love.jpg",
@@ -1546,6 +1631,11 @@
    "file": "posters/navy.jpg",
    "sha1": "e8b0b4ddffdef5c0dd155d1d5988bcc28af30708"
   },
+  "necklace": {
+   "bytes": 87426,
+   "file": "posters/necklace.jpg",
+   "sha1": "12043315af7d3630223ac4eaf4ff7b253919e8ae"
+  },
   "nectar": {
    "bytes": 106802,
    "file": "posters/nectar.jpg",
@@ -1646,10 +1736,25 @@
    "file": "posters/ox.jpg",
    "sha1": "ee1fb08fac5406f27bdd891213bfc65dc74dcce4"
   },
+  "painter": {
+   "bytes": 105089,
+   "file": "posters/painter.jpg",
+   "sha1": "321034ddc73bc735f0ce33877e0d98d491ef798c"
+  },
+  "panda": {
+   "bytes": 119506,
+   "file": "posters/panda.jpg",
+   "sha1": "dc9f552123e1bd22e3f76b3947404d81bb9c32a4"
+  },
   "paris": {
    "bytes": 110412,
    "file": "posters/paris.jpg",
    "sha1": "e5b8966a660cc0b114c4f1199edbc50b87b715e6"
+  },
+  "pastry": {
+   "bytes": 113909,
+   "file": "posters/pastry.jpg",
+   "sha1": "5edd81f32e00e718df4e2feb542d03c45d458bc9"
   },
   "pea": {
    "bytes": 104917,
@@ -1671,6 +1776,11 @@
    "file": "posters/pen.jpg",
    "sha1": "5f70503ee0b71ead97101b3220856c20334a3aee"
   },
+  "penguin": {
+   "bytes": 84921,
+   "file": "posters/penguin.jpg",
+   "sha1": "6f3fafdf60d9d204f383a619540d419b027466bc"
+  },
   "pet": {
    "bytes": 98480,
    "file": "posters/pet.jpg",
@@ -1691,10 +1801,20 @@
    "file": "posters/pig.jpg",
    "sha1": "b154d25961595b33315345c0e61fb105b9d271c9"
   },
+  "pigeon": {
+   "bytes": 129051,
+   "file": "posters/pigeon.jpg",
+   "sha1": "0d91928f1a6f07bae6646852a2de2270603185b8"
+  },
   "pita": {
    "bytes": 226696,
    "file": "posters/pita.jpg",
    "sha1": "ebd9bf6cc06e250492898653cd527dbfb7f7d1ec"
+  },
+  "plush": {
+   "bytes": 99580,
+   "file": "posters/plush.jpg",
+   "sha1": "3d4e695affa2cc52cfef584c39a25f5a3dee6594"
   },
   "pool": {
    "bytes": 99132,
@@ -1706,10 +1826,25 @@
    "file": "posters/pop.jpg",
    "sha1": "0e93d8ef480d657ed2e35de424029733a559ab12"
   },
+  "porch": {
+   "bytes": 103144,
+   "file": "posters/porch.jpg",
+   "sha1": "22b2be9670d79be5f4df3bf57ebe36844737595b"
+  },
+  "portal": {
+   "bytes": 81883,
+   "file": "posters/portal.jpg",
+   "sha1": "c61766823d1ac995387a40a7bcedcec661a49e07"
+  },
   "president": {
    "bytes": 127791,
    "file": "posters/president.jpg",
    "sha1": "5648f033db5da7b71198754270ba17310044b3c1"
+  },
+  "puffin": {
+   "bytes": 99288,
+   "file": "posters/puffin.jpg",
+   "sha1": "d20ad41aac4924323a0213119fdde16448c0bb82"
   },
   "pug": {
    "bytes": 96568,
@@ -1926,6 +2061,11 @@
    "file": "posters/relax.jpg",
    "sha1": "dbccaf3e97212234db0d7da304755e89e53e3818"
   },
+  "restaurant": {
+   "bytes": 99461,
+   "file": "posters/restaurant.jpg",
+   "sha1": "22d11477afcee6ca1aa9d64cf23fe1d9c255c071"
+  },
   "rhea": {
    "bytes": 238312,
    "file": "posters/rhea.jpg",
@@ -1961,6 +2101,11 @@
    "file": "posters/rook.jpg",
    "sha1": "8fd61fb5edf04a212e1a0340146d1cd296821343"
   },
+  "rooster": {
+   "bytes": 120859,
+   "file": "posters/rooster.jpg",
+   "sha1": "d53860c693c38bd456cd5969a9a7457460e6de7b"
+  },
   "ruby": {
    "bytes": 132746,
    "file": "posters/ruby.jpg",
@@ -1991,10 +2136,20 @@
    "file": "posters/sax.jpg",
    "sha1": "1499bb12ce5360987ba02085e2a2efa6991b19d4"
   },
+  "scale": {
+   "bytes": 105767,
+   "file": "posters/scale.jpg",
+   "sha1": "c9a4800e330ffec90180f31a3f2b31de9babe85d"
+  },
   "scoot": {
    "bytes": 98984,
    "file": "posters/scoot.jpg",
    "sha1": "0d7aeb61d165572903427a7951a1a0de8c72af02"
+  },
+  "scooter": {
+   "bytes": 114801,
+   "file": "posters/scooter.jpg",
+   "sha1": "1f874e1bc661b322e2de7d7d02a3bdc04ca2118f"
   },
   "sea": {
    "bytes": 98407,
@@ -2020,6 +2175,16 @@
    "bytes": 98745,
    "file": "posters/sew.jpg",
    "sha1": "416f350935753119aa8064b659370881b2949831"
+  },
+  "shark": {
+   "bytes": 106552,
+   "file": "posters/shark.jpg",
+   "sha1": "0e3f9942ddb932a54757681716f0aece808643ea"
+  },
+  "shepherd": {
+   "bytes": 120684,
+   "file": "posters/shepherd.jpg",
+   "sha1": "e15d1ffc08c32ae1b2a83625422f43e20de80c6b"
   },
   "shrub": {
    "bytes": 122629,
@@ -2106,15 +2271,30 @@
    "file": "posters/station.jpg",
    "sha1": "ff4848d8cdc43e9a61538cc79350aec8c4270f84"
   },
+  "steamer": {
+   "bytes": 100134,
+   "file": "posters/steamer.jpg",
+   "sha1": "01384af60af6aa9aedf81b3b87f2d0981528a3a1"
+  },
   "strawberry": {
    "bytes": 106753,
    "file": "posters/strawberry.jpg",
    "sha1": "655ada692393db94d887209d6457f9e645d9aea0"
   },
+  "stream": {
+   "bytes": 110927,
+   "file": "posters/stream.jpg",
+   "sha1": "51b716f25868c9bb313ddde79705932ac8748d27"
+  },
   "sun": {
    "bytes": 122883,
    "file": "posters/sun.jpg",
    "sha1": "232aec1c83936c7bc8d7b19c5d9b862d23ee3f97"
+  },
+  "superhero": {
+   "bytes": 75665,
+   "file": "posters/superhero.jpg",
+   "sha1": "7d386c062ce9f7daca769f9ceab77b06c9613bbf"
   },
   "surf": {
    "bytes": 116360,
@@ -2160,6 +2340,16 @@
    "bytes": 142835,
    "file": "posters/tea.jpg",
    "sha1": "c2cc898e98da46f564ea647a08937ad72941e130"
+  },
+  "teapot": {
+   "bytes": 113010,
+   "file": "posters/teapot.jpg",
+   "sha1": "7113e44dd1bcdbe3416236c98b2b5c34f9d9f19e"
+  },
+  "television": {
+   "bytes": 92722,
+   "file": "posters/television.jpg",
+   "sha1": "71fd8feba03b850ddaf810fd33daa5bc7235eb66"
   },
   "ten": {
    "bytes": 120087,
@@ -2451,6 +2641,11 @@
    "file": "posters/villa.jpg",
    "sha1": "81ce1edf642bc617cbf8c593febf473db025d959"
   },
+  "villain": {
+   "bytes": 109187,
+   "file": "posters/villain.jpg",
+   "sha1": "174d2ca93e843978df9515d734640c0272f02d3f"
+  },
   "vine": {
    "bytes": 74815,
    "file": "posters/vine.jpg",
@@ -2505,6 +2700,11 @@
    "bytes": 107162,
    "file": "posters/water.jpg",
    "sha1": "7e20e6e43563e9bdf853374930012cb7c3ee07dd"
+  },
+  "waterfall": {
+   "bytes": 119187,
+   "file": "posters/waterfall.jpg",
+   "sha1": "155b48b90f290de5e026fd67bb71b705d5c95ea4"
   },
   "web": {
    "bytes": 114520,
@@ -2798,10 +2998,10 @@
   }
  },
  "totals": {
-  "posterBytes": 74107969,
-  "videoBytes": 5357118252,
-  "wordsWithPoster": 559,
-  "wordsWithVideo": 559,
+  "posterBytes": 78415295,
+  "videoBytes": 5761452236,
+  "wordsWithPoster": 599,
+  "wordsWithVideo": 599,
   "wordsWithoutVideo": 0
  },
  "videos": {
@@ -2828,6 +3028,12 @@
    "file": "videos/addax.mp4",
    "sha1": "1ba35b54314ca0d3df06c54e2abc53e9742a8f17",
    "source": "queue-path"
+  },
+  "adventure": {
+   "bytes": 11942024,
+   "file": "videos/adventure.mp4",
+   "sha1": "97b0f32216a6784acd00fb14bb99d5053d380ee7",
+   "source": "drive20261215"
   },
   "africa": {
    "bytes": 10465225,
@@ -2918,6 +3124,12 @@
    "file": "videos/apron.mp4",
    "sha1": "d083fd1956c97655e6f43d480a334b0ccfda7820",
    "source": "queue-path"
+  },
+  "aquarium": {
+   "bytes": 10240849,
+   "file": "videos/aquarium.mp4",
+   "sha1": "ff0756042efc393d686b8ea683e58c79d5e997d5",
+   "source": "drive20261215"
   },
   "arbor": {
    "bytes": 11493847,
@@ -3123,6 +3335,12 @@
    "sha1": "75960e00f3c82752a3ad5f598009970fa5cdf1b4",
    "source": "videos_20261214"
   },
+  "broccoli": {
+   "bytes": 8882380,
+   "file": "videos/broccoli.mp4",
+   "sha1": "de186adef99603fd0faf8803b60f411502423a43",
+   "source": "drive20261215"
+  },
   "brown": {
    "bytes": 9604028,
    "file": "videos/brown.mp4",
@@ -3195,11 +3413,23 @@
    "sha1": "c9a7a247a44324d29278883d93f5eb6ce2089c5b",
    "source": "queue-path"
   },
+  "captain": {
+   "bytes": 13002647,
+   "file": "videos/captain.mp4",
+   "sha1": "abea371ccb06ba9ecd9b80a8765a8e1a80cf408f",
+   "source": "drive20261215"
+  },
   "car": {
    "bytes": 13398408,
    "file": "videos/car.mp4",
    "sha1": "e0d7ce3f09012fa9e0b3bb3da608a3607b6645c6",
    "source": "catchup"
+  },
+  "catapult": {
+   "bytes": 9765369,
+   "file": "videos/catapult.mp4",
+   "sha1": "b47fd24b206df4a6c44ca805d2dc638e50542da1",
+   "source": "drive20261215"
   },
   "cave": {
    "bytes": 9218835,
@@ -3212,6 +3442,18 @@
    "file": "videos/caw.mp4",
    "sha1": "71d9f5a61a17a9af1af70d480e4213f96f568baf",
    "source": "root-coverfirst"
+  },
+  "cello": {
+   "bytes": 9560094,
+   "file": "videos/cello.mp4",
+   "sha1": "238f5d21f90b0a49e671d073e14c40ed29438df9",
+   "source": "drive20261215"
+  },
+  "champion": {
+   "bytes": 9131473,
+   "file": "videos/champion.mp4",
+   "sha1": "7c7792223c57ba63ae5e55a16b5c847890515cf4",
+   "source": "drive20261215"
   },
   "chef": {
    "bytes": 10942796,
@@ -3242,6 +3484,12 @@
    "file": "videos/clam.mp4",
    "sha1": "6a93b4c31ad86de96332fe5c08ceda61fe63952b",
    "source": "queue-path"
+  },
+  "clockwork": {
+   "bytes": 10175293,
+   "file": "videos/clockwork.mp4",
+   "sha1": "fe6d0032b3e91360ed3c3abc04183d3ac14c5cad",
+   "source": "drive20261215"
   },
   "clown": {
    "bytes": 10161487,
@@ -3308,6 +3556,12 @@
    "file": "videos/cow.mp4",
    "sha1": "e89ce817a67c3be4c2484b5833dd9b98a73b096c",
    "source": "catchup"
+  },
+  "cowboy": {
+   "bytes": 11450728,
+   "file": "videos/cowboy.mp4",
+   "sha1": "2a23ae7df0ccb122f0d566fc90e838716af72dbb",
+   "source": "drive20261215"
   },
   "cricket": {
    "bytes": 12598619,
@@ -3440,6 +3694,12 @@
    "sha1": "d6c289ac66f0b674f9beb3c6a2763f447a2b0bbf",
    "source": "drive20261209"
   },
+  "donkey": {
+   "bytes": 9992963,
+   "file": "videos/donkey.mp4",
+   "sha1": "f3eb30847f1c76ccde3c087750e4d17b1c49a7a5",
+   "source": "drive20261215"
+  },
   "donut": {
    "bytes": 11321575,
    "file": "videos/donut.mp4",
@@ -3469,6 +3729,12 @@
    "file": "videos/drizzle.mp4",
    "sha1": "aa5cc892b2cb466618c8464f209c52006945b3e9",
    "source": "queue-path"
+  },
+  "drummer": {
+   "bytes": 9546479,
+   "file": "videos/drummer.mp4",
+   "sha1": "1774df8e46201d2da33fd567dc236a8317ec7487",
+   "source": "drive20261215"
   },
   "duck": {
    "bytes": 5962448,
@@ -3631,6 +3897,12 @@
    "sha1": "e8b9efd0c0813e30db7cfdce6aed3a91fbc725bf",
    "source": "queue-path"
   },
+  "family": {
+   "bytes": 12794742,
+   "file": "videos/family.mp4",
+   "sha1": "f1a756c6fe9583154ddff7eed62fa18098f17b42",
+   "source": "drive20261215"
+  },
   "fang": {
    "bytes": 8100453,
    "file": "videos/fang.mp4",
@@ -3689,6 +3961,12 @@
    "bytes": 9051112,
    "file": "videos/fish.mp4",
    "sha1": "e5962d1892a7698f8618e32795c0ba267e43c877"
+  },
+  "fisherman": {
+   "bytes": 9537251,
+   "file": "videos/fisherman.mp4",
+   "sha1": "8a0494882e399667195b43f38c798f3d6a0c051e",
+   "source": "drive20261215"
   },
   "fist": {
    "bytes": 7123513,
@@ -3852,6 +4130,12 @@
    "sha1": "b9a4ffec8eebf9cc6096bf3456be40924ba860ae",
    "source": "catchup"
   },
+  "glacier": {
+   "bytes": 10390733,
+   "file": "videos/glacier.mp4",
+   "sha1": "95e31644eb144784931e502020af286406f62957",
+   "source": "drive20261215"
+  },
   "glade": {
    "bytes": 8513160,
    "file": "videos/glade.mp4",
@@ -3888,6 +4172,12 @@
    "sha1": "142be2c54bed5a2070330fecef0c94e7afae07e6",
    "source": "videos_old"
   },
+  "gondola": {
+   "bytes": 12306133,
+   "file": "videos/gondola.mp4",
+   "sha1": "79313bb7eac095fc5ef061bc318d7f04baf001ed",
+   "source": "drive20261215"
+  },
   "gong": {
    "bytes": 10711792,
    "file": "videos/gong.mp4",
@@ -3923,6 +4213,12 @@
    "file": "videos/grandma.mp4",
    "sha1": "bd5b4bf4cd4e62a06e894a79cbba07adc023f662",
    "source": "videos_20261214"
+  },
+  "gravity": {
+   "bytes": 10121491,
+   "file": "videos/gravity.mp4",
+   "sha1": "ec8a3046637b7c44a37bfce50016f301d5e034e7",
+   "source": "drive20261215"
   },
   "gravy": {
    "bytes": 6038746,
@@ -4500,6 +4796,12 @@
    "sha1": "fbfff1f2e5911c4147d37aebb8545e3c3c6585b2",
    "source": "drive20261209"
   },
+  "lotus": {
+   "bytes": 12297904,
+   "file": "videos/lotus.mp4",
+   "sha1": "68fc26f72cf5f10dc273c5b087c2abd2d1cc6340",
+   "source": "drive20261215"
+  },
   "love": {
    "bytes": 11371011,
    "file": "videos/love.mp4",
@@ -4656,6 +4958,12 @@
    "sha1": "2d8dc97c32cf3c31041a8544f5c52c955292af29",
    "source": "videos_old"
   },
+  "necklace": {
+   "bytes": 8039642,
+   "file": "videos/necklace.mp4",
+   "sha1": "21dc4289fdd2702dbb84c8b0d168ce8bd1c4f9d7",
+   "source": "drive20261215"
+  },
   "nectar": {
    "bytes": 9762049,
    "file": "videos/nectar.mp4",
@@ -4776,11 +5084,29 @@
    "sha1": "9b0e26da58d3b25e52ffa818bbd1e84de4a88242",
    "source": "catchup"
   },
+  "painter": {
+   "bytes": 8774398,
+   "file": "videos/painter.mp4",
+   "sha1": "b26edac8ac368fd686d65acf7256cd5d1e435dff",
+   "source": "drive20261215"
+  },
+  "panda": {
+   "bytes": 10943237,
+   "file": "videos/panda.mp4",
+   "sha1": "19cd9b1fdbe408b3c5698f7ba4334f0023045ee6",
+   "source": "drive20261215"
+  },
   "paris": {
    "bytes": 10189080,
    "file": "videos/paris.mp4",
    "sha1": "10373d91bad85149b5aa29a4073bbcb63bce6c5f",
    "source": "videos_20261214"
+  },
+  "pastry": {
+   "bytes": 9529267,
+   "file": "videos/pastry.mp4",
+   "sha1": "e2e01ae18b383f4ebf239f6dfba22e7be8aa62b3",
+   "source": "drive20261215"
   },
   "pea": {
    "bytes": 8987655,
@@ -4806,6 +5132,12 @@
    "sha1": "4e37f8f7b4929a025f129901a0489ebc65b09b43",
    "source": "catchup"
   },
+  "penguin": {
+   "bytes": 10390041,
+   "file": "videos/penguin.mp4",
+   "sha1": "8f1523c2da468eaa20521eaeb716d52f9f7f632b",
+   "source": "drive20261215"
+  },
   "pet": {
    "bytes": 8423081,
    "file": "videos/pet.mp4",
@@ -4830,11 +5162,23 @@
    "sha1": "3e38bf9035fd30d433307b5d56617111efbd37d7",
    "source": "catchup"
   },
+  "pigeon": {
+   "bytes": 11613974,
+   "file": "videos/pigeon.mp4",
+   "sha1": "30cf448821245bb77b151ba9c765d8c8ca26a157",
+   "source": "drive20261215"
+  },
   "pita": {
    "bytes": 9147542,
    "file": "videos/pita.mp4",
    "sha1": "c567b32edfba6e7e55ca1c501244135ce07088a9",
    "source": "pita"
+  },
+  "plush": {
+   "bytes": 8277990,
+   "file": "videos/plush.mp4",
+   "sha1": "96d8f4696ac5bb326ec9eff22f887cf336b00daf",
+   "source": "drive20261215"
   },
   "pool": {
    "bytes": 11009709,
@@ -4848,11 +5192,29 @@
    "sha1": "76b4eb9c76c0b6d5e6b44f50e24d5101b2d0b433",
    "source": "root-coverfirst"
   },
+  "porch": {
+   "bytes": 6438413,
+   "file": "videos/porch.mp4",
+   "sha1": "07a9e165e3f0a18785c552ca3f070c0f2c3d6886",
+   "source": "drive20261215"
+  },
+  "portal": {
+   "bytes": 8540249,
+   "file": "videos/portal.mp4",
+   "sha1": "4643ca8ea18c3d809f7ae6ecadc2116a2afbbc7f",
+   "source": "drive20261215"
+  },
   "president": {
    "bytes": 11765748,
    "file": "videos/president.mp4",
    "sha1": "051dc88a9f354fceb248f02912f6ffa373631d03",
    "source": "videos_20261214"
+  },
+  "puffin": {
+   "bytes": 9627821,
+   "file": "videos/puffin.mp4",
+   "sha1": "46e54da1af978829933ae802af74da8cfb7e11ad",
+   "source": "drive20261215"
   },
   "pug": {
    "bytes": 8399286,
@@ -5112,6 +5474,12 @@
    "sha1": "e9a8bf41bedfd9be8297ba32ac3cf9299fe9649a",
    "source": "videos_20261214"
   },
+  "restaurant": {
+   "bytes": 8943311,
+   "file": "videos/restaurant.mp4",
+   "sha1": "74ec01d3b0e6a52e972021189af73b5cf94cdace",
+   "source": "drive20261215"
+  },
   "rhea": {
    "bytes": 12259987,
    "file": "videos/rhea.mp4",
@@ -5154,6 +5522,12 @@
    "sha1": "d1378148e86302dc02847ae636702b1a720f7eb8",
    "source": "videos_20261204"
   },
+  "rooster": {
+   "bytes": 11964415,
+   "file": "videos/rooster.mp4",
+   "sha1": "2ca0bd6ed16f9fed8cbb811fab34be866f3691a5",
+   "source": "drive20261215"
+  },
   "ruby": {
    "bytes": 11525647,
    "file": "videos/ruby.mp4",
@@ -5190,11 +5564,23 @@
    "sha1": "3e0a9f3960123c4d6047a7d33860ed212069caf6",
    "source": "queue-path"
   },
+  "scale": {
+   "bytes": 8001871,
+   "file": "videos/scale.mp4",
+   "sha1": "260082c5678abcc8e8e4bbb666b5a5db86f20ad6",
+   "source": "drive20261215"
+  },
   "scoot": {
    "bytes": 10595983,
    "file": "videos/scoot.mp4",
    "sha1": "e7e214dc214e990f060f34807e6ff1ec9b966b6f",
    "source": "queue-path"
+  },
+  "scooter": {
+   "bytes": 11957856,
+   "file": "videos/scooter.mp4",
+   "sha1": "803b807f56ff7356e633fb4d86913f6e748e1dcf",
+   "source": "drive20261215"
   },
   "sea": {
    "bytes": 10189464,
@@ -5225,6 +5611,18 @@
    "file": "videos/sew.mp4",
    "sha1": "4d12f97723709dda046ff39afbea4081d1ef4a0b",
    "source": "root-coverfirst"
+  },
+  "shark": {
+   "bytes": 9523413,
+   "file": "videos/shark.mp4",
+   "sha1": "816f235d0c792ec4ef026b5c8cd08c578699effb",
+   "source": "drive20261215"
+  },
+  "shepherd": {
+   "bytes": 12379004,
+   "file": "videos/shepherd.mp4",
+   "sha1": "0d60687f1b92e878570c73f431d83cd2385ad5cb",
+   "source": "drive20261215"
   },
   "shrub": {
    "bytes": 4305256,
@@ -5328,17 +5726,35 @@
    "sha1": "c85d0dc2cd32e61318b4e8669839c6d7d3b365b4",
    "source": "videos_20261214"
   },
+  "steamer": {
+   "bytes": 9684729,
+   "file": "videos/steamer.mp4",
+   "sha1": "67934b9722f2aec9170e477c7dd5eae92ecfa665",
+   "source": "drive20261215"
+  },
   "strawberry": {
    "bytes": 7501309,
    "file": "videos/strawberry.mp4",
    "sha1": "bcb91cba7e485baee73b16e8b1bc88bc0b92a4c9",
    "source": "videos_20261214"
   },
+  "stream": {
+   "bytes": 10027372,
+   "file": "videos/stream.mp4",
+   "sha1": "85cade32a56debc0c55c7f4b77610a1a82e67f55",
+   "source": "drive20261215"
+  },
   "sun": {
    "bytes": 10846265,
    "file": "videos/sun.mp4",
    "sha1": "cd5c1c0b986c733b44ea042ae150f69862ae435e",
    "source": "catchup"
+  },
+  "superhero": {
+   "bytes": 7647699,
+   "file": "videos/superhero.mp4",
+   "sha1": "3cffdfbc2f782279981f7a4afe2304c9cee874b8",
+   "source": "drive20261215"
   },
   "surf": {
    "bytes": 10619837,
@@ -5393,6 +5809,18 @@
    "file": "videos/tea.mp4",
    "sha1": "21106b0c4647547f8bc8f56aca8b484418c09848",
    "source": "catchup"
+  },
+  "teapot": {
+   "bytes": 11756933,
+   "file": "videos/teapot.mp4",
+   "sha1": "2830d59c7ec54ed532c1b73b6bbeca0f53de8113",
+   "source": "drive20261215"
+  },
+  "television": {
+   "bytes": 10292305,
+   "file": "videos/television.mp4",
+   "sha1": "265e48c3e5b1406ed42c1d4934d2dcea406222ff",
+   "source": "drive20261215"
   },
   "ten": {
    "bytes": 6714478,
@@ -5742,6 +6170,12 @@
    "sha1": "33c5261f727269179d082664a565e28a708725ad",
    "source": "videos_old"
   },
+  "villain": {
+   "bytes": 8172850,
+   "file": "videos/villain.mp4",
+   "sha1": "30d5fec1120c2505fa6b82a8623801210e272ad0",
+   "source": "drive20261215"
+  },
   "vine": {
    "bytes": 10383703,
    "file": "videos/vine.mp4",
@@ -5807,6 +6241,12 @@
    "file": "videos/water.mp4",
    "sha1": "a3ac1fa3d3e93ed620306a43fa14511a8ae879f6",
    "source": "videos_20261214"
+  },
+  "waterfall": {
+   "bytes": 10668641,
+   "file": "videos/waterfall.mp4",
+   "sha1": "adf2447bb444a3cbbb6e6d822a3fa2f5c32be143",
+   "source": "drive20261215"
   },
   "web": {
    "bytes": 10266615,
