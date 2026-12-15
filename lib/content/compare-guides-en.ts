@@ -4,13 +4,13 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
   meta: {
     title: 'Free Websites, Apps, Reading Pens or Online Classes for Kids English?',
     description:
-      'An objective comparison of free English websites, learning apps, reading pens and live online classes for young children — covering age fit, cost model, parent involvement, interactivity and screen comfort.',
+      'An objective comparison of free English websites, learning apps, reading pens and live online classes for young children — covering age fit, cost model, parent involvement, interactivity and screen time.',
   },
   breadcrumbName: 'Comparing learning tools',
   eyebrow: 'Tool comparison · Early English',
   h1: 'Free Websites, Apps, Reading Pens or Online Classes: Which Fits Your Child?',
   summary:
-    'Short answer: you do not need to buy everything at the start. Begin with a free, ad-free English website to test your child’s interest and build a daily 10-minute habit. Once the routine sticks, add a reading pen, an app or live classes only if your family actually needs them.',
+    'Short answer: you do not need to buy everything at the start. Begin with a free, ad-free English website to test your child’s interest and build a daily 10-minute habit. Once the routine sticks, add a reading pen, an app or live classes only if your family actually needs them. The boundaries: free websites cost nothing but need parent co-viewing; apps offer a structured path but are usually subscriptions and screen-based; reading pens add no screen time but give no live feedback; live classes give real interaction at the highest ongoing cost and screen time.',
   sections: [
     {
       heading: 'Why start with a free website first?',
@@ -29,7 +29,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
         'Cost type: free to use — no subscription, hardware purchase or per-lesson fee.',
         'Parent involvement: medium to high. Parents open the page, point along and join in with actions rather than leaving the child alone with a screen.',
         'Interactivity: moderate. Includes listen-and-tap games and audio playback, without live conversation.',
-        'Eye comfort: depends on screen size and time. Casting to a TV or using a tablet for 10–15 minutes keeps eye strain low.',
+        'Screen time: counts toward the daily screen total; we suggest 10–15 minutes with a parent co-viewing, and make no claim that any screen size protects eyesight.',
         'Best for: families just starting out, testing what their child enjoys, or wanting a simple routine with zero financial commitment.',
       ],
     },
@@ -43,7 +43,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
         'Cost type: subscription or in-app course purchases.',
         'Parent involvement: low to medium. The app guides the next step, though parents still need to manage screen limits.',
         'Interactivity: high. Touch responses, animated feedback and read-aloud scoring feel playful to many children.',
-        'Eye comfort: needs close watching. Small phone or tablet screens held close to the eyes can tire young eyes quickly, especially near bedtime.',
+        'Screen time: counts toward the daily total and level-based play can stretch sessions; set a session limit and avoid use in the hour before bed.',
         'Best for: busy parents who want a structured daily path and automated reminders, and children who respond well to game-style lessons.',
       ],
     },
@@ -57,7 +57,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
         'Cost type: one-time hardware purchase plus ongoing spending on compatible picture books or graded readers.',
         'Parent involvement: medium. Parents help build the habit early on; later, children can explore familiar books on their own.',
         'Interactivity: low to medium. Instant audio and simple book quizzes work well, though feedback is fixed rather than adaptive.',
-        'Eye comfort: excellent. Completely screen-free and encourages real page-turning habits.',
+        'Screen time: screen-free, so it adds no screen time; that is not a medical eye-protection claim, and page-turning habits still need parent co-reading.',
         'Best for: households with strict screen limits that already read paper books together daily.',
       ],
     },
@@ -71,7 +71,7 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
         'Cost type: per-lesson fees or prepaid class packages, making it the highest ongoing cost among the four options.',
         'Parent involvement: medium to high at first to handle tech and help shy children settle in; lower once they know the routine.',
         'Interactivity: very high. Live dialogue, gestures and instant encouragement help turn passive listening into speaking.',
-        'Eye comfort: fair to low. Classes require sustained focus on a computer or tablet screen, so extra recreational screen time should be trimmed.',
+        'Screen time: the whole class is screen time and counts toward the daily total; trim other recreational screen time that day.',
         'Best for: children who already have some listening familiarity, enjoy talking with teachers on camera and have room in the family budget and schedule.',
       ],
     },
@@ -85,6 +85,13 @@ export const TOOLS_COMPARISON_EN: GuideContent = {
         'Cutting down screen time: add a reading pen and one or two sets of paper picture books for bedtime.',
         'Ready for live speaking: once your child understands everyday words and songs, test whether an online class or speech app adds value.',
         'Whichever tool you pick, a steady 10–15 minutes a day beats buying more tools.',
+      ],
+    },
+    {
+      heading: 'Sources and limits',
+      paragraphs: [
+        'Evidence: the American Academy of Pediatrics policy statement Media and Young Minds (Pediatrics, 2016) advises limiting screen use for ages 2 to 5 to 1 hour per day of high-quality programming, co-viewed with a parent, and avoiding screens in the hour before bed. Source: https://publications.aap.org/pediatrics/article/138/5/e20162591/60503/Media-and-Young-Minds (checked 2026-12-15).',
+        'Advice vs fact: the age-fit ranges, parent-involvement notes and sequencing above are our general guidance based on tool type, not medical or educational conclusions; check each vendor official product details, pricing and terms before buying.',
       ],
     },
   ],
