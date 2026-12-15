@@ -8,22 +8,42 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: live-probe
+  cancel-in-progress: false
 jobs:
   probe:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Run strict live probe
-        run: node scripts/live-probe.mjs --strict --serial-rounds 2 --rounds 5 --concurrency 10 --no-history --json-out probe-result.json
+        run: |
+          set +e
+          node scripts/live-probe.mjs --strict --serial-rounds 2 --rounds 5 --concurrency 10 --no-history --json-out probe-result.json > probe.log 2>&1
+          code=$?
+          tail -20 probe.log
+          {
+            echo "## live-probe $(date -u +%FT%TZ)"
+            echo "- exit code: $code"
+            echo "- ref: $GITHUB_REF sha: $GITHUB_SHA attempt: $GITHUB_RUN_ATTEMPT"
+            grep -E "total|5xx|HIT|FAILED|PASSED" probe.log | tail -5 || true
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
       - name: Upload probe result
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: live-probe-${{ github.run_id }}
-          path: probe-result.json
-          if-no-files-found: ignore
+          name: live-probe-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            probe-result.json
+            probe.log
+          if-no-files-found: warn
           retention-days: 30
