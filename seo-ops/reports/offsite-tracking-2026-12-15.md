@@ -29,3 +29,4 @@
 - Instagram ABC Learning | English for Kids @suitsui72：无外部链接 → no_external_link_visible。
 - TikTok 凌空發瑞雲 @bitcoinlion：无外部链接 → no_external_link_visible。
 - X @bitetf：403 → inaccessible。Facebook fang.tsui.165：报错页 → inaccessible。
+- I-55 Pinterest 外链：06:33Z 资料编辑 Website 栏已验证禁用（enwords.com claimed），改 https 须先 Unclaim 再重新 Claim 验证，可能失 verified 状态，未擅自操作，待主人决定；主页 href 仍 offsite http 目标、点击 404，link_target_unverified 维持。

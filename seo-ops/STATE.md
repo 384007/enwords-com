@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-> I-54（2026-12-15 · 第四十一轮审查 902b83d，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：六平台 06:27–06:28Z 点击复核，YouTube 链接点击抵达 enwords.com/en 已验证，Pinterest offsite 404 维持 link_target_unverified，IG/TikTok 无链接、FB/X inaccessible；Actions 无新窗。未部署未发送。
+> I-55（2026-12-15 · 第四十二轮审查 0edf7a2，ChatGPT 真读 2 P2、其余三家零覆盖包留原对话；本行即待审查条目）：Pinterest Website 已 claimed 禁用，改 https 须 Unclaim 后重新验证，待主人决定未擅自操作，link_target_unverified 维持；Actions 无新窗。未部署未发送。
+> I-54（2026-12-15 · 第四十一轮审查 902b83d，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：六平台 06:27–06:28Z 点击复核，YouTube 链接点击抵达 enwords.com/en 已验证，Pinterest offsite 404 维持 link_target_unverified，IG/TikTok 无链接、FB/X inaccessible；Actions 无新窗。**已提交已推送 0edf7a2**，未部署未发送。
 > I-53（2026-12-15 · 第四十轮审查 e6b0fee，ChatGPT 真读 2 P2、其余三家零覆盖包留原对话；本行即待审查条目）：YT/Pinterest 改 link_target_unverified、近似时间标 approximate；并行 d46a66e 故事页线上 404 未部署、锚点 c62bc6f 保持，部署后须登记重置；seo:check 固定 HEAD exit=0。**已提交已推送 902b83d**，未部署未发送。
 > I-52（2026-12-15 · 第三十九轮审查 32282eb，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：社媒 identity/link 状态拆分入 offsite-tracking，href 待点击复核；Actions 06:17Z 定时未跑（cron 延迟）不手动刷窗，clean-windows=1。**已提交已推送 e6b0fee**，未部署未发送。
 > I-51（2026-12-15 · 第三十八轮审查 86b64ea，ChatGPT 真读 1 P2、其余三家零覆盖包留原对话；本行即待审查条目）：六社媒逐平台凭证表入 offsite-tracking（links_to_enwords×2/no_external_link_visible×2/inaccessible×2）；Actions 无新窗 clean-windows=1。**已提交已推送 32282eb**，未部署未发送。
