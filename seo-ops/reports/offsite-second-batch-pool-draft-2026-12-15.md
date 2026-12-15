@@ -8,7 +8,7 @@
 | # | 候选 | 官网/相关页（已有记录） | 联系方式（官网公开出处，已有记录） | 已有更新证据 | 适合推荐的本站资产 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Jungle Lion（高雄三民区儿童英文学校） | https://www.junglelion.net/resources-1?lang=en | 官网只见 LINE @junglelion 与电话，未见公开 email（不猜） | 资源页自述 2026-10 整理、站内课表更新至 2026-12-14；54 个儿童免费自学资源清单（A0–A1），会收录免费资源 | https://enwords.com/zh-hant/free-resources（或 phonics-for-kids，二选一，只放一个主链） | **待核实/待批准**：补习班商业主体、只有 LINE 无 email；如联系走 LINE 一对一短讯，须主人另行批准，不群发 |
-| 2 | 彰化县人师教育协会 | https://twrses.org/resources/ | 本轮（I-24 前）未在资源页找到公开 email/表单（不猜） | 页面可读，未见日期标注；免费英语学习资源按阅读/基础（自然发音）/听说/生活分类 | https://enwords.com/zh-hant/phonics-for-kids | **待核实**：缺公开联系方式与近半年更新证据，补齐前不联系 |
+| 2 | 彰化县人师教育协会 | https://twrses.org/resources/ | 官网首页公开 luke@mycultureconnect.org（捐款收据语境，I-33 实读 https://twrses.org/ ；是否为正式外联方式待确认，不据此发送） | 页面可读，未见日期标注；免费英语学习资源按阅读/基础（自然发音）/听说/生活分类 | https://enwords.com/zh-hant/phonics-for-kids | **待核实**：邮箱归属待确认、缺近半年更新证据，补齐前不联系 |
 | 3 | 袋鼠妈妈（痞客邦 kangaroomamma） | https://kangaroomamma.pixnet.net/blog/posts/16092686048 | 未核（不猜） | 相关文 2023-03-24，逾半年无更新证据 | — | **观察/已排除**：更新太旧；除非日后实读到近半年新文并经主人批准，否则不联系 |
 
 | 4 | Kidsbooksholic 閱讀馨聲（Peggy 馨聲媽咪，英文繪本親子共讀 Podcast） | https://numberblocks.kidsbooksholic.com/ ；Apple Podcast 閱讀馨聲-kidsbooksholic | IG @kidsbooksholic（官網明示）；Podcast 簡介明示「馨聲信箱」kidsbooksholic@gmail.com（主人自刊，2026-12-15 實讀）；未見官網聯絡表單 | Numberblocks 二團 2026/11/03–11/10、台語書團購 2026/10/28–30；S2EP21 自然拼讀養成記（中）簡介已讀（2026-12-15） | https://enwords.com/zh-hant/stories（只放一個主链） | **待主人批准**：草稿已備 [kidsbooksholic-outreach-draft-2026-12-15.md](./kidsbooksholic-outreach-draft-2026-12-15.md)（DRAFT 未发送）；對方有團購商業活動，只作免費資源介紹、不談分成 |
@@ -29,5 +29,5 @@
 4. 候选池扩充：台湾亲子部落格、幼儿园教师站继续逐站开官网核实后另行增补，不凭记忆填站名/邮箱；本池不为凑数放宽「繁体、2–6 岁相关、近半年更新、官网公开联系方式」标准。
 
 ## I-32 实读核实（2026-12-15 12:20 CST，未发送）
-- 彰化县人师教育协会 https://twrses.org/resources/ 实读：英语学习资源按阅读/基础（自然发音）/听说/生活分类、全部免费；页面未见公开 email/表单、未见日期标注（查不到，不猜）。状态不变：补齐公开联系方式与近半年更新证据前不联系。
+- 彰化县人师教育协会 https://twrses.org/resources/ 实读：英语学习资源按阅读/基础（自然发音）/听说/生活分类、全部免费；资源页本身未见 email/日期；官网首页公开 luke@mycultureconnect.org（捐款收据语境，I-33 复核），归属/外联适用性待确认。状态不变：确认邮箱归属与近半年更新证据前不联系、不发送。
 - Jungle Lion https://www.junglelion.net/resources-1?lang=en 实读：54 个免费自学资源按 CEFR A0–A1/A1–A2/A2–B1/B1–B2 分级，页内自述 2026-10 整理；A0–A1 段含 Cool English（教育部）、Super Simple Songs、Oxford Owl 等具体条目与使用建议，可作草稿具体呼应素材；页尾仅见电话，未见公开 email（不猜）。状态不变：LINE 一对一路线待主人另行批准，不群发、未发送。
