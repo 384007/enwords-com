@@ -6,8 +6,8 @@
 
 | 检查维度 | 结果 | 说明 |
 | :--- | :--- | :--- |
-| `sitemap.xml` 实际生成 URL 总数 | **4370** | 重复 URL 数：**0**（较 4357 新增 **9** 条为 `cba71c9` 三篇三语指南；此前 4355→4357 为 `fc38b18` 第 16 篇故事 `swimming-pool-mystery`） |
-| 本次逐 URL 核查覆盖 | **347 / 4370** + **8** 护栏 | 8 类核心/长文模板本地 100% 全量 + 3 类大规模动态模板分层代表抽样（`cba71c9` 新增 9 URL 本地已核验，09:15 线上仍 404 待部署完成复验） |
+| `sitemap.xml` 实际生成 URL 总数 | **4370** | 重复 URL 数：**0**（4357→4370 新增 13 条：`cba71c9` 三篇三语指南 9 条 + 故事第17/18篇简繁 4 条；此前 4355→4357 为 `fc38b18` 第 16 篇故事） |
+| 本次逐 URL 核查覆盖 | **347 / 4370** + **8** 护栏 | 8 类核心/长文模板本地 100% 全量 + 3 类大规模动态模板分层代表抽样（新增 URL 本地已核验；d46a66e 已 2026-12-15T06:41Z 部署，故事页线上 200） |
 | 全局 `robots` meta 策略 | **`index: true, follow: true`** | 来自 `app/[locale]/layout.tsx`，全站页面均未设置 `noindex` |
 | `robots.txt` 策略 | **Allow `/`，仅屏蔽 `/admin, /cms, /api`** | 已声明 `sitemap.xml` 与 `video-sitemap.xml`，全部主流搜索与 AI 爬虫均放行 |
 | JSON-LD `Organization @id` 唯一性 | **PASS** | `https://enwords.com/#organization` 仅在 `layout.tsx` 注入一次，11/11 模板源码核验无重复定义 |
