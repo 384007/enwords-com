@@ -14,7 +14,7 @@
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "prebuild": "node scripts/build-cms-videos.mjs",
     "seo:check": "node scripts/index-health.mjs --quiet && node scripts/tw-conversion-test.mjs && node scripts/copy-lint.mjs && node scripts/jsonld-check.mjs --quiet && node scripts/sitemap-diff.mjs --quiet && node scripts/check-dispatch-paths.mjs --optional && node scripts/frozen-core-check.mjs --quiet && node scripts/static-cache-check.mjs --quiet && node scripts/ai-citation-check.mjs && pnpm run ops:check",
-    "ops:check": "node scripts/gsc-weekly.mjs --selftest && node scripts/observation-clock.mjs --selftest && node scripts/ai-citation-check.mjs --selftest && node scripts/pinyin-integrity-check.mjs --selftest && node scripts/pinyin-integrity-check.mjs"
+    "ops:check": "node scripts/gsc-weekly.mjs --selftest && node scripts/observation-clock.mjs --selftest && node scripts/ai-citation-check.mjs --selftest && node scripts/pinyin-integrity-check.mjs --selftest && node scripts/pinyin-integrity-check.mjs && node scripts/story-consistency-check.mjs --selftest && node scripts/story-consistency-check.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fredoka": "^5.3.0",
