@@ -50,7 +50,9 @@ function loadInputs() {
   for (const file of fs.readdirSync(letterDir)) {
     if (!file.endsWith('.ts')) continue
     const text = fs.readFileSync(path.join(letterDir, file), 'utf8')
-    for (const m of text.matchAll(/word:\s*'([a-z][a-z-]*)'/g)) slugs.add(m[1])
+    // Accept any quote style / casing a future row might use; play-words.ts
+    // uses row.word verbatim as the slug, so the gate must see it verbatim.
+    for (const m of text.matchAll(/word:\s*['"`]([A-Za-z][A-Za-z-]*)['"`]/g)) slugs.add(m[1])
   }
   return {
     playSlugs: [...slugs].sort(),
