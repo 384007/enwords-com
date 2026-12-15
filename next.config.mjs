@@ -171,6 +171,7 @@ const nextConfig = {
       { source: '/stories/aquarium-bucket-mystery', destination: '/zh/stories/aquarium-bucket-mystery', permanent: true },
       { source: '/stories/orchard-basket-mystery', destination: '/zh/stories/orchard-basket-mystery', permanent: true },
       { source: '/stories/vegetable-garden-mystery', destination: '/zh/stories/vegetable-garden-mystery', permanent: true },
+      { source: '/stories/dock-boat-mystery', destination: '/zh/stories/dock-boat-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]

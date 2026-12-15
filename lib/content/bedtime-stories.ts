@@ -10,7 +10,7 @@ export type BedtimeStoryEntry = {
 }
 
 /**
- * Metadata and 6-word lists for the 20 Chinese bedtime mystery stories (zh + zh-hant).
+ * Metadata and 6-word lists for the 21 Chinese bedtime mystery stories (zh + zh-hant).
  * Used at the template layer (GuideArticle and word pages) to maintain
  * bidirectional story <-> word internal links without hand-editing each page.
  */
@@ -134,6 +134,12 @@ export const BEDTIME_STORIES: readonly BedtimeStoryEntry[] = [
     breadcrumbName: '菜园里，菜地边少了一样东西，泥土上的小印子是谁的？',
     title: '菜园里，菜地边少了一样东西，泥土上的小印子是谁的？睡前推理故事学 6 个英文词',
     words: ['kale', 'beet', 'okra', 'pea', 'zucchini', 'gourd'],
+  },
+  {
+    slug: 'dock-boat-mystery',
+    breadcrumbName: '码头边，木板上少了一样东西，小小的湿印子是谁的？',
+    title: '码头边，木板上少了一样东西，小小的湿印子是谁的？睡前推理故事学 6 个英文词',
+    words: ['ferry', 'raft', 'sailboat', 'tug', 'xebec', 'yacht'],
   },
 ]
 
