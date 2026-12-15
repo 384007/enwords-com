@@ -303,6 +303,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
             { name: crumbName, path: localePath(locale, PAGE_PATH) },
           ],
           webPageType: 'CollectionPage',
+          faq: zhGuide?.faq,
           mainEntityId: itemListId,
           learningResourceType: 'Collection',
           extraNodes: [
@@ -328,6 +329,22 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
         title={dict.pages.parents.title}
         description={dict.pages.parents.description}
       />
+
+      {zhGuide && zhGuide.faq.length > 0 && (
+        <section aria-labelledby="parents-faq" className="mt-14">
+          <h2 id="parents-faq" className="text-2xl font-bold text-balance">
+            {zhGuide.faqHeading}
+          </h2>
+          <div className="mt-6 space-y-4">
+            {zhGuide.faq.map((item) => (
+              <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
+                <h3 className="text-lg font-bold text-balance">{item.question}</h3>
+                <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <div className="mt-14 space-y-14">
         {groups.map((group) => (

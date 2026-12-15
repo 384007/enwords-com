@@ -63,7 +63,13 @@ function unwrap(node) {
 export function findArrayLiteral(sf, name, { inFunction = null } = {}) {
   const candidates = []
   const visit = (node, fnName) => {
-    const fn = ts.isFunctionDeclaration(node) && node.name ? node.name.text : fnName
+    // Any function boundary resets scope; only a named function
+    // declaration establishes it (nested arrows cannot inherit 'sitemap').
+    const isFn = ts.isFunctionDeclaration(node) || ts.isFunctionExpression(node) ||
+      ts.isArrowFunction(node) || ts.isMethodDeclaration(node) ||
+      ts.isGetAccessorDeclaration(node) || ts.isSetAccessorDeclaration(node) ||
+      ts.isConstructorDeclaration(node)
+    const fn = ts.isFunctionDeclaration(node) && node.name ? node.name.text : isFn ? null : fnName
     if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer) {
       const init = unwrap(node.initializer)
       if (ts.isArrayLiteralExpression(init)) {
@@ -138,7 +144,9 @@ export function storyPathsFromArray(found, source) {
       if (value === undefined) continue
       const text = literalString(value)
       if (text === null) {
-        if (value.getText().includes('/stories/')) errors.push(`${source}: unparseable story path ${value.getText()}`)
+        // A computed/constant path could hide any link; never skip it
+        // just because its source text lacks '/stories/'.
+        errors.push(`${source}: unparseable path ${value.getText()}`)
         continue
       }
       const m = text.match(STORY_PATH_RE)
@@ -157,8 +165,11 @@ export function storyPathsFromArray(found, source) {
         if (ts.isObjectLiteralExpression(body)) bodies.push(body)
         else if (ts.isBlock(body)) {
           const findReturns = (n) => {
-            if (ts.isReturnStatement(n) && n.expression) bodies.push(unwrap(n.expression))
-            else n.forEachChild(findReturns)
+            // Direct returns only: never descend into nested functions,
+            // whose returns are not the map callback's output.
+            if (ts.isFunctionDeclaration(n) || ts.isFunctionExpression(n) || ts.isArrowFunction(n)) return
+            if (ts.isReturnStatement(n) && n.expression) { bodies.push(unwrap(n.expression)); return }
+            n.forEachChild(findReturns)
           }
           findReturns(body)
         }
@@ -287,10 +298,10 @@ function selftest() {
   const sf = parseSource(linksSrc, 'route.ts')
   assert.deepEqual(storyPathsFromArray(findArrayLiteral(sf, 'SIMPLIFIED_LINKS'), 't').slugs, ['a-story', 'b-story']); n++
   assert.deepEqual(storyPathsFromArray(findArrayLiteral(sf, 'TRADITIONAL_LINKS'), 't').slugs, ['a-story']); n++
-  // Computed story path fails closed; computed non-story path is ignored.
+  // I-75: any computed plain-object path fails closed.
   const computed = storyPathsFromArray(findArrayLiteral(parseSource(
     'const A = [{ path: `/stories/${x}` }, { path: `/words/${y}` }]', 't.ts'), 'A'), 't')
-  assert.equal(computed.errors.length, 1); n++
+  assert.equal(computed.errors.length, 2); n++
 
   // Counts read per-language literal position; a comment cannot fake them.
   const counts = topicCounts(parseSource(
@@ -337,6 +348,21 @@ function selftest() {
     'const pages = [{ path: "/stories/fake" }]; function sitemap() { const pages = [{ path: "/stories/a-story" }]; return pages }', 't.ts'),
     'pages', { inFunction: 'sitemap' })
   assert.deepEqual(storyPathsFromArray(fnScoped, 't').slugs, ['a-story']); n++
+
+
+  // I-75: nested arrow cannot impersonate sitemap pages; helper return
+  // cannot impersonate map output; constant path cannot hide a link.
+  const nestedArrow = findArrayLiteral(parseSource(
+    'function sitemap() { const f = () => { const pages = [{ path: "/stories/fake" }]; return pages }; return f }', 't.ts'),
+    'pages', { inFunction: 'sitemap' })
+  assert.ok(nestedArrow.error); n++
+  const helperReturn = storyPathsFromArray(findArrayLiteral(parseSource(
+    "const A = [...X.map((x) => { function helper() { return { path: '/stories/fake-story' } } return { path: '/letters/a' } })]", 't.ts'), 'A'), 't')
+  assert.deepEqual(helperReturn.slugs, []); n++
+  assert.deepEqual(helperReturn.errors, []); n++
+  const constPath = storyPathsFromArray(findArrayLiteral(parseSource(
+    'const A = [{ path: OLD_STORY_PATH }]', 't.ts'), 'A'), 't')
+  assert.equal(constPath.errors.length, 1); n++
 
   console.log(`story-consistency-check selftest: ${n}/${n} passed`)
 }
