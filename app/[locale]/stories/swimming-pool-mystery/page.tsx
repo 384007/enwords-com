@@ -201,6 +201,7 @@ function guideContent(): GuideContent {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/stories/bakery-cake-mystery', label: '面包房里，草莓蛋糕不见了，柜台边的小印子是谁的？' },
       { path: '/stories/library-letter-mystery', label: '图书馆里，书架边少了一封信，窗边的小印子是谁的？' },
       { path: '/stories/park-picnic-mystery', label: '公园草地上，野餐垫上少了一样东西，长椅边的小印子是谁的？' },
       { path: '/stories/kindergarten-classroom-mystery', label: '放学后的幼儿园，教室里少了一样东西，窗边的小印子是谁的？' },
