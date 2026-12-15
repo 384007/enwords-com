@@ -36,3 +36,7 @@
 - 彰化县人师教育协会：https://twrses.org/resources/ 实读，资源按阅读/基础（自然发音）/听说/生活四类、全部免费、收录外部免费资源（适配方向成立）；基础页 https://twrses.org/resources/basics/ 仅见分类说明、无日期；官网首页 https://twrses.org/ 实读：非营利、免费教材/影片/外师课，公开邮箱 luke@mycultureconnect.org 出现在捐款收据语境，全站实读页面均未见近半年更新日期。结论：适配方向成立但近半年更新证据仍缺、是否接受外部资源推荐未确认，维持待核实、不联系、不发送。
 - 台湾新候选搜寻（2026-12-15）：翻转教育「2024編輯嚴選：高國中小英語學習免費資源50+」资源清单最后更新逾 700 天，不满足近半年更新门槛，不入池；其余结果为商业教材/竞品（寰宇家庭、Lingokids 台灣）与政府/机构站，本轮无新合格候选，不凑数。
 - 六社媒只读核查：Pinterest https://www.pinterest.com/abclearningkids/ 文本抓取 403、X https://x.com/bitetf/ 域名策略拦截，本轮文本路线零覆盖，待浏览器只读核查；未改任何简介。
+
+## I-37 实读核实（2026-12-15 12:50 CST，未发送）
+- 新候选入池待核实：埃森美語 American English（新北板橋立案補習班）https://americanenglish.com.tw/icrt/ 实读：36 本免費分級讀本（Chris and Cora，教育部 1200 字表、朗讀跟讀、免註冊無廣告）+ 寒假閱讀挑戰，頁面近期更新（搜尋索引標示約 9 天前更新）；頁尾僅見電話 0928-067-772 與地址，未見公開 email（不猜）。狀態：商業補習班主體、無 email，聯繫路線與是否收錄外部資源待核實，補齊前不聯繫、不發送。
+- 六社媒只读核查（浏览器实读）：Pinterest https://www.pinterest.com/abclearningkids/ 简介「ABC Learning | Learn English for Kids | ABC phonics」、主页链接 enwords.com，指向成立；X https://x.com/bitetf/ 三次 403 读不到，零覆盖不作结论。未改任何简介。

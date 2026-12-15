@@ -38,3 +38,6 @@ next-env.d.ts
 
 # real GSC weekly reports (real search metrics, never commit to public repo)
 /seo-ops/reports/gsc-weekly-*.md
+
+# live-probe JSON archives stay local (CSV history is the record)
+seo-ops/data/probe-runs/*.json
