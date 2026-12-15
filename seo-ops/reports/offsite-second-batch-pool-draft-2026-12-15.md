@@ -42,3 +42,8 @@
 - 六社媒只读核查（浏览器实读）：Pinterest https://www.pinterest.com/abclearningkids/ 简介「ABC Learning | Learn English for Kids | ABC phonics」、主页链接 enwords.com，指向成立；X https://x.com/bitetf/ 三次 403 读不到，零覆盖不作结论。未改任何简介。
 - I-38 埃森美語官网 https://americanenglish.com.tw/ 实读：联系方式仅 LINE 官方帳號与电话 0928-067-772，未见公开 email、投稿或合作入口；维持待核实，不联系、不发送。
 - I-39 台湾教师/亲子候选转筛（2026-12-15 搜寻实读）：Lingokids 台灣（先鋒教育）、寰宇家庭、Twinkl Taiwan 均为商业教材竞品，不入池；无新合格候选，不凑数、不联系。
+
+## I-40 入池标准统一（2026-12-15，采 Claude 第二十七轮 P2）
+统一标准：①繁体/华语家长或教师受众；②近半年更新证据；③官网公开联系方式或投稿/合作入口；④会收录/推荐外部免费资源（资源页/清单/推荐文形态）；⑤非本站同类产品竞品（卖同类儿童英语产品/教材者排除）。
+重判：埃森美語为補習班但自营免费讀本资源页、非卖同类线上产品，暂留待核实（缺③④证据，补齐前不联系）；Lingokids 台灣/寰宇家庭/Twinkl 卖同类产品/教材，按⑤排除；Jungle Lion 同埃森逻辑暂留（缺③）；人师协会④成立、②③待确认。第一批外联（Babblies/Kidsbooksholic）未发前不新增候选。
+- 六社媒只读核查汇总（2026-12-15 浏览器实读）：YouTube @dytsui-b9i 与 Pinterest abclearningkids 简介链接指向 enwords.com；Instagram suitsui72、TikTok @bitcoinlion 简介无 enwords.com 链接（IG 链接需主人在手机 App 加，TikTok 无链接字段）；X @bitetf 403、Facebook fang.tsui.165 报错页，均读不到记零覆盖不作结论。未改任何简介。
