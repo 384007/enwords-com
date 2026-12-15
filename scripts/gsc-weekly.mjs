@@ -436,8 +436,8 @@ function summarizeSet(queryFiles, pageFiles) {
   }
 }
 
-function formatDelta(curr, prev, suffix = '') {
-  if (prev === null || prev === undefined) return '无上周数据'
+function formatDelta(curr, prev, suffix = '', prevLabel = '上周') {
+  if (prev === null || prev === undefined) return `无${prevLabel}数据`
   const diff = curr - prev
   const sign = diff > 0 ? '+' : ''
   if (prev === 0) return `${sign}${diff}${suffix}`
@@ -517,11 +517,14 @@ function keywordCoverage(mapRows, queryRows, pageRows) {
 }
 
 function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, coverage, noRealData, periods }) {
+  const isWeek = !periods || periods.curr.days === 7
+  const curLabel = isWeek ? '本周' : '本期'
+  const prevLabel = isWeek ? '上周' : '上期'
   const sourceFiles = [
     ...currentQueries.map((f) => f.fileName),
     ...currentPages.map((f) => f.fileName),
-    ...prevQueries.map((f) => `${f.fileName} (上周)`),
-    ...prevPages.map((f) => `${f.fileName} (上周)`),
+    ...prevQueries.map((f) => `${f.fileName} (${prevLabel})`),
+    ...prevPages.map((f) => `${f.fileName} (${prevLabel})`),
   ]
 
   const banner = noRealData
@@ -530,9 +533,6 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
       ? '> **⚠️ 测试声明：本报告基于明确标注假数据的测试 CSV 生成，仅用于验证 `scripts/gsc-weekly.mjs` 逻辑与格式，非真实 GSC 线上数据。**\n\n'
       : ''
 
-  const isWeek = !periods || periods.curr.days === 7
-  const curLabel = isWeek ? '本周' : '本期'
-  const prevLabel = isWeek ? '上周' : '上期'
   const lines = [
     `# EnWords GSC ${isWeek ? '周报' : '周期报告'}（${date}）`,
     '',
@@ -544,13 +544,13 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
     '',
     `| 指标 | ${curLabel} | ${prevLabel} | 较${prevLabel}变化 |`,
     '| :--- | ---: | ---: | :--- |',
-    `| 总点击次数（Clicks） | ${curr.totalClicks} | ${prev ? prev.totalClicks : 'N/A'} | ${formatDelta(curr.totalClicks, prev?.totalClicks)} |`,
-    `| 总展示次数（Impressions） | ${curr.totalImpressions} | ${prev ? prev.totalImpressions : 'N/A'} | ${formatDelta(curr.totalImpressions, prev?.totalImpressions)} |`,
-    `| 综合点击率（CTR） | ${(curr.ctr * 100).toFixed(2)}% | ${prev ? `${(prev.ctr * 100).toFixed(2)}%` : 'N/A'} | ${prev ? `${((curr.ctr - prev.ctr) * 100 >= 0 ? '+' : '')}${((curr.ctr - prev.ctr) * 100).toFixed(2)} pp` : '无上周数据'} |`,
-    `| 品牌词 \`enwords\` 展示 | ${curr.brandImpressions} | ${prev ? prev.brandImpressions : 'N/A'} | ${formatDelta(curr.brandImpressions, prev?.brandImpressions)} |`,
-    `| 品牌词 \`enwords\` 点击 | ${curr.brandClicks} | ${prev ? prev.brandClicks : 'N/A'} | ${formatDelta(curr.brandClicks, prev?.brandClicks)} |`,
-    `| 排名 ≤ 10 查询数 | ${curr.posLe10} | ${prev ? prev.posLe10 : 'N/A'} | ${formatDelta(curr.posLe10, prev?.posLe10)} |`,
-    `| 排名 ≤ 20 查询数 | ${curr.posLe20} | ${prev ? prev.posLe20 : 'N/A'} | ${formatDelta(curr.posLe20, prev?.posLe20)} |`,
+    `| 总点击次数（Clicks） | ${curr.totalClicks} | ${prev ? prev.totalClicks : 'N/A'} | ${formatDelta(curr.totalClicks, prev?.totalClicks, '', prevLabel)} |`,
+    `| 总展示次数（Impressions） | ${curr.totalImpressions} | ${prev ? prev.totalImpressions : 'N/A'} | ${formatDelta(curr.totalImpressions, prev?.totalImpressions, '', prevLabel)} |`,
+    `| 综合点击率（CTR） | ${(curr.ctr * 100).toFixed(2)}% | ${prev ? `${(prev.ctr * 100).toFixed(2)}%` : 'N/A'} | ${prev ? `${((curr.ctr - prev.ctr) * 100 >= 0 ? '+' : '')}${((curr.ctr - prev.ctr) * 100).toFixed(2)} pp` : `无${prevLabel}数据`} |`,
+    `| 品牌词 \`enwords\` 展示 | ${curr.brandImpressions} | ${prev ? prev.brandImpressions : 'N/A'} | ${formatDelta(curr.brandImpressions, prev?.brandImpressions, '', prevLabel)} |`,
+    `| 品牌词 \`enwords\` 点击 | ${curr.brandClicks} | ${prev ? prev.brandClicks : 'N/A'} | ${formatDelta(curr.brandClicks, prev?.brandClicks, '', prevLabel)} |`,
+    `| 排名 ≤ 10 查询数 | ${curr.posLe10} | ${prev ? prev.posLe10 : 'N/A'} | ${formatDelta(curr.posLe10, prev?.posLe10, '', prevLabel)} |`,
+    `| 排名 ≤ 20 查询数 | ${curr.posLe20} | ${prev ? prev.posLe20 : 'N/A'} | ${formatDelta(curr.posLe20, prev?.posLe20, '', prevLabel)} |`,
     '',
     '## 二、展示前 20 网页（Top 20 Pages by Impressions）',
     '',
@@ -871,7 +871,7 @@ function runSelftest() {
     const res28 = runCli(['--dir', prevDir11, '--out', out28, '--curr-period', '2026-11-17:2026-12-14', '--prev-period', '2026-10-20:2026-11-16'])
     assert.equal(res28.status, 0, `28d periods must pass: ${res28.stderr}`)
     const md28 = fs.readFileSync(out28, 'utf8')
-    assert.ok(md28.includes('本期 2026-11-17') && !md28.includes('本周'), '28d report must use本期/上期 wording')
+    assert.ok(md28.includes('本期 2026-11-17') && md28.includes('上期') && !md28.includes('本周') && !md28.includes('上周'), '28d report must use本期/上期 wording with no week wording left')
     console.log('  [PASS] missing CTR/Position fail closed; WoW period+dimension validation')
 
     console.log('gsc-weekly --selftest: ALL PASSED (13/13)')

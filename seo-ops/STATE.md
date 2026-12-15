@@ -1,6 +1,7 @@
 # EnWords GEO/SEO 运营状态快照（STATE）
 
-"> I-29（2026-12-15 · 第十六轮审查 6cb0d34，Gemini 转观察+站外、ChatGPT 2 P1+2 P2；Claude 13:00/Grok 零覆盖，ChatGPT Context full 下轮新开；agy 周额度耗尽工人补完，待审查）。
+"> I-30（2026-12-15 · 第十七轮审查 f24c545，Gemini 真读快照 0 缺陷转观察+站外、ChatGPT 真读 384007 仓 1 个 P2、Claude 额度 13:00 零覆盖〔审查包留原对话待 Retry〕、Grok 再编造 /zh/main-war-page 弃用；agy 周额度 429〔120h48m 重置〕工人补完，待审查）：gsc 非 7 天周期残留「上周」全随 prevLabel 动态化（formatDelta/sourceFiles/CTR），28 天 selftest 断言无本周/上周；live-probe strict 154 请求 5xx=0 HIT 140/140，锚点 c62bc6f 累计 462/5000、12-22 首审。纯脚本/台账，未部署、未发外联；真实 GSC CSV/AI 引用/YouTube 播放列表转测量优先待做。
+> I-29（2026-12-15 · 第十六轮审查 6cb0d34，Gemini 转观察+站外、ChatGPT 2 P1+2 P2；Claude 13:00/Grok 零覆盖，ChatGPT Context full 下轮新开；agy 周额度耗尽工人补完，**已提交已推送 f24c545**）。
 > I-28（2026-12-15 · 第十五轮审查 203e45d，Gemini+ChatGPT 真读、Claude 额度 13:00/Grok 被拦零覆盖；agy 周额度耗尽工人补完，待审查）：observation 空记录 fail-closed、gsc 维度/连续周期、ops:check、Kidsbooksholic 证据收紧、I-27 正式台账行。纯脚本/草稿/台账，不部署、不发外联。
 > I-27（2026-12-15 · 第十四轮审查 a8c8dba，Gemini+ChatGPT 真读、Claude 额度 13:00 零覆盖、Grok 被拦零覆盖；HEAD 已前进词图 `f66c83a`；agy 周额度耗尽工人补完，待审查）：observation-clock 严格引号同步、gsc-weekly 缺 CTR/Position 列 fail-closed + WoW 周期校验、Kidsbooksholic 草稿改「讀了節目簡介」+IG 版、台账校正 I-23/I-25/I-26 已 push。纯脚本/草稿/台账，不部署、不发外联。
 > 待工人审查部署记录（`2026-12-15`）：
