@@ -201,6 +201,7 @@ function guideContent(): GuideContent {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/stories/vegetable-garden-mystery', label: '菜园里，菜地边少了一样东西，泥土上的小印子是谁的？' },
       { path: '/stories/aquarium-bucket-mystery', label: '海洋馆里，大鱼缸边少了一样东西，玻璃上的小印子是谁的？' },
       { path: '/stories/bakery-cake-mystery', label: '面包房里，草莓蛋糕不见了，柜台边的小印子是谁的？' },
       { path: '/stories/morning-market-footprints-mystery', label: '清晨菜市场，摊位上少了一样东西，湿脚印是谁的？' },

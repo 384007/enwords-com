@@ -170,6 +170,7 @@ const nextConfig = {
       { source: '/stories/bakery-cake-mystery', destination: '/zh/stories/bakery-cake-mystery', permanent: true },
       { source: '/stories/aquarium-bucket-mystery', destination: '/zh/stories/aquarium-bucket-mystery', permanent: true },
       { source: '/stories/orchard-basket-mystery', destination: '/zh/stories/orchard-basket-mystery', permanent: true },
+      { source: '/stories/vegetable-garden-mystery', destination: '/zh/stories/vegetable-garden-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
