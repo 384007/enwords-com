@@ -588,6 +588,9 @@ function runSelftest() {
     { ...goodAction, target_load_errors: '2' },
     { ...goodAction, zero_requests_error: '1' },
     { ...goodAction, prerendered_hit: '139' },
+    { ...goodAction, prerendered_requests: '0', prerendered_hit: '0' },
+    { ...goodAction, prerendered_requests: '200', prerendered_hit: '200' },
+    { ...goodAction, prerendered_requests: '140.5' },
   ]) {
     assert.equal(actionsRowsToHistory([bad])[0].disqualified, 'true', 'unqualified Actions row must not count')
   }
@@ -692,13 +695,19 @@ export function actionsRowsToHistory(rows) {
     }
     seen.set(key, fingerprint)
     const total = Number(a.total_requests)
+    const prerendered = Number(a.prerendered_requests)
+    const hit = Number(a.prerendered_hit)
+    const nonHit = Number(a.prerendered_non_hit)
     const qualified =
       a.workflow_conclusion === 'success' &&
       a.strict_exit_code === '0' &&
       a.target_load_errors === '0' &&
       a.zero_requests_error === '0' &&
       Number.isInteger(total) && total > 0 &&
-      Number(a.prerendered_hit) + Number(a.prerendered_non_hit) === Number(a.prerendered_requests)
+      Number.isInteger(prerendered) && prerendered > 0 && prerendered <= total &&
+      Number.isInteger(hit) && hit >= 0 &&
+      Number.isInteger(nonHit) && nonHit === 0 &&
+      hit + nonHit === prerendered
     out.push({ ...a, disqualified: qualified ? 'false' : 'true' })
   }
   return out

@@ -1,2 +1,2 @@
-run_id,run_attempt,head_sha,timestamp,event,workflow_conclusion,strict_exit_code,target_load_errors,zero_requests_error,total_requests,prerendered_requests,prerendered_hit,count_5xx,network_errors,status_failures,canon_issues,prerendered_non_hit,source
-49469892644,1,e4665ed389d288dffc45c0ab7791d804ee0acb9b,2026-12-15T05:18:11Z,workflow_dispatch,success,0,0,0,154,140,140,0,0,0,0,0,artifact live-probe-49469892644-1
+run_id,run_attempt,head_sha,timestamp,run_created_at,event,workflow_conclusion,strict_exit_code,target_load_errors,zero_requests_error,total_requests,prerendered_requests,prerendered_hit,count_5xx,network_errors,status_failures,canon_issues,prerendered_non_hit,source
+49469892644,1,e4665ed389d288dffc45c0ab7791d804ee0acb9b,2026-12-15T05:18:26.489Z,2026-12-15T05:18:11Z,workflow_dispatch,success,0,0,0,154,140,140,0,0,0,0,0,artifact live-probe-49469892644-1
