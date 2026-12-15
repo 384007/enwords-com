@@ -184,6 +184,7 @@ const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
   { label: '游泳池边，蓝色游泳圈不见了，瓷砖上的湿印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/swimming-pool-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 pool、splash、bubble、kick、water、blue。' },
   { label: '面包房里，草莓蛋糕不见了，柜台边的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/bakery-cake-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 bake、donut、pie、icing、strawberry、cake。' },
   { label: '海洋馆里，大鱼缸边少了一样东西，玻璃上的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/aquarium-bucket-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 koi、eel、clam、urchin、tuna、orca。' },
+  { label: '果园里，果树下少了一样东西，泥地上的小印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/orchard-basket-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 peach、lime、fig、orange、apricot、quince。' },
 ]
 
 const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((item) => ({

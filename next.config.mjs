@@ -169,6 +169,7 @@ const nextConfig = {
       { source: '/stories/swimming-pool-mystery', destination: '/zh/stories/swimming-pool-mystery', permanent: true },
       { source: '/stories/bakery-cake-mystery', destination: '/zh/stories/bakery-cake-mystery', permanent: true },
       { source: '/stories/aquarium-bucket-mystery', destination: '/zh/stories/aquarium-bucket-mystery', permanent: true },
+      { source: '/stories/orchard-basket-mystery', destination: '/zh/stories/orchard-basket-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
