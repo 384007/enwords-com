@@ -36,6 +36,7 @@ import { ROOT } from './lib/sitemap-utils.mjs'
 
 const DEFAULT_DEPLOYS_CSV = path.join(ROOT, 'seo-ops', 'data', 'deploys.csv')
 const DEFAULT_HISTORY_CSV = path.join(ROOT, 'seo-ops', 'data', 'probe-history.csv')
+const DEFAULT_ACTIONS_CSV = path.join(ROOT, 'seo-ops', 'data', 'actions-probe-runs.csv')
 const TARGET_DAYS = 7
 const TARGET_PROBES = 5000 // reference volume only, not an exit gate (AUDIT-12-22)
 const TARGET_WINDOWS = 14
@@ -365,11 +366,15 @@ export function computeObservationStatus(deploys, history, nowIso) {
   // Independent clean windows: clean runs spaced >=4h apart (clustered runs
   // merge into one window); exit needs >=14 windows with >=2 on >=7 UTC days.
   const cleanWindows = []
+  let lastClusterProbeMs = null
   for (const r of windowProbes) {
-    if (!r.clean) { cleanWindows.length = 0; continue }
-    if (cleanWindows.length === 0 || r.ms - cleanWindows[cleanWindows.length - 1] >= WINDOW_MIN_GAP_MS) {
+    if (!r.clean) { cleanWindows.length = 0; lastClusterProbeMs = null; continue }
+    // Gap is measured from the LAST probe of the current cluster, not the
+    // window start: 00:00 + 03:59 + 04:01 is one cluster, not two windows.
+    if (lastClusterProbeMs === null || r.ms - lastClusterProbeMs >= WINDOW_MIN_GAP_MS) {
       cleanWindows.push(r.ms)
     }
+    lastClusterProbeMs = r.ms
   }
   const windowsPerDay = {}
   for (const ms of cleanWindows) {
@@ -377,6 +382,17 @@ export function computeObservationStatus(deploys, history, nowIso) {
     windowsPerDay[day] = (windowsPerDay[day] ?? 0) + 1
   }
   const daysWithTwoWindows = Object.values(windowsPerDay).filter((n) => n >= 2).length
+  // Longest run of CONSECUTIVE UTC days each with >=2 windows.
+  const qualifyingDays = Object.keys(windowsPerDay).filter((d) => windowsPerDay[d] >= 2).sort()
+  let maxConsecutiveQualifyingDays = 0
+  let run = 0
+  let prevDayMs = null
+  for (const day of qualifyingDays) {
+    const dayMs = Date.parse(`${day}T00:00:00Z`)
+    run = prevDayMs !== null && dayMs - prevDayMs === 86_400_000 ? run + 1 : 1
+    maxConsecutiveQualifyingDays = Math.max(maxConsecutiveQualifyingDays, run)
+    prevDayMs = dayMs
+  }
   const exitBlockers = []
   if (!latestAnchor) exitBlockers.push('no-anchor-deploy')
   if (pendingResets.length > 0) exitBlockers.push(`pending-resets=${pendingResets.length}`)
@@ -384,8 +400,8 @@ export function computeObservationStatus(deploys, history, nowIso) {
   if (cleanWindows.length < TARGET_WINDOWS) {
     exitBlockers.push(`clean-windows=${cleanWindows.length}<${TARGET_WINDOWS}`)
   }
-  if (daysWithTwoWindows < TARGET_DAYS) {
-    exitBlockers.push(`days-with-2-windows=${daysWithTwoWindows}<${TARGET_DAYS}`)
+  if (maxConsecutiveQualifyingDays < TARGET_DAYS) {
+    exitBlockers.push(`consecutive-days-2-windows=${maxConsecutiveQualifyingDays}<${TARGET_DAYS}`)
   }
   const exitCriteriaMet = exitBlockers.length === 0
 
@@ -405,6 +421,7 @@ export function computeObservationStatus(deploys, history, nowIso) {
     probesRemaining,
     cleanWindows: cleanWindows.length,
     daysWithTwoWindows,
+    maxConsecutiveQualifyingDays,
     exitCriteriaMet,
     exitBlockers,
   }
@@ -528,6 +545,21 @@ function runSelftest() {
   )
   assert.equal(clustered.cleanWindows, 1, 'minute-clustered runs merge into one window')
   assert.equal(clustered.exitCriteriaMet, false, 'clustered probes must not meet exit criteria')
+  const boundary = computeObservationStatus(
+    anchorDeploy,
+    [histRow('2026-12-02T00:00:00Z', 154), histRow('2026-12-02T03:59:00Z', 154), histRow('2026-12-02T04:01:00Z', 154)],
+    '2026-12-09T00:00:00Z',
+  )
+  assert.equal(boundary.cleanWindows, 1, 'gap from last cluster probe: 00:00/03:59/04:01 is one window')
+  const nonConsecutive = []
+  for (const d of [1, 2, 3, 5, 6, 7, 8]) {
+    nonConsecutive.push(histRow(`2026-12-0${d}T01:00:00Z`, 154))
+    nonConsecutive.push(histRow(`2026-12-0${d}T07:00:00Z`, 154))
+  }
+  const gapDays = computeObservationStatus(anchorDeploy, nonConsecutive, '2026-12-10T00:00:00Z')
+  assert.equal(gapDays.cleanWindows, 14)
+  assert.equal(gapDays.maxConsecutiveQualifyingDays, 4, 'broken day breaks consecutive run')
+  assert.equal(gapDays.exitCriteriaMet, false, 'non-consecutive qualifying days must not pass')
   for (const col of HISTORY_ERROR_COLUMNS) {
     const dirty = computeObservationStatus(
       anchorDeploy,
@@ -650,6 +682,16 @@ function main() {
   try {
     const deploys = parseCsv(opts.deploysCsv, DEPLOY_REQUIRED_COLUMNS)
     const history = parseCsv(opts.historyCsv, HISTORY_REQUIRED_COLUMNS)
+    // Merge GitHub Actions probe evidence (deduped by run_id+run_attempt).
+    if (fs.existsSync(DEFAULT_ACTIONS_CSV)) {
+      const seen = new Set()
+      for (const a of parseCsv(DEFAULT_ACTIONS_CSV, ['run_id', 'run_attempt', 'timestamp', 'total_requests'])) {
+        const key = `${a.run_id}#${a.run_attempt}`
+        if (seen.has(key)) continue
+        seen.add(key)
+        history.push(a)
+      }
+    }
     st = computeObservationStatus(deploys, history, opts.nowIso)
   } catch (err) {
     console.error(`observation-clock ERROR (invalid ledger data, refusing to report a pass): ${err.message}`)
