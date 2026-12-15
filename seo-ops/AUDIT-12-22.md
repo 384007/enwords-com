@@ -4,8 +4,8 @@
 
 ## 首审判定材料（缺一不下结论）
 - [ ] live-probe 独立窗口：窗口定义=与上一窗口间隔 ≥4 小时（UTC 记录），完整 7 天每天 ≥2 窗口、合计 ≥14 窗口，每窗口 strict 5xx=0。累计 5000 为参考量不是硬条件（14 窗口×154=2156，硬凑 5000 必然聚集，与独立窗口矛盾，故删除硬条件，采 Claude/ChatGPT 第二十八轮意见）。2026-12-15 04:42–04:58 UTC 四次聚集（616 请求）合并只算 1 个窗口，累计数照记、窗口数打折。GitHub Actions 每 6 小时定时探针（.github/workflows/live-probe.yml，独立出口）自首次成功运行起提供间隔窗口，artifact 为据；手动触发不自动算窗口，须与上一窗口间隔≥4h 才计。
-- [ ] 锚点/部署栏：c62bc6f 为 I-22 脚本/门禁提交（非站点部署）；观察锚点为其后最近一次改变构建产物的部署（cba71c9 三语指南部署，Worker 版本号/部署时刻待补，缺失如实记）。provisional-pass 观察期 2026-12-15 起，12-22 首审。
-- [ ] 分视角基线：本机（日本出口）与 GitHub Actions（美国冷 VM）探针数据分开统计不混比；>3s 条件概率（first-on-pop 中占比）与分母同报。GSC 平均响应时间纳入首审材料（待主人提供）。
+- [ ] 锚点/部署栏（I-43 修正，ChatGPT 核 deploys.csv）：cba71c9 2026-12-15T01:23Z 部署（版本 unknown）；c62bc6f 2026-12-15T02:09:43Z 部署（Worker bcc2216c-3b99-448d-adfb-2f8257782dd6，resets_clock=true，含 app/lib/deploy.sh 变更）为更晚部署，即正式观察锚点；满 7 天为 2026-12-22T02:09:43Z。observation-clock 程序同选 c62bc6f，三口径已统一。
+- [ ] 分视角基线：本机（日本出口）与 GitHub Actions（美国冷 VM）探针数据分开统计不混比；>3s 条件概率（first-on-pop 中占比）与分母同报。GSC 平均响应时间纳入首审材料（待主人提供）。Actions 基线（run 49469892644 artifact 实数）：154 请求、5xx/网络/status/canon 全 0、HIT 140/140、单 POP IAD、>3s 为 0/154；手动运行距聚集窗口约 20 分钟不算正式窗口，06:17Z 定时亦不足 4h，12:17Z 起才可能计入。
 - [ ] 每窗口 strict 结果：5xx=0、预渲染 HIT、canonical/status 全过；失败窗口保留原始记录不删
 - [ ] Cloudflare Workers Metrics（请求量/错误率/CPU）同期截图或导出——待主人提供或授权读取
 - [ ] GSC 覆盖/5xx 报告同期导出——待主人提供真实 CSV（不用 synthetic 替代）

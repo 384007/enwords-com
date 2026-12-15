@@ -37,7 +37,9 @@ import { ROOT } from './lib/sitemap-utils.mjs'
 const DEFAULT_DEPLOYS_CSV = path.join(ROOT, 'seo-ops', 'data', 'deploys.csv')
 const DEFAULT_HISTORY_CSV = path.join(ROOT, 'seo-ops', 'data', 'probe-history.csv')
 const TARGET_DAYS = 7
-const TARGET_PROBES = 5000
+const TARGET_PROBES = 5000 // reference volume only, not an exit gate (AUDIT-12-22)
+const TARGET_WINDOWS = 14
+const WINDOW_MIN_GAP_MS = 4 * 3_600_000
 
 const RESET_PREFIXES = ['app/', 'components/', 'lib/', 'public/']
 const RESET_FILE_PATTERNS = [
@@ -360,12 +362,30 @@ export function computeObservationStatus(deploys, history, nowIso) {
   }
 
   const probesRemaining = Math.max(0, TARGET_PROBES - consecutiveCleanProbes)
+  // Independent clean windows: clean runs spaced >=4h apart (clustered runs
+  // merge into one window); exit needs >=14 windows with >=2 on >=7 UTC days.
+  const cleanWindows = []
+  for (const r of windowProbes) {
+    if (!r.clean) { cleanWindows.length = 0; continue }
+    if (cleanWindows.length === 0 || r.ms - cleanWindows[cleanWindows.length - 1] >= WINDOW_MIN_GAP_MS) {
+      cleanWindows.push(r.ms)
+    }
+  }
+  const windowsPerDay = {}
+  for (const ms of cleanWindows) {
+    const day = new Date(ms).toISOString().slice(0, 10)
+    windowsPerDay[day] = (windowsPerDay[day] ?? 0) + 1
+  }
+  const daysWithTwoWindows = Object.values(windowsPerDay).filter((n) => n >= 2).length
   const exitBlockers = []
   if (!latestAnchor) exitBlockers.push('no-anchor-deploy')
   if (pendingResets.length > 0) exitBlockers.push(`pending-resets=${pendingResets.length}`)
   if (daysElapsed < TARGET_DAYS) exitBlockers.push(`days=${daysElapsed.toFixed(2)}<${TARGET_DAYS}`)
-  if (consecutiveCleanProbes < TARGET_PROBES) {
-    exitBlockers.push(`clean-streak=${consecutiveCleanProbes}<${TARGET_PROBES}`)
+  if (cleanWindows.length < TARGET_WINDOWS) {
+    exitBlockers.push(`clean-windows=${cleanWindows.length}<${TARGET_WINDOWS}`)
+  }
+  if (daysWithTwoWindows < TARGET_DAYS) {
+    exitBlockers.push(`days-with-2-windows=${daysWithTwoWindows}<${TARGET_DAYS}`)
   }
   const exitCriteriaMet = exitBlockers.length === 0
 
@@ -383,6 +403,8 @@ export function computeObservationStatus(deploys, history, nowIso) {
     consecutiveCleanProbes,
     consecutiveZero5xxProbes: consecutiveCleanProbes, // legacy alias, now fully-clean semantics
     probesRemaining,
+    cleanWindows: cleanWindows.length,
+    daysWithTwoWindows,
     exitCriteriaMet,
     exitBlockers,
   }
@@ -491,12 +513,25 @@ function runSelftest() {
       resets_clock: 'true',
     },
   ]
-  const cleanExit = computeObservationStatus(anchorDeploy, [histRow('2026-12-02T00:00:00Z', 5000)], '2026-12-09T00:00:00Z')
-  assert.equal(cleanExit.exitCriteriaMet, true, 'fully clean 7d/5000 must meet exit criteria')
+  const cleanRows = []
+  for (let d = 1; d <= 7; d += 1) {
+    cleanRows.push(histRow(`2026-12-0${d}T01:00:00Z`, 154))
+    cleanRows.push(histRow(`2026-12-0${d}T07:00:00Z`, 154))
+  }
+  const cleanExit = computeObservationStatus(anchorDeploy, cleanRows, '2026-12-09T00:00:00Z')
+  assert.equal(cleanExit.cleanWindows, 14, 'spaced clean runs count as 14 windows')
+  assert.equal(cleanExit.exitCriteriaMet, true, 'fully clean 7d/14 windows must meet exit criteria')
+  const clustered = computeObservationStatus(
+    anchorDeploy,
+    [0, 1, 2, 3].map((i) => histRow(`2026-12-02T00:0${i}:00Z`, 154)),
+    '2026-12-09T00:00:00Z',
+  )
+  assert.equal(clustered.cleanWindows, 1, 'minute-clustered runs merge into one window')
+  assert.equal(clustered.exitCriteriaMet, false, 'clustered probes must not meet exit criteria')
   for (const col of HISTORY_ERROR_COLUMNS) {
     const dirty = computeObservationStatus(
       anchorDeploy,
-      [histRow('2026-12-02T00:00:00Z', 5000, { [col]: 1 })],
+      [histRow('2026-12-02T00:00:00Z', 154, { [col]: 1 })],
       '2026-12-09T00:00:00Z',
     )
     assert.equal(dirty.exitCriteriaMet, false, `${col}=1 must block exit criteria`)
@@ -642,10 +677,10 @@ function main() {
   }
 
   console.log(
-    `Probes since anchor (${st.probeRuns} runs): total=${st.totalProbes} | errors=${JSON.stringify(st.errorTotals)} | consecutive_fully_clean=${st.consecutiveCleanProbes} | remaining clean to 5000=${st.probesRemaining}`,
+    `Probes since anchor (${st.probeRuns} runs): total=${st.totalProbes} | errors=${JSON.stringify(st.errorTotals)} | consecutive_fully_clean=${st.consecutiveCleanProbes} | reference-volume remaining to 5000=${st.probesRemaining}`,
   )
   console.log(
-    `Permanent-fix exit criteria (7d + >=5000 consecutive fully-clean probes [5xx/network/status/canon/non-HIT all 0] + no pending reset): ${st.exitCriteriaMet ? 'MET' : `UNDER_OBSERVATION (blockers: ${st.exitBlockers.join(', ')})`}`,
+    `Permanent-fix exit criteria (7d + >=14 clean windows spaced >=4h, >=2/day on 7 UTC days, all error types 0 + no pending reset; 5000 = reference volume only): ${st.exitCriteriaMet ? 'MET' : `UNDER_OBSERVATION (blockers: ${st.exitBlockers.join(', ')})`}`,
   )
 }
 
