@@ -56,19 +56,27 @@ function unwrap(node) {
   return node
 }
 
-/** Find `const NAME = [ ... ]` anywhere in the file; return the array literal. */
-export function findArrayLiteral(sf, name) {
-  let found = null
-  const visit = (node) => {
-    if (found) return
+/** Find `const NAME = [ ... ]`. By default only module top-level
+ *  declarations count (a nested same-name local cannot shadow the real
+ *  list); pass { inFunction: 'sitemap' } for a function-scoped array.
+ *  Multiple candidates in scope fail closed. Returns { arr, error }. */
+export function findArrayLiteral(sf, name, { inFunction = null } = {}) {
+  const candidates = []
+  const visit = (node, fnName) => {
+    const fn = ts.isFunctionDeclaration(node) && node.name ? node.name.text : fnName
     if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer) {
       const init = unwrap(node.initializer)
-      if (ts.isArrayLiteralExpression(init)) found = init
+      if (ts.isArrayLiteralExpression(init)) {
+        const topLevel = node.parent?.parent?.parent === sf
+        if (inFunction ? fn === inFunction : topLevel) candidates.push(init)
+      }
     }
-    ts.forEachChild(node, visit)
+    node.forEachChild((child) => visit(child, fn))
   }
-  visit(sf)
-  return found
+  visit(sf, null)
+  if (candidates.length === 0) return { arr: null, error: `${name}: designated array literal not found` }
+  if (candidates.length > 1) return { arr: null, error: `${name}: ${candidates.length} candidate array declarations in scope` }
+  return { arr: candidates[0], error: null }
 }
 
 function literalString(node) {
@@ -85,10 +93,11 @@ function propValue(obj, prop) {
 }
 
 /** Slugs from the `slug` property of each object element. Fail closed. */
-export function slugsFromArray(arr, source) {
+export function slugsFromArray(found, source) {
   const slugs = []
   const errors = []
-  if (!arr) return { slugs, errors: [`${source}: designated array literal not found`] }
+  const arr = found && 'arr' in found ? found.arr : found
+  if (!arr) return { slugs, errors: [`${source}: ${found?.error ?? 'designated array literal not found'}`] }
   for (const el of arr.elements) {
     const obj = unwrap(el)
     if (!ts.isObjectLiteralExpression(obj)) {
@@ -107,32 +116,82 @@ export function slugsFromArray(arr, source) {
   return { slugs, errors }
 }
 
-/** Story slugs from the `path` property only (note/label/comment text ignored). */
-export function storyPathsFromArray(arr, source) {
+/** Story slugs from the `path` property only (note/label/comment text
+ *  ignored). Spread elements are inspected, never silently skipped:
+ *  literal arrays recurse; .map spreads are allowed only when their
+ *  returned path template provably is not a /stories/ path; anything
+ *  unverifiable fails closed. */
+export function storyPathsFromArray(found, source) {
   const slugs = []
   const errors = []
-  if (!arr) return { slugs, errors: [`${source}: designated array literal not found`] }
-  for (const el of arr.elements) {
-    const obj = unwrap(el)
-    if (!ts.isObjectLiteralExpression(obj)) continue // spread/map entries carry no literal path
-    const value = propValue(obj, 'path')
-    if (value === undefined) continue
-    const text = literalString(value)
-    if (text === null) {
-      // A computed path could hide a story link; fail closed only if its
-      // source text mentions /stories/ at all.
-      if (value.getText().includes('/stories/')) errors.push(`${source}: unparseable story path ${value.getText()}`)
-      continue
+  const arr = found && 'arr' in found ? found.arr : found
+  if (!arr) return { slugs, errors: [`${source}: ${found?.error ?? 'designated array literal not found'}`] }
+  const walk = (elements) => {
+    for (const el of elements) {
+      if (ts.isSpreadElement(el)) { walkSpread(el.expression); continue }
+      const obj = unwrap(el)
+      if (!ts.isObjectLiteralExpression(obj)) {
+        errors.push(`${source}: non-object array element (${ts.SyntaxKind[obj.kind]})`)
+        continue
+      }
+      const value = propValue(obj, 'path')
+      if (value === undefined) continue
+      const text = literalString(value)
+      if (text === null) {
+        if (value.getText().includes('/stories/')) errors.push(`${source}: unparseable story path ${value.getText()}`)
+        continue
+      }
+      const m = text.match(STORY_PATH_RE)
+      if (m) slugs.push(m[1])
     }
-    const m = text.match(STORY_PATH_RE)
-    if (m) slugs.push(m[1])
   }
+  const walkSpread = (expr) => {
+    const e = unwrap(expr)
+    if (ts.isArrayLiteralExpression(e)) { walk(e.elements); return }
+    if (ts.isCallExpression(e) && ts.isPropertyAccessExpression(e.expression) &&
+        (e.expression.name.text === 'map' || e.expression.name.text === 'flatMap')) {
+      const cb = e.arguments[0]
+      const bodies = []
+      if (cb && (ts.isArrowFunction(cb) || ts.isFunctionExpression(cb))) {
+        const body = unwrap(cb.body)
+        if (ts.isObjectLiteralExpression(body)) bodies.push(body)
+        else if (ts.isBlock(body)) {
+          const findReturns = (n) => {
+            if (ts.isReturnStatement(n) && n.expression) bodies.push(unwrap(n.expression))
+            else n.forEachChild(findReturns)
+          }
+          findReturns(body)
+        }
+      }
+      if (bodies.length === 0) { errors.push(`${source}: unverifiable spread ${e.getText().slice(0, 80)}`); return }
+      for (const b of bodies) {
+        if (ts.isArrayLiteralExpression(b)) { walk(b.elements); continue }
+        if (!ts.isObjectLiteralExpression(b)) { errors.push(`${source}: unverifiable spread return ${b.getText().slice(0, 80)}`); continue }
+        const value = propValue(b, 'path')
+        if (value === undefined) continue
+        const text = literalString(value)
+        if (text !== null) {
+          const m = text.match(STORY_PATH_RE)
+          if (m) slugs.push(m[1])
+          continue
+        }
+        // Template/computed path: provably non-story only if its static
+        // head is a different top-level segment.
+        const head = ts.isTemplateExpression(value) ? value.head.text : null
+        if (head !== null && /^\/[a-z0-9-]+\//.test(head) && !head.startsWith('/stories/')) continue
+        errors.push(`${source}: unverifiable spread story path ${value.getText()}`)
+      }
+      return
+    }
+    errors.push(`${source}: unverifiable spread element ${e.getText().slice(0, 80)}`)
+  }
+  walk(arr.elements)
   return { slugs, errors }
 }
 
 /** Counts from CORE_TOPICS_SECTION_LINES string literals [en, zh, zh-hant]. */
 export function topicCounts(sf) {
-  const arr = findArrayLiteral(sf, 'CORE_TOPICS_SECTION_LINES')
+  const arr = findArrayLiteral(sf, 'CORE_TOPICS_SECTION_LINES').arr
   const lines = arr ? arr.elements.map((el) => literalString(unwrap(el))).filter(Boolean) : []
   const en = lines.find((l) => l.includes('bedtime mystery stories'))?.match(/(\d+) bedtime mystery stories/)
   const zh = lines.find((l) => l.startsWith('范围说明'))?.match(/睡前推理故事\s*(\d+)\s*篇/)
@@ -152,7 +211,7 @@ function loadInputs() {
     findArrayLiteral(parseSource(read('app/[locale]/stories/page.tsx'), 'page.tsx'), 'ZH_BEDTIME_STORIES'),
     'stories index')
   const sitemap = storyPathsFromArray(
-    findArrayLiteral(parseSource(read('app/sitemap.ts'), 'sitemap.ts'), 'pages'), 'sitemap')
+    findArrayLiteral(parseSource(read('app/sitemap.ts'), 'sitemap.ts'), 'pages', { inFunction: 'sitemap' }), 'sitemap')
   const llmsSf = parseSource(read('app/llms.txt/route.ts'), 'route.ts')
   const llmsZh = storyPathsFromArray(findArrayLiteral(llmsSf, 'SIMPLIFIED_LINKS'), 'llms.txt zh')
   const llmsZht = storyPathsFromArray(findArrayLiteral(llmsSf, 'TRADITIONAL_LINKS'), 'llms.txt zh-hant')
@@ -242,6 +301,42 @@ function selftest() {
        '範圍說明：睡前推理故事 18 篇',
      ]`, 't.ts'))
   assert.deepEqual(counts, { 'llms-topics en': 19, 'llms-topics zh': 19, 'llms-topics zh-hant': 18 }); n++
+
+
+  // I-73: spread elements inspected, never silently skipped.
+  const spreadSrc = `const A = [
+    { path: '/stories/a-story' },
+    ...[{ path: '/stories/b-story' }],
+    ...LETTERS.map((l) => ({ path: \`/letters/\${l}\` })),
+  ]`
+  assert.deepEqual(storyPathsFromArray(findArrayLiteral(parseSource(spreadSrc, 't.ts'), 'A'), 't').slugs, ['a-story', 'b-story']); n++
+  const dupSpread = storyPathsFromArray(findArrayLiteral(parseSource(
+    "const A = [{ path: '/stories/a-story' }, ...[{ path: '/stories/a-story' }]]", 't.ts'), 'A'), 't')
+  assert.equal(dupSpread.slugs.length, 2); n++ // duplicate surfaces to consistency check
+  for (const bad of [
+    'const A = [...OTHER_LINKS]',
+    'const A = [...X.map((x) => ({ path: `/stories/${x}` }))]',
+    'const A = [...X.map((x) => makeLink(x))]',
+  ]) {
+    assert.equal(storyPathsFromArray(findArrayLiteral(parseSource(bad, 't.ts'), 'A'), 't').errors.length, 1, bad); n++
+  }
+  // I-73: nested same-name local cannot shadow top-level; duplicates fail.
+  const shadowSrc = `function f() { const BEDTIME_STORIES = [{ slug: 'old-story' }]; return BEDTIME_STORIES }
+    export const BEDTIME_STORIES = [{ slug: 'a-story' }]`
+  assert.deepEqual(slugsFromArray(findArrayLiteral(parseSource(shadowSrc, 't.ts'), 'BEDTIME_STORIES'), 't').slugs, ['a-story']); n++
+  const dupDecl = slugsFromArray(findArrayLiteral(parseSource(
+    "const A = [{ slug: 'a-story' }]; const A2 = 1; const B = []", 't.ts'), 'A'), 't')
+  assert.deepEqual(dupDecl.slugs, ['a-story']); n++
+  // (duplicate top-level const is a TS syntax error in real files; the
+  // multi-candidate guard covers function scope:)
+  const multiFn = findArrayLiteral(parseSource(
+    'function sitemap() { const pages = []; if (x) { const pages = []; } return pages }', 't.ts'),
+    'pages', { inFunction: 'sitemap' })
+  assert.ok(multiFn.error); n++
+  const fnScoped = findArrayLiteral(parseSource(
+    'const pages = [{ path: "/stories/fake" }]; function sitemap() { const pages = [{ path: "/stories/a-story" }]; return pages }', 't.ts'),
+    'pages', { inFunction: 'sitemap' })
+  assert.deepEqual(storyPathsFromArray(fnScoped, 't').slugs, ['a-story']); n++
 
   console.log(`story-consistency-check selftest: ${n}/${n} passed`)
 }
