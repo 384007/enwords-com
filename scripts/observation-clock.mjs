@@ -9,9 +9,19 @@
  *   - Remaining days (to 7d) and remaining probes (to 5000)
  *
  * Auto-reset rule (--check-commit <sha>):
- *   - Does NOT reset if only scripts/, seo-ops/, docs/, or package.json non-dependency scripts changed.
- *   - RESETS if app/, components/, lib/, public/, next.config.*, open-next.config.*, wrangler.*,
- *     pnpm-lock.yaml, or package.json dependencies/devDependencies/overrides changed.
+ *   - Does NOT reset if only scripts/ (except explicit build inputs below), seo-ops/, docs/,
+ *     or package.json non-dependency/non-build scripts changed.
+ *   - RESETS on any explicit BUILD_INPUTS entry: app/, components/, lib/, public/,
+ *     scripts/build-cms-videos.mjs (package.json prebuild), scripts/deploy.sh,
+ *     next.config.*, open-next.config.*, wrangler.*, tsconfig.json, postcss.config.*,
+ *     v0-cms.config.*, pnpm-lock.yaml, pnpm-workspace.yaml, or package.json
+ *     dependencies/devDependencies/peer/optional/overrides or scripts.prebuild/build.
+ *
+ * Strict CSV validation (I-23, no false pass): required columns must exist; required
+ * numeric cells must be non-empty non-negative integers; timestamps must parse.
+ * Missing column / empty / non-numeric / bad timestamp throws instead of defaulting 0.
+ * Exit criteria require a consecutive streak of fully clean probe runs: count_5xx,
+ * network_errors, status_failures, canon_issues AND prerendered_non_hit all 0.
  *
  * Usage:
  *   node scripts/observation-clock.mjs [--now <ISO>] [--check-commit <sha>] [--selftest] [--help]
@@ -29,7 +39,63 @@ const TARGET_DAYS = 7
 const TARGET_PROBES = 5000
 
 const RESET_PREFIXES = ['app/', 'components/', 'lib/', 'public/']
-const RESET_FILE_PATTERNS = [/^next\.config\./, /^open-next\.config\./, /^wrangler\./, /^pnpm-lock\.yaml$/]
+const RESET_FILE_PATTERNS = [
+  /^next\.config\./,
+  /^open-next\.config\./,
+  /^wrangler\./,
+  /^pnpm-lock\.yaml$/,
+  /^pnpm-workspace\.yaml$/,
+  /^tsconfig\.json$/,
+  /^postcss\.config\./,
+  /^v0-cms\.config\./,
+  /^middleware\./,
+  /^instrumentation\./,
+]
+// Explicit build-input files outside the reset prefixes (I-23).
+// scripts/build-cms-videos.mjs runs as package.json "prebuild" and generates
+// build-time data; scripts/deploy.sh controls populateCache + wrangler deploy.
+export const BUILD_INPUT_FILES = ['scripts/build-cms-videos.mjs', 'scripts/deploy.sh']
+
+export const DEPLOY_REQUIRED_COLUMNS = ['commit_sha', 'batch_id', 'status', 'deployed_at_utc', 'worker_version_id', 'resets_clock']
+export const HISTORY_REQUIRED_COLUMNS = [
+  'timestamp',
+  'total_requests',
+  'count_5xx',
+  'network_errors',
+  'status_failures',
+  'canon_issues',
+  'prerendered_non_hit',
+]
+const HISTORY_ERROR_COLUMNS = ['count_5xx', 'network_errors', 'status_failures', 'canon_issues', 'prerendered_non_hit']
+const HISTORY_OPTIONAL_NUMERIC_COLUMNS = [
+  'serial_rounds',
+  'concurrent_rounds',
+  'concurrency',
+  'prerendered_requests',
+  'prerendered_hit',
+  'first_observed_n',
+  'first_observed_ttfb_p50_ms',
+  'first_observed_body_p50_ms',
+  'first_observed_body_max_ms',
+  'sequential_warm_n',
+  'sequential_warm_ttfb_p50_ms',
+  'sequential_warm_body_p50_ms',
+  'sequential_warm_body_max_ms',
+  'concurrent_cold_n',
+  'concurrent_same_url_n',
+  'first_observed_body_p95_ms',
+  'sequential_warm_body_p95_ms',
+  'first_on_pop_n',
+  'first_on_pop_body_p95_ms',
+  'sequential_warm_on_pop_n',
+  'sequential_warm_on_pop_body_p95_ms',
+  'concurrent_first_on_pop_n',
+  'concurrent_same_url_on_pop_n',
+  'unknown_pop_n',
+  'body_transfer_p50_ms',
+  'body_transfer_p95_ms',
+  'body_p99_ms',
+]
 
 function printHelp() {
   console.log(`Usage: node scripts/observation-clock.mjs [options]
@@ -68,10 +134,10 @@ function parseArgs(argv) {
   return opts
 }
 
-function parseCsv(filePath) {
-  if (!fs.existsSync(filePath)) return []
+function parseCsv(filePath, requiredColumns = []) {
+  if (!fs.existsSync(filePath)) throw new Error(`CSV file missing: ${filePath}`)
   const raw = fs.readFileSync(filePath, 'utf8').trim()
-  if (!raw) return []
+  if (!raw) throw new Error(`CSV file empty (no header): ${filePath}`)
   const lines = []
   let cur = ''
   let inQuotes = false
@@ -120,15 +186,49 @@ function parseCsv(filePath) {
     return cells
   }
 
-  const headers = splitRow(lines[0])
-  return lines.slice(1).map((line) => {
+  const headers = splitRow(lines[0]).map((h) => h.trim())
+  const dupHeaders = headers.filter((h, i) => headers.indexOf(h) !== i)
+  if (dupHeaders.length > 0) throw new Error(`CSV duplicate column(s) in ${filePath}: ${[...new Set(dupHeaders)].join(', ')}`)
+  const missingCols = requiredColumns.filter((c) => !headers.includes(c))
+  if (missingCols.length > 0) throw new Error(`CSV missing required column(s) in ${filePath}: ${missingCols.join(', ')}`)
+  return lines.slice(1).map((line, rowIdx) => {
     const values = splitRow(line)
+    if (values.length !== headers.length) {
+      throw new Error(
+        `CSV row ${rowIdx + 2} in ${filePath} has ${values.length} cell(s), expected ${headers.length} (missing/extra column)`,
+      )
+    }
     const row = {}
     headers.forEach((h, idx) => {
-      row[h.trim()] = (values[idx] ?? '').trim()
+      row[h] = values[idx].trim()
     })
     return row
   })
+}
+
+function requireNonNegativeInt(row, col, ctx) {
+  if (!(col in row)) throw new Error(`${ctx}: missing required column "${col}"`)
+  const raw = String(row[col] ?? '').trim()
+  if (raw === '') throw new Error(`${ctx}: empty value for required numeric column "${col}" (refusing to default 0)`)
+  if (!/^\d+$/.test(raw)) throw new Error(`${ctx}: non-numeric value "${raw}" for column "${col}"`)
+  return Number(raw)
+}
+
+function optionalNonNegativeNumber(row, col, ctx) {
+  if (!(col in row)) return null
+  const raw = String(row[col] ?? '').trim()
+  if (raw === '') return null // legacy rows may lack optional latency stats
+  const n = Number(raw)
+  if (!Number.isFinite(n) || n < 0) throw new Error(`${ctx}: non-numeric value "${raw}" for optional column "${col}"`)
+  return n
+}
+
+function requireTimestamp(raw, ctx) {
+  const s = String(raw ?? '').trim()
+  if (s === '') throw new Error(`${ctx}: empty timestamp (refusing to guess)`)
+  const ms = Date.parse(s)
+  if (Number.isNaN(ms)) throw new Error(`${ctx}: unparseable timestamp "${s}"`)
+  return ms
 }
 
 export function packageDepsChanged(prevJsonStr, currJsonStr) {
@@ -139,6 +239,10 @@ export function packageDepsChanged(prevJsonStr, currJsonStr) {
     if (JSON.stringify(prev[f] ?? {}) !== JSON.stringify(curr[f] ?? {})) {
       return true
     }
+  }
+  // Build-entry scripts are build inputs too (prebuild generates build-time data).
+  for (const s of ['prebuild', 'build']) {
+    if ((prev.scripts?.[s] ?? null) !== (curr.scripts?.[s] ?? null)) return true
   }
   return false
 }
@@ -154,9 +258,16 @@ export function classifyChangedFiles(files, pkgPair = null) {
       triggers.push(file)
       continue
     }
-    if (file === 'package.json' && pkgPair) {
-      if (packageDepsChanged(pkgPair.prev, pkgPair.curr)) {
-        triggers.push('package.json(dependencies)')
+    if (BUILD_INPUT_FILES.includes(file)) {
+      triggers.push(file)
+      continue
+    }
+    if (file === 'package.json') {
+      if (!pkgPair) {
+        // Cannot prove deps/build scripts unchanged -> treat as build-changing.
+        triggers.push('package.json(unverified)')
+      } else if (packageDepsChanged(pkgPair.prev, pkgPair.curr)) {
+        triggers.push('package.json(dependencies/build-scripts)')
       }
     }
   }
@@ -199,10 +310,24 @@ export function computeObservationStatus(deploys, history, nowIso) {
   const nowMs = Date.parse(nowIso)
   if (Number.isNaN(nowMs)) throw new Error(`Invalid --now timestamp: ${nowIso}`)
 
+  // Strict deploy validation: no silent drops of malformed rows.
+  deploys.forEach((d, i) => {
+    const ctx = `deploys.csv row ${i + 2} (${d.commit_sha ?? '?'})`
+    for (const col of DEPLOY_REQUIRED_COLUMNS) {
+      if (!(col in d)) throw new Error(`${ctx}: missing required column "${col}"`)
+    }
+    if (!['true', 'false'].includes(String(d.resets_clock).trim())) {
+      throw new Error(`${ctx}: resets_clock must be true/false, got "${d.resets_clock}"`)
+    }
+    if (String(d.deployed_at_utc ?? '').trim() !== '') requireTimestamp(d.deployed_at_utc, ctx)
+    if (d.status === 'deployed' && d.resets_clock === 'true') {
+      requireTimestamp(d.deployed_at_utc, `${ctx} deployed clock-reset deploy`)
+    }
+  })
+
   const deployedResets = deploys
-    .filter((d) => d.status === 'deployed' && d.resets_clock === 'true' && d.deployed_at_utc)
+    .filter((d) => d.status === 'deployed' && d.resets_clock === 'true')
     .map((d) => ({ ...d, ms: Date.parse(d.deployed_at_utc) }))
-    .filter((d) => !Number.isNaN(d.ms))
     .sort((a, b) => a.ms - b.ms)
 
   const latestAnchor = deployedResets[deployedResets.length - 1] ?? null
@@ -213,31 +338,45 @@ export function computeObservationStatus(deploys, history, nowIso) {
   const daysRemaining = Math.max(0, TARGET_DAYS - daysElapsed)
   const targetReviewDate = latestAnchor ? new Date(anchorMs + TARGET_DAYS * 86_400_000).toISOString().slice(0, 10) : 'pending'
 
-  const windowProbes = history
-    .map((h) => ({
+  // Strict history validation for ALL rows (even pre-anchor): malformed data
+  // must surface, never default to 0 and fake a clean streak.
+  const validatedHistory = history.map((h, i) => {
+    const ctx = `probe-history.csv row ${i + 2}`
+    const ms = requireTimestamp(h.timestamp, ctx)
+    const errors = {}
+    for (const col of HISTORY_ERROR_COLUMNS) errors[col] = requireNonNegativeInt(h, col, ctx)
+    for (const col of HISTORY_OPTIONAL_NUMERIC_COLUMNS) optionalNonNegativeNumber(h, col, ctx)
+    return {
       ...h,
-      ms: Date.parse(h.timestamp),
-      total: Number(h.total_requests || 0),
-      c5xx: Number(h.count_5xx || 0),
-      netErr: Number(h.network_errors || 0),
-    }))
-    .filter((h) => !Number.isNaN(h.ms) && h.ms >= anchorMs)
-    .sort((a, b) => a.ms - b.ms)
+      ms,
+      total: requireNonNegativeInt(h, 'total_requests', ctx),
+      errors,
+      clean: HISTORY_ERROR_COLUMNS.every((c) => errors[c] === 0),
+    }
+  })
+
+  const windowProbes = validatedHistory.filter((h) => h.ms >= anchorMs).sort((a, b) => a.ms - b.ms)
 
   const totalProbes = windowProbes.reduce((s, r) => s + r.total, 0)
-  const total5xx = windowProbes.reduce((s, r) => s + r.c5xx, 0)
-  let consecutiveZero5xxProbes = 0
+  const errorTotals = Object.fromEntries(
+    HISTORY_ERROR_COLUMNS.map((c) => [c, windowProbes.reduce((s, r) => s + r.errors[c], 0)]),
+  )
+  // Consecutive fully-clean streak: ANY error type breaks it, not only 5xx.
+  let consecutiveCleanProbes = 0
   for (let i = windowProbes.length - 1; i >= 0; i -= 1) {
-    if (windowProbes[i].c5xx > 0) break
-    consecutiveZero5xxProbes += windowProbes[i].total
+    if (!windowProbes[i].clean) break
+    consecutiveCleanProbes += windowProbes[i].total
   }
 
-  const probesRemaining = Math.max(0, TARGET_PROBES - totalProbes)
-  const exitCriteriaMet =
-    Boolean(latestAnchor) &&
-    pendingResets.length === 0 &&
-    daysElapsed >= TARGET_DAYS &&
-    consecutiveZero5xxProbes >= TARGET_PROBES
+  const probesRemaining = Math.max(0, TARGET_PROBES - consecutiveCleanProbes)
+  const exitBlockers = []
+  if (!latestAnchor) exitBlockers.push('no-anchor-deploy')
+  if (pendingResets.length > 0) exitBlockers.push(`pending-resets=${pendingResets.length}`)
+  if (daysElapsed < TARGET_DAYS) exitBlockers.push(`days=${daysElapsed.toFixed(2)}<${TARGET_DAYS}`)
+  if (consecutiveCleanProbes < TARGET_PROBES) {
+    exitBlockers.push(`clean-streak=${consecutiveCleanProbes}<${TARGET_PROBES}`)
+  }
+  const exitCriteriaMet = exitBlockers.length === 0
 
   return {
     nowIso,
@@ -248,10 +387,26 @@ export function computeObservationStatus(deploys, history, nowIso) {
     targetReviewDate,
     probeRuns: windowProbes.length,
     totalProbes,
-    total5xx,
-    consecutiveZero5xxProbes,
+    total5xx: errorTotals.count_5xx,
+    errorTotals,
+    consecutiveCleanProbes,
+    consecutiveZero5xxProbes: consecutiveCleanProbes, // legacy alias, now fully-clean semantics
     probesRemaining,
     exitCriteriaMet,
+    exitBlockers,
+  }
+}
+
+function histRow(timestamp, total, overrides = {}) {
+  return {
+    timestamp,
+    total_requests: String(total),
+    count_5xx: '0',
+    network_errors: '0',
+    status_failures: '0',
+    canon_issues: '0',
+    prerendered_non_hit: '0',
+    ...Object.fromEntries(Object.entries(overrides).map(([k, v]) => [k, String(v)])),
   }
 }
 
@@ -303,23 +458,99 @@ function runSelftest() {
       },
     ],
     [
-      { timestamp: '2026-12-15T00:40:00Z', total_requests: '50', count_5xx: '2' }, // before anchor -> excluded
-      { timestamp: '2026-12-15T00:45:00Z', total_requests: '100', count_5xx: '1' }, // breaks streak
-      { timestamp: '2026-12-15T01:00:00Z', total_requests: '154', count_5xx: '0' },
-      { timestamp: '2026-12-16T01:00:00Z', total_requests: '200', count_5xx: '0' },
+      histRow('2026-12-15T00:40:00Z', 50, { count_5xx: 2 }), // before anchor -> excluded
+      histRow('2026-12-15T00:45:00Z', 100, { count_5xx: 1 }), // breaks streak
+      histRow('2026-12-15T01:00:00Z', 154),
+      histRow('2026-12-16T01:00:00Z', 200),
     ],
     '2026-12-17T00:43:02Z',
   )
   assert.equal(sim.daysElapsed, 2)
   assert.equal(sim.daysRemaining, 5)
   assert.equal(sim.totalProbes, 454)
-  assert.equal(sim.consecutiveZero5xxProbes, 354)
-  assert.equal(sim.probesRemaining, 4546)
+  assert.equal(sim.consecutiveCleanProbes, 354)
+  assert.equal(sim.probesRemaining, 4646)
   assert.equal(sim.pendingResets.length, 1)
   assert.equal(sim.exitCriteriaMet, false)
-  console.log('  [PASS] window & consecutive zero-5xx streak math')
+  console.log('  [PASS] window & consecutive fully-clean streak math')
 
-  console.log('observation-clock --selftest: ALL PASSED (4/4)')
+  // 4. c62bc6f must be judged build-changing; explicit build-input list
+  const rC62 = checkGitCommitReset('c62bc6f')
+  assert.equal(rC62.resets, true, `c62bc6f must reset clock, triggers: ${rC62.triggers.join(', ')}`)
+  for (const f of ['scripts/build-cms-videos.mjs', 'scripts/deploy.sh', 'pnpm-lock.yaml', 'pnpm-workspace.yaml', 'next.config.mjs', 'open-next.config.ts', 'wrangler.jsonc', 'tsconfig.json', 'postcss.config.mjs', 'v0-cms.config.ts']) {
+    assert.equal(classifyChangedFiles([f]).resets, true, `${f} must be a build input`)
+  }
+  assert.equal(classifyChangedFiles(['scripts/live-probe.mjs', 'seo-ops/STATE.md']).resets, false)
+  const prebuildChanged = classifyChangedFiles(['package.json'], {
+    prev: JSON.stringify({ scripts: { prebuild: 'node a.mjs' }, dependencies: {} }),
+    curr: JSON.stringify({ scripts: { prebuild: 'node b.mjs' }, dependencies: {} }),
+  })
+  assert.equal(prebuildChanged.resets, true, 'package.json prebuild change must reset')
+  assert.equal(classifyChangedFiles(['package.json']).resets, true, 'unverified package.json must not false-pass as no-reset')
+  console.log(`  [PASS] c62bc6f resets=${rC62.resets} + explicit build-input list (prebuild/lockfile/configs)`)
+
+  // 5. Each error type alone breaks the clean streak and blocks exit at 7d/5000
+  const anchorDeploy = [
+    {
+      commit_sha: 'anchor1',
+      batch_id: 'I-23-test',
+      status: 'deployed',
+      deployed_at_utc: '2026-12-01T00:00:00Z',
+      worker_version_id: 'ver-test',
+      resets_clock: 'true',
+    },
+  ]
+  const cleanExit = computeObservationStatus(anchorDeploy, [histRow('2026-12-02T00:00:00Z', 5000)], '2026-12-09T00:00:00Z')
+  assert.equal(cleanExit.exitCriteriaMet, true, 'fully clean 7d/5000 must meet exit criteria')
+  for (const col of HISTORY_ERROR_COLUMNS) {
+    const dirty = computeObservationStatus(
+      anchorDeploy,
+      [histRow('2026-12-02T00:00:00Z', 5000, { [col]: 1 })],
+      '2026-12-09T00:00:00Z',
+    )
+    assert.equal(dirty.exitCriteriaMet, false, `${col}=1 must block exit criteria`)
+    assert.equal(dirty.consecutiveCleanProbes, 0, `${col}=1 must break clean streak`)
+    assert.equal(dirty.errorTotals[col], 1)
+  }
+  console.log('  [PASS] exit criteria: clean passes; each of 5xx/network/status/canon/non-HIT alone blocks')
+
+  // 6. Malformed CSV data throws, never defaults to 0 / false pass
+  const badHistories = [
+    ['missing column', [{ timestamp: '2026-12-02T00:00:00Z', total_requests: '10', count_5xx: '0' }]],
+    ['empty numeric', [histRow('2026-12-02T00:00:00Z', 10, { network_errors: '' })]],
+    ['non-numeric', [histRow('2026-12-02T00:00:00Z', 10, { canon_issues: 'abc' })]],
+    ['negative', [histRow('2026-12-02T00:00:00Z', 10, { status_failures: '-1' })]],
+    ['bad timestamp', [histRow('not-a-date', 10)]],
+    ['empty timestamp', [histRow('', 10)]],
+    ['empty total', [histRow('2026-12-02T00:00:00Z', '')]],
+    ['non-numeric optional', [{ ...histRow('2026-12-02T00:00:00Z', 10), first_observed_body_p50_ms: 'x' }]],
+  ]
+  for (const [name, hist] of badHistories) {
+    assert.throws(() => computeObservationStatus(anchorDeploy, hist, '2026-12-09T00:00:00Z'), Error, name)
+  }
+  assert.throws(
+    () =>
+      computeObservationStatus(
+        [{ ...anchorDeploy[0], deployed_at_utc: 'garbage' }],
+        [histRow('2026-12-02T00:00:00Z', 10)],
+        '2026-12-09T00:00:00Z',
+      ),
+    Error,
+    'bad deployed_at_utc must throw',
+  )
+  assert.throws(
+    () =>
+      computeObservationStatus(
+        [{ ...anchorDeploy[0], deployed_at_utc: '' }],
+        [histRow('2026-12-02T00:00:00Z', 10)],
+        '2026-12-09T00:00:00Z',
+      ),
+    Error,
+    'deployed reset without deployed_at_utc must throw',
+  )
+  console.log('  [PASS] malformed CSV (missing col/empty/non-numeric/negative/bad timestamp) all throw')
+
+  console.log('observation-clock --selftest: ALL PASSED (7/7)')
 }
 
 function main() {
@@ -353,9 +584,15 @@ function main() {
     process.exit(0)
   }
 
-  const deploys = parseCsv(opts.deploysCsv)
-  const history = parseCsv(opts.historyCsv)
-  const st = computeObservationStatus(deploys, history, opts.nowIso)
+  let st
+  try {
+    const deploys = parseCsv(opts.deploysCsv, DEPLOY_REQUIRED_COLUMNS)
+    const history = parseCsv(opts.historyCsv, HISTORY_REQUIRED_COLUMNS)
+    st = computeObservationStatus(deploys, history, opts.nowIso)
+  } catch (err) {
+    console.error(`observation-clock ERROR (invalid ledger data, refusing to report a pass): ${err.message}`)
+    process.exit(1)
+  }
 
   console.log('=== observation-clock ===')
   if (st.latestAnchor) {
@@ -378,9 +615,11 @@ function main() {
   }
 
   console.log(
-    `Probes since anchor (${st.probeRuns} runs): total=${st.totalProbes} | 5xx=${st.total5xx} | consecutive_zero_5xx=${st.consecutiveZero5xxProbes} | remaining to 5000=${st.probesRemaining}`,
+    `Probes since anchor (${st.probeRuns} runs): total=${st.totalProbes} | errors=${JSON.stringify(st.errorTotals)} | consecutive_fully_clean=${st.consecutiveCleanProbes} | remaining clean to 5000=${st.probesRemaining}`,
   )
-  console.log(`Permanent-fix exit criteria (7d + >=5000 consecutive zero-5xx + no pending reset): ${st.exitCriteriaMet ? 'MET' : 'UNDER_OBSERVATION'}`)
+  console.log(
+    `Permanent-fix exit criteria (7d + >=5000 consecutive fully-clean probes [5xx/network/status/canon/non-HIT all 0] + no pending reset): ${st.exitCriteriaMet ? 'MET' : `UNDER_OBSERVATION (blockers: ${st.exitBlockers.join(', ')})`}`,
+  )
 }
 
 if (path.resolve(process.argv[1] ?? '') === path.resolve(new URL(import.meta.url).pathname)) {

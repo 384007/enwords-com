@@ -1,4 +1,4 @@
 commit_sha,batch_id,status,deployed_at_utc,worker_version_id,resets_clock,changed_build_inputs,notes
 656146e,I-20,deployed,2026-12-15T00:43:02Z,27741b8b-0900-492a-9bc1-4e5c6a3748b4,true,open-next.config.ts;scripts/deploy.sh,Static Assets Incremental Cache + enableCacheInterception 首次线上部署（wrangler-2026-12-15_00-31-35_808.log 实证）
-cba71c9,Trends-2026-12-15,deployed,2026-12-15T01:23:00Z,unknown,true,app/;lib/;components/;next.config.mjs,新增 3 篇三语指南共 9 URL；09:2x 线上9/9 URL已200（完成时间约值），Worker版本未取到记unknown；随后c62bc6f部署重置
-c62bc6f,I-22,deployed,2026-12-15T02:09:00Z,bcc2216c-3b99-448d-adfb-2f8257782dd6,true,app/;lib/;scripts/deploy.sh,I-22部署完成 Zone cache purged 新purge校验通过 9URL验200
+cba71c9,Trends-2026-12-15,deployed,2026-12-15T01:23:00Z,unknown,true,app/;lib/;components/;next.config.mjs,新增 3 篇三语指南共 9 URL；线上9/9 URL已200（完成时间约值）；I-23复查本机 ~/.wrangler/logs 无此部署日志（无Current Version ID记录），Worker版本保持unknown不编造；随后c62bc6f部署重置
+c62bc6f,I-22,deployed,2026-12-15T02:09:43Z,bcc2216c-3b99-448d-adfb-2f8257782dd6,true,app/;lib/;scripts/deploy.sh,I-22部署完成 Zone cache purged 新purge校验通过 9URL验200；I-23从wrangler日志实取：~/.wrangler/logs/wrangler-2026-12-15_01-37-59_388.log 含 Current Version ID bcc2216c，日志末写 02:09:43Z

@@ -13,15 +13,25 @@
  *   - Observation-only query opportunities (avg position 8-25, sorted by impressions;
  *     explicitly marked "observation only, do not edit pages during stabilization window")
  *
+ * Also reads seo-ops/keyword-map.csv (I-23) and reports target keyword/page
+ * coverage: how many mapped rows have matching GSC query/page data. When no
+ * real GSC CSV is present it prints NO REAL GSC DATA and never fabricates
+ * metrics; fake fixtures under scripts/fixtures/ are labelled synthetic.
+ *
  * Usage:
- *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--strict] [--help]
+ *   node scripts/gsc-weekly.mjs [--dir <path>] [--prev-dir <path>] [--out <path>] [--date <YYYY-MM-DD>] [--keyword-map <path>] [--strict] [--selftest] [--help]
  */
 
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { ROOT } from './lib/sitemap-utils.mjs'
 
 const DEFAULT_GSC_DIR = path.join(ROOT, 'seo-ops', 'data', 'gsc')
+const DEFAULT_KEYWORD_MAP = path.join(ROOT, 'seo-ops', 'keyword-map.csv')
+const __filename = fileURLToPath(import.meta.url)
 
 function printHelp() {
   console.log(`Usage: node scripts/gsc-weekly.mjs [options]
@@ -34,7 +44,9 @@ Options:
   --prev-dir <path>   Optional directory containing previous week's GSC CSV files
   --out <path>        Output Markdown path (default: seo-ops/reports/gsc-weekly-<date>.md)
   --date <YYYY-MM-DD> Report date tag (default: today UTC YYYY-MM-DD)
+  --keyword-map <path> Keyword map CSV (default: seo-ops/keyword-map.csv)
   --strict            Exit 1 when no GSC CSV files are found
+  --selftest          Run fake-fixture + NO REAL GSC DATA self-tests
 `)
 }
 
@@ -44,14 +56,22 @@ function parseArgs(argv) {
   let outPath = null
   let date = new Date().toISOString().slice(0, 10)
   let strict = false
+  let selftest = false
+  let keywordMapPath = DEFAULT_KEYWORD_MAP
+  let outExplicit = false
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
     if (arg === '-h' || arg === '--help') return { help: true }
     if (arg === '--strict') strict = true
+    else if (arg === '--selftest') selftest = true
+    else if (arg === '--keyword-map' && argv[i + 1]) keywordMapPath = path.resolve(ROOT, argv[++i])
     else if (arg === '--dir' && argv[i + 1]) dir = path.resolve(ROOT, argv[++i])
     else if (arg === '--prev-dir' && argv[i + 1]) prevDir = path.resolve(ROOT, argv[++i])
-    else if (arg === '--out' && argv[i + 1]) outPath = path.resolve(ROOT, argv[++i])
+    else if (arg === '--out' && argv[i + 1]) {
+      outPath = path.resolve(ROOT, argv[++i])
+      outExplicit = true
+    }
     else if (arg === '--date' && argv[i + 1]) date = argv[++i]
     else throw new Error(`Unknown or incomplete argument: ${arg}`)
   }
@@ -59,7 +79,7 @@ function parseArgs(argv) {
   if (!outPath) {
     outPath = path.join(ROOT, 'seo-ops', 'reports', `gsc-weekly-${date}.md`)
   }
-  return { help: false, dir, prevDir, outPath, date, strict }
+  return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, keywordMapPath }
 }
 
 function parseCsvLine(line) {
@@ -263,7 +283,70 @@ function formatDelta(curr, prev, suffix = '') {
   return `${sign}${diff}${suffix} (${sign}${pct}%)`
 }
 
-function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages }) {
+function parseKeywordMap(mapPath) {
+  if (!fs.existsSync(mapPath)) return { rows: [], error: `keyword-map missing: ${mapPath}` }
+  const lines = fs
+    .readFileSync(mapPath, 'utf8')
+    .replace(/^\uFEFF/, '')
+    .split(/\r?\n/)
+    .filter((l) => l.trim())
+  if (lines.length < 2) return { rows: [], error: `keyword-map empty: ${mapPath}` }
+  const headers = parseCsvLine(lines[0]).map((h) => h.trim().toLowerCase())
+  const idx = Object.fromEntries(headers.map((h, i) => [h, i]))
+  for (const col of ['locale', 'path', 'primary_keyword']) {
+    if (idx[col] === undefined) return { rows: [], error: `keyword-map missing column: ${col}` }
+  }
+  const rows = lines.slice(1).map((line) => {
+    const cols = parseCsvLine(line)
+    const locale = cols[idx.locale] ?? ''
+    const pagePath = cols[idx.path] ?? ''
+    const primaryKeyword = cols[idx.primary_keyword] ?? ''
+    const keywords = primaryKeyword
+      .split(/\s*\/\s*/)
+      .map((k) => k.replace(/（[^）]*）/g, '').replace(/\([^)]*\)/g, '').trim().toLowerCase())
+      .filter(Boolean)
+    return {
+      locale,
+      path: pagePath,
+      fullPath: pagePath === '/' ? `/${locale}` : `/${locale}${pagePath}`,
+      primaryKeyword,
+      keywords,
+    }
+  })
+  return { rows, error: null }
+}
+
+function keywordCoverage(mapRows, queryRows, pageRows) {
+  const queryByKey = new Map(queryRows.map((r) => [r.key.trim().toLowerCase(), r]))
+  const pageByPath = new Map()
+  for (const r of pageRows) {
+    let pathname = r.key.trim()
+    try {
+      pathname = new URL(pathname).pathname
+    } catch {
+      // already a path
+    }
+    pageByPath.set(pathname.replace(/\/$/, '') || '/', r)
+  }
+  const matched = []
+  for (const row of mapRows) {
+    const pageHit = pageByPath.get(row.fullPath) ?? null
+    const queryHit = row.keywords.map((k) => queryByKey.get(k)).find(Boolean) ?? null
+    if (pageHit || queryHit) matched.push({ ...row, pageHit, queryHit })
+  }
+  const byLocale = {}
+  for (const row of mapRows) byLocale[row.locale] = (byLocale[row.locale] ?? 0) + 1
+  return {
+    total: mapRows.length,
+    byLocale,
+    matchedRows: matched.length,
+    matchedPages: matched.filter((m) => m.pageHit).length,
+    matchedQueries: matched.filter((m) => m.queryHit).length,
+    matched,
+  }
+}
+
+function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueries, currentPages, prevQueries, prevPages, coverage, noRealData }) {
   const sourceFiles = [
     ...currentQueries.map((f) => f.fileName),
     ...currentPages.map((f) => f.fileName),
@@ -271,9 +354,11 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
     ...prevPages.map((f) => `${f.fileName} (上周)`),
   ]
 
-  const banner = isSynthetic
-    ? '> **⚠️ 测试声明：本报告基于明确标注假数据的测试 CSV 生成，仅用于验证 `scripts/gsc-weekly.mjs` 逻辑与格式，非真实 GSC 线上数据。**\n\n'
-    : ''
+  const banner = noRealData
+    ? '> **NO REAL GSC DATA：未找到真实 GSC CSV 导出，本报告不含任何真实搜索指标，覆盖数为 0 是因为无数据、不是因为排名为零。**\n\n'
+    : isSynthetic
+      ? '> **⚠️ 测试声明：本报告基于明确标注假数据的测试 CSV 生成，仅用于验证 `scripts/gsc-weekly.mjs` 逻辑与格式，非真实 GSC 线上数据。**\n\n'
+      : ''
 
   const lines = [
     `# EnWords GSC 周报（${date}）`,
@@ -319,9 +404,65 @@ function formatMarkdown({ date, sourceDir, isSynthetic, curr, prev, currentQueri
         ].join('\n')
       : '未发现排名 8–25 区间查询（或未提供查询维度 CSV）。',
     '',
+    '## 四、keyword-map 目标词覆盖（seo-ops/keyword-map.csv）',
+    '',
+    coverage
+      ? [
+          `映射行数：${coverage.total}（${Object.entries(coverage.byLocale)
+            .map(([k, v]) => `${k}=${v}`)
+            .join('，')}）｜ 有 GSC 数据命中的映射行：${coverage.matchedRows}/${coverage.total}（页面命中 ${coverage.matchedPages}，查询词命中 ${coverage.matchedQueries}）${noRealData ? '｜ NO REAL GSC DATA，未命中不代表无排名' : ''}`,
+          '',
+          ...(coverage.matched.length > 0
+            ? [
+                '| locale | 映射路径 | 主战词 | 页面展示/点击/排名 | 查询展示/点击/排名 |',
+                '| :--- | :--- | :--- | :--- | :--- |',
+                ...coverage.matched.map(
+                  (m) =>
+                    `| ${m.locale} | \`${m.fullPath}\` | ${m.primaryKeyword} | ${m.pageHit ? `${m.pageHit.impressions}/${m.pageHit.clicks}/${m.pageHit.position.toFixed(1)}` : '-'} | ${m.queryHit ? `${m.queryHit.impressions}/${m.queryHit.clicks}/${m.queryHit.position.toFixed(1)}` : '-'} |`,
+                ),
+              ]
+            : ['无映射行命中（无真实数据或导出范围未覆盖）。']),
+        ].join('\n')
+      : 'keyword-map 读取失败，覆盖统计不可用。',
+    '',
   ]
 
   return lines.join('\n')
+}
+
+function runSelftest() {
+  console.log('=== gsc-weekly --selftest ===')
+  const tmpDir = fs.mkdtempSync(path.join('/tmp', 'enwords-gsc-weekly-selftest-'))
+  try {
+    const runCli = (args) => spawnSync(process.execPath, [__filename, ...args], { encoding: 'utf8', cwd: ROOT })
+
+    // 1. Fake fixture + real keyword-map: coverage must match known fake rows
+    const fakeOut = path.join(tmpDir, 'fake.md')
+    const fake = runCli(['--dir', 'scripts/fixtures/gsc-fake', '--out', fakeOut])
+    assert.equal(fake.status, 0, `fake fixture run failed: ${fake.stderr}\n${fake.stdout}`)
+    const fakeMd = fs.readFileSync(fakeOut, 'utf8')
+    assert.ok(fakeMd.includes('假数据'), 'fake report must be labelled synthetic')
+    assert.ok(fakeMd.includes('keyword-map 目标词覆盖'), 'report must include keyword-map coverage section')
+    assert.ok(/映射行数：\d+/.test(fakeMd), 'coverage must state keyword-map row count')
+    assert.ok(fake.stdout.includes('KeywordMap='), 'stdout must summarize keyword-map coverage')
+    console.log(`  [PASS] fake fixture + keyword-map coverage (${fake.stdout.trim().split('\n').pop()})`)
+
+    // 2. No CSV: NO REAL GSC DATA, no fabricated metrics, strict exits 1
+    const emptyDir = path.join(tmpDir, 'empty')
+    fs.mkdirSync(emptyDir)
+    const noDataOut = path.join(tmpDir, 'nodata.md')
+    const noData = runCli(['--dir', emptyDir, '--out', noDataOut])
+    assert.equal(noData.status, 0)
+    assert.ok(noData.stdout.includes('NO REAL GSC DATA'), 'must state NO REAL GSC DATA')
+    assert.ok(fs.readFileSync(noDataOut, 'utf8').includes('NO REAL GSC DATA'), 'report must carry NO REAL GSC DATA banner')
+    const noDataStrict = runCli(['--dir', emptyDir, '--strict'])
+    assert.notEqual(noDataStrict.status, 0, '--strict with no CSV must fail')
+    console.log('  [PASS] no CSV -> NO REAL GSC DATA (strict exit=1)')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (2/2)')
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true })
+  }
 }
 
 function main() {
@@ -330,16 +471,49 @@ function main() {
     printHelp()
     process.exit(0)
   }
+  if (opts.selftest) {
+    try {
+      runSelftest()
+      process.exit(0)
+    } catch (err) {
+      console.error(`gsc-weekly --selftest FAILED: ${err?.stack ?? err}`)
+      process.exit(1)
+    }
+  }
+
+  const keywordMap = parseKeywordMap(opts.keywordMapPath)
+  if (keywordMap.error) console.warn(`[WARN] ${keywordMap.error}`)
 
   const files = discoverCsvFiles(opts.dir)
   if (files.length === 0) {
     console.log('=== gsc-weekly ===')
     console.log(
-      `[缺少 GSC CSV] 目录 ${path.relative(ROOT, opts.dir)} 暂无 CSV 文件。\n` +
-        `请从 Google Search Console 导出英文或中文版 CSV（如 Queries.csv / Pages.csv 或 热门查询.csv / 热门网页.csv）放入 ${path.relative(ROOT, opts.dir)}/ 后重试。\n` +
+      `NO REAL GSC DATA：目录 ${path.relative(ROOT, opts.dir) || opts.dir} 暂无真实 GSC CSV 导出，不生成任何真实指标。\n` +
+        `keyword-map 映射行数：${keywordMap.rows.length}（覆盖统计需真实 CSV 才能计算）。\n` +
+        `请从 Google Search Console 导出英文或中文版 CSV（如 Queries.csv / Pages.csv 或 热门查询.csv / 热门网页.csv）放入 ${path.relative(ROOT, opts.dir) || opts.dir}/ 后重试。\n` +
         `提示：该目录已加入 .gitignore，不会提交至公开仓库；如需用测试假数据验收，请执行：\n` +
         `  node scripts/gsc-weekly.mjs --dir scripts/fixtures/gsc-fake --out /tmp/gsc-weekly-fake-test.md`,
     )
+    if (opts.outExplicit) {
+      const empty = summarizeSet([], [])
+      const coverage = keywordCoverage(keywordMap.rows, [], [])
+      const md = formatMarkdown({
+        date: opts.date,
+        sourceDir: opts.dir,
+        isSynthetic: false,
+        noRealData: true,
+        curr: empty,
+        prev: null,
+        currentQueries: [],
+        currentPages: [],
+        prevQueries: [],
+        prevPages: [],
+        coverage,
+      })
+      fs.mkdirSync(path.dirname(opts.outPath), { recursive: true })
+      fs.writeFileSync(opts.outPath, md, 'utf8')
+      console.log(`Report written (NO REAL GSC DATA): ${path.relative(ROOT, opts.outPath) || opts.outPath}`)
+    }
     if (opts.strict) process.exit(1)
     process.exit(0)
   }
@@ -360,16 +534,23 @@ function main() {
     opts.dir.includes('fixture') ||
     [...currentQueries, ...currentPages].some((f) => /fake/i.test(f.fileName))
 
+  const coverage = keywordCoverage(
+    keywordMap.rows,
+    currentQueries.flatMap((f) => f.rows),
+    currentPages.flatMap((f) => f.rows),
+  )
   const md = formatMarkdown({
     date: opts.date,
     sourceDir: opts.dir,
     isSynthetic,
+    noRealData: false,
     curr,
     prev,
     currentQueries,
     currentPages,
     prevQueries,
     prevPages,
+    coverage,
   })
 
   fs.mkdirSync(path.dirname(opts.outPath), { recursive: true })
@@ -381,6 +562,9 @@ function main() {
   )
   console.log(
     `Clicks=${curr.totalClicks}, Impressions=${curr.totalImpressions}, Brand(enwords)Impr=${curr.brandImpressions}, Pos<=10=${curr.posLe10}, Pos<=20=${curr.posLe20}, Opp(8-25)=${curr.opportunities.length}`,
+  )
+  console.log(
+    `KeywordMap=${coverage.total} rows, matched=${coverage.matchedRows} (pages=${coverage.matchedPages}, queries=${coverage.matchedQueries})${isSynthetic ? ' [SYNTHETIC FAKE DATA]' : ''}`,
   )
   console.log(`Report written: ${path.relative(ROOT, opts.outPath)}`)
 }

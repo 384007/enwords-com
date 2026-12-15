@@ -14,10 +14,13 @@
  *      and only then executes `wrangler deploy`.
  *
  * Build-artifact check (when .open-next/assets/cdn-cgi/_next_cache exists):
- *   3. Identifies Build ID directory and verifies count > 4000 `.cache` files (with
- *      sitemap baseline diff output), samples 5 known URLs + parses `.cache` JSON
- *      structure (app html/rsc vs route body), and checks sitemap URL coverage.
- *   4. When build artifacts do not exist yet, prints a prominent SKIPPED notice
+ *   3. Only the CURRENT Build ID (from .open-next/assets/BUILD_ID) is verified:
+ *      count > 4000 `.cache` files inside that Build ID directory only, samples
+ *      5 known URLs + parses `.cache` JSON, and checks sitemap URL coverage.
+ *      Stale Build ID directories never supplement coverage/count (I-23).
+ *   4. --require-artifacts additionally requires the BUILD_ID file to exist and
+ *      be non-empty and the current Build ID cache directory to exist.
+ *   5. When build artifacts do not exist yet, prints a prominent SKIPPED notice
  *      without false failure (unless --require-artifacts is passed).
  *
  * Usage:
@@ -73,6 +76,7 @@ Options:
   --deploy-sh <path>     Override scripts/deploy.sh path
   --cache-dir <path>     Override .open-next/assets/cdn-cgi/_next_cache path
   --build-id-file <path> Override .open-next/assets/BUILD_ID path
+  --check-sitemap-coverage Enforce full sitemap coverage even for non-default cache dirs
   --selftest             Run isolated fixture matrix self-test
 `)
 }
@@ -89,6 +93,7 @@ function parseArgs(argv) {
     deployShPath: DEFAULT_DEPLOY_SH_PATH,
     cacheDir: DEFAULT_ASSETS_CACHE_DIR,
     buildIdPath: DEFAULT_BUILD_ID_PATH,
+    checkSitemapCoverage: false,
   }
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i]
@@ -105,6 +110,7 @@ function parseArgs(argv) {
     else if (arg === '--deploy-sh' && argv[i + 1]) opts.deployShPath = path.resolve(argv[++i])
     else if (arg === '--cache-dir' && argv[i + 1]) opts.cacheDir = path.resolve(argv[++i])
     else if (arg === '--build-id-file' && argv[i + 1]) opts.buildIdPath = path.resolve(argv[++i])
+    else if (arg === '--check-sitemap-coverage') opts.checkSitemapCoverage = true
     else throw new Error(`Unknown or incomplete argument: ${arg}`)
   }
   return opts
@@ -310,6 +316,20 @@ function validateCacheJson(filePath, expectedRoute) {
 
 function verifyBuildArtifacts(opts) {
   const failures = []
+
+  // Current Build ID is authoritative (I-23): stale Build ID directories in
+  // _next_cache must never supplement count/sample/sitemap coverage.
+  let assetsBuildId = null
+  if (fs.existsSync(opts.buildIdPath)) {
+    assetsBuildId = fs.readFileSync(opts.buildIdPath, 'utf8').trim() || null
+  }
+  if (opts.requireArtifacts && !assetsBuildId) {
+    failures.push(
+      `Required BUILD_ID file missing or empty: ${path.relative(ROOT, opts.buildIdPath) || opts.buildIdPath}`,
+    )
+    return { status: 'FAIL (missing/empty BUILD_ID)', failures, skipped: false }
+  }
+
   if (!fs.existsSync(opts.cacheDir) || !fs.statSync(opts.cacheDir).isDirectory()) {
     if (opts.requireArtifacts) {
       failures.push(`Required cache directory missing: ${path.relative(ROOT, opts.cacheDir) || opts.cacheDir}`)
@@ -336,20 +356,31 @@ function verifyBuildArtifacts(opts) {
     return { status: 'FAIL (empty Build ID dir)', failures, skipped: false }
   }
 
-  let assetsBuildId = null
-  if (fs.existsSync(opts.buildIdPath)) {
-    assetsBuildId = fs.readFileSync(opts.buildIdPath, 'utf8').trim()
-    if (!buildIds.includes(assetsBuildId)) {
-      failures.push(`Build ID mismatch: BUILD_ID="${assetsBuildId}" not found in _next_cache (${buildIds.join(', ')})`)
-    }
+  if (!assetsBuildId) {
+    // Artifacts exist but we cannot tell which Build ID is current: fail
+    // rather than unioning every stale directory into a false pass.
+    failures.push(
+      `BUILD_ID file missing or empty (${path.relative(ROOT, opts.buildIdPath) || opts.buildIdPath}); cannot identify current Build ID among ${buildIds.join(', ')}`,
+    )
+    return { status: 'FAIL (unknown current Build ID)', failures, skipped: false }
   }
 
-  const { allFiles, routeMap } = walkCacheFiles(opts.cacheDir)
+  const currentBuildDir = path.join(opts.cacheDir, assetsBuildId)
+  if (!fs.existsSync(currentBuildDir) || !fs.statSync(currentBuildDir).isDirectory()) {
+    failures.push(
+      `Current Build ID directory missing: BUILD_ID="${assetsBuildId}" not found in _next_cache (${buildIds.join(', ') || 'none'}); stale Build IDs do not count`,
+    )
+    return { status: `FAIL (current Build ID ${assetsBuildId} directory missing)`, failures, skipped: false }
+  }
+  const staleBuildIds = buildIds.filter((id) => id !== assetsBuildId)
+
+  // Walk ONLY the current Build ID directory.
+  const { allFiles, routeMap } = walkCacheFiles(currentBuildDir)
   const cacheCount = allFiles.length
 
   if (cacheCount <= opts.minFiles) {
     failures.push(
-      `${path.relative(ROOT, opts.cacheDir) || opts.cacheDir} has ${cacheCount} .cache files (must be > ${opts.minFiles})`,
+      `Current Build ID ${assetsBuildId} has ${cacheCount} .cache files (must be > ${opts.minFiles}); stale Build IDs (${staleBuildIds.join(', ') || 'none'}) are not counted`,
     )
   }
 
@@ -359,7 +390,7 @@ function verifyBuildArtifacts(opts) {
   for (const samplePath of KNOWN_SAMPLE_URLS) {
     const filePath = routeMap.get(samplePath)
     if (!filePath) {
-      sampleErrors.push(`Sample route missing from _next_cache: ${samplePath}`)
+      sampleErrors.push(`Sample route missing from current Build ID ${assetsBuildId} _next_cache: ${samplePath}`)
     } else {
       sampleHits += 1
       const err = validateCacheJson(filePath, samplePath)
@@ -373,28 +404,29 @@ function verifyBuildArtifacts(opts) {
   }
   failures.push(...sampleErrors)
 
-  // Sitemap baseline comparison
+  // Sitemap baseline comparison (current Build ID only)
   let sitemapLine = ''
-  if (opts.cacheDir === DEFAULT_ASSETS_CACHE_DIR || sampleHits === KNOWN_SAMPLE_URLS.length) {
+  const enforceCoverage = opts.cacheDir === DEFAULT_ASSETS_CACHE_DIR || opts.checkSitemapCoverage
+  if (enforceCoverage || sampleHits === KNOWN_SAMPLE_URLS.length) {
     const { urlMap } = parseSitemapEntries()
     const sitemapCount = urlMap.size
     const missingSitemap = [...urlMap.keys()].filter((p) => !routeMap.has(p))
     const missingMachine = PUBLIC_MACHINE_ROUTES.filter((p) => !routeMap.has(p))
     const diff = cacheCount - sitemapCount
-    sitemapLine = `sitemap=${sitemapCount}, cached=${cacheCount}, diff=${diff >= 0 ? `+${diff}` : diff}, missingSitemap=${missingSitemap.length}, missingMachine=${missingMachine.length}`
-    if (opts.cacheDir === DEFAULT_ASSETS_CACHE_DIR && (missingSitemap.length > 0 || missingMachine.length > 0)) {
+    sitemapLine = `sitemap=${sitemapCount}, cached(current)=${cacheCount}, diff=${diff >= 0 ? `+${diff}` : diff}, missingSitemap=${missingSitemap.length}, missingMachine=${missingMachine.length}`
+    if (enforceCoverage && (missingSitemap.length > 0 || missingMachine.length > 0)) {
       failures.push(
-        `Cache route coverage incomplete: missingSitemap=${missingSitemap.slice(0, 5).join(', ')} (total ${missingSitemap.length}), missingMachine=${missingMachine.join(', ')}`,
+        `Current Build ID ${assetsBuildId} cache coverage incomplete: missingSitemap=${missingSitemap.slice(0, 5).join(', ')} (total ${missingSitemap.length}), missingMachine=${missingMachine.join(', ')}; stale Build IDs do not supplement coverage`,
       )
     }
   } else {
-    sitemapLine = `cached=${cacheCount}, samples=${sampleHits}/${KNOWN_SAMPLE_URLS.length}`
+    sitemapLine = `cached(current)=${cacheCount}, samples=${sampleHits}/${KNOWN_SAMPLE_URLS.length}`
   }
 
   const status =
     failures.length > 0
-      ? `FAIL (${cacheCount} .cache files, BuildID=${buildIds.join(',')})`
-      : `PASS (${cacheCount} .cache files > ${opts.minFiles}, BuildID=${assetsBuildId ?? buildIds[0]}, ${sitemapLine}, 5/5 samples valid)`
+      ? `FAIL (current BuildID=${assetsBuildId}, ${cacheCount} .cache files, stale ignored: ${staleBuildIds.join(',') || 'none'})`
+      : `PASS (${cacheCount} .cache files > ${opts.minFiles}, current BuildID=${assetsBuildId}, stale ignored: ${staleBuildIds.join(',') || 'none'}, ${sitemapLine}, 5/5 samples valid)`
 
   return { status, failures, skipped: false }
 }
@@ -448,6 +480,22 @@ function createMockCacheDir(rootDir, buildId, routeList) {
     fs.writeFileSync(full, isRoute ? payloadRoute : payloadApp, 'utf8')
   }
   return { cacheDir, buildIdFile }
+}
+
+function addBuildToCache(cacheDir, buildId, routeList) {
+  const payloadApp = JSON.stringify({
+    type: 'app',
+    meta: { headers: {} },
+    html: '<!doctype html><html><head><title>Test</title></head><body>' + 'x'.repeat(120) + '</body></html>',
+    rsc: '0:["$","div",null,{"children":"ok"}]\n',
+  })
+  const payloadRoute = JSON.stringify({ type: 'route', meta: { headers: {} }, body: 'llms body' })
+  for (const r of routeList) {
+    const isRoute = r === '/llms.txt'
+    const full = path.join(cacheDir, buildId, 'route-cache', isRoute ? 'APP_ROUTE' : 'APP_PAGE', 'hash0', `$${r}.cache`)
+    fs.mkdirSync(path.dirname(full), { recursive: true })
+    fs.writeFileSync(full, isRoute ? payloadRoute : payloadApp, 'utf8')
+  }
 }
 
 function runSelftest() {
@@ -581,7 +629,69 @@ function runSelftest() {
     assert.ok(r6Skip.stdout.includes('SKIPPED'), 'Must visibly print SKIPPED')
     console.log(`  [PASS] fixture 6: missing artifacts (--require-artifacts exit=${r6Fail.status}, optional SKIPPED exit=${r6Skip.status})`)
 
-    console.log('static-cache-check --selftest: ALL PASSED (6/6)')
+    // 7. I-23: --require-artifacts with BUILD_ID file missing -> FAIL
+    const r7 = runCli([
+      '--cache-dir',
+      mock.cacheDir,
+      '--build-id-file',
+      path.join(tmpDir, 'NO_BUILD_ID'),
+      '--require-artifacts',
+    ])
+    assert.notEqual(r7.status, 0, 'Missing BUILD_ID with --require-artifacts must fail')
+    assert.ok(`${r7.stdout}${r7.stderr}`.includes('BUILD_ID'), 'Failure must name BUILD_ID')
+    console.log(`  [PASS] fixture 7: BUILD_ID missing + --require-artifacts fails (exit=${r7.status})`)
+
+    // 8. I-23: BUILD_ID file empty -> FAIL
+    const emptyBuildId = path.join(tmpDir, 'EMPTY_BUILD_ID')
+    fs.writeFileSync(emptyBuildId, '  \n', 'utf8')
+    const r8 = runCli(['--cache-dir', mock.cacheDir, '--build-id-file', emptyBuildId, '--require-artifacts'])
+    assert.notEqual(r8.status, 0, 'Empty BUILD_ID with --require-artifacts must fail')
+    console.log(`  [PASS] fixture 8: BUILD_ID empty + --require-artifacts fails (exit=${r8.status})`)
+
+    // 9. I-23: current Build ID directory missing (only stale build present) -> FAIL
+    const staleOnlyDir = path.join(tmpDir, 'stale-only')
+    const staleMock = createMockCacheDir(staleOnlyDir, 'OLD111', [...KNOWN_SAMPLE_URLS, '/llms.txt'])
+    fs.writeFileSync(staleMock.buildIdFile, 'NEW222\n', 'utf8')
+    const r9 = runCli(['--cache-dir', staleMock.cacheDir, '--build-id-file', staleMock.buildIdFile, '--require-artifacts'])
+    assert.notEqual(r9.status, 0, 'Current Build ID directory missing must fail even if stale build is complete')
+    console.log(`  [PASS] fixture 9: current Build ID dir missing (stale complete) fails (exit=${r9.status})`)
+
+    // 10. I-23: old build complete + new build missing samples -> FAIL (no stale supplement)
+    const mixedDir = path.join(tmpDir, 'mixed')
+    const mixedMock = createMockCacheDir(mixedDir, 'NEW333', ['/en', '/llms.txt'])
+    addBuildToCache(mixedMock.cacheDir, 'OLD444', [...KNOWN_SAMPLE_URLS, '/llms.txt'])
+    const r10 = runCli(['--cache-dir', mixedMock.cacheDir, '--build-id-file', mixedMock.buildIdFile, '--require-artifacts'])
+    assert.notEqual(r10.status, 0, 'Old complete + new incomplete must fail')
+    console.log(`  [PASS] fixture 10: old complete + new missing samples fails (exit=${r10.status})`)
+
+    // 11. I-23: new build complete + old build present -> PASS (stale ignored)
+    const okMixedDir = path.join(tmpDir, 'mixed-ok')
+    const okMock = createMockCacheDir(okMixedDir, 'NEW555', [...KNOWN_SAMPLE_URLS, '/llms.txt'])
+    addBuildToCache(okMock.cacheDir, 'OLD666', ['/en'])
+    const r11 = runCli(['--cache-dir', okMock.cacheDir, '--build-id-file', okMock.buildIdFile, '--require-artifacts'])
+    assert.equal(r11.status, 0, `New complete + old present must pass: ${r11.stderr}\n${r11.stdout}`)
+    assert.ok(r11.stdout.includes('stale ignored: OLD666'), 'PASS line must state stale Build ID ignored')
+    console.log('  [PASS] fixture 11: new complete + old present passes, stale ignored')
+
+    // 12. I-23: sitemap coverage from current Build ID only (old full sitemap cannot rescue new)
+    const { urlMap } = parseSitemapEntries()
+    const fullRoutes = [...new Set([...urlMap.keys(), ...PUBLIC_MACHINE_ROUTES, ...KNOWN_SAMPLE_URLS])]
+    const covDir = path.join(tmpDir, 'coverage')
+    const covMock = createMockCacheDir(covDir, 'NEW777', [...KNOWN_SAMPLE_URLS, '/llms.txt'])
+    addBuildToCache(covMock.cacheDir, 'OLD888', fullRoutes)
+    const r12 = runCli([
+      '--cache-dir',
+      covMock.cacheDir,
+      '--build-id-file',
+      covMock.buildIdFile,
+      '--require-artifacts',
+      '--check-sitemap-coverage',
+    ])
+    assert.notEqual(r12.status, 0, 'Sitemap coverage must come from current Build ID only')
+    assert.ok(`${r12.stdout}${r12.stderr}`.includes('coverage incomplete'), 'Failure must cite coverage')
+    console.log(`  [PASS] fixture 12: sitemap coverage old-full/new-missing fails (exit=${r12.status}, sitemap=${urlMap.size})`)
+
+    console.log('static-cache-check --selftest: ALL PASSED (12/12)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }

@@ -10,11 +10,19 @@
  *   - 1 expected 404 path: /en/letters/not-a-letter
  *   - 1 expected 308 redirect path: /en/early-english -> /en/preschool-english
  *
- * Request state buckets (4-state classification, segmented with cf-ray POP suffix):
- *   - first-observed:      very first request issued for this URL in this run
- *   - concurrent-cold:     issued while another request for the same URL is still in-flight (0 completed)
- *   - sequential-warm:     issued after >=1 completed request for the same URL (0 currently in-flight)
- *   - concurrent-same-url: issued after >=1 completed request AND >=1 same-URL request still in-flight
+ * Request state buckets (4-state issue-time classification, legacy):
+ *   - first-observed / concurrent-cold / sequential-warm / concurrent-same-url
+ *
+ * POP-level post-hoc classification (I-23, by URL + cf-ray POP + [start,complete) interval):
+ *   - first-on-pop:               first request for URL+POP, no overlapping same URL+POP request
+ *   - concurrent-first-on-pop:    first wave on that POP (overlaps the first request, none completed before it)
+ *   - sequential-warm-on-pop:     issued after >=1 completed same URL+POP request, none in-flight
+ *   - concurrent-same-url-on-pop: issued after >=1 completed AND >=1 in-flight same URL+POP request
+ *   - unknown:                    no cf-ray header, POP cannot be determined
+ * Each request records start/headers/complete epoch ms + cf-ray; body_transfer_ms = body - TTFB.
+ * P95 reported when n>=50, P99 when n>=100. Perf thresholds (--max-*-p95) are
+ * warnings by default; --strict-perf turns exceedance/omission into a strict
+ * failure. No production threshold is built in (operator must supply values).
  *
  * Measures true TTFB (response headers arrival) separately from body-complete latency and byte count.
  *
@@ -52,9 +60,18 @@ const DECLARED_TARGET_TOTAL =
 const MAX_POLITE_CONCURRENCY = 10
 const USER_AGENT = 'EnWordsSelfCheck/1.0 (+https://enwords.com)'
 const BUCKET_ORDER = ['first-observed', 'concurrent-cold', 'sequential-warm', 'concurrent-same-url']
+const POP_BUCKET_ORDER = [
+  'first-on-pop',
+  'concurrent-first-on-pop',
+  'sequential-warm-on-pop',
+  'concurrent-same-url-on-pop',
+  'unknown',
+]
 
+// New columns are appended after the legacy header; appendHistoryCsv migrates
+// an existing legacy-header file by padding old rows with empty cells.
 const HISTORY_HEADER =
-  'timestamp,base_url,serial_rounds,concurrent_rounds,concurrency,total_requests,prerendered_requests,count_5xx,network_errors,status_failures,canon_issues,prerendered_hit,prerendered_non_hit,first_observed_n,first_observed_ttfb_p50_ms,first_observed_body_p50_ms,first_observed_body_max_ms,sequential_warm_n,sequential_warm_ttfb_p50_ms,sequential_warm_body_p50_ms,sequential_warm_body_max_ms,concurrent_cold_n,concurrent_same_url_n,notes'
+  'timestamp,base_url,serial_rounds,concurrent_rounds,concurrency,total_requests,prerendered_requests,count_5xx,network_errors,status_failures,canon_issues,prerendered_hit,prerendered_non_hit,first_observed_n,first_observed_ttfb_p50_ms,first_observed_body_p50_ms,first_observed_body_max_ms,sequential_warm_n,sequential_warm_ttfb_p50_ms,sequential_warm_body_p50_ms,sequential_warm_body_max_ms,concurrent_cold_n,concurrent_same_url_n,notes,first_observed_body_p95_ms,sequential_warm_body_p95_ms,first_on_pop_n,first_on_pop_body_p95_ms,sequential_warm_on_pop_n,sequential_warm_on_pop_body_p95_ms,concurrent_first_on_pop_n,concurrent_same_url_on_pop_n,unknown_pop_n,body_transfer_p50_ms,body_transfer_p95_ms,body_p99_ms'
 
 function printHelp() {
   console.log(`Usage: node scripts/live-probe.mjs [options]
@@ -73,6 +90,7 @@ Options:
   --timeout <ms>                Per-request timeout in ms (default: 30000)
   --max-cold-p95 <ms>           Warn if first-observed body P95 (when n>=50) exceeds threshold
   --max-warm-p95 <ms>           Warn if sequential-warm body P95 (when n>=50) exceeds threshold
+  --strict-perf                 Make --max-*-p95 exceedance (or P95 omission, n<50) a strict failure; default is warning only, no built-in production threshold
   --json-out <path>             Write machine-readable JSON report to <path>
   --history-out <path>          Append run summary CSV row to <path> (default on prod base: seo-ops/data/probe-history.csv)
   --no-history                  Skip appending probe-history.csv
@@ -104,6 +122,7 @@ function parseArgs(argv) {
     timeoutMs: 30_000,
     maxColdP95Ms: null,
     maxWarmP95Ms: null,
+    strictPerf: false,
     jsonOut: null,
     historyOut: null,
     noHistory: false,
@@ -116,6 +135,7 @@ function parseArgs(argv) {
     if (arg === '-h' || arg === '--help') return { ...opts, help: true }
     if (arg === '--selftest') opts.selftest = true
     else if (arg === '--strict') opts.strict = true
+    else if (arg === '--strict-perf') opts.strictPerf = true
     else if (arg === '--verbose') opts.verbose = true
     else if (arg === '--no-history') opts.noHistory = true
     else if (arg === '--base' && argv[i + 1]) opts.base = argv[++i].replace(/\/+$/, '')
@@ -229,11 +249,50 @@ function headerOrAbsent(headers, name) {
 }
 
 function extractPop(cfRay) {
-  if (!cfRay || cfRay === 'absent') return 'absent'
+  if (!cfRay || cfRay === 'absent') return 'unknown'
   const idx = cfRay.lastIndexOf('-')
   const tail = idx >= 0 ? cfRay.slice(idx + 1) : cfRay
   const cleaned = tail.replace(/[^A-Za-z0-9]/g, '').slice(-3).toUpperCase()
-  return cleaned || 'absent'
+  return cleaned || 'unknown'
+}
+
+/**
+ * POP-level post-hoc classification (I-23). Groups by URL path + POP and uses
+ * each request's [startEpochMs, completeEpochMs) interval. Mutates rows by
+ * setting row.popBucket; returns the rows.
+ */
+function classifyPopBuckets(rows) {
+  const groups = new Map()
+  rows.forEach((row, idx) => {
+    row._seq = idx
+    const key = `${row.path}\u0000${row.pop}`
+    if (!groups.has(key)) groups.set(key, [])
+    groups.get(key).push(row)
+  })
+  for (const group of groups.values()) {
+    const sorted = [...group].sort((a, b) => a.startEpochMs - b.startEpochMs || a._seq - b._seq)
+    sorted.forEach((row, i) => {
+      if (row.pop === 'unknown') {
+        row.popBucket = 'unknown'
+        return
+      }
+      const prior = sorted.slice(0, i)
+      const completedPrior = prior.filter((r) => r.completeEpochMs <= row.startEpochMs)
+      const overlappingPrior = prior.filter((r) => r.completeEpochMs > row.startEpochMs)
+      if (prior.length === 0) {
+        const next = sorted[i + 1]
+        row.popBucket = next && next.startEpochMs < row.completeEpochMs ? 'concurrent-first-on-pop' : 'first-on-pop'
+      } else if (completedPrior.length === 0) {
+        row.popBucket = 'concurrent-first-on-pop'
+      } else if (overlappingPrior.length > 0) {
+        row.popBucket = 'concurrent-same-url-on-pop'
+      } else {
+        row.popBucket = 'sequential-warm-on-pop'
+      }
+    })
+  }
+  for (const row of rows) delete row._seq
+  return rows
 }
 
 function summarizeSnippet(text) {
@@ -310,6 +369,7 @@ async function probeOnce(opts, target, tracker) {
 
   tracker.inflightByUrl.set(target.path, inflight + 1)
 
+  const startEpochMs = Date.now()
   const t0 = performance.now()
   try {
     const res = await fetch(url, {
@@ -322,8 +382,10 @@ async function probeOnce(opts, target, tracker) {
       signal: AbortSignal.timeout(opts.timeoutMs),
     })
 
+    const headersEpochMs = Date.now()
     const ttfbMs = Math.round(performance.now() - t0)
     const buf = new Uint8Array(await res.arrayBuffer())
+    const completeEpochMs = Date.now()
     const bodyMs = Math.round(performance.now() - t0)
     const bytes = buf.byteLength
 
@@ -351,7 +413,11 @@ async function probeOnce(opts, target, tracker) {
       bucket,
       concurrentSameUrl: bucket === 'concurrent-same-url',
       pop,
+      popBucket: 'unknown', // filled post-hoc by classifyPopBuckets
       bucketKey: `${bucket}@${pop}`,
+      startEpochMs,
+      headersEpochMs,
+      completeEpochMs,
       expectedStatus: target.expectedStatus,
       expectedLocation: target.expectedLocation,
       checkCanonical: target.checkCanonical,
@@ -362,6 +428,7 @@ async function probeOnce(opts, target, tracker) {
       locationMatch,
       ttfbMs,
       bodyMs,
+      bodyTransferMs: Math.max(0, bodyMs - ttfbMs),
       bytes,
       canonical,
       expectedCanonical: target.checkCanonical ? expectedCanonical : null,
@@ -378,6 +445,7 @@ async function probeOnce(opts, target, tracker) {
       bodySnippet: is5xx ? summarizeSnippet(bodyText) : '',
     }
   } catch (err) {
+    const completeEpochMs = Date.now()
     const bodyMs = Math.round(performance.now() - t0)
     const { errorType, error } = classifyNetworkError(err)
     return {
@@ -386,8 +454,12 @@ async function probeOnce(opts, target, tracker) {
       category: target.category,
       bucket,
       concurrentSameUrl: bucket === 'concurrent-same-url',
-      pop: 'absent',
-      bucketKey: `${bucket}@absent`,
+      pop: 'unknown',
+      popBucket: 'unknown',
+      bucketKey: `${bucket}@unknown`,
+      startEpochMs,
+      headersEpochMs: null,
+      completeEpochMs,
       expectedStatus: target.expectedStatus,
       expectedLocation: target.expectedLocation,
       checkCanonical: target.checkCanonical,
@@ -398,6 +470,7 @@ async function probeOnce(opts, target, tracker) {
       locationMatch: !target.expectedLocation,
       ttfbMs: null,
       bodyMs,
+      bodyTransferMs: null,
       bytes: 0,
       canonical: null,
       expectedCanonical: target.checkCanonical ? `${opts.expectedOrigin}${target.path}` : null,
@@ -444,12 +517,13 @@ function percentile(sortedNums, p) {
 function computeStats(nums) {
   const sorted = [...nums].sort((a, b) => a - b)
   if (sorted.length === 0) {
-    return { n: 0, p50: null, p95: null, max: null }
+    return { n: 0, p50: null, p95: null, p99: null, max: null }
   }
   return {
     n: sorted.length,
     p50: percentile(sorted, 50),
     p95: sorted.length >= 50 ? percentile(sorted, 95) : null,
+    p99: sorted.length >= 100 ? percentile(sorted, 99) : null,
     max: sorted[sorted.length - 1],
   }
 }
@@ -475,7 +549,8 @@ function countOpenNextCache(rows) {
 function formatMetricStats(stats, unit = 'ms') {
   if (stats.n === 0) return 'n=0'
   const p95Str = stats.n >= 50 ? `, P95=${stats.p95}${unit}` : `, P95=omitted(n=${stats.n}<50)`
-  return `n=${stats.n}, P50=${stats.p50}${unit}${p95Str}, max=${stats.max}${unit}`
+  const p99Str = stats.n >= 100 ? `, P99=${stats.p99}${unit}` : `, P99=omitted(n=${stats.n}<100)`
+  return `n=${stats.n}, P50=${stats.p50}${unit}${p95Str}${p99Str}, max=${stats.max}${unit}`
 }
 
 function summarizePass(label, rows, verbose = false) {
@@ -611,13 +686,14 @@ function summarizeBuckets(allRows) {
     const rows = allRows.filter((r) => r.bucket === bucketName)
     const ttfb = computeStats(rows.map((r) => r.ttfbMs).filter((v) => typeof v === 'number'))
     const body = computeStats(rows.map((r) => r.bodyMs))
+    const bodyTransfer = computeStats(rows.map((r) => r.bodyTransferMs).filter((v) => typeof v === 'number'))
     const c5xx = rows.filter((r) => r.status.startsWith('5')).length
     const netErr = rows.filter((r) => r.status === 'ERR').length
     const cacheDist = countOpenNextCache(rows)
     const tag = bucketName === 'concurrent-same-url' ? ' [concurrent-same-url]' : ''
-    stateSummaries[bucketName] = { n: rows.length, ttfb, body, count5xx: c5xx, networkErrors: netErr, cacheDist }
+    stateSummaries[bucketName] = { n: rows.length, ttfb, body, bodyTransfer, count5xx: c5xx, networkErrors: netErr, cacheDist }
     console.log(
-      `  ${bucketName}${tag}: n=${rows.length} | TTFB(${formatMetricStats(ttfb)}) | Body(${formatMetricStats(body)}) | 5xx=${c5xx} | netErr=${netErr} | x-opennext-cache=${JSON.stringify(cacheDist)}`,
+      `  ${bucketName}${tag}: n=${rows.length} | TTFB(${formatMetricStats(ttfb)}) | Body(${formatMetricStats(body)}) | BodyTransfer(${formatMetricStats(bodyTransfer)}) | 5xx=${c5xx} | netErr=${netErr} | x-opennext-cache=${JSON.stringify(cacheDist)}`,
     )
   }
 
@@ -640,12 +716,84 @@ function summarizeBuckets(allRows) {
     )
   }
 
-  return { stateSummaries, popSummaries }
+  // POP-level post-hoc buckets (I-23)
+  const popBucketSummaries = {}
+  console.log('By POP-level post-hoc bucket (URL+POP+interval):')
+  for (const bucketName of POP_BUCKET_ORDER) {
+    const rows = allRows.filter((r) => r.popBucket === bucketName)
+    const ttfb = computeStats(rows.map((r) => r.ttfbMs).filter((v) => typeof v === 'number'))
+    const body = computeStats(rows.map((r) => r.bodyMs))
+    const bodyTransfer = computeStats(rows.map((r) => r.bodyTransferMs).filter((v) => typeof v === 'number'))
+    const c5xx = rows.filter((r) => r.status.startsWith('5')).length
+    const netErr = rows.filter((r) => r.status === 'ERR').length
+    popBucketSummaries[bucketName] = { n: rows.length, ttfb, body, bodyTransfer, count5xx: c5xx, networkErrors: netErr }
+    console.log(
+      `  ${bucketName}: n=${rows.length} | TTFB(${formatMetricStats(ttfb)}) | Body(${formatMetricStats(body)}) | BodyTransfer(${formatMetricStats(bodyTransfer)}) | 5xx=${c5xx} | netErr=${netErr}`,
+    )
+  }
+
+  // Per-URL and per-POP statistics
+  const groupStats = (keyFn) => {
+    const groups = new Map()
+    for (const r of allRows) {
+      const k = keyFn(r)
+      if (!groups.has(k)) groups.set(k, [])
+      groups.get(k).push(r)
+    }
+    const out = {}
+    for (const k of [...groups.keys()].sort()) {
+      const rows = groups.get(k)
+      out[k] = {
+        n: rows.length,
+        ttfb: computeStats(rows.map((r) => r.ttfbMs).filter((v) => typeof v === 'number')),
+        body: computeStats(rows.map((r) => r.bodyMs)),
+        bodyTransfer: computeStats(rows.map((r) => r.bodyTransferMs).filter((v) => typeof v === 'number')),
+        count5xx: rows.filter((r) => r.status.startsWith('5')).length,
+        networkErrors: rows.filter((r) => r.status === 'ERR').length,
+        popBuckets: Object.fromEntries(POP_BUCKET_ORDER.map((b) => [b, rows.filter((r) => r.popBucket === b).length])),
+      }
+    }
+    return out
+  }
+  const byUrl = groupStats((r) => r.path)
+  const byPop = groupStats((r) => r.pop)
+  console.log('By POP:')
+  for (const [pop, st] of Object.entries(byPop)) {
+    console.log(`  ${pop}: n=${st.n} | Body(${formatMetricStats(st.body)}) | BodyTransfer(${formatMetricStats(st.bodyTransfer)}) | 5xx=${st.count5xx} | netErr=${st.networkErrors}`)
+  }
+  console.log('By URL:')
+  for (const [urlPath, st] of Object.entries(byUrl)) {
+    console.log(
+      `  ${urlPath}: n=${st.n} | Body(${formatMetricStats(st.body)}) | popBuckets=${JSON.stringify(st.popBuckets)} | 5xx=${st.count5xx} | netErr=${st.networkErrors}`,
+    )
+  }
+  const overallBodyTransfer = computeStats(allRows.map((r) => r.bodyTransferMs).filter((v) => typeof v === 'number'))
+  const overallBody = computeStats(allRows.map((r) => r.bodyMs))
+
+  return { stateSummaries, popSummaries, popBucketSummaries, byUrl, byPop, overallBodyTransfer, overallBody }
 }
 
 function appendHistoryCsv(csvPath, rowObj) {
   fs.mkdirSync(path.dirname(csvPath), { recursive: true })
   const needsHeader = !fs.existsSync(csvPath) || fs.statSync(csvPath).size === 0
+  if (!needsHeader) {
+    // Migrate legacy header: HISTORY_HEADER only appends columns, so pad
+    // existing rows with empty cells for the new columns (values preserved).
+    const existing = fs.readFileSync(csvPath, 'utf8')
+    const nl = existing.indexOf('\n')
+    const existingHeader = (nl >= 0 ? existing.slice(0, nl) : existing).trim()
+    if (existingHeader !== HISTORY_HEADER) {
+      if (!HISTORY_HEADER.startsWith(`${existingHeader},`)) {
+        throw new Error(`probe-history header mismatch, refusing to append: ${csvPath}`)
+      }
+      const added = HISTORY_HEADER.slice(existingHeader.length + 1).split(',').length
+      const pad = ','.repeat(added)
+      const lines = existing.replace(/\r?\n$/, '').split(/\r?\n/)
+      lines[0] = HISTORY_HEADER
+      for (let i = 1; i < lines.length; i += 1) if (lines[i].trim()) lines[i] += pad
+      fs.writeFileSync(csvPath, `${lines.join('\n')}\n`, 'utf8')
+    }
+  }
   const cells = [
     rowObj.timestamp,
     rowObj.baseUrl,
@@ -671,6 +819,18 @@ function appendHistoryCsv(csvPath, rowObj) {
     rowObj.concurrentColdN,
     rowObj.concurrentSameUrlN,
     rowObj.notes,
+    rowObj.firstObservedBodyP95 ?? '',
+    rowObj.sequentialWarmBodyP95 ?? '',
+    rowObj.firstOnPopN ?? '',
+    rowObj.firstOnPopBodyP95 ?? '',
+    rowObj.sequentialWarmOnPopN ?? '',
+    rowObj.sequentialWarmOnPopBodyP95 ?? '',
+    rowObj.concurrentFirstOnPopN ?? '',
+    rowObj.concurrentSameUrlOnPopN ?? '',
+    rowObj.unknownPopN ?? '',
+    rowObj.bodyTransferP50 ?? '',
+    rowObj.bodyTransferP95 ?? '',
+    rowObj.bodyP99 ?? '',
   ].map((v) => {
     const s = String(v)
     return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s
@@ -749,26 +909,30 @@ async function runProbe(opts) {
     totalPrerenderedNonHit += res.prerenderedNonHit
   }
 
-  const { stateSummaries, popSummaries } = summarizeBuckets(allRows)
+  classifyPopBuckets(allRows)
+  const { stateSummaries, popSummaries, popBucketSummaries, byUrl, byPop, overallBodyTransfer, overallBody } =
+    summarizeBuckets(allRows)
 
+  // Perf thresholds: warning by default; --strict-perf promotes to strict
+  // failure. No production threshold is built in (I-23).
   const warnings = []
-  if (opts.maxColdP95Ms !== null) {
-    const coldP95 = stateSummaries['first-observed'].body.p95
-    if (coldP95 === null) {
-      warnings.push(`max-cold-p95 check omitted: first-observed n=${stateSummaries['first-observed'].n} < 50`)
-    } else if (coldP95 > opts.maxColdP95Ms) {
-      warnings.push(`first-observed body P95 (${coldP95}ms) exceeded --max-cold-p95 (${opts.maxColdP95Ms}ms)`)
+  const perfIssues = []
+  const perfCheck = (label, stats, limitMs, flag) => {
+    if (limitMs === null) return
+    if (stats.body.p95 === null) {
+      perfIssues.push(`${flag} check omitted: ${label} n=${stats.n} < 50 (P95 unavailable)`)
+    } else if (stats.body.p95 > limitMs) {
+      perfIssues.push(`${label} body P95 (${stats.body.p95}ms) exceeded ${flag} (${limitMs}ms)`)
     }
   }
-  if (opts.maxWarmP95Ms !== null) {
-    const warmP95 = stateSummaries['sequential-warm'].body.p95
-    if (warmP95 === null) {
-      warnings.push(`max-warm-p95 check omitted: sequential-warm n=${stateSummaries['sequential-warm'].n} < 50`)
-    } else if (warmP95 > opts.maxWarmP95Ms) {
-      warnings.push(`sequential-warm body P95 (${warmP95}ms) exceeded --max-warm-p95 (${opts.maxWarmP95Ms}ms)`)
-    }
+  perfCheck('first-observed', stateSummaries['first-observed'], opts.maxColdP95Ms, '--max-cold-p95')
+  perfCheck('sequential-warm', stateSummaries['sequential-warm'], opts.maxWarmP95Ms, '--max-warm-p95')
+  if (opts.strictPerf) {
+    for (const issue of perfIssues) console.error(`  [PERF-STRICT] ${issue}`)
+  } else {
+    warnings.push(...perfIssues)
+    for (const w of warnings) console.warn(`[WARN] ${w}`)
   }
-  for (const w of warnings) console.warn(`[WARN] ${w}`)
 
   const zeroRequestsError =
     allRows.length === 0 ? ['Zero actual requests executed (serial-rounds and rounds produced 0 requests)'] : []
@@ -802,6 +966,17 @@ async function runProbe(opts) {
     buckets: {
       byState: stateSummaries,
       byStatePop: popSummaries,
+      byPopBucket: popBucketSummaries,
+      byUrl,
+      byPop,
+    },
+    perf: {
+      strictPerf: opts.strictPerf,
+      maxColdP95Ms: opts.maxColdP95Ms,
+      maxWarmP95Ms: opts.maxWarmP95Ms,
+      issues: perfIssues,
+      overallBody,
+      overallBodyTransfer,
     },
     warnings,
     requests: allRows,
@@ -842,6 +1017,18 @@ async function runProbe(opts) {
       concurrentColdN: stateSummaries['concurrent-cold'].n,
       concurrentSameUrlN: stateSummaries['concurrent-same-url'].n,
       notes: `strict=${opts.strict}`,
+      firstObservedBodyP95: stateSummaries['first-observed'].body.p95,
+      sequentialWarmBodyP95: stateSummaries['sequential-warm'].body.p95,
+      firstOnPopN: popBucketSummaries['first-on-pop'].n,
+      firstOnPopBodyP95: popBucketSummaries['first-on-pop'].body.p95,
+      sequentialWarmOnPopN: popBucketSummaries['sequential-warm-on-pop'].n,
+      sequentialWarmOnPopBodyP95: popBucketSummaries['sequential-warm-on-pop'].body.p95,
+      concurrentFirstOnPopN: popBucketSummaries['concurrent-first-on-pop'].n,
+      concurrentSameUrlOnPopN: popBucketSummaries['concurrent-same-url-on-pop'].n,
+      unknownPopN: popBucketSummaries.unknown.n,
+      bodyTransferP50: overallBodyTransfer.p50,
+      bodyTransferP95: overallBodyTransfer.p95,
+      bodyP99: overallBody.p99,
     })
     console.log(`History appended: ${path.relative(ROOT, historyPath) || historyPath}`)
   }
@@ -853,7 +1040,8 @@ async function runProbe(opts) {
     totalNetworkErrors +
     totalStatusFailures +
     totalCanonIssues +
-    totalPrerenderedNonHit
+    totalPrerenderedNonHit +
+    (opts.strictPerf ? perfIssues.length : 0)
 
   return { report, strictIssueCount }
 }
@@ -1025,6 +1213,16 @@ async function runSelfTest() {
     assert.ok(firstEn && firstEn.ttfbMs <= firstEn.bodyMs, 'TTFB must not exceed bodyMs')
     assert.equal(firstEn.pop, 'ORD')
     assert.ok(fs.existsSync(csvOut) && fs.readFileSync(csvOut, 'utf8').trim().split('\n').length === 2, 'CSV header + 1 row')
+    assert.equal(report.buckets.byPopBucket['first-on-pop'].n, 22, 'serial first pass = first-on-pop per URL')
+    assert.equal(report.buckets.byPopBucket['sequential-warm-on-pop'].n, 66)
+    assert.equal(report.buckets.byPopBucket.unknown.n, 0)
+    assert.ok(typeof firstEn.bodyTransferMs === 'number' && firstEn.bodyTransferMs >= 0, 'bodyTransferMs recorded')
+    assert.ok(firstEn.startEpochMs <= firstEn.headersEpochMs && firstEn.headersEpochMs <= firstEn.completeEpochMs)
+    assert.ok(firstEn.headers.cfRay.includes('ORD'))
+    assert.equal(report.buckets.byPop.ORD.n, 88)
+    assert.equal(report.buckets.byUrl['/en'].n, 4)
+    const histHeader = fs.readFileSync(csvOut, 'utf8').split('\n')[0]
+    assert.ok(histHeader.includes('first_observed_body_p95_ms') && histHeader.includes('body_p99_ms'), 'history saves P95/P99 columns')
     console.log('  [PASS] happy path (200+HIT, 404, 308, TTFB<=bodyMs, n>=50 P95 vs n<50 omit, JSON+CSV, strict=0)')
 
     // 2. Concurrent cold + concurrent-same-url bucket classification verification
@@ -1082,7 +1280,136 @@ async function runSelfTest() {
       console.log(`  [PASS] strict failure verified: ${fc.name} (exit=${res.status})`)
     }
 
-    console.log('live-probe --selftest: ALL PASSED (9/9)')
+    // 4. POP post-hoc classification unit fixture (all five classes)
+    const mkRow = (pathName, pop, start, complete) => ({
+      path: pathName,
+      pop,
+      startEpochMs: start,
+      completeEpochMs: complete,
+      popBucket: 'unknown',
+    })
+    const popRows = [
+      mkRow('/a', 'ORD', 0, 100), // overlaps next -> concurrent-first-on-pop
+      mkRow('/a', 'ORD', 10, 50), // first wave -> concurrent-first-on-pop
+      mkRow('/a', 'ORD', 200, 300), // after completed, none in-flight -> sequential-warm-on-pop
+      mkRow('/a', 'ORD', 250, 400), // completed prior + in-flight prior -> concurrent-same-url-on-pop
+      mkRow('/b', 'SJC', 0, 100), // alone -> first-on-pop
+      mkRow('/a', 'SJC', 0, 100), // different POP -> first-on-pop
+      mkRow('/c', 'unknown', 0, 100), // no cf-ray -> unknown
+    ]
+    classifyPopBuckets(popRows)
+    assert.deepEqual(
+      popRows.map((r) => r.popBucket),
+      [
+        'concurrent-first-on-pop',
+        'concurrent-first-on-pop',
+        'sequential-warm-on-pop',
+        'concurrent-same-url-on-pop',
+        'first-on-pop',
+        'first-on-pop',
+        'unknown',
+      ],
+    )
+    // P99 gating: n>=100 reports, below omits
+    assert.equal(computeStats(Array.from({ length: 99 }, (_, i) => i)).p99, null)
+    assert.notEqual(computeStats(Array.from({ length: 100 }, (_, i) => i)).p99, null)
+    console.log('  [PASS] POP post-hoc buckets (5 classes) + P99 n>=100 gating')
+
+    // 5. GEO negative fixtures: 11/12 questions, duplicate ID, duplicate URL
+    mode = 'happy'
+    const geoLines = validQuestions.split('\n')
+    const gpIdx = geoLines.findIndex((l) => l.includes('`GP-Q12`'))
+    const elevenPath = path.join(tmpDir, 'questions-11.md')
+    fs.writeFileSync(elevenPath, geoLines.filter((_, i) => i !== gpIdx).join('\n'), 'utf8')
+    const dupIdPath = path.join(tmpDir, 'questions-dup-id.md')
+    fs.writeFileSync(dupIdPath, `${validQuestions}\n${geoLines[gpIdx]}\n`, 'utf8')
+    const dupUrlPath = path.join(tmpDir, 'questions-dup-url.md')
+    fs.writeFileSync(dupUrlPath, `${validQuestions}\n${geoLines[gpIdx].replace('GP-Q12', 'GP-Q13')}\n`, 'utf8')
+    for (const [name, qPath] of [
+      ['geo_11_of_12', elevenPath],
+      ['geo_duplicate_id', dupIdPath],
+      ['geo_duplicate_url', dupUrlPath],
+    ]) {
+      hitsPerPath.clear()
+      const res = await runCliAsync([
+        '--base',
+        base,
+        '--no-history',
+        '--questions-file',
+        qPath,
+        '--serial-rounds',
+        '1',
+        '--rounds',
+        '0',
+        '--strict',
+      ])
+      assert.notEqual(res.status, 0, `Expected non-zero exit for ${name}`)
+      console.log(`  [PASS] strict failure verified: ${name} (exit=${res.status})`)
+    }
+
+    // 6. Perf threshold: warning by default, failure only with --strict-perf
+    mode = 'happy'
+    hitsPerPath.clear()
+    const perfBaseArgs = [
+      '--base',
+      base,
+      '--no-history',
+      '--questions-file',
+      validQuestionsPath,
+      '--serial-rounds',
+      '4',
+      '--rounds',
+      '0',
+      '--timeout',
+      '5000',
+      '--max-warm-p95',
+      '1',
+      '--strict',
+    ]
+    const perfWarn = await runCliAsync(perfBaseArgs)
+    assert.equal(perfWarn.status, 0, `Perf exceedance must be warning-only by default: ${perfWarn.stdout}`)
+    assert.ok(perfWarn.stderr.includes('[WARN]') || perfWarn.stdout.includes('[WARN]'), 'warning must be printed')
+    hitsPerPath.clear()
+    const perfStrict = await runCliAsync([...perfBaseArgs, '--strict-perf'])
+    assert.notEqual(perfStrict.status, 0, '--strict-perf must fail on threshold exceedance')
+    console.log('  [PASS] perf threshold warning vs --strict-perf gate')
+
+    // 7. History CSV legacy-header migration (pad old rows, keep values)
+    const legacyCsv = path.join(tmpDir, 'legacy-history.csv')
+    const legacyHeader = HISTORY_HEADER.split(',notes,')[0] + ',notes'
+    fs.writeFileSync(legacyCsv, `${legacyHeader}\n2026-12-15T00:00:00Z,https://enwords.com,1,0,1,22,20,0,0,0,0,20,0,22,,,,,,,,,,legacy-note\n`, 'utf8')
+    appendHistoryCsv(legacyCsv, {
+      timestamp: '2026-12-15T01:00:00Z',
+      baseUrl: 'https://enwords.com',
+      serialRounds: 1,
+      rounds: 0,
+      concurrency: 1,
+      totalRequests: 22,
+      prerenderedRequests: 20,
+      count5xx: 0,
+      networkErrors: 0,
+      statusFailures: 0,
+      canonIssues: 0,
+      prerenderedHits: 20,
+      prerenderedNonHit: 0,
+      firstObservedN: 22,
+      sequentialWarmN: 0,
+      concurrentColdN: 0,
+      concurrentSameUrlN: 0,
+      notes: 'strict=true',
+      firstOnPopN: 22,
+      unknownPopN: 0,
+    })
+    const migrated = fs.readFileSync(legacyCsv, 'utf8').trim().split('\n')
+    assert.equal(migrated[0], HISTORY_HEADER)
+    assert.equal(migrated.length, 3)
+    const colCount = HISTORY_HEADER.split(',').length
+    assert.equal(migrated[1].split(',').length, colCount, 'legacy row padded to new column count')
+    assert.ok(migrated[1].includes('legacy-note'), 'legacy values preserved')
+    assert.equal(migrated[2].split(',').length, colCount)
+    console.log('  [PASS] probe-history legacy header migration + P95 columns')
+
+    console.log('live-probe --selftest: ALL PASSED (16/16)')
   } finally {
     if (server) await new Promise((resolve) => server.close(resolve))
     fs.rmSync(tmpDir, { recursive: true, force: true })
