@@ -145,6 +145,47 @@ export async function generateMetadata({ params }: StoriesPageProps): Promise<Me
   })
 }
 
+
+/** Stories hub FAQ (I-80): zh/zh-hant only, visible text == FAQPage. */
+const STORIES_FAQ = {
+  zh: [
+    {
+      question: '睡前推理故事适合几岁的孩子？',
+      answer: '给 3–6 岁孩子的亲子共读故事：家长照着念 12–15 分钟，孩子一边破案一边记住每篇的 6 个英文词。2 岁左右可以先听儿歌和看单词视频，大一点再进入故事。',
+    },
+    {
+      question: '读故事时要不要让孩子跟读英文词？',
+      answer: '不用逐句跟读。先完整念完故事让孩子听懂剧情，遇到 6 个目标词时停顿指认即可；隔天再用文末可打印词表挑 2 个词回忆意思，不背拼写。',
+    },
+    {
+      question: '故事里的单词怎么复习？',
+      answer: '每篇故事页都链回对应单词页：看发音视频、玩听音点选小游戏，再配合可打印 6 词复习卡。全部免费、无广告、免注册免登录。',
+    },
+    {
+      question: '这些故事是真实经历吗？',
+      answer: '不是。故事为虚构共读文本，由人工智能辅助生成、经人工整理后发布，页面均有标注。',
+    },
+  ],
+  'zh-hant': [
+    {
+      question: '睡前推理故事適合幾歲的孩子？',
+      answer: '給 3–6 歲孩子的親子共讀故事：家長照著唸 12–15 分鐘，孩子一邊破案一邊記住每篇的 6 個英文單字。2 歲左右可以先聽兒歌和看單字影片，大一點再進入故事。',
+    },
+    {
+      question: '唸故事時要不要讓孩子跟讀英文單字？',
+      answer: '不用逐句跟讀。先完整唸完故事讓孩子聽懂劇情，遇到 6 個目標單字時停頓指認即可；隔天再用文末可列印單字表挑 2 個單字回憶意思，不背拼寫。',
+    },
+    {
+      question: '故事裡的單字怎麼複習？',
+      answer: '每篇故事頁都連回對應單字頁：看發音影片、玩聽音點選小遊戲，再配合可列印 6 單字複習表。全部免費、無廣告、免註冊免登入。',
+    },
+    {
+      question: '這些故事是真實經歷嗎？',
+      answer: '不是。故事為虛構共讀文本，由人工智慧輔助生成、經人工整理後發佈，頁面均有標註。',
+    },
+  ],
+} as const
+
 export default async function StoriesPage({ params }: StoriesPageProps) {
   const locale = await resolveLocale(params)
   const dict = getDictionary(locale)
@@ -165,6 +206,7 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
             { name: dict.nav.stories, path: localePath(locale, PAGE_PATH) },
           ],
           learningResourceType: 'Collection',
+          faq: CHINESE_LOCALES.includes(locale) ? [...STORIES_FAQ[locale as 'zh' | 'zh-hant']] : undefined,
         })}
       />
       <PageIntro
@@ -243,6 +285,22 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
                 {locale === 'zh-hant' ? '小孩學英文入門指南' : '小孩学英文入门指南'}
               </Link>
             </p>
+          </div>
+        </section>
+      )}
+
+      {CHINESE_LOCALES.includes(locale) && (
+        <section aria-labelledby="stories-faq" className="mt-14">
+          <h2 id="stories-faq" className="text-2xl font-bold text-balance">
+            {locale === 'zh-hant' ? '常見問題' : '常见问题'}
+          </h2>
+          <div className="mt-6 space-y-4">
+            {STORIES_FAQ[locale as 'zh' | 'zh-hant'].map((item) => (
+              <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
+                <h3 className="text-lg font-bold text-balance">{item.question}</h3>
+                <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
+              </div>
+            ))}
           </div>
         </section>
       )}
