@@ -187,10 +187,10 @@ function parseCsvLine(line, ctx = 'CSV') {
 
 function normalizeHeaderKey(raw) {
   const s = raw.replace(/^\uFEFF/, '').trim().toLowerCase()
-  if (['top queries', 'query', 'queries', '热门查询', '查詢', '热门搜索字词', '熱門查詢', '查询'].includes(s)) {
+  if (['top queries', 'query', 'queries', '热门查询', '查詢', '热门搜索字词', '熱門查詢', '查询', '排名靠前的查询', '排名靠前的查詢'].includes(s)) {
     return 'query'
   }
-  if (['top pages', 'page', 'pages', 'url', '热门网页', '网页', '熱門網頁', '網頁', '页面'].includes(s)) {
+  if (['top pages', 'page', 'pages', 'url', '热门网页', '网页', '熱門網頁', '網頁', '页面', '排名靠前的网页', '排名靠前的網頁'].includes(s)) {
     return 'page'
   }
   if (['clicks', '点击次数', '点击', '點擊次數', '點擊'].includes(s)) {
@@ -1009,7 +1009,53 @@ function runSelftest() {
     assert.ok(`${mixedDupRes.stdout}${mixedDupRes.stderr}`.includes('provenance unknown'))
     console.log('  [PASS] distinct files & curr/prev periods preserved; mixed-provenance duplicates rejected')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (15/15)')
+    // 14. Chinese GSC export column aliases: 「排名靠前的网页」/「排名靠前的網頁」
+    //     and 「排名靠前的查询」/「排名靠前的查詢」 are recognized and deduped once.
+    const zhTopDir = path.join(tmpDir, 'zh-top-headers')
+    fs.mkdirSync(zhTopDir)
+    const zhPagesRows = 'https://enwords.com/en/preschool-english,1,70,1.43%,25.33\nhttps://www.enwords.com/en/words,2,30,6.67%,7.45\n'
+    fs.writeFileSync(
+      path.join(zhTopDir, 'Pages.csv'),
+      `排名靠前的网页,点击次数,展示,点击率,排名\n${zhPagesRows}`,
+      'utf8',
+    )
+    fs.writeFileSync(
+      path.join(zhTopDir, '网页.csv'),
+      `排名靠前的網頁,點擊次數,曝光,點閱率,排名\n${zhPagesRows}`,
+      'utf8',
+    )
+    const zhQueriesRows = 'enwords,0,28,0%,8.5\n'
+    fs.writeFileSync(
+      path.join(zhTopDir, 'Queries.csv'),
+      `排名靠前的查询,点击次数,展示,点击率,排名\n${zhQueriesRows}`,
+      'utf8',
+    )
+    fs.writeFileSync(
+      path.join(zhTopDir, '查询数.csv'),
+      `排名靠前的查詢,點擊次數,曝光次數,點閱率,排名\n${zhQueriesRows}`,
+      'utf8',
+    )
+    const zhTopOut = path.join(tmpDir, 'zh-top-headers.md')
+    const zhTopRes = runCli(['--dir', zhTopDir, '--out', zhTopOut])
+    assert.equal(zhTopRes.status, 0, `zh top headers run failed: ${zhTopRes.stderr}\n${zhTopRes.stdout}`)
+    assert.ok(zhTopRes.stdout.includes('Clicks=3, Impressions=100'), `pages total must count once (3/100), got:\n${zhTopRes.stdout}`)
+    assert.ok(zhTopRes.stdout.includes('Brand(enwords)Impr=28'), `queries brand impr must be recognized, got:\n${zhTopRes.stdout}`)
+    assert.ok(
+      zhTopRes.stdout.includes('网页.csv duplicate of Pages.csv') &&
+        zhTopRes.stdout.includes('查询数.csv duplicate of Queries.csv'),
+      `stdout must report deduped zh-top-header duplicates:\n${zhTopRes.stdout}`,
+    )
+    const zhTopMd = fs.readFileSync(zhTopOut, 'utf8')
+    assert.ok(zhTopMd.includes('| 总点击次数（Clicks） | 3 |'), 'report clicks must be 3 (pages counted once)')
+    assert.ok(zhTopMd.includes('| 总展示次数（Impressions） | 100 |'), 'report impressions must be 100 (pages counted once)')
+    assert.ok(
+      zhTopMd.includes('`网页.csv`（与 `Pages.csv` 重复') &&
+        zhTopMd.includes('`查询数.csv`（与 `Queries.csv` 重复'),
+      'report must list deduped 网页.csv and 查询数.csv under 去重跳过文件',
+    )
+    console.log('  [PASS] Chinese GSC aliases 排名靠前的网页/網頁 & 排名靠前的查询/查詢 recognized and deduped once')
+
+    console.log('gsc-weekly --selftest: ALL PASSED (16/16)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
