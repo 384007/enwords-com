@@ -653,6 +653,12 @@
   "zhHomo": "克莱姆",
   "zhMnemonic": "克莱姆，爬上山。"
  },
+ "cliff": {
+  "enHomo": "shwen-yah",
+  "enMnemonic": "Shwen-yah, shwen-yah — stand back from the cliff, the 悬崖 (xuán yá)!",
+  "zhHomo": "克利夫",
+  "zhMnemonic": "克利夫站在悬崖边，看大海。"
+ },
  "clock": {
   "enHomo": "shuh-jong",
   "enMnemonic": "Shuh-jong goes tick-tock — look at the clock!",
@@ -2218,6 +2224,12 @@
   "enMnemonic": "Yoon-chweh! The lark sings in the sky — 云雀!",
   "zhHomo": "拉克",
   "zhMnemonic": "拉克拉克，云雀飞上云端唱歌！"
+ },
+ "lantern": {
+  "enHomo": "dung-long",
+  "enMnemonic": "Dung-long, dung-long — carry the red lantern, the 灯笼 (dēng lóng), at night!",
+  "zhHomo": "兰腾",
+  "zhMnemonic": "兰腾提着红灯笼，晚上亮亮的。"
  },
  "launch": {
   "enHomo": "fah-shuh",

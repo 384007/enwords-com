@@ -7,8 +7,10 @@
  * plain=<english slug>, so the game would teach English spelling while
  * calling it pinyin. Current data is complete (780/780); this gate makes
  * completeness a constraint: every play slug (game bank + letter words)
- * must have non-empty pinyin/plain/initial in word-pinyin.json, and every
- * pinyin/homophone row must be non-empty. Fail closed on any gap.
+ * must have non-empty pinyin/plain/initial in word-pinyin.json and a
+ * word-homophones.json row with all four fields non-empty (I-68: the
+ * first version only checked existing homophone rows, so cliff/lantern
+ * shipped with no bidirectional homophone at all). Fail closed.
  *
  * Usage: node scripts/pinyin-integrity-check.mjs [--selftest]
  */
@@ -29,9 +31,14 @@ export function checkPinyinIntegrity({ playSlugs, pinyin, homophones }) {
       if (!row[field] || !String(row[field]).trim()) errors.push(`${slug}: empty pinyin.${field}`)
     }
     // plain may legitimately equal slug (xigua = 西瓜 xi gua); missing-row check above catches the fallback.
-  }
-  for (const [slug, row] of Object.entries(homophones)) {
-    if (!row.enHomo || !row.enHomo.trim()) errors.push(`${slug}: empty enHomo`)
+    const homo = homophones[slug]
+    if (!homo) {
+      errors.push(`${slug}: missing word-homophones.json row (no bidirectional homophone memory aid)`)
+      continue
+    }
+    for (const field of ['enHomo', 'enMnemonic', 'zhHomo', 'zhMnemonic']) {
+      if (!homo[field] || !String(homo[field]).trim()) errors.push(`${slug}: empty homophone.${field}`)
+    }
   }
   return errors
 }
@@ -53,12 +60,15 @@ function loadInputs() {
 }
 
 function selftest() {
-  const ok = { playSlugs: ['mix'], pinyin: { mix: { pinyin: 'hùn hé', plain: 'hunhe', initial: 'H' } }, homophones: { mix: { enHomo: 'hoon-huh' } } }
+  const homo = { enHomo: 'hoon-huh', enMnemonic: 'Hoon-huh!', zhHomo: '米克斯', zhMnemonic: '米克斯混合。' }
+  const ok = { playSlugs: ['mix'], pinyin: { mix: { pinyin: 'hùn hé', plain: 'hunhe', initial: 'H' } }, homophones: { mix: homo } }
   assert.deepEqual(checkPinyinIntegrity(ok), [])
   assert.equal(checkPinyinIntegrity({ ...ok, pinyin: {} }).length, 1)
   assert.equal(checkPinyinIntegrity({ ...ok, pinyin: { mix: { pinyin: '', plain: 'mix', initial: 'M' } } }).length, 1)
-  assert.equal(checkPinyinIntegrity({ ...ok, homophones: { mix: { enHomo: '' } } }).length, 1)
-  console.log('pinyin-integrity-check selftest: 4/4 passed')
+  assert.equal(checkPinyinIntegrity({ ...ok, homophones: {} }).length, 1)
+  assert.equal(checkPinyinIntegrity({ ...ok, homophones: { mix: { ...homo, enHomo: '' } } }).length, 1)
+  assert.equal(checkPinyinIntegrity({ ...ok, homophones: { mix: { ...homo, zhMnemonic: ' ' } } }).length, 1)
+  console.log('pinyin-integrity-check selftest: 6/6 passed')
 }
 
 if (process.argv.includes('--selftest')) {
