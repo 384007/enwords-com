@@ -22,3 +22,10 @@
 - identity_status：YouTube @dytsui-b9i / Instagram suitsui72 / TikTok @bitcoinlion / X @bitetf / Facebook fang.tsui.165 / Pinterest abclearningkids 均为站内 lib/site.ts 登记的官方链接账号，账号归属由站长维护记录确认（confirmed_by_site_registry）；公开页本身未做蓝标式独立身份验证，不冒充平台认证。
 - link_status：link_target_unverified×2（YouTube/Pinterest 显示 enwords.com，href/最终 URL 待点击核）/ no_external_link_visible×2 / inaccessible×2。I-53：并行提交 d46a66e（故事第18篇）线上 /zh/stories/aquarium-bucket-mystery 404 未部署，观察锚点 c62bc6f 暂保持，部署后须登记 deploys.csv 重置时钟；固定 HEAD d46a66e 重跑 seo:check exit=0。
 - Actions：06:17Z 定时截至 06:18Z 尚无新 run（GitHub cron 延迟常见），不手动刷窗，12:17Z 窗口以实际 run/artifact 为准。
+
+### I-54 点击复核（2026-12-15 06:27–06:28 UTC 浏览器只读）
+- YouTube dytsui @dytsui-b9i：简介链接 href 为 youtube redirect（q=https://enwords.com），点击最终 https://enwords.com/en → links_to_enwords（已验证）。
+- Pinterest ABC Learning @abclearningkids：href 为 pinterest offsite（url=http://enwords.com），点击 offsite 页 HTTP 404 未落地 → link_target_unverified 维持。
+- Instagram ABC Learning | English for Kids @suitsui72：无外部链接 → no_external_link_visible。
+- TikTok 凌空發瑞雲 @bitcoinlion：无外部链接 → no_external_link_visible。
+- X @bitetf：403 → inaccessible。Facebook fang.tsui.165：报错页 → inaccessible。
