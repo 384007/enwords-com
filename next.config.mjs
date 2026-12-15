@@ -173,6 +173,7 @@ const nextConfig = {
       { source: '/stories/vegetable-garden-mystery', destination: '/zh/stories/vegetable-garden-mystery', permanent: true },
       { source: '/stories/dock-boat-mystery', destination: '/zh/stories/dock-boat-mystery', permanent: true },
       { source: '/stories/mountain-cabin-mystery', destination: '/zh/stories/mountain-cabin-mystery', permanent: true },
+      { source: '/stories/lake-sunrise-mystery', destination: '/zh/stories/lake-sunrise-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]
