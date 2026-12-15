@@ -3,13 +3,15 @@
 > 建立：2026-12-15（I-25 P1）。资料来源仅限已有备料：[taiwan-outreach-prep-2026-12-15.md](./taiwan-outreach-prep-2026-12-15.md) 第五节逐站官网核实记录（2026-12-15 实读）与 [offsite-resource-shortlist-draft-2026-12-15.md](./offsite-resource-shortlist-draft-2026-12-15.md)；**本轮未新开任何站点核实、不编造联系方式、不猜邮箱**，已有记录里查不到的就写查不到。
 > 纪律：不买链、不换链、不要求 dofollow、不群发；每家进入联系前须补齐下方核实清单、人工读对方近半年一篇具体文章并具体呼应，经主人批准后一对一手动发送；无回复不追问。Babblies 为第一批首选（草稿 DRAFT 待主人批准，见 [babblies-outreach-draft-2026-12-15.md](./babblies-outreach-draft-2026-12-15.md)），不在本池重复列。
 
-## 候选池（已有资料核 3 家：2 家待核实 + 1 家观察排除）
+## 候选池（4 家：I-25 已有资料核 3 家 + I-26 新核 Kidsbooksholic 1 家）
 
 | # | 候选 | 官网/相关页（已有记录） | 联系方式（官网公开出处，已有记录） | 已有更新证据 | 适合推荐的本站资产 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Jungle Lion（高雄三民区儿童英文学校） | https://www.junglelion.net/resources-1?lang=en | 官网只见 LINE @junglelion 与电话，未见公开 email（不猜） | 资源页自述 2026-10 整理、站内课表更新至 2026-12-14；54 个儿童免费自学资源清单（A0–A1），会收录免费资源 | https://enwords.com/zh-hant/free-resources（或 phonics-for-kids，二选一，只放一个主链） | **待核实/待批准**：补习班商业主体、只有 LINE 无 email；如联系走 LINE 一对一短讯，须主人另行批准，不群发 |
 | 2 | 彰化县人师教育协会 | https://twrses.org/resources/ | 本轮（I-24 前）未在资源页找到公开 email/表单（不猜） | 页面可读，未见日期标注；免费英语学习资源按阅读/基础（自然发音）/听说/生活分类 | https://enwords.com/zh-hant/phonics-for-kids | **待核实**：缺公开联系方式与近半年更新证据，补齐前不联系 |
 | 3 | 袋鼠妈妈（痞客邦 kangaroomamma） | https://kangaroomamma.pixnet.net/blog/posts/16092686048 | 未核（不猜） | 相关文 2023-03-24，逾半年无更新证据 | — | **观察/已排除**：更新太旧；除非日后实读到近半年新文并经主人批准，否则不联系 |
+
+| 4 | Kidsbooksholic 閱讀馨聲（Peggy 馨聲媽咪，英文繪本親子共讀 Podcast） | https://numberblocks.kidsbooksholic.com/ ；Apple Podcast 閱讀馨聲-kidsbooksholic | IG @kidsbooksholic（官網明示）；Podcast 簡介明示「馨聲信箱」kidsbooksholic@gmail.com（主人自刊，2026-12-15 實讀）；未見官網聯絡表單 | Numberblocks 二團 2026/11/03–11/10、台語書團購 2026/10/28–30；S2EP21 自然拼讀養成記（中）簡介已讀（2026-12-15） | https://enwords.com/zh-hant/stories（只放一個主链） | **待主人批准**：草稿已備 [kidsbooksholic-outreach-draft-2026-12-15.md](./kidsbooksholic-outreach-draft-2026-12-15.md)（DRAFT 未发送）；對方有團購商業活動，只作免費資源介紹、不談分成 |
 
 ## 每家进入联系前的核实清单（逐家补齐，缺一不联系）
 
@@ -23,4 +25,5 @@
 
 1. Jungle Lion：主人决定是否接受 LINE 一对一短讯路线；接受后先补读其资源页一篇具体内容再起草。
 2. 彰化县人师教育协会：先补核实公开联系方式与更新日期，补齐前不联系。
-3. 候选池扩充：台湾亲子部落格、幼儿园教师站继续逐站开官网核实后另行增补，不凭记忆填站名/邮箱；本池不为凑数放宽「繁体、2–6 岁相关、近半年更新、官网公开联系方式」标准。
+3. Kidsbooksholic：草稿待主人批准，批准后一对一手动发送（见其草稿检查清单）。
+4. 候选池扩充：台湾亲子部落格、幼儿园教师站继续逐站开官网核实后另行增补，不凭记忆填站名/邮箱；本池不为凑数放宽「繁体、2–6 岁相关、近半年更新、官网公开联系方式」标准。

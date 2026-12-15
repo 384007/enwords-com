@@ -103,10 +103,17 @@ function parseArgs(argv) {
   return { help: false, dir, prevDir, outPath, outExplicit, date, strict, selftest, synthetic, keywordMapPath }
 }
 
+// Strict quote placement (I-26): a quote may only open a field (leading
+// spaces tolerated) and, once closed, only spaces then a comma / EOL may
+// follow. abc"def and "abc"x are malformed and fail closed instead of
+// being silently re-joined into a plausible-looking value. Legal forms:
+// abc, quoted field with comma, doubled-quote escape, empty quoted field.
 function parseCsvLine(line, ctx = 'CSV') {
   const fields = []
   let current = ''
   let inQuotes = false
+  let afterQuote = false
+  const bad = (why) => new Error(`${ctx}: ${why} in CSV line: ${line.slice(0, 120)}`)
   for (let i = 0; i < line.length; i += 1) {
     const ch = line[i]
     if (inQuotes) {
@@ -115,10 +122,21 @@ function parseCsvLine(line, ctx = 'CSV') {
         i += 1
       } else if (ch === '"') {
         inQuotes = false
+        afterQuote = true
       } else {
         current += ch
       }
+    } else if (afterQuote) {
+      if (ch === ',') {
+        fields.push(current.trim())
+        current = ''
+        afterQuote = false
+      } else if (ch !== ' ' && ch !== '\t') {
+        throw bad('illegal characters after closing quote')
+      }
     } else if (ch === '"') {
+      if (current.trim() !== '') throw bad('quote inside unquoted field')
+      current = ''
       inQuotes = true
     } else if (ch === ',') {
       fields.push(current.trim())
@@ -127,7 +145,7 @@ function parseCsvLine(line, ctx = 'CSV') {
       current += ch
     }
   }
-  if (inQuotes) throw new Error(`${ctx}: unclosed quote in CSV line: ${line.slice(0, 120)}`)
+  if (inQuotes) throw bad('unclosed quote')
   fields.push(current.trim())
   return fields
 }
@@ -733,7 +751,35 @@ function runSelftest() {
     }
     console.log('  [PASS] default --out report path is gitignored (real GSC report cannot be committed)')
 
-    console.log('gsc-weekly --selftest: ALL PASSED (9/9)')
+    // 10. I-26 strict quote placement: abc"def / "abc"x / "abc" "def"
+    //     fail closed; quoted comma, doubled-quote escape, empty quoted
+    //     and space-padded quoted fields stay legal.
+    const quoteBad = [
+      ['quote in unquoted field', 'abc"def,18,120,15.0%,2.1'],
+      ['chars after closing quote', '"abc"x,18,120,15.0%,2.1'],
+      ['second quoted chunk', '"abc" "def",18,120,15.0%,2.1'],
+      ['quote after text+space', 'abc "def",18,120,15.0%,2.1'],
+    ]
+    quoteBad.forEach(([name, row], i) => {
+      const badDir = path.join(tmpDir, `quote-${i}`)
+      fs.mkdirSync(badDir)
+      fs.writeFileSync(path.join(badDir, 'queries.csv'), `${header}\n${row}\n`, 'utf8')
+      const res = runCli(['--dir', badDir, '--out', path.join(tmpDir, `quote-${i}.md`)])
+      assert.notEqual(res.status, 0, `${name} must fail closed, got exit 0\n${res.stdout}`)
+      assert.ok(`${res.stdout}${res.stderr}`.includes('quote'), `${name} error must name the quote problem`)
+    })
+    const quoteGoodDir = path.join(tmpDir, 'quote-good')
+    fs.mkdirSync(quoteGoodDir)
+    fs.writeFileSync(
+      path.join(quoteGoodDir, 'queries.csv'),
+      `${header}\n"learn, english",18,120,15.0%,2.1\n"say ""hi"" kids",5,50,10.0%,3.0\n "padded" ,2,20,10.0%,4.0\n`,
+      'utf8',
+    )
+    const quoteGood = runCli(['--dir', quoteGoodDir, '--out', path.join(tmpDir, 'quote-good.md')])
+    assert.equal(quoteGood.status, 0, `legal quoted fields must pass: ${quoteGood.stderr}\n${quoteGood.stdout}`)
+    console.log(`  [PASS] strict quote placement (${quoteBad.length} illegal rejected, quoted-comma/escape/padded accepted)`)
+
+    console.log('gsc-weekly --selftest: ALL PASSED (10/10)')
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }

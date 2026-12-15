@@ -36,10 +36,17 @@ export const CITATION_COLUMNS = [
 const YES_NO = ['yes', 'no']
 const LOCALES = ['en', 'zh', 'zh-hant']
 
-function parseCsvLine(line) {
+// Strict quote placement (I-26): a quote may only open a field (leading
+// spaces tolerated) and, once closed, only spaces then a comma / EOL may
+// follow. abc"def and "abc"x are malformed and fail closed instead of
+// being silently re-joined into a plausible-looking value. Legal forms:
+// abc, quoted field with comma, doubled-quote escape, empty quoted field.
+function parseCsvLine(line, ctx = 'CSV') {
   const fields = []
   let current = ''
   let inQuotes = false
+  let afterQuote = false
+  const bad = (why) => new Error(`${ctx}: ${why} in CSV line: ${line.slice(0, 120)}`)
   for (let i = 0; i < line.length; i += 1) {
     const ch = line[i]
     if (inQuotes) {
@@ -48,10 +55,21 @@ function parseCsvLine(line) {
         i += 1
       } else if (ch === '"') {
         inQuotes = false
+        afterQuote = true
       } else {
         current += ch
       }
+    } else if (afterQuote) {
+      if (ch === ',') {
+        fields.push(current.trim())
+        current = ''
+        afterQuote = false
+      } else if (ch !== ' ' && ch !== '\t') {
+        throw bad('illegal characters after closing quote')
+      }
     } else if (ch === '"') {
+      if (current.trim() !== '') throw bad('quote inside unquoted field')
+      current = ''
       inQuotes = true
     } else if (ch === ',') {
       fields.push(current.trim())
@@ -60,7 +78,7 @@ function parseCsvLine(line) {
       current += ch
     }
   }
-  if (inQuotes) throw new Error(`unclosed quote in CSV line: ${line.slice(0, 120)}`)
+  if (inQuotes) throw bad('unclosed quote')
   fields.push(current.trim())
   return fields
 }
@@ -188,7 +206,25 @@ function runSelftest() {
     assert.ok(validateCitationLog(bad).errors.length > 0, `must reject: ${bad.split('\n')[1] ?? bad}`)
   }
   console.log(`  [PASS] ${badCases.length} malformed log cases rejected`)
-  console.log('ai-citation-check --selftest: ALL PASSED (4/4)')
+  // I-26 strict quote placement in summary/notes cells
+  const quoteBad = [
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,abc"def,y`,
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,"abc"x,y`,
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,"abc" "def",y`,
+  ]
+  for (const bad of quoteBad) {
+    const res = validateCitationLog(bad)
+    assert.ok(res.errors.length > 0, `must reject illegal quote placement: ${bad.split('\n')[1]}`)
+    assert.ok(res.errors.join(' ').includes('quote'), 'error must name the quote problem')
+  }
+  const quoteGood = validateCitationLog(
+    `${header}\n2026-12-15,ChatGPT,web,GP-Q01,zh,yes,no,,"say ""hi"", kids",""`,
+  )
+  assert.deepEqual(quoteGood.errors, [])
+  assert.equal(quoteGood.rows[0].answer_summary, 'say "hi", kids')
+  assert.equal(quoteGood.rows[0].notes, '')
+  console.log(`  [PASS] strict quote placement (${quoteBad.length} illegal rejected, escape/empty-quoted accepted)`)
+  console.log('ai-citation-check --selftest: ALL PASSED (5/5)')
 }
 
 function main() {
