@@ -1,13 +1,13 @@
 # EnWords 全模板索引健康检查报告（2026-12-15）
 
-> 本次检查 **334** / sitemap 总数 **4357** 个 URL（覆盖全站全部 **11 类模板**，另含非 sitemap 护栏对照 **8** 条；本地只读检查路由、`sitemap.ts`、`robots.ts`、`next.config.mjs`、`metadata.ts` 与内容模块，不联网、不改写 `sitemap`、不编造 `lastmod`）。
+> 本次检查 **334** / sitemap 总数 **4366** 个 URL（覆盖全站全部 **11 类模板**，另含非 sitemap 护栏对照 **8** 条；本地只读检查路由、`sitemap.ts`、`robots.ts`、`next.config.mjs`、`metadata.ts` 与内容模块，不联网、不改写 `sitemap`、不编造 `lastmod`）。
 
 ## 一、总体摘要与基线计数
 
 | 检查维度 | 结果 | 说明 |
 | :--- | :--- | :--- |
-| `sitemap.xml` 实际生成 URL 总数 | **4357** | 重复 URL 数：**0**（较上轮 4355 新增 **2** 条为 commit `fc38b18` 第 16 篇故事 `swimming-pool-mystery` 的 `zh`/`zh-hant`） |
-| 本次逐 URL 核查覆盖 | **334 / 4357** + **8** 护栏 | 8 类核心/长文模板 100% 全量 + 3 类大规模动态模板分层代表抽样 |
+| `sitemap.xml` 实际生成 URL 总数 | **4366** | 重复 URL 数：**0**（较上轮 4355 新增 **2** 条为 commit `fc38b18` 第 16 篇故事 `swimming-pool-mystery` 的 `zh`/`zh-hant`） |
+| 本次逐 URL 核查覆盖 | **334 / 4366** + **8** 护栏 | 8 类核心/长文模板 100% 全量 + 3 类大规模动态模板分层代表抽样 |
 | 全局 `robots` meta 策略 | **`index: true, follow: true`** | 来自 `app/[locale]/layout.tsx`，全站页面均未设置 `noindex` |
 | `robots.txt` 策略 | **Allow `/`，仅屏蔽 `/admin, /cms, /api`** | 已声明 `sitemap.xml` 与 `video-sitemap.xml`，全部主流搜索与 AI 爬虫均放行 |
 | JSON-LD `Organization @id` 唯一性 | **PASS** | `https://enwords.com/#organization` 仅在 `layout.tsx` 注入一次，11/11 模板源码核验无重复定义 |
@@ -29,7 +29,7 @@
 | 游戏详情页 | 2340 | 24 | 0 | 分层抽样 8 词 × 3 语（覆盖有词页词、仅 game-words 词 hello/star、无视频兜底词 cliff/lantern、无图词） | 主界面为客户端 9 模式交互组件（PlayAdventureGame），仅每词释义+1 句例句随词变化 | 交互模板高度复用，受限于未执行浏览器渲染与文本极短，不估算整页重复率 |
 | 睡前故事页 | 32 | 32 | 0 | 全量 100%（16 篇 × zh/zh-hant，含 fc38b18 第 16 篇 swimming-pool-mystery） | 中文源文正文中位 3580 汉字（区间 3267–5175） | 4-gram 字符近似重复中位 19.4%（最高 29.1%，主要来自共用的「小侦探口诀」句式） |
 | 家长问答页 | 67 | 67 | 0 | 全量 100%（22 篇三语 + 1 篇 /zh/parents/teach-english-words） | en 中位 657 词 / zh 中位 1011 汉字（22 篇） | en 4-word 重复中位 2.9%（最高 8.3%）；zh 4-gram 重复中位 4.0%（最高 9.9%） |
-| 指南与专题页 | 88 | 88 | 0 | 全量 100%（25 三语指南 + 2 双语 early-english + 11 英文单语页） | zh 指南(25篇)中位 1775 汉字；en 指南(33篇)中位 1036 词 | zh 4-gram 重复中位 2.0%（最高 10.2%）；en 4-word 中位 0.4%（最高 7.4%） |
+| 指南与专题页 | 97 | 88 | 0 | 全量 100%（25 三语指南 + 2 双语 early-english + 11 英文单语页） | zh 指南(28篇)中位 1660 汉字；en 指南(36篇)中位 1045 词 | zh 4-gram 重复中位 1.9%（最高 10.2%）；en 4-word 中位 0.4%（最高 7.4%） |
 | 信任与信息页 | 12 | 12 | 0 | 全量 100%（about / contact / privacy / disclosure × 3 语） | 无法仅从数据模块精确统计（声明与联系信息主要在页面 TSX 与字典） | 4 个独立功能页，未渲染 HTML 不计算重复率 |
 | CMS视频详情页 | 18 | 18 | 0 | 全量 100%（6 支已发布视频 × 3 语） | body 口播稿中位 18 英文词（区间 15–19） | 仅 6 篇且页面同步复用 word-videos 数据，样本过小不做跨页重复率推断 |
 

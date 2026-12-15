@@ -162,7 +162,8 @@
 
 ### 2. 回滚方式
 
-若部署后出现任何异常，可在工作区执行以下最小回滚（不涉及 R2/CC/正文）：
-1. 将 [open-next.config.ts](../../open-next.config.ts) 恢复为 `defineCloudflareConfig({})` + `dangerous: { disableIncrementalCache: true }`。
-2. 将 [scripts/deploy.sh](../../scripts/deploy.sh) 恢复为 `OPEN_NEXT_DEPLOY=true ./node_modules/.bin/wrangler deploy`。
-3. 重新执行 `pnpm run deploy`（构建 + 部署 + Cloudflare Zone 全区清缓存）。
+> **[!WARNING] I-21 台账纠正（2026-12-15）**：
+> **回滚到 `dangerous.disableIncrementalCache: true` 旧架构会直接恢复 Worker `503 (1102)` 故障，不得作为常规回滚路径。**
+> 若需回滚，**只允许回滚到上一个带 `staticAssetsIncrementalCache` 的已验证版本**（如 `git checkout` 至上一个包含 `staticAssetsIncrementalCache` + `enableCacheInterception: true` 与 `populateCache remote` 的稳定提交，或在 Cloudflare Workers 部署历史中回滚到对应 Version，并执行 Zone 清缓存）。
+
+（历史初版记录归档——仅作架构差异对照，**禁止按此恢复旧架构**：原 I-20 初稿曾列回滚至 `disableIncrementalCache: true` + 跳过 `populateCache`；经第八轮 Claude + ChatGPT 审查确认该路径会立即恢复 `1102` 503，已于 I-21 废止。）
