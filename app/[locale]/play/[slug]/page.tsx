@@ -35,7 +35,7 @@ const COPY = {
       `Learn the Chinese word ${w.zh}${w.pinyin || w.enHomo ? ` (${[w.pinyin, w.enHomo ? `sounds like "${w.enHomo}"` : ''].filter(Boolean).join(', ')})` : ''} for "${w.slug}". Play 9 free Chinese word games for ages 2–6: meet the characters, listen in Chinese, choose 汉字, spell the pinyin, memory match, sort it, rescue the crab, and beat the Sentence Boss.`,
     h1: (w: PlayWord) => `Learn Chinese: ${w.zh}${w.pinyin ? ` (${w.pinyin})` : ''} – ${w.word} Games for Ages 2–6`,
     definition: (w: PlayWord) =>
-      `In Chinese, "${w.slug}" is ${w.zh}${w.pinyin ? `, pronounced ${w.pinyin}` : ''}${w.enHomo ? ` — it sounds a bit like "${w.enHomo}" in English.` : '.'}${w.enMnemonic ? ` ${w.enMnemonic}` : ''} Play all nine games below in Chinese first: meet the characters ${w.zh}, listen and find, look and choose the 汉字, spell the pinyin ${w.pinyinPlain}, memory match, sort by pinyin, rescue time, word puzzle, and the Sentence Boss. Tap "Learn English" to flip every game back to English "${w.slug}" (${w.ipa}).`,
+      `In Chinese, "${w.slug}" is ${w.zh}${w.pinyin ? `, pronounced ${w.pinyin}` : ''}${w.enHomo ? ` — it sounds a bit like "${w.enHomo}" in English.` : '.'}${w.enMnemonic ? ` ${w.enMnemonic}` : ''} Play all nine games below in Chinese first: meet the characters ${w.zh}, listen and find, look and choose the 汉字, spell the pinyin${w.pinyin ? ` ${w.pinyinPlain}` : ''}, memory match, sort by pinyin, rescue time, word puzzle, and the Sentence Boss. Tap "Learn English" to flip every game back to English "${w.slug}" (${w.ipa}).`,
     listen: 'Listen: "{word}"',
     hint: 'Tap Listen, then tap the picture for "{word}".',
     wrong: 'Almost! Tap the picture for "{word}".',

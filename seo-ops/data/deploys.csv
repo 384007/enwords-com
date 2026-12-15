@@ -5,3 +5,5 @@ c62bc6f,I-22,deployed,2026-12-15T02:09:43Z,bcc2216c-3b99-448d-adfb-2f8257782dd6,
 d46a66e,story18-aquarium,deployed,2026-12-15T06:41:12Z,ec7cd6d1-01a6-4231-a697-f91392064cd9,true,app/;lib/;next.config.mjs,故事第18篇部署完成 wrangler日志06:25:55起06:41:12Z完成 Current Version ID ec7cd6d1 线上/zh/stories/aquarium-bucket-mystery 200 观察时钟重置
 b141191,en-play-learn-chinese,pending,,,true,app/;components/,en play默认学中文未部署；12-18批量部署或暂缓保观察时钟待主人拍板（I-62第四十九轮ChatGPT P1）
 0231c7e,I-64,pending,,,true,app/,en play谐音文案条件渲染未部署；随12-18批量（第五十二轮Gemini/ChatGPT P2）
+dc5ca5b,I-65,pending,,,true,app/,en play拼音文案条件闭合未部署；随12-18批量（I-66补登记dc5ca5b本身；批量部署时登记最终HEAD）
+628bf2a,story19-orchard,pending,,,true,app/;lib/;next.config.mjs,故事第19篇果园未部署；随12-18批量（I-66补登记）
