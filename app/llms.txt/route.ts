@@ -1,7 +1,7 @@
 import { CORE_TOPICS_SECTION_LINES } from '@/lib/content/llms-topics'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { absoluteUrl } from '@/lib/seo/schema'
-import { CONTACT_EMAIL, SOCIAL_LINKS } from '@/lib/site'
+import { CONTACT_EMAIL, DIRECTORY_PROFILES, SOCIAL_LINKS } from '@/lib/site'
 
 export const dynamic = 'force-static'
 
@@ -325,6 +325,9 @@ export function GET() {
     '',
     '## Official social profiles',
     ...SOCIAL_LINKS.map((link) => `- [${link.label}](${link.url})`),
+    '',
+    '## Directory profiles',
+    ...DIRECTORY_PROFILES.map((url) => `- ${url}`),
     '',
   ].join('\n')
 

@@ -1,5 +1,5 @@
 import { LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
-import { CONTACT_EMAIL, SITE, SOCIAL_LINKS } from '@/lib/site'
+import { CONTACT_EMAIL, DIRECTORY_PROFILES, SITE, SOCIAL_LINKS } from '@/lib/site'
 
 const SCHEMA_CONTEXT = 'https://schema.org'
 const ORGANIZATION_ID = `${SITE.url}/#organization`
@@ -75,7 +75,7 @@ export function siteGraph(locale: Locale, description: string) {
         logo: absoluteUrl('/icon.png?v=20261214b'),
         description,
         email: CONTACT_EMAIL,
-        sameAs: SOCIAL_LINKS.map((link) => link.url),
+        sameAs: [...SOCIAL_LINKS.map((link) => link.url), ...DIRECTORY_PROFILES],
         knowsAbout: KNOWS_ABOUT[locale],
         knowsLanguage: SITE_LANGUAGES,
       },
