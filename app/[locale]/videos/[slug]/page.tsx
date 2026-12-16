@@ -159,6 +159,45 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </div>
       </header>
 
+      <section aria-labelledby="video-title" className="mt-6">
+        <h2 id="video-title" className="text-xl font-bold">
+          {pages.video.videoHeading}
+        </h2>
+        <div className="mt-4">
+          {embedUrl ? (
+            <iframe
+              src={embedUrl}
+              title={format(pages.video.iframeTitle, { word: copy.word })}
+              className="aspect-video w-full rounded-3xl border border-border"
+              sandbox="allow-scripts allow-same-origin allow-presentation"
+              allow="fullscreen; picture-in-picture"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
+          ) : b2Url ? (
+            <video
+              src={b2Url}
+              poster={b2Poster ?? undefined}
+              title={format(pages.video.iframeTitle, { word: copy.word })}
+              className="mx-auto aspect-[9/16] max-h-[80vh] w-full max-w-[420px] rounded-3xl border border-border bg-black"
+              controls
+              playsInline
+              preload="metadata"
+            />
+          ) : (
+            <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
+          )}
+        </div>
+        {hasPlayableVideo && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            {locale === 'en'
+              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
+          </p>
+        )}
+      </section>
+
       <section aria-labelledby="word-table-title" className="mt-12">
         <h2 id="word-table-title" className="text-xl font-bold">
           {pages.video.wordTableHeading}
@@ -202,45 +241,6 @@ export default async function VideoPage({ params }: VideoPageProps) {
             {exampleZh ? <p className="mt-1 text-muted-foreground">{exampleZh}</p> : null}
           </div>
         ) : null}
-      </section>
-
-      <section aria-labelledby="video-title" className="mt-12">
-        <h2 id="video-title" className="text-xl font-bold">
-          {pages.video.videoHeading}
-        </h2>
-        <div className="mt-4">
-          {embedUrl ? (
-            <iframe
-              src={embedUrl}
-              title={format(pages.video.iframeTitle, { word: copy.word })}
-              className="aspect-video w-full rounded-3xl border border-border"
-              sandbox="allow-scripts allow-same-origin allow-presentation"
-              allow="fullscreen; picture-in-picture"
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          ) : b2Url ? (
-            <video
-              src={b2Url}
-              poster={b2Poster ?? undefined}
-              title={format(pages.video.iframeTitle, { word: copy.word })}
-              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
-              controls
-              playsInline
-              preload="metadata"
-            />
-          ) : (
-            <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
-          )}
-        </div>
-        {hasPlayableVideo && (
-          <p className="mt-3 text-sm text-muted-foreground">
-            {locale === 'en'
-              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
-              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
-          </p>
-        )}
       </section>
 
       <section aria-labelledby="transcript-title" className="mt-12">
