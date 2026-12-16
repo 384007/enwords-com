@@ -104,3 +104,9 @@
   - [x] `app/[locale]/preschool-english/page.tsx` 及对应 sitemap/重定向完好
   - [x] CC 授权未改动；`lib/i18n/traditional.ts` 仅保留既定台湾用词规则与 `I-14`/`I-15` 实证误伤修正，繁体使用「學英文」「單字」「影片」
   - [x] R2 未改动（仍保持 `B2_VIDEO_BASE_URL` 现状）
+
+## 2026-12-16 晚新增待办（agy 每日轮次带上，周五 12-18 批量部署）
+
+| ID | 优先级 | 规模 (SML) | 状态 | 任务名称 | 执行内容与范围 | 验收标准（验收） |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| I-84 | **P1** | **S** | **pending** | 新上线目录档案进 sameAs/llms | Toolfound 公开页 `https://toolfound.com/tool/enwords` 已上线并验证所有者（2026-12-16 实测公开可达），尚未进 `lib/site.ts` 的 `DIRECTORY_PROFILES`（现只有 Crunchbase/Peerlist/Science of Apps 三家）。GreatestStartups 定于 2026-12-17 08:00 CST 上线 `https://greateststartups.com/enwords`，上线后先实测公开页可达再加。两条一起加进 `DIRECTORY_PROFILES`（Organization sameAs 自动合并）与 `app/llms.txt/route.ts` 的 Directory profiles 段；GreatestStartups 若未上线只加 Toolfound 并在台账注明。只 commit+push 排队 12-18 周五批量部署，不提前部署、不付费加速、不加 badge 回链 | `npx tsc --noEmit` 0 错误；diff 只含上述两处档案链接；commit 已推 origin/main 并记 check-log 待部署清单 |
