@@ -124,7 +124,7 @@ const CORE_ENGLISH_LINKS: readonly LinkItem[] = [
   { label: 'First 300 English words for kids by theme', path: '/first-300-english-words', note: 'The first 300 English words for ages 2 to 6 grouped by theme, each linking to pronunciation and video.' },
   { label: 'Word videos', path: '/words', note: 'Word video index by letter and theme: hundreds of per-word video pages at /words/<word> (e.g. /words/apple, still growing) with IPA, examples, transcripts and word stories.' },
   { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), linking to hundreds of short A–Z word videos at /words/<word> (still growing).' },
-  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (26, ages 3 to 6) are in the zh/zh-hant sections.' },
+  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (27, ages 3 to 6) are in the zh/zh-hant sections.' },
 ]
 
 const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
@@ -167,7 +167,7 @@ const CORE_SIMPLIFIED_LINKS: readonly LinkItem[] = [
   { label: '儿童英文 300 词清单', path: '/first-300-english-words', note: '2–6 岁首批高频词按主题分组、按顺序学。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词视频与总表：按字母和主题列出几百个基础英文单词（还在不断增加），每词独立页 /words/<word>（如 /words/apple）配短视频、音标、中文意思、例句和文字稿。' },
   { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
-  { label: '英文故事', path: '/stories', note: '26 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
+  { label: '英文故事', path: '/stories', note: '27 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
 ]
 
 /** Chinese bedtime mystery stories (zh + zh-hant, 6 English words each). */
@@ -198,6 +198,7 @@ const ZH_BEDTIME_STORY_LINKS: readonly LinkItem[] = [
   { label: '小溪边，石头上少了一样东西，小小的湿印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/stream-stone-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 wren、iris、toad、eft、elver、eddy。' },
   { label: '雨后草地上，草叶边少了一样东西，小小的亮印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/rain-meadow-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 violet、jasmine、worm、gnat、rain、vine。' },
   { label: '夜晚的阳台上，花盆边少了一样东西，小小的圆印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/night-balcony-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 aloe、lilac、hazel、jade、quilt、velvet。' },
+  { label: '清晨的花店里，柜台边少了一样东西，小小的湿印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/flower-shop-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 ilex、yucca、vetch、nectar、vanilla、urn。' },
 ]
 
 const CORE_TRADITIONAL_LINKS: readonly LinkItem[] = CORE_SIMPLIFIED_LINKS.map((item) => ({

@@ -201,6 +201,7 @@ function guideContent(): GuideContent {
     ],
     relatedHeading: '继续阅读',
     related: [
+      { path: '/stories/flower-shop-mystery', label: '清晨的花店里，柜台边少了一样东西，小小的湿印子是谁的？' },
       { path: '/stories/rain-meadow-mystery', label: '雨后草地上，草叶边少了一样东西，小小的亮印子是谁的？' },
       { path: '/stories/stream-stone-mystery', label: '小溪边，石头上少了一样东西，小小的湿印子是谁的？' },
       { path: '/stories/lake-sunrise-mystery', label: '湖边清晨，岸边少了一样东西，小小的脚印是谁的？' },
