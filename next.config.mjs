@@ -178,6 +178,7 @@ const nextConfig = {
       { source: '/stories/mountain-cabin-mystery', destination: '/zh/stories/mountain-cabin-mystery', permanent: true },
       { source: '/stories/lake-sunrise-mystery', destination: '/zh/stories/lake-sunrise-mystery', permanent: true },
       { source: '/stories/stream-stone-mystery', destination: '/zh/stories/stream-stone-mystery', permanent: true },
+      { source: '/stories/rain-meadow-mystery', destination: '/zh/stories/rain-meadow-mystery', permanent: true },
       { source: '/stories', destination: '/en/stories', permanent: true },
       { source: '/stories/:path*', destination: '/en/stories/:path*', permanent: true },
     ]

@@ -69,6 +69,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: '/stories/mountain-cabin-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-16' },
     { path: '/stories/lake-sunrise-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-16' },
     { path: '/stories/stream-stone-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-16' },
+    { path: '/stories/rain-meadow-mystery', locales: CHINESE_LOCALES, lastModified: '2026-12-16' },
     { path: '/videos', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/stories', locales: LOCALES, lastModified: CONTENT_UPDATED },
     { path: '/parents', locales: CHINESE_LOCALES, lastModified: CONTENT_UPDATED },

@@ -85,7 +85,7 @@ const ENGLISH_LINKS: LinkItem[] = [
   { label: 'Nature words', path: '/words/nature', note: 'Nature words for kids with pronunciation, examples and videos.' },
   { label: 'Vehicle words', path: '/words/transport', note: 'Vehicle words for kids with pronunciation, examples and videos.' },
   { label: 'All videos', path: '/videos', note: 'Featured ABC letter-story video pages (/videos/<slug>), plus links to hundreds of short A–Z word videos at /words/<word> (still growing).' },
-  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (24, ages 3 to 6) are in the zh/zh-hant sections.' },
+  { label: 'English stories', path: '/stories', note: 'Short stories with simple, repeated sentences; Chinese bedtime mystery stories (25, ages 3 to 6) are in the zh/zh-hant sections.' },
 ]
 
 const SIMPLIFIED_LINKS: LinkItem[] = [
@@ -173,6 +173,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '山脚小木屋边，台阶上少了一样东西，小小的泥印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/mountain-cabin-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 fir、elm、forest、glade、lake、moonlight。' },
   { label: '湖边清晨，岸边少了一样东西，小小的脚印是谁的？睡前推理故事学 6 个英文词', path: '/stories/lake-sunrise-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 lark、goose、swan、heron、egret、isle。' },
   { label: '小溪边，石头上少了一样东西，小小的湿印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/stream-stone-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 wren、iris、toad、eft、elver、eddy。' },
+  { label: '雨后草地上，草叶边少了一样东西，小小的亮印子是谁的？睡前推理故事学 6 个英文词', path: '/stories/rain-meadow-mystery', note: '3–6 岁亲子共读推理故事，照着念 12–15 分钟，记住 violet、jasmine、worm、gnat、rain、vine。' },
   { label: '小孩必学基础英文单词总表', path: '/words', note: '单词视频与单词总表：按字母和主题列出几百个基础英文单词（还在不断增加），每词独立页 /words/<word>（如 /words/apple）配短视频、音标、中文意思、例句和文字稿。' },
   { label: '动物英文单词', path: '/words/animals', note: '动物英文单词表，配音标、中文意思、例句和视频。' },
   { label: '食物英文单词', path: '/words/food', note: '食物英文单词表，配音标、中文意思、例句和视频。' },
@@ -181,7 +182,7 @@ const SIMPLIFIED_LINKS: LinkItem[] = [
   { label: '自然英文单词', path: '/words/nature', note: '自然英文单词表，配音标、中文意思、例句和视频。' },
   { label: '交通工具英文单词', path: '/words/transport', note: '交通工具英文单词表，配音标、中文意思、例句和视频。' },
   { label: '全部视频', path: '/videos', note: '精选 ABC 字母故事视频页（/videos/<slug>），并串联站内几百支 A–Z 单词短视频（/words/<word>，还在不断增加）。' },
-  { label: '英文故事', path: '/stories', note: '24 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
+  { label: '英文故事', path: '/stories', note: '25 篇睡前推理故事（3–6 岁、每篇 6 个英文词）与短篇英文故事，附选篇、跟读与复习常见问题；免费免注册。' },
 ]
 
 const TRADITIONAL_LINKS: LinkItem[] = [
@@ -266,6 +267,7 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '山腳小木屋邊，台階上少了一樣東西，小小的泥印子是誰的？睡前推理故事學 6 個英文單字', path: '/stories/mountain-cabin-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 fir、elm、forest、glade、lake、moonlight。' },
   { label: '湖邊清晨，岸邊少了一樣東西，小小的腳印是誰的？睡前推理故事學 6 個英文單字', path: '/stories/lake-sunrise-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 lark、goose、swan、heron、egret、isle。' },
   { label: '小溪邊，石頭上少了一樣東西，小小的濕印子是誰的？睡前推理故事學 6 個英文單字', path: '/stories/stream-stone-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 wren、iris、toad、eft、elver、eddy。' },
+  { label: '雨後草地上，草葉邊少了一樣東西，小小的亮印子是誰的？睡前推理故事學 6 個英文單字', path: '/stories/rain-meadow-mystery', note: '3–6 歲親子共讀推理故事，照著唸 12–15 分鐘，記住 violet、jasmine、worm、gnat、rain、vine。' },
   { label: '小孩學英文常見問題', path: '/faq', note: '幾歲開始學英文、每天學多久、選什麼教材、家長英文不好怎麼辦：10 個家長最高頻問題一次說清，適合 2–6 歲家庭。' },
   { label: '兒童英文 300 單字清單', path: '/first-300-english-words', note: '2–6 歲先學哪些單字：300 個基礎英文單字按主題分組、按順序學，每個單字連到發音和影片。' },
   { label: '兒童必學基礎英文單字總表', path: '/words', note: '單字影片與單字總表：按字母和主題列出幾百個基礎英文單字（還在不斷增加），每個單字獨立頁 /words/<word>（如 /words/apple）配短影片、音標、中文意思、例句和文字稿。' },
@@ -276,7 +278,7 @@ const TRADITIONAL_LINKS: LinkItem[] = [
   { label: '自然英文單字', path: '/words/nature', note: '自然英文單字表，配音標、中文意思、例句和影片。' },
   { label: '交通工具英文單字', path: '/words/transport', note: '交通工具英文單字表，配音標、中文意思、例句和影片。' },
   { label: '全部影片', path: '/videos', note: '精選 ABC 字母故事影片頁（/videos/<slug>），並串聯站內幾百支 A–Z 單字短影片（/words/<word>，還在不斷增加）。' },
-  { label: '英文故事', path: '/stories', note: '24 篇睡前推理故事（3–6 歲、每篇 6 個英文單字）與短篇英文故事，附選篇、跟讀與複習常見問題；免費免註冊。' },
+  { label: '英文故事', path: '/stories', note: '25 篇睡前推理故事（3–6 歲、每篇 6 個英文單字）與短篇英文故事，附選篇、跟讀與複習常見問題；免費免註冊。' },
 ]
 
 function formatLink(locale: Locale, { label, path, note }: LinkItem) {
