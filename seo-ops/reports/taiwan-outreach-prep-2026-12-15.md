@@ -154,3 +154,19 @@ EnWords 站長（hello@enwords.com）
 > EnWords 團隊
 > hello@enwords.com
 > https://enwords.com/zh-hant
+
+---
+
+## 七、2026-12-16 20:15 第二批逐站核实（只备料，未发任何信）
+
+核实方式：4 组繁体关键词搜索（幼兒英文啟蒙/幼兒園英語教學/痞客邦親子學習單/幼兒英文免費資源媽媽部落格），新候选逐个打开官网实读；已在首批核实过的 Babblies、Jungle Lion、Lingokids 台湾不重复。联系方式只记官网公开出处，查不到写查不到，不猜邮箱。
+
+| 站名 | 官网/相关页 URL | 联系方式（官网公开出处） | 最近更新证据 | 相关内容 | 状态 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 寰宇家庭 World Family（迪士尼美語世界） | https://worldfamily.com.tw/blog/%e7%be%8e%e8%aa%9e%e5%ad%b8%e7%bf%92/toddler-english-learning-resources-guide/ | 未核（商业销售主体，不外联） | 文章 Published/Updated 2026-10-06（页面 Additional Details 实读） | 0–6 岁分阶段免费平台清单（Super Simple/CBeebies/PBS Kids/LearnEnglish Kids/Starfall/Highlights），但全文导向迪士尼美語入門套組銷售 | 已排除（商业教材销售主体、直接竞品，不外联） |
+| KidMore | https://kidmore.tw/english-word-cards/grade-5/ | 本页未见公开 email/表单 | 页面可读，未见日期标注 | 国小小一至小六分年级英文单字卡 PDF（小五 220 字，IPA/自然发音两版），另有启蒙核心等 5 阶段版本 | 已排除（主打国小年级字彙、年龄段与 2–6 岁启蒙不符，且无公开联系方式证据） |
+| Twinkl 台湾 | https://www.twinkl.co.uk/resources/taiwan-teaching-resources | 未核（商业主体） | 搜索结果页可读 | 台湾学龄前至高中教材库，免费注册试用、付费订阅模式 | 已排除（商业教材平台，不外联） |
+| 剑桥英语（台湾站） | https://www.cambridgeEnglish.org/tw/learning-english/parents-and-children/how-to-support-your-child/help-your-primary-aged-child-learn-english/ | 未核（机构主体） | 搜索结果页可读 | 国小学龄免费活动/游戏/儿歌，机构官方资源 | 已排除（国际机构官方站、年龄偏国小，非一对一外联对象） |
+| 高雄英语教育资源中心 | https://english.kh.edu.tw/links/%E8%8B%B1%E8%AA%9E%E6%95%99%E5%AD%B8%E8%B3%87%E6%BA%90 | 未核（政府单位） | 搜索结果页可读 | 英语教学资源链接清单（KizPhonics/Starfall 等） | 已排除（政府单位，与首批宜兰辅导团同类） |
+
+结论：第二批 5 个新候选无一同时满足「台湾繁体、2–6 岁相关、近半年更新、官网公开 email、非商业竞品/非政府」五条，全部如实排除，不凑数、不发信。台湾线目前仍只有首批 Babblies 一家合格且已发送（2026-12-15，不重发不追问）。下轮台湾方向改查幼儿园教师个人站/共备社团公开页，或转英文平台外链轮换。
