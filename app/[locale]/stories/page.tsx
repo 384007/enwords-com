@@ -161,6 +161,11 @@ const ZH_BEDTIME_STORIES = [
     title: '雨后草地上，草叶边少了一样东西，小小的亮印子是谁的？',
     words: 'violet、jasmine、worm、gnat、rain、vine',
   },
+  {
+    slug: 'night-balcony-mystery',
+    title: '夜晚的阳台上，花盆边少了一样东西，小小的圆印子是谁的？',
+    words: 'aloe、lilac、hazel、jade、quilt、velvet',
+  },
 ]
 
 export async function generateMetadata({ params }: StoriesPageProps): Promise<Metadata> {
@@ -210,7 +215,7 @@ const STORIES_FAQ = {
       answer: '每篇故事頁都連回對應單字頁：看發音影片、玩聽音點選小遊戲，再配合可列印 6 單字複習表。全部免費、無廣告、免註冊免登入。',
     },
     {
-      question: '25 篇故事要多久讀完？',
+      question: '26 篇故事要多久讀完？',
       answer: '不必趕進度。建議每週讀 2–3 篇新故事、其餘晚上重讀孩子喜歡的篇目；每篇約 12–15 分鐘，重複聽同一篇對記單字更有幫助。',
     },
   ],
@@ -282,8 +287,8 @@ export default async function StoriesPage({ params }: StoriesPageProps) {
             </h3>
             <p className="mt-3 text-base leading-7 text-muted-foreground">
               {locale === 'zh-hant'
-                ? '上方 25 篇睡前推理故事文末都附有專屬「可列印 6 單字複習表」，免註冊、無廣告。家長或老師只要打開任意一篇故事，用瀏覽器按 Ctrl+P（Mac 按 Cmd+P）或選「列印／另存為 PDF」，就能印出帶出門複習。'
-                : '上方 25 篇睡前推理故事文末都附有专属「可打印 6 词复习卡」，免注册、无广告。家长或老师只需打开任意一篇故事，用浏览器按 Ctrl+P（Mac 按 Cmd+P）或选「打印 / 另存为 PDF」，就能印出带在身边复习。'}
+                ? '上方 26 篇睡前推理故事文末都附有專屬「可列印 6 單字複習表」，免註冊、無廣告。家長或老師只要打開任意一篇故事，用瀏覽器按 Ctrl+P（Mac 按 Cmd+P）或選「列印／另存為 PDF」，就能印出帶出門複習。'
+                : '上方 26 篇睡前推理故事文末都附有专属「可打印 6 词复习卡」，免注册、无广告。家长或老师只需打开任意一篇故事，用浏览器按 Ctrl+P（Mac 按 Cmd+P）或选「打印 / 另存为 PDF」，就能印出带在身边复习。'}
             </p>
             <ul className="mt-4 space-y-2 text-sm leading-7 text-muted-foreground">
               <li>

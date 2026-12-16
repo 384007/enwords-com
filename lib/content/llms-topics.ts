@@ -8,9 +8,9 @@ import { absoluteUrl } from '@/lib/seo/schema'
 export const CORE_TOPICS_SECTION_LINES: readonly string[] = [
   '## Core topics and primary pages / 核心主题与主战页',
   '',
-  'Scope: Free, ad-free, no-sign-up English early learning for ages 2–6; hundreds of A–Z word videos (still growing), 22 parent Q&A guides (EN/ZH/ZH-Hant), and 25 bedtime mystery stories (ZH/ZH-Hant).',
-  '范围说明：面向 2–6 岁儿童免费、无广告、免注册学英文；几百支 A–Z 单词视频（还在不断增加）、家长问答 22 篇（三语）、睡前推理故事 25 篇（简繁中文）。',
-  '範圍說明：面向 2–6 歲兒童免費、無廣告、免註冊學英文；幾百支 A–Z 單字影片（還在不斷增加）、家長問答 22 篇（三語）、睡前推理故事 25 篇（簡繁中文）。',
+  'Scope: Free, ad-free, no-sign-up English early learning for ages 2–6; hundreds of A–Z word videos (still growing), 22 parent Q&A guides (EN/ZH/ZH-Hant), and 26 bedtime mystery stories (ZH/ZH-Hant).',
+  '范围说明：面向 2–6 岁儿童免费、无广告、免注册学英文；几百支 A–Z 单词视频（还在不断增加）、家长问答 22 篇（三语）、睡前推理故事 26 篇（简繁中文）。',
+  '範圍說明：面向 2–6 歲兒童免費、無廣告、免註冊學英文；幾百支 A–Z 單字影片（還在不斷增加）、家長問答 22 篇（三語）、睡前推理故事 26 篇（簡繁中文）。',
   '',
   `- english for kids -> ${absoluteUrl(localePath('en', ''))} (EN home / primary hub)`,
   `- kids learn English -> ${absoluteUrl(localePath('en', '/kids-learn-english'))}`,
