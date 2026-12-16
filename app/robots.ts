@@ -34,6 +34,10 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: SEARCH_AND_ANSWER_CRAWLERS, allow: '/', disallow: DEFENSIVE_DISALLOW },
       { userAgent: '*', allow: '/', disallow: DEFENSIVE_DISALLOW },
     ],
-    sitemap: [`${SITE.url}/sitemap.xml`, `${SITE.url}/video-sitemap.xml`],
+    sitemap: [
+      `${SITE.url}/sitemap.xml`,
+      `${SITE.url}/video-sitemap.xml`,
+      `${SITE.url}/image-sitemap.xml`,
+    ],
   }
 }

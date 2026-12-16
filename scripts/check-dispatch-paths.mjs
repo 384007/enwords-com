@@ -88,6 +88,7 @@ const PATH_PREFIXES = [
   'llms-full\\.txt',
   'sitemap\\.xml',
   'video-sitemap\\.xml',
+  'image-sitemap\\.xml',
   'robots\\.txt',
   'admin',
   'cms',

@@ -15,7 +15,8 @@ import { CHINESE_LOCALES, localePath } from '@/lib/i18n/config'
 import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
-import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
+import { absoluteUrl, imageObjectNode, learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
+import { wordImageAlt } from '@/lib/seo/image'
 import {
   WORD_VIDEO_UPLOAD_DATE,
   cleanVideoTranscript,
@@ -114,6 +115,10 @@ export default async function WordPage({ params }: WordPageProps) {
   const relatedStories = CHINESE_LOCALES.includes(locale) ? storiesForWord(entry.word) : []
   const siblingWords = neighborWords(entry.letter, entry.word)
   const hasVideoNode = (media.hasB2 || media.hasYt) && Boolean(media.thumbnailUrl)
+  const wordImgPath = (wordImages as Record<string, string>)[entry.word] ?? null
+  const posterImage = media.posterUrl ?? media.thumbnailUrl
+  const primaryImageUrl = wordImgPath ? absoluteUrl(wordImgPath) : posterImage
+  const wordImgAlt = wordImageAlt({ word: displayWord, meaning, locale, context: 'word' })
 
   const summaryLine =
     locale === 'en'
@@ -162,6 +167,19 @@ export default async function WordPage({ params }: WordPageProps) {
                   }),
                 ]
               : []),
+            ...(primaryImageUrl
+              ? [
+                  imageObjectNode({
+                    locale,
+                    path: pagePath,
+                    contentUrl: primaryImageUrl,
+                    name: title,
+                    caption: wordImgAlt,
+                    ...(wordImgPath ? { width: 512, height: 512 } : {}),
+                    idSuffix: `-${entry.word}`,
+                  }),
+                ]
+              : []),
           ],
         })}
       />
@@ -192,13 +210,16 @@ export default async function WordPage({ params }: WordPageProps) {
       <div className="mt-6 grid grid-cols-1 gap-6 md:mt-8 md:grid-cols-[minmax(0,1fr)_300px] md:grid-rows-[auto_1fr] md:items-start md:gap-x-8 md:gap-y-6">
         <header className="md:col-start-1 md:row-start-1">
           <div className="flex items-center gap-6">
-            {(wordImages as Record<string, string>)[entry.word] ? (
+            {wordImgPath ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img
-                src={(wordImages as Record<string, string>)[entry.word]}
-                alt={displayWord}
+                src={wordImgPath}
+                alt={wordImgAlt}
                 width={512}
                 height={512}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 className="size-24 shrink-0 object-contain sm:size-32"
               />
             ) : (

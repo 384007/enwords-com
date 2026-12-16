@@ -165,7 +165,7 @@ export const zh = {
       primaryCta: '从字母 A 开始学习',
       secondaryCta: '浏览 A–Z 全部字母',
       trust: ['全免费', '无广告', '免注册免登录', '中文讲解 · 英文内容', '几百支视频，还在不断增加'],
-      imageAlt: '彩色字母积木旁，一位家长和孩子一起阅读英语绘本',
+      imageAlt: '彩色字母积木旁，家长陪孩子共读绘本学英语',
     },
     letters: {
       eyebrow: 'A–Z 字母',

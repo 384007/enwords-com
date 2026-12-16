@@ -8,6 +8,7 @@ import { SiteHeader } from '@/components/site-header'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { LOCALE_META, LOCALES } from '@/lib/i18n/config'
 import { siteGraph } from '@/lib/seo/schema'
+import { defaultShareImageAlt } from '@/lib/seo/image'
 import { SITE } from '@/lib/site'
 
 type LocaleLayoutProps = {
@@ -76,7 +77,7 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
           url: '/images/og-enwords.png',
           width: 1200,
           height: 630,
-          alt: 'EnWords — Free ABC English for Kids',
+          alt: defaultShareImageAlt(locale),
         },
       ],
     },

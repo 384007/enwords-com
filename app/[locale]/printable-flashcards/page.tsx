@@ -8,20 +8,14 @@ import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS } from '@/lib/letters'
-import { pageGraph } from '@/lib/seo/schema'
+import { imageObjectNode, pageGraph } from '@/lib/seo/schema'
+import { FLASHCARD_WORDS, wordImageAlt } from '@/lib/seo/image'
 import { b2PosterUrl } from '@/lib/videos'
 
 type PageProps = { params: Promise<{ locale: string }> }
 
 const PAGE_PATH = '/printable-flashcards'
 const PAGE_UPDATED = '2026-12-12'
-
-/** One familiar word per letter; every word is in the site word list and has a video page. */
-const CARD_WORDS = [
-  'apple', 'ball', 'cow', 'dog', 'egg', 'fish', 'goat', 'hen', 'igloo', 'juice',
-  'kite', 'lion', 'moon', 'nest', 'onion', 'pig', 'queen', 'radio', 'sun', 'tent',
-  'uncle', 'van', 'web', 'xray', 'yak', 'zoo',
-]
 
 const COPY = {
   zh: {
@@ -165,11 +159,20 @@ export default async function PrintableFlashcardsPage({ params }: PageProps) {
   const { nav } = getDictionary(locale)
   const copy = copyFor(locale)
   const cards = LETTERS.map((letter, index) => {
-    const word = CARD_WORDS[index]
+    const word = FLASHCARD_WORDS[index]
     const row = wordsForLetter(letter).find((item) => item.word === word)
     const poster = b2PosterUrl(findWordVideo(word)?.b2Poster)
-    return { letter, word, ipa: row?.ipa ?? '', zh: row?.zh ?? '', poster }
+    const zhMeaning = row?.zh ?? ''
+    const alt = wordImageAlt({
+      word,
+      meaning: locale === 'en' ? '' : locale === 'zh-hant' ? toTraditional(zhMeaning) : zhMeaning,
+      locale,
+      context: 'flashcard',
+      letter,
+    })
+    return { letter, word, ipa: row?.ipa ?? '', zh: zhMeaning, poster, alt }
   })
+  const leadCard = cards.find((c) => Boolean(c.poster))
 
   return (
     <article className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
@@ -185,7 +188,25 @@ export default async function PrintableFlashcardsPage({ params }: PageProps) {
           ],
           faq: copy.faq,
           learningResourceType: 'Flashcards',
-          article: { headline: copy.h1, datePublished: PAGE_UPDATED },
+          article: {
+            headline: copy.h1,
+            datePublished: PAGE_UPDATED,
+            ...(leadCard?.poster ? { image: leadCard.poster } : {}),
+          },
+          ...(leadCard?.poster
+            ? {
+                extraNodes: [
+                  imageObjectNode({
+                    locale,
+                    path: PAGE_PATH,
+                    contentUrl: leadCard.poster,
+                    name: copy.title,
+                    caption: leadCard.alt,
+                    idSuffix: `-${leadCard.word}`,
+                  }),
+                ],
+              }
+            : {}),
         })}
       />
       <header className="max-w-3xl">
@@ -225,8 +246,9 @@ export default async function PrintableFlashcardsPage({ params }: PageProps) {
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={card.poster}
-                    alt={`${card.letter} is for ${card.word}`}
+                    alt={card.alt}
                     loading="lazy"
+                    decoding="async"
                     className="aspect-[4/3] w-full object-cover"
                   />
                 ) : null}

@@ -281,3 +281,42 @@ export function videoObjectNode({
     mainEntityOfPage: { '@id': `${url}#webpage` },
   }
 }
+
+type ImageObjectInput = {
+  locale: Locale
+  path: string
+  contentUrl: string
+  name: string
+  caption: string
+  width?: number
+  height?: number
+  idSuffix?: string
+}
+
+export function imageObjectNode({
+  locale,
+  path,
+  contentUrl,
+  name,
+  caption,
+  width,
+  height,
+  idSuffix,
+}: ImageObjectInput) {
+  const url = pageUrl(locale, path)
+  return {
+    '@type': 'ImageObject',
+    '@id': `${url}#image${idSuffix ?? ''}`,
+    url: contentUrl,
+    contentUrl,
+    name,
+    caption,
+    ...(width ? { width } : {}),
+    ...(height ? { height } : {}),
+    inLanguage: LOCALE_META[locale].htmlLang,
+    isAccessibleForFree: true,
+    representativeOfPage: true,
+    creator: { '@id': ORGANIZATION_ID },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+  }
+}

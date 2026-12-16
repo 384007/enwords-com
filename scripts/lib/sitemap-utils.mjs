@@ -17,6 +17,7 @@ export const PUBLIC_MACHINE_ROUTES = [
   '/robots.txt',
   '/sitemap.xml',
   '/video-sitemap.xml',
+  '/image-sitemap.xml',
   '/manifest.webmanifest',
 ]
 

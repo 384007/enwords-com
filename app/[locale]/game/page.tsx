@@ -7,7 +7,8 @@ import { localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS } from '@/lib/letters'
-import { absoluteUrl, pageGraph } from '@/lib/seo/schema'
+import { absoluteUrl, imageObjectNode, pageGraph } from '@/lib/seo/schema'
+import { gameHubImageAlt } from '@/lib/seo/image'
 
 type GamePageProps = {
   params: Promise<{ locale: string }>
@@ -106,6 +107,12 @@ export async function generateMetadata({ params }: GamePageProps): Promise<Metad
     path: '/game',
     title: t(copy.title),
     description: t(copy.description),
+    ogImage: {
+      url: '/images/game/sui-hero.webp',
+      width: 357,
+      height: 384,
+      alt: gameHubImageAlt(locale),
+    },
   })
 }
 
@@ -117,6 +124,7 @@ export default async function GamePage({ params }: GamePageProps) {
   const firstWord = PLAY_WORDS[0]
   const title = t(copy.title)
   const description = t(copy.description)
+  const heroAlt = gameHubImageAlt(locale)
 
   return (
     <article className="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16">
@@ -133,6 +141,15 @@ export default async function GamePage({ params }: GamePageProps) {
           faq: copy.faq.map(([question, answer]) => ({ question: t(question), answer: t(answer) })),
           learningResourceType: 'Interactive Game',
           extraNodes: [
+            imageObjectNode({
+              locale,
+              path: '/game',
+              contentUrl: absoluteUrl('/images/game/sui-hero.webp'),
+              name: title,
+              caption: heroAlt,
+              width: 357,
+              height: 384,
+            }),
             {
               '@type': 'ItemList',
               '@id': `${absoluteUrl(localePath(locale, '/game'))}#word-list`,
@@ -150,14 +167,15 @@ export default async function GamePage({ params }: GamePageProps) {
       />
 
       <header className="flex flex-wrap items-center gap-6">
-        {/* Decorative mascot extracted from sui1's single-file game. */}
+        {/* Mascot extracted from sui1's single-file game. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/game/sui-hero.webp"
-          alt=""
-          width={140}
-          height={150}
-          loading="lazy"
+          alt={heroAlt}
+          width={357}
+          height={384}
+          loading="eager"
+          fetchPriority="high"
           decoding="async"
           className="h-36 w-auto rounded-3xl"
         />

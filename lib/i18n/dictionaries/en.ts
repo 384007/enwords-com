@@ -169,7 +169,7 @@ export const en: Dictionary = {
       primaryCta: 'Start with the letter A',
       secondaryCta: 'Browse all letters',
       trust: ['Completely free', 'No ads', 'No sign-up or login', 'Simple, repeatable English', 'Hundreds of videos, still growing'],
-      imageAlt: 'Colorful alphabet blocks beside a parent and child reading an English picture book together',
+      imageAlt: 'Colorful alphabet blocks beside a parent and child reading a picture book to learn English together',
     },
     letters: {
       eyebrow: 'A–Z letters',

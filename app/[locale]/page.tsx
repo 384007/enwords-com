@@ -10,7 +10,7 @@ import { JsonLd } from '@/components/json-ld'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
-import { pageGraph } from '@/lib/seo/schema'
+import { absoluteUrl, imageObjectNode, pageGraph } from '@/lib/seo/schema'
 
 type HomePageProps = {
   params: Promise<{ locale: string }>
@@ -43,6 +43,17 @@ export default async function HomePage({ params }: HomePageProps) {
           crumbs: [{ name: dict.nav.home, path: localePath(locale) }],
           faq: [...dict.home.faq.items],
           learningResourceType: 'LearningResource',
+          extraNodes: [
+            imageObjectNode({
+              locale,
+              path: '',
+              contentUrl: absoluteUrl('/images/hero.webp'),
+              name: dict.meta.home.title,
+              caption: dict.home.hero.imageAlt,
+              width: 1024,
+              height: 1024,
+            }),
+          ],
         })}
       />
       <HeroSection locale={locale} dict={dict} />

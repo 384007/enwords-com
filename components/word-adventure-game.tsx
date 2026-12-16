@@ -16,6 +16,7 @@ export type GameWord = {
   zh: string
   emoji: string | null
   image?: string | null
+  imageAlt?: string
   letter: string
   exampleEn: string
   /** Learn Chinese mode data (en locale only). */
@@ -212,16 +213,28 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
   return arr
 }
 
-function Picture({ word, size = 'lg' }: { word: GameWord; size?: 'lg' | 'md' | 'sm' }) {
+function Picture({
+  word,
+  size = 'lg',
+  eager = false,
+  showAlt = false,
+}: {
+  word: GameWord
+  size?: 'lg' | 'md' | 'sm'
+  eager?: boolean
+  showAlt?: boolean
+}) {
   if (word.image) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
         src={word.image}
-        alt=""
+        alt={showAlt ? (word.imageAlt ?? '') : ''}
         width={512}
         height={512}
-        loading="lazy"
+        loading={eager ? 'eager' : 'lazy'}
+        fetchPriority={eager ? 'high' : undefined}
+        decoding="async"
         draggable={false}
         className={`aspect-square object-contain ${
           size === 'lg' ? 'w-full max-w-44' : size === 'md' ? 'w-full max-w-28' : 'w-full max-w-16'
@@ -528,7 +541,7 @@ function MeetMode({ target, labels, speak, fill, onDone }: ModeProps) {
         }}
         className="mx-auto mt-5 flex min-h-56 w-full max-w-sm touch-manipulation flex-col items-center justify-center gap-3 rounded-3xl border-4 border-transparent bg-background p-6 transition hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
-        <Picture word={target} />
+        <Picture word={target} eager showAlt />
         <span className="text-4xl font-bold">{target.word}</span>
         {target.pinyinLabel ? (
           <span className="text-2xl font-semibold text-accent">{target.pinyinLabel}</span>
@@ -644,7 +657,7 @@ function PickMode({ target, pool, labels, speak, fill, later, round, onDone }: M
     <div className="text-center">
       <Hint text={wrong ? fill(labels.tryAgain) : fill(labels.pickHint)} />
       <div className="mx-auto mt-5 flex w-full max-w-xs flex-col items-center gap-2 rounded-3xl bg-background p-6">
-        <Picture word={target} />
+        <Picture word={target} showAlt />
         <span className="text-xl font-semibold text-muted-foreground">{target.zh}</span>
       </div>
       <div className="mt-6 grid grid-cols-3 gap-3 sm:gap-5" role="group">
@@ -698,7 +711,7 @@ function SpellMode({ target, labels, speak, fill, later, round, onDone }: ModePr
     <div className="text-center">
       <Hint text={wrongId !== null ? fill(labels.tryAgain) : fill(labels.spellHint)} />
       <div className="mx-auto mt-5 flex w-full max-w-xs flex-col items-center gap-1 rounded-3xl bg-background p-4">
-        <Picture word={target} size="md" />
+        <Picture word={target} size="md" showAlt />
         <span className="font-semibold text-muted-foreground">{target.zh}</span>
       </div>
       <div className="mt-6 flex flex-wrap justify-center gap-2" aria-label={target.word}>

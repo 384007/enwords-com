@@ -16,7 +16,9 @@ import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional, toTraditionalDeep } from '@/lib/i18n/traditional'
-import { pageGraph } from '@/lib/seo/schema'
+import { absoluteUrl, imageObjectNode, pageGraph } from '@/lib/seo/schema'
+import { wordImageAlt } from '@/lib/seo/image'
+import { b2PosterUrl } from '@/lib/videos'
 
 export const dynamicParams = false
 
@@ -276,11 +278,20 @@ export async function generateMetadata({ params }: PlayPageProps): Promise<Metad
   const { locale, word } = await loadWord(params)
   const copy = copyFor(locale)
   const title = copy.title(word)
+  const meaning = locale === 'en' ? word.zh : localizedZh(word, locale)
+  const imgAlt = wordImageAlt({ word: word.word, meaning, locale, context: 'game' })
+  const posterImage = b2PosterUrl(findWordVideo(word.slug)?.b2Poster)
+
   return buildPageMetadata({
     locale,
     path: `/play/${word.slug}`,
     title: locale === 'zh-hant' ? toTraditional(title) : title,
     description: locale === 'zh-hant' ? toTraditional(copy.description(word)) : copy.description(word),
+    ...(word.image
+      ? { ogImage: { url: word.image, width: 512, height: 512, alt: imgAlt } }
+      : posterImage
+        ? { ogImage: { url: posterImage, alt: imgAlt } }
+        : {}),
   })
 }
 
@@ -309,6 +320,13 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
   }))
   const exampleZh = locale === 'zh-hant' ? word.exampleZht : word.exampleZh
   const mnemonic = locale === 'zh-hant' ? word.mnemonicZht : word.mnemonicZh
+  const gameImgAlt = wordImageAlt({
+    word: word.word,
+    meaning: locale === 'en' ? word.zh : zh,
+    locale,
+    context: 'game',
+  })
+  const primaryImageUrl = word.image ? absoluteUrl(word.image) : b2PosterUrl(video?.b2Poster)
 
   const chipClass =
     'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
@@ -332,6 +350,21 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
           ],
           faq: faqs,
           learningResourceType: 'Interactive Game',
+          ...(primaryImageUrl
+            ? {
+                extraNodes: [
+                  imageObjectNode({
+                    locale,
+                    path: pagePath,
+                    contentUrl: primaryImageUrl,
+                    name: title,
+                    caption: gameImgAlt,
+                    ...(word.image ? { width: 512, height: 512 } : {}),
+                    idSuffix: `-${word.slug}`,
+                  }),
+                ],
+              }
+            : {}),
         })}
       />
 
@@ -357,6 +390,7 @@ export default async function PlayWordPage({ params }: PlayPageProps) {
             zh: locale === 'en' ? word.zh : zh,
             emoji: word.emoji,
             image: word.image,
+            imageAlt: gameImgAlt,
             letter: word.letter,
             exampleEn: word.exampleEn,
             pinyin: word.pinyin,

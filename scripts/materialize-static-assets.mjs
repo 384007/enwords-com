@@ -21,6 +21,7 @@ const STATIC_ROUTE_ASSETS = [
   { src: 'robots.txt.body', dest: 'robots.txt', required: true },
   { src: 'sitemap.xml.body', dest: 'sitemap.xml', required: true },
   { src: 'video-sitemap.xml.body', dest: 'video-sitemap.xml', required: true },
+  { src: 'image-sitemap.xml.body', dest: 'image-sitemap.xml', required: true },
   { src: 'llms.txt.body', dest: 'llms.txt', required: true },
   { src: 'llms-full.txt.body', dest: 'llms-full.txt', required: true },
   { src: 'manifest.webmanifest.body', dest: 'manifest.webmanifest', required: true },
