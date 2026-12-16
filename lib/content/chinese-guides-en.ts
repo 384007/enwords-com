@@ -102,10 +102,12 @@ export const KIDS_LEARN_CHINESE_EN: GuideContent = {
     { path: '/mandarin-for-kids', label: 'Mandarin for kids: beginner parent guide' },
     { path: '/chinese-songs-for-kids', label: 'Classic Chinese songs for kids' },
     { path: '/chinese-flashcards-for-kids', label: 'How to use Chinese flashcards' },
+    { path: '/chinese-numbers-for-kids', label: 'Chinese numbers 1–10 and hand gestures' },
+    { path: '/chinese-animals-for-kids', label: 'Chinese animals and first characters' },
     { path: '/play/apple', label: 'Play the apple word game (flip to Chinese)' },
     { path: '/free-resources', label: 'Free learning resources' },
   ],
-  updatedLabel: 'Updated December 13, 2026',
+  updatedLabel: 'Updated December 16, 2026',
 }
 
 export const CHINESE_WORDS_FOR_KIDS_EN: GuideContent = {

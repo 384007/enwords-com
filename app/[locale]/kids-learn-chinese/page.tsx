@@ -13,7 +13,7 @@ type PageProps = {
 }
 
 const PAGE_PATH = '/kids-learn-chinese'
-const PAGE_UPDATED = '2026-12-13'
+const PAGE_UPDATED = '2026-12-16'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }]
