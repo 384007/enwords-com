@@ -14,6 +14,7 @@ import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { letterToSlug } from '@/lib/letters'
 import { learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
+import { videoPosterAlt } from '@/lib/seo/image'
 import { getPublishedVideoBySlug, getPublishedVideos, getVideoCopy, resolveCmsVideoMedia } from '@/lib/videos'
 
 export const dynamicParams = false
@@ -42,7 +43,8 @@ export async function generateMetadata({ params }: VideoPageProps): Promise<Meta
   const video = await getPublishedVideoBySlug((await params).slug)
   if (!video) notFound()
 
-  const copy = getVideoCopy(video, locale)
+  const media = resolveCmsVideoMedia(video, locale)
+  const { copy } = media
   const { meta } = getDictionary(locale)
   const vars = {
     word: copy.word,
@@ -50,12 +52,37 @@ export async function generateMetadata({ params }: VideoPageProps): Promise<Meta
     letter: video.data.letter,
     storyTitle: copy.storyTitle,
   }
+  const hasPlayableVideo = Boolean((media.contentUrl || media.playerEmbedUrl) && media.thumbnailUrl)
+  const videoSrcUrl = media.playerEmbedUrl ?? media.contentUrl
+  const posterAlt = videoPosterAlt({ word: copy.word, meaning: copy.meaning, locale })
 
   return buildPageMetadata({
     locale,
     path: `/videos/${video.slug}`,
     title: format(meta.video.title, vars),
     description: copy.summary ?? format(meta.video.description, vars),
+    ...(hasPlayableVideo && media.thumbnailUrl
+      ? {
+          ogType: 'video.other',
+          ogImage: {
+            url: media.thumbnailUrl,
+            ...(media.posterWidth && media.posterHeight
+              ? { width: media.posterWidth, height: media.posterHeight }
+              : {}),
+            alt: posterAlt,
+          },
+          ...(videoSrcUrl
+            ? {
+                ogVideo: {
+                  url: videoSrcUrl,
+                  secureUrl: videoSrcUrl,
+                  type: media.playerEmbedUrl ? 'text/html' : (media.encodingFormat ?? 'video/mp4'),
+                  ...(media.width && media.height ? { width: media.width, height: media.height } : {}),
+                },
+              }
+            : {}),
+        }
+      : {}),
   })
 }
 
@@ -76,8 +103,12 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const pagePath = `/videos/${video.slug}`
   const vars = { word: copy.word, meaning: copy.meaning ?? '', letter, storyTitle: copy.storyTitle }
   const description = copy.summary ?? format(meta.video.description, vars)
-  const transcript = toPlainTranscript(video.body)
+  const transcriptEn = toPlainTranscript(video.body)
   const transcriptZh = zhForLocale(ZH_TRANSCRIPT[video.slug], locale)
+  const fullTranscript =
+    locale === 'en'
+      ? transcriptEn
+      : [locale === 'zh-hant' ? toTraditional(transcriptEn) : transcriptEn, transcriptZh].filter(Boolean).join('\n\n')
   const hasPlayableVideo = Boolean((media.contentUrl || media.playerEmbedUrl) && thumbnailUrl)
 
   const extraNodes = [
@@ -97,9 +128,14 @@ export default async function VideoPage({ params }: VideoPageProps) {
             description,
             embedUrl: media.playerEmbedUrl,
             contentUrl: media.contentUrl,
-            transcript,
+            encodingFormat: media.encodingFormat,
+            width: media.width,
+            height: media.height,
+            transcript: fullTranscript,
             thumbnailUrl: thumbnailUrl as string,
             uploadDate: media.uploadDate,
+            duration: media.durationIso,
+            isFamilyFriendly: true,
           }),
         ]
       : []),

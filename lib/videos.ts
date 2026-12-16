@@ -1,6 +1,7 @@
 import { cache } from 'react'
 import { CMS_VIDEO_ENTRIES, type CmsVideoEntry } from '@/lib/content/cms-videos'
 import { meaningForWord } from '@/lib/content/letter-words'
+import wordVideoMetaJson from '@/lib/content/word-video-meta.json'
 import { findWordVideo, type WordVideoEntry } from '@/lib/content/word-videos'
 import { ZH_STORY, zhForLocale } from '@/lib/content/zh-translations'
 import { getDictionary } from '@/lib/i18n'
@@ -9,6 +10,17 @@ import { format } from '@/lib/i18n/format'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { LETTERS, type Letter } from '@/lib/letters'
 import { B2_VIDEO_BASE_URL } from '@/lib/site'
+
+type WordVideoFileMeta = {
+  durationSec?: number
+  width?: number
+  height?: number
+  posterWidth?: number
+  posterHeight?: number
+  uploadDate?: string
+}
+
+const WORD_VIDEO_META = wordVideoMetaJson as Record<string, WordVideoFileMeta>
 
 const ALLOWED_EMBED_HOSTS = new Set([
   'www.youtube-nocookie.com',
@@ -165,13 +177,25 @@ function trimExcerpt(text: string, maxLength: number): string {
   return `${cut.replace(/[，、,;:\s]+$/, '')}…`
 }
 
-/** Resolve playable media & thumbnail URLs for a word entry, matching the word page player. */
+/** Format integer seconds as ISO 8601 duration (e.g. 10 -> PT10S); returns undefined when unknown. */
+export function formatIsoDuration(seconds: number | null | undefined): string | undefined {
+  if (typeof seconds !== 'number' || !Number.isFinite(seconds) || seconds <= 0) return undefined
+  const total = Math.round(seconds)
+  const mins = Math.floor(total / 60)
+  const secs = total % 60
+  if (mins === 0) return `PT${secs}S`
+  return secs === 0 ? `PT${mins}M` : `PT${mins}M${secs}S`
+}
+
+/** Resolve playable media, thumbnail & verified file metadata for a word entry, matching the word page player. */
 export function resolveWordVideoMedia(entry: WordVideoEntry) {
   const b2Url = b2VideoUrl(entry.b2File)
   const posterUrl = b2PosterUrl(entry.b2Poster)
   const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined)
   const hasB2 = Boolean(b2Url && posterUrl)
   const hasYt = Boolean(embedUrl && entry.thumbnailUrl)
+  const fileMeta = WORD_VIDEO_META[entry.word]
+  const durationSec = hasB2 ? fileMeta?.durationSec : undefined
   return {
     b2Url,
     posterUrl,
@@ -181,6 +205,14 @@ export function resolveWordVideoMedia(entry: WordVideoEntry) {
     contentUrl: hasB2 ? (b2Url as string) : undefined,
     playerEmbedUrl: !hasB2 && hasYt ? (embedUrl as string) : undefined,
     thumbnailUrl: hasB2 ? (posterUrl as string) : (entry.thumbnailUrl ?? null),
+    encodingFormat: hasB2 ? ('video/mp4' as const) : undefined,
+    durationSec,
+    durationIso: formatIsoDuration(durationSec),
+    width: hasB2 ? fileMeta?.width : undefined,
+    height: hasB2 ? fileMeta?.height : undefined,
+    posterWidth: hasB2 ? fileMeta?.posterWidth : undefined,
+    posterHeight: hasB2 ? fileMeta?.posterHeight : undefined,
+    uploadDate: fileMeta?.uploadDate ?? WORD_VIDEO_UPLOAD_DATE,
   }
 }
 
@@ -196,7 +228,26 @@ export function resolveWordVideoMeta(entry: WordVideoEntry, locale: Locale) {
   return { displayWord, meaning, title, description }
 }
 
-/** Localized video-sitemap description aligned with the word page language and cleaned story excerpt. */
+/** Localized video name shared by VideoObject.name and video-sitemap <video:title>. */
+export function resolveWordVideoTitle(entry: WordVideoEntry, locale: Locale): string {
+  const { displayWord, meaning } = resolveWordVideoMeta(entry, locale)
+  if (locale === 'en') {
+    return `${displayWord} — Letter ${entry.letter} English Word Video for Kids`
+  }
+  const zhTitle = `${displayWord}${meaning ? `（${meaning}）` : ''}单词视频 · 字母 ${entry.letter} 儿童学英语`
+  return locale === 'zh-hant' ? toTraditional(zhTitle) : zhTitle
+}
+
+/** Localized VideoObject.transcript aligned with the visible story transcript on the word page. */
+export function resolveWordVideoTranscript(entry: WordVideoEntry, locale: Locale): string {
+  const enStory = cleanVideoTranscript(entry.story)
+  if (locale === 'en') return enStory
+  const localizedEn = locale === 'zh-hant' ? toTraditional(enStory) : enStory
+  const localizedZh = cleanVideoTranscript(zhForLocale(ZH_STORY[entry.word], locale) ?? '')
+  return [localizedEn, localizedZh].filter(Boolean).join('\n\n')
+}
+
+/** Localized video-sitemap / VideoObject description aligned with the word page language and cleaned story excerpt. */
 export function wordVideoSitemapDescription(entry: WordVideoEntry, locale: Locale): string {
   const { description } = resolveWordVideoMeta(entry, locale)
   const localizedStory =
@@ -220,6 +271,9 @@ export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
   const playerEmbedUrl = embedUrl ?? undefined
   const thumbnailUrl = thumbnail ?? b2Poster ?? wordVideo?.thumbnailUrl ?? null
   const uploadDate = getVideoDate(video) ?? WORD_VIDEO_UPLOAD_DATE
+  const playsB2 = Boolean(!embedUrl && !directFileUrl && b2Url && b2Poster)
+  const fileMeta = playsB2 && wordVideo ? WORD_VIDEO_META[wordVideo.word] : undefined
+  const durationSec = playsB2 ? fileMeta?.durationSec : undefined
   const videoName = copy.meaning
     ? `${copy.word}（${copy.meaning}）· ${copy.storyTitle}`
     : `${copy.word} · ${copy.storyTitle}`
@@ -235,5 +289,12 @@ export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
     uploadDate,
     videoName,
     description: copy.summary ?? copy.storyTitle,
+    encodingFormat: playsB2 ? ('video/mp4' as const) : undefined,
+    durationSec,
+    durationIso: formatIsoDuration(durationSec),
+    width: playsB2 ? fileMeta?.width : undefined,
+    height: playsB2 ? fileMeta?.height : undefined,
+    posterWidth: playsB2 ? fileMeta?.posterWidth : undefined,
+    posterHeight: playsB2 ? fileMeta?.posterHeight : undefined,
   }
 }

@@ -6,6 +6,13 @@ import { SITE } from '@/lib/site'
 const SHARE_IMAGE_URL = '/images/og-enwords.png'
 
 type OgImageInput = string | { url: string; width?: number; height?: number; alt?: string }
+type OgVideoInput = {
+  url: string
+  secureUrl?: string
+  type?: string
+  width?: number
+  height?: number
+}
 
 type PageMetadataInput = {
   locale: Locale
@@ -15,6 +22,7 @@ type PageMetadataInput = {
   locales?: readonly Locale[]
   ogType?: 'website' | 'video.other'
   ogImage?: OgImageInput
+  ogVideo?: OgVideoInput
 }
 
 export function buildPageMetadata({
@@ -25,6 +33,7 @@ export function buildPageMetadata({
   locales = LOCALES,
   ogType = 'website',
   ogImage,
+  ogVideo,
 }: PageMetadataInput): Metadata {
   const canonical = localePath(locale, path)
   const pageTitle = typeof title === 'string' ? title : title.absolute
@@ -61,6 +70,7 @@ export function buildPageMetadata({
       locale: LOCALE_META[locale].ogLocale,
       alternateLocale: locales.filter((item) => item !== locale).map((item) => LOCALE_META[item].ogLocale),
       images: [shareImage],
+      ...(ogVideo ? { videos: [ogVideo] } : {}),
     },
     twitter: {
       card: 'summary_large_image',

@@ -16,13 +16,15 @@ import { format } from '@/lib/i18n/format'
 import { buildPageMetadata } from '@/lib/i18n/metadata'
 import { toTraditional } from '@/lib/i18n/traditional'
 import { absoluteUrl, imageObjectNode, learningResourceNode, pageGraph, videoObjectNode } from '@/lib/seo/schema'
-import { wordImageAlt } from '@/lib/seo/image'
+import { videoPosterAlt, wordImageAlt } from '@/lib/seo/image'
 import {
-  WORD_VIDEO_UPLOAD_DATE,
   cleanVideoTranscript,
   getPublishedVideoBySlug,
   resolveWordVideoMedia,
   resolveWordVideoMeta,
+  resolveWordVideoTitle,
+  resolveWordVideoTranscript,
+  wordVideoSitemapDescription,
 } from '@/lib/videos'
 
 export const dynamicParams = false
@@ -62,10 +64,12 @@ async function loadWord(params: WordPageProps['params']) {
 
 export async function generateMetadata({ params }: WordPageProps): Promise<Metadata> {
   const { locale, entry } = await loadWord(params)
-  const { title, description } = resolveWordVideoMeta(entry, locale)
+  const { displayWord, meaning, title, description } = resolveWordVideoMeta(entry, locale)
   const media = resolveWordVideoMedia(entry)
   const hasVideo = (media.hasB2 || media.hasYt) && Boolean(media.thumbnailUrl)
   const posterImage = media.posterUrl ?? media.thumbnailUrl
+  const videoSrcUrl = media.contentUrl ?? media.playerEmbedUrl
+  const posterAlt = videoPosterAlt({ word: displayWord, meaning, locale })
 
   return buildPageMetadata({
     locale,
@@ -75,7 +79,27 @@ export async function generateMetadata({ params }: WordPageProps): Promise<Metad
     ...(hasVideo && posterImage
       ? {
           ogType: 'video.other',
-          ogImage: { url: posterImage, alt: title },
+          ogImage: {
+            url: posterImage,
+            ...(media.posterWidth && media.posterHeight
+              ? { width: media.posterWidth, height: media.posterHeight }
+              : {}),
+            alt: posterAlt,
+          },
+          ...(videoSrcUrl
+            ? {
+                ogVideo: {
+                  url: videoSrcUrl,
+                  secureUrl: videoSrcUrl,
+                  ...(media.encodingFormat
+                    ? { type: media.encodingFormat }
+                    : media.playerEmbedUrl
+                      ? { type: 'text/html' }
+                      : {}),
+                  ...(media.width && media.height ? { width: media.width, height: media.height } : {}),
+                },
+              }
+            : {}),
         }
       : {}),
   })
@@ -119,6 +143,10 @@ export default async function WordPage({ params }: WordPageProps) {
   const posterImage = media.posterUrl ?? media.thumbnailUrl
   const primaryImageUrl = wordImgPath ? absoluteUrl(wordImgPath) : posterImage
   const wordImgAlt = wordImageAlt({ word: displayWord, meaning, locale, context: 'word' })
+  const posterAlt = videoPosterAlt({ word: displayWord, meaning, locale })
+  const videoTitle = resolveWordVideoTitle(entry, locale)
+  const videoDescription = wordVideoSitemapDescription(entry, locale)
+  const videoTranscript = resolveWordVideoTranscript(entry, locale)
 
   const summaryLine =
     locale === 'en'
@@ -156,13 +184,19 @@ export default async function WordPage({ params }: WordPageProps) {
                   videoObjectNode({
                     locale,
                     path: pagePath,
-                    name: title,
-                    description,
+                    name: videoTitle,
+                    description: videoDescription,
                     contentUrl: media.contentUrl,
                     embedUrl: media.playerEmbedUrl,
-                    transcript: cleanedEnglishStory,
+                    encodingFormat: media.encodingFormat,
+                    width: media.width,
+                    height: media.height,
+                    transcript: videoTranscript,
                     thumbnailUrl: media.thumbnailUrl as string,
-                    uploadDate: WORD_VIDEO_UPLOAD_DATE,
+                    uploadDate: media.uploadDate,
+                    duration: media.durationIso,
+                    isFamilyFriendly: true,
+                    seekAction: Boolean(media.b2Url),
                     idSuffix: `-${entry.word}`,
                   }),
                 ]
@@ -174,8 +208,12 @@ export default async function WordPage({ params }: WordPageProps) {
                     path: pagePath,
                     contentUrl: primaryImageUrl,
                     name: title,
-                    caption: wordImgAlt,
-                    ...(wordImgPath ? { width: 512, height: 512 } : {}),
+                    caption: wordImgPath ? wordImgAlt : posterAlt,
+                    ...(wordImgPath
+                      ? { width: 512, height: 512 }
+                      : media.posterWidth && media.posterHeight
+                        ? { width: media.posterWidth, height: media.posterHeight }
+                        : {}),
                     idSuffix: `-${entry.word}`,
                   }),
                 ]

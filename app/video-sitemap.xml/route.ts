@@ -1,10 +1,9 @@
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import {
-  WORD_VIDEO_UPLOAD_DATE,
   getPublishedVideos,
   resolveCmsVideoMedia,
   resolveWordVideoMedia,
-  resolveWordVideoMeta,
+  resolveWordVideoTitle,
   wordVideoSitemapDescription,
 } from '@/lib/videos'
 import { absoluteUrl } from '@/lib/seo/schema'
@@ -28,6 +27,7 @@ type VideoSitemapItem = {
   description: string
   contentUrl?: string
   playerEmbedUrl?: string
+  durationSec?: number
   publicationDate: string
 }
 
@@ -38,6 +38,7 @@ function renderVideoUrl({
   description,
   contentUrl,
   playerEmbedUrl,
+  durationSec,
   publicationDate,
 }: VideoSitemapItem) {
   const safePlayerLoc = playerEmbedUrl && playerEmbedUrl !== loc ? playerEmbedUrl : undefined
@@ -52,7 +53,12 @@ function renderVideoUrl({
     `      <video:description>${escapeXml(description)}</video:description>`,
     ...(contentUrl ? [`      <video:content_loc>${escapeXml(contentUrl)}</video:content_loc>`] : []),
     ...(safePlayerLoc ? [`      <video:player_loc>${escapeXml(safePlayerLoc)}</video:player_loc>`] : []),
+    ...(typeof durationSec === 'number' && durationSec > 0
+      ? [`      <video:duration>${Math.round(durationSec)}</video:duration>`]
+      : []),
     `      <video:publication_date>${publicationDate}</video:publication_date>`,
+    '      <video:family_friendly>yes</video:family_friendly>',
+    '      <video:requires_subscription>no</video:requires_subscription>',
     '    </video:video>',
     '  </url>',
   ].join('\n')
@@ -68,8 +74,8 @@ export async function GET() {
   // registered so duplicate CMS entries sharing the same mp4 are skipped.
   // B2 entries use content_loc only (the mp4). player_loc must not equal
   // the page <loc> — Google flagged all 1,419 entries for that
-  // (GSC 2026-12-13). Publication date is the day the B2 word
-  // videos went live on this site (2026-12-11).
+  // (GSC 2026-12-13). Publication date & duration come from real B2 batch
+  // records and probed MP4 headers.
   const wordEntries = WORD_VIDEO_ENTRIES.flatMap((entry) => {
     const media = resolveWordVideoMedia(entry)
     if ((!media.hasB2 && !media.hasYt) || !media.thumbnailUrl) return []
@@ -79,7 +85,7 @@ export async function GET() {
         if (seenContentUrlsByLocale.has(key)) return []
         seenContentUrlsByLocale.add(key)
       }
-      const { title } = resolveWordVideoMeta(entry, locale)
+      const title = resolveWordVideoTitle(entry, locale)
       const description = wordVideoSitemapDescription(entry, locale)
       const node = renderVideoUrl({
         loc: absoluteUrl(localePath(locale, `/words/${entry.word}`)),
@@ -88,7 +94,8 @@ export async function GET() {
         description,
         contentUrl: media.contentUrl,
         playerEmbedUrl: media.playerEmbedUrl,
-        publicationDate: WORD_VIDEO_UPLOAD_DATE,
+        durationSec: media.durationSec,
+        publicationDate: media.uploadDate,
       })
       return node ? [node] : []
     })
@@ -111,6 +118,7 @@ export async function GET() {
         description: media.description,
         contentUrl: media.contentUrl,
         playerEmbedUrl: media.playerEmbedUrl,
+        durationSec: media.durationSec,
         publicationDate: media.uploadDate,
       })
       return node ? [node] : []

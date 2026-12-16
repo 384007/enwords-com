@@ -50,6 +50,24 @@ export function gameHubImageAlt(locale: Locale): string {
   return locale === 'zh-hant' ? toTraditional(zhText) : zhText
 }
 
+export function videoPosterAlt({
+  word,
+  meaning,
+  locale,
+}: {
+  word: string
+  meaning?: string | null
+  locale: Locale
+}): string {
+  const cleanMeaning = meaning?.trim() || ''
+  if (locale === 'en') {
+    return `Video cover of "${word}" for kids learning English`
+  }
+  const zhMeaning = cleanMeaning ? `（${cleanMeaning}）` : ''
+  const zhText = `适合小孩学英语的「${word}」${zhMeaning}单词视频封面`
+  return locale === 'zh-hant' ? toTraditional(zhText) : zhText
+}
+
 export function defaultShareImageAlt(locale: Locale): string {
   if (locale === 'en') {
     return 'EnWords — Free ABC English & Word Games for Kids'

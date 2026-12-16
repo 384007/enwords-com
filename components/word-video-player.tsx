@@ -1,7 +1,7 @@
 'use client'
 
 import { Play } from 'lucide-react'
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 type WordVideoPlayerProps = {
   src: string
@@ -17,6 +17,26 @@ type WordVideoPlayerProps = {
 export function WordVideoPlayer({ src, poster, title, playLabel }: WordVideoPlayerProps) {
   const videoRef = useRef<HTMLVideoElement>(null)
   const [isPlaying, setIsPlaying] = useState(false)
+
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video) return
+    const rawParam = new URLSearchParams(window.location.search).get('t')
+    const hashMatch = window.location.hash.match(/^#t=(\d+(?:\.\d+)?)$/)
+    const raw = rawParam ?? hashMatch?.[1] ?? null
+    if (!raw) return
+    const seconds = Number(raw)
+    if (!Number.isFinite(seconds) || seconds < 0) return
+
+    const applySeek = () => {
+      const maxTime =
+        Number.isFinite(video.duration) && video.duration > 0 ? Math.max(0, video.duration - 0.1) : seconds
+      video.currentTime = Math.min(seconds, maxTime)
+    }
+
+    if (video.readyState >= 1) applySeek()
+    else video.addEventListener('loadedmetadata', applySeek, { once: true })
+  }, [])
 
   function handlePlay() {
     const video = videoRef.current

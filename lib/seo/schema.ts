@@ -241,10 +241,19 @@ type VideoObjectInput = {
   thumbnailUrl: string
   /** Direct media file URL (B2 mp4), when the video is served as a file. */
   contentUrl?: string
+  /** Real MIME format (e.g. video/mp4) when contentUrl is a direct media file. */
+  encodingFormat?: string
+  /** Real pixel dimensions when known from the actual video file. */
+  width?: number
+  height?: number
   /** Real publication date only; omitted when unknown, never guessed. */
   uploadDate?: string
-  /** Real ISO 8601 duration (e.g. PT15S) only; omitted when unknown, never guessed. */
+  /** Real ISO 8601 duration (e.g. PT10S) only; omitted when unknown, never guessed. */
   duration?: string
+  /** Whether the video is family-friendly (true for ages 2-6 kids content). */
+  isFamilyFriendly?: boolean
+  /** Emit SeekToAction pointing to ?t={seek_to_second_number} when player supports seeking. */
+  seekAction?: boolean
   /** Appended to the node id so a page can carry several VideoObjects. */
   idSuffix?: string
 }
@@ -258,8 +267,13 @@ export function videoObjectNode({
   transcript,
   thumbnailUrl,
   contentUrl,
+  encodingFormat,
+  width,
+  height,
   uploadDate,
   duration,
+  isFamilyFriendly,
+  seekAction,
   idSuffix,
 }: VideoObjectInput) {
   const url = pageUrl(locale, path)
@@ -271,10 +285,23 @@ export function videoObjectNode({
     description,
     ...(embedUrl ? { embedUrl } : {}),
     ...(contentUrl ? { contentUrl } : {}),
+    ...(encodingFormat ? { encodingFormat } : {}),
+    ...(width ? { width } : {}),
+    ...(height ? { height } : {}),
     ...(transcript ? { transcript } : {}),
     thumbnailUrl,
     ...(uploadDate ? { uploadDate } : {}),
     ...(duration ? { duration } : {}),
+    ...(isFamilyFriendly !== undefined ? { isFamilyFriendly } : {}),
+    ...(seekAction
+      ? {
+          potentialAction: {
+            '@type': 'SeekToAction',
+            target: `${url}?t={seek_to_second_number}`,
+            'startOffset-input': 'required name=seek_to_second_number',
+          },
+        }
+      : {}),
     inLanguage: LOCALE_META[locale].htmlLang,
     isAccessibleForFree: true,
     publisher: { '@id': ORGANIZATION_ID },
