@@ -125,7 +125,7 @@ export default async function WordPage({ params }: WordPageProps) {
     'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
-    <article className="mx-auto max-w-4xl px-5 py-8 sm:px-8 sm:py-12">
+    <article className="mx-auto max-w-4xl px-4 py-6 sm:px-8 sm:py-12">
       <JsonLd
         data={pageGraph({
           locale,
@@ -188,9 +188,9 @@ export default async function WordPage({ params }: WordPageProps) {
         ) : null}
       </nav>
 
-      <div className="mt-6 grid grid-cols-1 gap-6 md:mt-8 md:grid-cols-[minmax(0,1fr)_300px] md:grid-rows-[auto_1fr] md:items-start md:gap-x-8 md:gap-y-6">
-        <header className="md:col-start-1 md:row-start-1">
-          <div className="flex items-center gap-6">
+      <div className="mt-5 grid grid-cols-[minmax(0,1fr)_clamp(132px,44vw,260px)] grid-rows-[auto_1fr] items-start gap-x-3 gap-y-4 sm:gap-x-6 md:mt-8 md:grid-cols-[minmax(0,1fr)_300px] md:gap-x-8 md:gap-y-6">
+        <header className="col-start-1 row-start-1 min-w-0">
+          <div className="flex flex-col items-start gap-2.5 sm:gap-4 md:flex-row md:items-center md:gap-6">
             {(wordImages as Record<string, string>)[entry.word] ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img
@@ -198,25 +198,31 @@ export default async function WordPage({ params }: WordPageProps) {
                 alt={displayWord}
                 width={512}
                 height={512}
-                className="size-24 shrink-0 object-contain sm:size-32"
+                className="size-14 shrink-0 object-contain min-[360px]:size-16 sm:size-24 md:size-32"
               />
             ) : (
               <span
                 aria-hidden="true"
-                className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
+                className="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary text-3xl font-bold text-primary-foreground min-[360px]:size-16 min-[360px]:text-4xl sm:size-24 sm:rounded-3xl sm:text-6xl md:size-32 md:text-7xl"
               >
                 {playWord?.emoji ?? entry.letter}
               </span>
             )}
-            <div>
-              <p className="text-sm font-semibold text-accent">
+            <div className="w-full min-w-0">
+              <p className="text-xs font-semibold text-accent break-words sm:text-sm">
                 {pages.word.eyebrow} · {entry.letter}
                 {ipa ? ` · ${ipa}` : ''}
               </p>
-              <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
-              {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
+              <h1 className="mt-1 text-[clamp(1.375rem,6.5vw,2.25rem)] font-bold leading-tight text-balance break-words sm:text-5xl">
+                {displayWord}
+              </h1>
+              {meaning && (
+                <p className="mt-1 text-sm text-muted-foreground break-words sm:mt-2 sm:text-lg">
+                  {meaning}
+                </p>
+              )}
               {locale === 'en' && playWord?.zh && playWord.pinyin && (
-                <p className="mt-1 text-base text-muted-foreground">
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground break-words sm:text-base">
                   In Chinese, &ldquo;{displayWord}&rdquo; is {playWord.zh} ({playWord.pinyin}
                   {playWord.enHomo ? ` — sounds like '${playWord.enHomo}'` : ''}).
                 </p>
@@ -227,18 +233,18 @@ export default async function WordPage({ params }: WordPageProps) {
 
         <section
           aria-labelledby="word-video-title"
-          className="md:col-start-2 md:row-start-1 md:row-span-2 md:w-[300px]"
+          className="col-start-2 row-start-1 row-span-2 min-w-0 md:w-[300px]"
         >
-          <h2 id="word-video-title" className="text-xl font-bold">
+          <h2 id="word-video-title" className="text-base font-bold sm:text-xl">
             {pages.word.videoHeading}
           </h2>
-          <div className="mt-3">
+          <div className="mt-2 sm:mt-3">
             {media.b2Url ? (
               <video
                 src={media.b2Url}
                 poster={media.posterUrl ?? undefined}
                 title={format(pages.video.iframeTitle, { word: displayWord })}
-                className="aspect-[9/16] max-h-[65vh] w-full rounded-3xl border border-border bg-black"
+                className="block aspect-[9/16] h-auto w-full rounded-2xl border border-border bg-card object-cover md:rounded-3xl"
                 controls
                 playsInline
                 preload="metadata"
@@ -247,7 +253,7 @@ export default async function WordPage({ params }: WordPageProps) {
               <iframe
                 src={media.embedUrl}
                 title={format(pages.video.iframeTitle, { word: displayWord })}
-                className="aspect-video w-full rounded-3xl border border-border"
+                className="block aspect-video w-full rounded-2xl border border-border md:rounded-3xl"
                 sandbox="allow-scripts allow-same-origin allow-presentation"
                 allow="fullscreen; picture-in-picture"
                 allowFullScreen
@@ -257,23 +263,23 @@ export default async function WordPage({ params }: WordPageProps) {
             ) : null}
           </div>
           {(media.b2Url || media.embedUrl) && (
-            <p className="mt-3 text-sm text-muted-foreground">
+            <p className="mt-2 text-xs leading-relaxed text-muted-foreground sm:mt-3 sm:text-sm">
               {locale === 'en'
                 ? 'Free short ABC word video for ages 2–6 · no ads, no sign-up · AI-assisted.'
                 : t('免费 ABC 单词短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
             </p>
           )}
           {watchLinks.length > 0 ? (
-            <div className="mt-4">
-              <h3 className="text-base font-semibold">{pages.word.watchHeading}</h3>
-              <ul className="mt-3 flex flex-wrap gap-2">
+            <div className="mt-3 sm:mt-4">
+              <h3 className="text-sm font-semibold sm:text-base">{pages.word.watchHeading}</h3>
+              <ul className="mt-2 flex flex-wrap gap-1.5 sm:mt-3 sm:gap-2">
                 {watchLinks.map((link) => (
                   <li key={link.label}>
                     <a
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-block rounded-xl border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                      className="inline-block rounded-xl border border-border px-2.5 py-1.5 text-xs font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:px-4 sm:py-2 sm:text-base"
                     >
                       {link.label} ↗
                     </a>
@@ -284,21 +290,23 @@ export default async function WordPage({ params }: WordPageProps) {
           ) : null}
         </section>
 
-        <div className="md:col-start-1 md:row-start-2">
-          <p className="text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
-          <p className="mt-6">
+        <div className="col-start-1 row-start-2 min-w-0">
+          <p className="text-xs leading-5 text-muted-foreground text-pretty min-[360px]:text-sm min-[360px]:leading-6 md:text-lg md:leading-8">
+            {summaryLine}
+          </p>
+          <p className="mt-4 md:mt-6">
             <Link
               href={localePath(locale, `/play/${entry.word}`)}
-              className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-block rounded-2xl bg-accent px-3.5 py-2.5 text-xs font-bold leading-snug text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring min-[360px]:text-sm md:rounded-full md:px-6 md:py-3 md:text-base"
             >
               🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : t(`玩 ${displayWord} 听音点选小游戏`)}
             </Link>
           </p>
           {cmsVideo ? (
-            <p className="mt-4">
+            <p className="mt-3 md:mt-4">
               <Link
                 href={localePath(locale, `/videos/${cmsVideo.slug}`)}
-                className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                className="text-sm font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:text-base"
               >
                 {pages.word.cmsVideoLink} →
               </Link>
