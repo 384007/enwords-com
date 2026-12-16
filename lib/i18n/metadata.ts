@@ -4,12 +4,16 @@ import { SITE } from '@/lib/site'
 
 const SHARE_IMAGE = { url: '/images/og-enwords.png', width: 1200, height: 630, alt: 'EnWords — Free ABC English for Kids' }
 
+type OgImageInput = string | { url: string; width?: number; height?: number; alt?: string }
+
 type PageMetadataInput = {
   locale: Locale
   path: string
   title: string | { absolute: string }
   description: string
   locales?: readonly Locale[]
+  ogType?: 'website' | 'video.other'
+  ogImage?: OgImageInput
 }
 
 export function buildPageMetadata({
@@ -18,9 +22,13 @@ export function buildPageMetadata({
   title,
   description,
   locales = LOCALES,
+  ogType = 'website',
+  ogImage,
 }: PageMetadataInput): Metadata {
   const canonical = localePath(locale, path)
   const pageTitle = typeof title === 'string' ? title : title.absolute
+  const shareImage =
+    typeof ogImage === 'string' ? { url: ogImage, alt: pageTitle } : (ogImage ?? SHARE_IMAGE)
 
   const alternates: Metadata['alternates'] = { canonical }
   if (locales.length > 1) {
@@ -41,16 +49,16 @@ export function buildPageMetadata({
       description,
       url: canonical,
       siteName: SITE.name,
-      type: 'website',
+      type: ogType,
       locale: LOCALE_META[locale].ogLocale,
       alternateLocale: locales.filter((item) => item !== locale).map((item) => LOCALE_META[item].ogLocale),
-      images: [SHARE_IMAGE],
+      images: [shareImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: pageTitle,
       description,
-      images: [SHARE_IMAGE.url],
+      images: [shareImage.url],
     },
   }
 }

@@ -61,12 +61,21 @@ async function loadWord(params: WordPageProps['params']) {
 export async function generateMetadata({ params }: WordPageProps): Promise<Metadata> {
   const { locale, entry } = await loadWord(params)
   const { title, description } = resolveWordVideoMeta(entry, locale)
+  const media = resolveWordVideoMedia(entry)
+  const hasVideo = (media.hasB2 || media.hasYt) && Boolean(media.thumbnailUrl)
+  const posterImage = media.posterUrl ?? media.thumbnailUrl
 
   return buildPageMetadata({
     locale,
     path: `/words/${entry.word}`,
     title,
     description,
+    ...(hasVideo && posterImage
+      ? {
+          ogType: 'video.other',
+          ogImage: { url: posterImage, alt: title },
+        }
+      : {}),
   })
 }
 
@@ -116,7 +125,7 @@ export default async function WordPage({ params }: WordPageProps) {
     'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
-    <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
+    <article className="mx-auto max-w-4xl px-5 py-8 sm:px-8 sm:py-12">
       <JsonLd
         data={pageGraph({
           locale,
@@ -179,116 +188,124 @@ export default async function WordPage({ params }: WordPageProps) {
         ) : null}
       </nav>
 
-      <header className="mt-8">
-        <div className="flex items-center gap-6">
-          {(wordImages as Record<string, string>)[entry.word] ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={(wordImages as Record<string, string>)[entry.word]}
-              alt={displayWord}
-              width={512}
-              height={512}
-              className="size-24 shrink-0 object-contain sm:size-32"
-            />
-          ) : (
-            <span
-              aria-hidden="true"
-              className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
-            >
-              {playWord?.emoji ?? entry.letter}
-            </span>
-          )}
-          <div>
-            <p className="text-sm font-semibold text-accent">
-              {pages.word.eyebrow} · {entry.letter}
-              {ipa ? ` · ${ipa}` : ''}
-            </p>
-            <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
-            {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
-            {locale === 'en' && playWord?.zh && playWord.pinyin && (
-              <p className="mt-1 text-base text-muted-foreground">
-                In Chinese, &ldquo;{displayWord}&rdquo; is {playWord.zh} ({playWord.pinyin}
-                {playWord.enHomo ? ` — sounds like '${playWord.enHomo}'` : ''}).
-              </p>
+      <div className="mt-6 grid grid-cols-1 gap-6 md:mt-8 md:grid-cols-[minmax(0,1fr)_300px] md:grid-rows-[auto_1fr] md:items-start md:gap-x-8 md:gap-y-6">
+        <header className="md:col-start-1 md:row-start-1">
+          <div className="flex items-center gap-6">
+            {(wordImages as Record<string, string>)[entry.word] ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={(wordImages as Record<string, string>)[entry.word]}
+                alt={displayWord}
+                width={512}
+                height={512}
+                className="size-24 shrink-0 object-contain sm:size-32"
+              />
+            ) : (
+              <span
+                aria-hidden="true"
+                className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground sm:size-32 sm:text-7xl"
+              >
+                {playWord?.emoji ?? entry.letter}
+              </span>
             )}
+            <div>
+              <p className="text-sm font-semibold text-accent">
+                {pages.word.eyebrow} · {entry.letter}
+                {ipa ? ` · ${ipa}` : ''}
+              </p>
+              <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{displayWord}</h1>
+              {meaning && <p className="mt-2 text-lg text-muted-foreground">{meaning}</p>}
+              {locale === 'en' && playWord?.zh && playWord.pinyin && (
+                <p className="mt-1 text-base text-muted-foreground">
+                  In Chinese, &ldquo;{displayWord}&rdquo; is {playWord.zh} ({playWord.pinyin}
+                  {playWord.enHomo ? ` — sounds like '${playWord.enHomo}'` : ''}).
+                </p>
+              )}
+            </div>
           </div>
-        </div>
-        <p className="mt-6 text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
-      </header>
+        </header>
 
-      <section aria-labelledby="word-video-title" className="mt-12">
-        <h2 id="word-video-title" className="text-xl font-bold">
-          {pages.word.videoHeading}
-        </h2>
-        <div className="mt-4">
-          {media.b2Url ? (
-            <video
-              src={media.b2Url}
-              poster={media.posterUrl ?? undefined}
-              title={format(pages.video.iframeTitle, { word: displayWord })}
-              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
-              controls
-              playsInline
-              preload="metadata"
-            />
-          ) : media.embedUrl ? (
-            <iframe
-              src={media.embedUrl}
-              title={format(pages.video.iframeTitle, { word: displayWord })}
-              className="aspect-video w-full rounded-3xl border border-border"
-              sandbox="allow-scripts allow-same-origin allow-presentation"
-              allow="fullscreen; picture-in-picture"
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          ) : null}
-        </div>
-        {(media.b2Url || media.embedUrl) && (
-          <p className="mt-3 text-sm text-muted-foreground">
-            {locale === 'en'
-              ? 'Free short ABC word video for ages 2–6 · no ads, no sign-up · AI-assisted.'
-              : t('免费 ABC 单词短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
-          </p>
-        )}
-        {watchLinks.length > 0 ? (
-          <div className="mt-4">
-            <h3 className="text-base font-semibold">{pages.word.watchHeading}</h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {watchLinks.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block rounded-xl border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                  >
-                    {link.label} ↗
-                  </a>
-                </li>
-              ))}
-            </ul>
+        <section
+          aria-labelledby="word-video-title"
+          className="md:col-start-2 md:row-start-1 md:row-span-2 md:w-[300px]"
+        >
+          <h2 id="word-video-title" className="text-xl font-bold">
+            {pages.word.videoHeading}
+          </h2>
+          <div className="mt-3">
+            {media.b2Url ? (
+              <video
+                src={media.b2Url}
+                poster={media.posterUrl ?? undefined}
+                title={format(pages.video.iframeTitle, { word: displayWord })}
+                className="aspect-[9/16] max-h-[65vh] w-full rounded-3xl border border-border bg-black"
+                controls
+                playsInline
+                preload="metadata"
+              />
+            ) : media.embedUrl ? (
+              <iframe
+                src={media.embedUrl}
+                title={format(pages.video.iframeTitle, { word: displayWord })}
+                className="aspect-video w-full rounded-3xl border border-border"
+                sandbox="allow-scripts allow-same-origin allow-presentation"
+                allow="fullscreen; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            ) : null}
           </div>
-        ) : null}
-        <p className="mt-6">
-          <Link
-            href={localePath(locale, `/play/${entry.word}`)}
-            className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-          >
-            🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : t(`玩 ${displayWord} 听音点选小游戏`)}
-          </Link>
-        </p>
-        {cmsVideo ? (
+          {(media.b2Url || media.embedUrl) && (
+            <p className="mt-3 text-sm text-muted-foreground">
+              {locale === 'en'
+                ? 'Free short ABC word video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+                : t('免费 ABC 单词短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
+            </p>
+          )}
+          {watchLinks.length > 0 ? (
+            <div className="mt-4">
+              <h3 className="text-base font-semibold">{pages.word.watchHeading}</h3>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {watchLinks.map((link) => (
+                  <li key={link.label}>
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block rounded-xl border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                    >
+                      {link.label} ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+        </section>
+
+        <div className="md:col-start-1 md:row-start-2">
+          <p className="text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
           <p className="mt-6">
             <Link
-              href={localePath(locale, `/videos/${cmsVideo.slug}`)}
-              className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              href={localePath(locale, `/play/${entry.word}`)}
+              className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-accent-foreground transition hover:bg-accent-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              {pages.word.cmsVideoLink} →
+              🎮 {locale === 'en' ? `Play the "${displayWord}" listen-and-tap game` : t(`玩 ${displayWord} 听音点选小游戏`)}
             </Link>
           </p>
-        ) : null}
-      </section>
+          {cmsVideo ? (
+            <p className="mt-4">
+              <Link
+                href={localePath(locale, `/videos/${cmsVideo.slug}`)}
+                className="font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              >
+                {pages.word.cmsVideoLink} →
+              </Link>
+            </p>
+          ) : null}
+        </div>
+      </div>
 
       {ipa || exampleEn || phonics || rhymes.length > 0 ? (
         <section aria-labelledby="word-facts-title" className="mt-12">
