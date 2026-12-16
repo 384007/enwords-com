@@ -1,9 +1,9 @@
-// OpenNext's populate-cache uses the Cloudflare SDK, which uses
-// node-fetch v2 with an explicit agentkeepalive agent: it ignores both
-// proxy env vars and undici's global dispatcher, connects directly, and
-// fails behind this machine's TLS-intercepting egress ("Connection
-// error", EPROTO). Patch https.request to route through the env proxy
-// with a CONNECT tunnel instead.
+// OpenNext's populate-cache (when using remote R2/KV APIs) uses the
+// Cloudflare SDK (node-fetch v2 with agentkeepalive), which ignores proxy env
+// vars and undici's global dispatcher and fails behind this machine's
+// TLS-intercepting egress ("Connection error", EPROTO). Patch https.request to
+// route through the env proxy with a CONNECT tunnel instead. (Note: Wrangler
+// itself uses undici.EnvHttpProxyAgent via https_proxy/HTTPS_PROXY directly.)
 import https from 'node:https'
 import net from 'node:net'
 import tls from 'node:tls'

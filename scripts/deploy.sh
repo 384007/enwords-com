@@ -7,9 +7,12 @@ cd "$(dirname "$0")/.."
 if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && [ -f "$HOME/.config/cloudflare/api-token" ]; then
   export CLOUDFLARE_API_TOKEN="$(cat "$HOME/.config/cloudflare/api-token")"
 fi
-# Wrangler's fetch ignores proxy env vars and fails direct behind this
-# egress; preload undici env proxy.
-export NODE_OPTIONS="--import $PWD/scripts/proxy-preload.mjs ${NODE_OPTIONS:-}"
+# Ensure Node https.request callers (e.g. node-fetch SDKs) also route via
+# the env proxy CONNECT tunnel behind this host's TLS-intercepting egress.
+# Wrangler itself uses undici.EnvHttpProxyAgent when https_proxy is set.
+if [ -n "${https_proxy:-${HTTPS_PROXY:-}}" ]; then
+  export NODE_OPTIONS="--import $PWD/scripts/proxy-preload.mjs ${NODE_OPTIONS:-}"
+fi
 # Copy .open-next/cache into .open-next/assets/cdn-cgi/_next_cache for
 # StaticAssetsIncrementalCache, prune any stale Build IDs, verify cache
 # integrity, run wrangler deploy, and log per-stage timings.
@@ -59,7 +62,18 @@ echo "[deploy] static-cache-check: $((SECONDS - T_STAGE))s"
 if [ -d ".open-next/assets" ]; then
   ASSET_STATS="$(du -sh .open-next/assets | cut -f1)"
   ASSET_FILES="$(find .open-next/assets -type f | wc -l | tr -d ' ')"
-  echo "[deploy] uploading $ASSET_FILES asset files ($ASSET_STATS total) via wrangler deploy..."
+  CACHE_FILES=0
+  CACHE_STATS="0"
+  if [ -d ".open-next/assets/cdn-cgi/_next_cache" ]; then
+    CACHE_FILES="$(find .open-next/assets/cdn-cgi/_next_cache -type f | wc -l | tr -d ' ')"
+    CACHE_STATS="$(du -sh .open-next/assets/cdn-cgi/_next_cache | cut -f1)"
+  fi
+  EGRESS_MODE="direct"
+  if [ -n "${https_proxy:-${HTTPS_PROXY:-}}" ]; then
+    PROXY_HOSTPORT="$(node -e "const u=new URL(process.env.https_proxy||process.env.HTTPS_PROXY);console.log(u.host)" 2>/dev/null || echo "configured")"
+    EGRESS_MODE="proxy($PROXY_HOSTPORT)"
+  fi
+  echo "[deploy] egress=$EGRESS_MODE | assets=$ASSET_FILES files ($ASSET_STATS, .cache=$CACHE_FILES files / $CACHE_STATS) | wrangler bulk concurrency=3 (fixed)"
 fi
 
 T_STAGE=$SECONDS

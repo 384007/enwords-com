@@ -74,3 +74,37 @@
    - 本地 `opennextjs-cloudflare build` + `populateCache local` + `wrangler dev` 抽测 `/en`、`/zh`、`/zh-hant/play/apex`、`/llms.txt`、`/sitemap.xml`，确认 `x-opennext-cache: HIT`、响应头 `Cache-Control` 与 `canonical` 一致。
    - 修改 `scripts/static-cache-check.mjs` 以校验 `.open-next/cache`（非 `_next_cache`）与 R2 配置，并跑通 `--selftest`。
    - 线上首次 R2 部署后立即运行 `node scripts/live-probe.mjs --serial-rounds 1 --concurrency 5 --rounds 1 --strict`，确认并发下零 `503 (1102)`。
+
+---
+
+## 五、2026-12-16 实测：直连 vs 代理出口、并发压测与 Wrangler 参数核查（方法一结论）
+
+> **任务约束**：不启用 GitHub Actions、不迁 R2、视频 B2 不动、不破坏 `static-cache-check` 与 `purge_everything`、不付费；无官方并发参数则不自创、不改 `node_modules`。
+
+### 1. 直连 vs 代理出口实测对照（2026-12-16 17:07–17:09）
+
+| 测试项 | 通路 / 并发 | 实测结果 | 耗时 / 速率 | 结论 |
+| :--- | :--- | :--- | :--- | :--- |
+| `curl --noproxy '*'` GET `api.cloudflare.com/client/v4/ips` | **直连（无代理）** | **TLS 握手失败**（`curl: (35) OpenSSL/3.0.13: error:0A00010B:SSL routines::wrong version number`） | `0.033s` 中断 | 宿主机出口拦截/阻断直连 443 TLS，**无法绕开代理直连** |
+| `curl --noproxy '*'` POST 10 MiB → `speed.cloudflare.com/__up` | **直连（无代理）** | **TLS 握手失败**（`wrong version number`） | `0.029s` 中断 | 同上 |
+| `curl` GET `api.cloudflare.com/client/v4/ips` | **代理**（`hatch-egress-proxy:3128`） | `HTTP 200` | `1.403s`（TLS `0.692s`） | 代理可用 |
+| `curl` POST 10 MiB → `speed.cloudflare.com/__up` | **代理 · 单连接** | `HTTP 200` | `10.50s` / **`0.95 MiB/s`（`998,411 B/s`，~`8.0 Mbps`）** | 单流上限约 ~1 MB/s |
+| `curl` POST 5 MiB × 并发（`speed.cloudflare.com/__up`） | **代理 · 并发 `1`** | `1/1 HTTP 200` | `5.80s` / **`0.86 MB/s`（`6.9 Mbps`）** | — |
+| `curl` POST 5 MiB × 并发（`speed.cloudflare.com/__up`） | **代理 · 并发 `3`** | `3/3 HTTP 200` | `12.16s` / **`1.23 MB/s`（`9.9 Mbps`）** | 当前 Wrangler 实效档位 |
+| `curl` POST 5 MiB × 并发（`speed.cloudflare.com/__up`） | **代理 · 并发 `6`** | `6/6 HTTP 200` | `25.12s` / **`1.19 MB/s`（`9.6 Mbps`）** | 未提速反而出现长尾 `25.10s` |
+| `curl` POST 5 MiB × 并发（`speed.cloudflare.com/__up`） | **代理 · 并发 `8`** | `8/8 HTTP 200` | `24.30s` / **`1.65 MB/s`（`13.2 Mbps`）** | 相对并发 3 仅约 `1.34×`，受限于代理出口总带宽 |
+| Node 原生 `fetch`（`NODE_USE_ENV_PROXY=1`，同 Wrangler 路径） | **代理 · 并发 `1` / `3`** | `HTTP 200` | 并发 1：`4.91s` / **`1.02 MB/s`（`8.2 Mbps`）**<br>并发 3：`10.38s` / **`1.44 MB/s`（`11.6 Mbps`）** | 按 `1.44 MB/s` 推算 `1.87 GiB` base64 需 **`~22.1 min`**（与 `16:20` 估算吻合） |
+| `node --import ./scripts/proxy-preload.mjs`（`https.request`, `keepAlive: false`） | **代理 · 单连接** | `HTTP 200` | `5.68s` / **`0.88 MB/s`** | `proxy-preload.mjs` 只作用于 `https.request` |
+
+### 2. `scripts/proxy-preload.mjs`、`scripts/deploy.sh` 与 Wrangler 参数核查
+
+1. **Wrangler 并发参数核查（`wrangler@4.172.0`）**：
+   - 核查 `wrangler deploy --help`、`node_modules/wrangler/config-schema.json` 与 `node_modules/wrangler/wrangler-dist/cli.js`（第 `62178`、`62233` 行、`WRANGLER_*` / `CLOUDFLARE_*` 全部环境变量）：
+   - **`BULK_UPLOAD_CONCURRENCY = 3` 为源码硬编码**；仅当 `assets-upload-session` 返回的服务端 JWT 包含 `wrangler_single_asset_uploads === true` 时才会切到 `edge_kv_upload_concurrency`（默认 `50`），客户端**没有任何公开 CLI 参数、环境变量或 `wrangler.jsonc` 配置项**可修改并发。
+   - 按红线要求：**未自创参数、未修改 `node_modules`**。
+2. **`scripts/proxy-preload.mjs` 与 `scripts/deploy.sh` 核查与修正**：
+   - 确认 `wrangler` 上传资产走 `undici.fetch` + `undici.EnvHttpProxyAgent`（`cli.js:216133`），并不走 `https.request`；`deploy.sh` 原注释称「Wrangler's fetch ignores proxy env vars」与源码不符，已修正注释并在存在代理变量时才加载 `proxy-preload.mjs`。
+   - 已在 `scripts/deploy.sh` 增加不泄露凭据的出口模式（`direct` vs `proxy(host:port)`）与 `.open-next/assets`（总文件数 / `.cache` 文件数与体积）观测日志，同时完整保留 `populateCache remote`、`materialize-static-assets.mjs --require`、旧 Build ID 清理、`static-cache-check.mjs --require-artifacts` 与 Cloudflare Zone `purge_everything`。
+3. **目标达成评估与风险说明**：
+   - 翻查本地历史 Wrangler 日志：`2026-12-15 00:31` 资产上传 `540.95s`（`9m01s`，总 `wrangler deploy 681.45s`）；`06:25` 资产上传 `832.19s`（`13m52s`，总 `908.58s`）；`04:27` 资产上传 `1702.61s`（`28m23s`，总 `1813.95s`）。全部波动均源自 `hatch-egress-proxy` 出口带宽在 `~1.1–2.8 MB/s` 间波动。
+   - 在**不用 Actions、不迁 R2、不改 `node_modules`、本机直连被拦截**的约束下，单纯靠「代理出口调整 + Wrangler 并发参数」**无法把部署总耗时稳定压到 10–18 分钟**（当前实测 `1.44 MB/s` 下完整构建+部署预计仍在 **~25–29 分钟**区间；只有当代理空闲带宽达到 ~2.5+ MB/s 时才可能落回 ~16–20 分钟）。若要稳定降到 `10–18 min` 以内，仍需后续批准「方案 3（GitHub Actions）」或「方案 2（仅缓存 JSON 迁 R2 + `withRegionalCache`，视频仍在 B2）」。
