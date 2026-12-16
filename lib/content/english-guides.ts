@@ -1621,6 +1621,8 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
     { path: '/phonics-song-for-kids', label: 'Phonics song for kids: singing letter sounds' },
     { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter list by short vowel' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
@@ -2668,6 +2670,8 @@ export const ENGLISH_GAMES_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/abc-tracing-for-kids', label: 'ABC tracing for kids: letter tracing practice' },
     { path: '/game', label: 'Word games: listen and tap the picture' },
     { path: '/english-listening-for-kids', label: 'English listening for kids: understand before speaking' },
     { path: '/cvc-words-for-kids', label: 'CVC words for kids: starter list by short vowel' },
@@ -3037,4 +3041,350 @@ export const ENGLISH_STORIES_EN: GuideContent = {
   ],
   updatedAt: '2026-12-15',
   updatedLabel: 'Last updated: December 15, 2026',
+}
+
+export const PHONICS_GAMES_EN: GuideContent = {
+  meta: {
+    title: 'Phonics games for kids: how to play at home (ages 3–6)',
+    description:
+      'Phonics games for kids by age: sound-and-letter matching at 3–4, CVC blending games at 4–5, phonics treasure hunts at 5–6. Free games at home with a 10-minute daily routine.',
+  },
+  breadcrumbName: 'Phonics games for kids',
+  eyebrow: 'Phonics games · Ages 3–6',
+  h1: 'Phonics games for kids: how to play at home',
+  summary:
+    'Short answer: play listening games before blending games — at 3–4 match sounds to letters and find first sounds, at 4–5 blend CVC words and swap first letters, at 5–6 play phonics treasure hunts and timed word reading. Ten minutes a day on one set of sounds beats worksheets.',
+  sections: [
+    {
+      heading: 'How phonics games differ from general English games',
+      paragraphs: [
+        'General English games practise word meanings: hear a word, tap the picture. Phonics games practise the link between sounds and letters: hear /b/ and point to b, see c-a-t and blend cat. One builds understanding, the other lets children read words they have never seen.',
+        'Keep the order: listening vocabulary and letter sounds first, blending games after. If a child still mixes up the sounds of b and d, stay with listening games.',
+      ],
+    },
+    {
+      heading: 'Games by age: 3–4, 4–5, 5–6',
+      bullets: [
+        'Ages 3–4, hear and point: say a letter sound, your child points to the letter; then match first sounds, hear ball and find the b picture.',
+        'Ages 4–5, CVC blending: split cat into c-a-t and blend it back; then swap the first letter, cat becomes bat and hat.',
+        'Ages 5–6, treasure hunt and timed reading: hide word cards around the room, read a word aloud and let your child find the card.',
+      ],
+    },
+    {
+      heading: 'Five phonics games with no materials to buy',
+      bullets: [
+        'Sound fishing: write a few letters on paper, say a sound, your child catches the matching letter with a finger.',
+        'First-sound basket: name a sound, your child fills a basket with household items starting with that sound, like ball and book for /b/.',
+        'Letter-swap magic: write cat, change only the first letter to make bat, fat, hat, and notice how one sound changes the word.',
+        'Phonics hopscotch: letters on the floor, say a word, your child hops on each letter in order then blends it.',
+        'Listen and tap: use the free EnWords word games to practise hearing words, then return to blending on paper.',
+      ],
+    },
+    {
+      heading: 'A 10-minute daily routine',
+      bullets: [
+        'Minutes 1–2, warm up: run through the 4–6 letter sounds of the week, you say the sound, your child points.',
+        'Minutes 3–8, main game: one game, one set of sounds, easy enough that your child gets most answers right.',
+        'Minutes 9–10, finish: read 3–5 words built from those sounds and end on a success.',
+      ],
+      paragraphs: [
+        'Keep one set of sounds for a week, such as s, a, t, p, i, n, which blends into the most words. Phonics grows by blending new words from the same sounds, not by changing sounds daily.',
+      ],
+    },
+    {
+      heading: 'Signs your child is ready to level up',
+      bullets: [
+        'Hears a sound and points to the letter at once: move from listening games to blending games.',
+        'Blends an unseen CVC word alone: add long vowels and digraphs like sh and ch.',
+        'Guesses from meaning instead of looking at letters: step back to one set of sounds and slow down.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Blending with letter names: C-A-T does not make cat; blend the sounds /k/ /æ/ /t/.',
+        'Games that are too hard: if your child gets fewer than half right, drop a level and keep it fun.',
+        'Screen games only: screens train listening, paper trains finger-reading; children need both.',
+        'Skipping letter sounds to memorise word lists: memorised words fall apart when letters change; phonics games teach reading new words.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start phonics games?',
+      answer:
+        'Around age 3 for listening games like hear-and-point and first-sound matching; blending games follow at 4–5 once letter sounds are secure. Readiness matters more than age.',
+    },
+    {
+      question: 'Must children learn all 26 letters before phonics games?',
+      answer:
+        'No. A few high-value sounds such as s, a, t, p, i, n already blend into sat, pin and tap. Add letters as you play.',
+    },
+    {
+      question: 'Can we play without flashcards or bought materials?',
+      answer:
+        'Yes. Paper letters, household objects and floor letters cost nothing, and the free EnWords word games cover listen-and-tap practice. The site has hundreds of word videos and keeps growing.',
+    },
+    {
+      question: 'My child guesses words instead of blending. What helps?',
+      answer:
+        'Cover the word and reveal one letter at a time, sounding each out before blending. Guessing usually means the level is too hard or too fast.',
+    },
+    {
+      question: 'How long should phonics games last each day?',
+      answer:
+        'Ten minutes is enough: 2 minutes warming up, 6 minutes for the main game, 2 minutes reading words to finish. Short and daily beats a weekend hour.',
+    },
+    {
+      question: 'My pronunciation is not perfect. Can I still play?',
+      answer:
+        'Yes. Play the standard audio on the letter and word pages first, then run the game yourself; your child copies the recording, and you provide the fun.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'Phonics for kids: what it is and when to start' },
+    { path: '/abc-tracing-for-kids', label: 'ABC tracing for kids: letter tracing practice' },
+    { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: first blending word lists' },
+    { path: '/english-games-for-kids', label: 'English games for kids by age' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/game', label: 'Word games: listen and tap the picture' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-16',
+  updatedLabel: 'Last updated: December 16, 2026',
+}
+
+export const ABC_TRACING_EN: GuideContent = {
+  meta: {
+    title: 'ABC tracing for kids: letter tracing practice (ages 3–6)',
+    description:
+      'ABC tracing for kids: how to choose letter tracing worksheets, pencil grip and stroke order, and a 5-minute daily routine for ages 3–6, with free printable practice tips.',
+  },
+  breadcrumbName: 'ABC tracing for kids',
+  eyebrow: 'ABC tracing · Letter practice',
+  h1: 'ABC tracing for kids: letter tracing practice guide',
+  summary:
+    'Short answer: trace big uppercase letters first, then lowercase, one letter at a time — at 3–4 trace large dotted letters while saying the sound, at 4–5 follow stroke order and copy, at 5–6 trace short words. Five minutes a day with correct starting points beats a full page.',
+  sections: [
+    {
+      heading: 'What letter tracing actually trains',
+      paragraphs: [
+        'Tracing along dotted or pale letters builds hand control, letter-shape memory and correct starting direction. It prepares children for writing; the goal is letters that start in the right place and do not come out mirrored.',
+        'Say the letter sound while tracing: trace b, say /b/ and ball. Hand, eyes and ears together bind the shape to the sound, which makes phonics easier later.',
+      ],
+    },
+    {
+      heading: 'Tracing by age: 3–4, 4–5, 5–6',
+      bullets: [
+        'Ages 3–4, big uppercase only: thick crayons on large dotted letters; following the line roughly is progress enough.',
+        'Ages 4–5, uppercase and lowercase pairs: trace A then a with arrow guides, then try one alone in the blank space.',
+        'Ages 5–6, trace words: trace cat and dog while blending the sounds, linking writing with reading.',
+      ],
+    },
+    {
+      heading: 'Choosing tracing worksheets: four checks',
+      bullets: [
+        'Big letters: half a page per letter at 3–4; tiny letters only frustrate.',
+        'Starting dots and arrows: show where to begin and which way to move, preventing reversed strokes.',
+        'Guidelines: top and bottom lines show how tall a letter stands, which separates b from p.',
+        'One letter per page with a picture, like b with ball, not all 26 letters crammed together.',
+      ],
+      paragraphs: [
+        'Free printable tracing sheets are fine when they pass these checks; writing big pale letters yourself for your child to trace works just as well. Pair them with printable flashcards and worksheets on this site.',
+      ],
+    },
+    {
+      heading: 'Grip and posture: fix these two first',
+      bullets: [
+        'Three-finger grip: thumb and index pinch, middle finger supports. A fist grip on thick crayons is fine at 3–4; transition by age 5.',
+        'The other hand holds the paper still, at a table height where elbows bend naturally.',
+        'Stop before hands tire: shaky lines mean the muscles need a rest, not more practice.',
+      ],
+    },
+    {
+      heading: 'A 5-minute daily routine',
+      bullets: [
+        'Minute 1, look and say: hear the letter sound and example word, draw the letter in the air.',
+        'Minutes 2–4, trace: trace 4–6 copies of the letter, saying its sound each time.',
+        'Minute 5, write one alone: cover the model and write it in blank space; praise something specific.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Finishing the whole page as the goal: five focused letters beat twenty distracted ones.',
+        'Tracing in silence: without the sound, tracing is just drawing.',
+        'Cursive too early: uppercase, then lowercase print; joined writing comes later.',
+        'Scolding mirror letters: b/d reversals are common before age 5; anchor stroke order with a fixed phrase and keep practising.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age is right for ABC tracing?',
+      answer:
+        'Around age 3 for large uppercase letters with thick crayons; stroke-order tracing of both cases at 4–5; short words at 5–6. If your child resists holding a pencil, start with colouring and line games.',
+    },
+    {
+      question: 'Do we need bought workbooks, or are free printables enough?',
+      answer:
+        'Free printables are enough when letters are big, with starting arrows, guidelines and one letter per page. Pale letters written by a parent work too.',
+    },
+    {
+      question: 'Uppercase or lowercase first?',
+      answer:
+        'Uppercase first: straighter strokes and simpler shapes bring early success. Pair both cases once known, and weight lowercase more from age 5 because books use it most.',
+    },
+    {
+      question: 'My child reverses letters like b and d. What helps?',
+      answer:
+        'Check worksheets have starting dots and arrows, and add them if missing. Reversals before age 5 are common; a fixed stroke phrase and steady practice resolve most of them.',
+    },
+    {
+      question: 'How much tracing per day?',
+      answer:
+        'Five minutes: one letter traced 4–6 times plus one written alone. Short and focused beats a full page.',
+    },
+    {
+      question: 'How does tracing fit with phonics?',
+      answer:
+        'Say the sound and an example word for every traced letter. Once sounds are secure, add phonics games and decodable books so writing, sounds and reading grow together.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
+    { path: '/printable-worksheets', label: 'Printable English worksheets for kids' },
+    { path: '/printable-flashcards', label: 'Printable English flashcards for kids' },
+    { path: '/phonics-for-kids', label: 'Phonics for kids: what it is and when to start' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/game', label: 'Word games: listen and tap the picture' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-16',
+  updatedLabel: 'Last updated: December 16, 2026',
+}
+
+export const PHONICS_BOOKS_EN: GuideContent = {
+  meta: {
+    title: 'Phonics books for kids: choosing decodable books (ages 4–6)',
+    description:
+      'Phonics books for kids: how decodable books differ from picture books and graded readers, four checks for choosing them at ages 4–6, and a blend-read-understand routine.',
+  },
+  breadcrumbName: 'Phonics books for kids',
+  eyebrow: 'Phonics books · Decodable readers',
+  h1: 'Phonics books for kids: choosing decodable books',
+  summary:
+    'Short answer: choose decodable books where most words can be sounded out with letter sounds your child already knows — after s, a, t, p, sentences like Sam sat. Start at 4–5 with one sentence per page, then add digraphs and long vowels at 5–6.',
+  sections: [
+    {
+      heading: 'Decodable books vs picture books and graded readers',
+      paragraphs: [
+        'Picture books carry rich language for shared reading, but the words are too hard for beginners to read alone. Decodable books deliberately use only taught sounds, bridging the gap between being read to and reading independently.',
+        'Graded readers such as ORT and RAZ level difficulty and mix decodable words with repeated sentence patterns. They complement each other: picture books for interest and listening, decodable books for the experience of reading it myself.',
+      ],
+    },
+    {
+      heading: 'Four checks when choosing a phonics book',
+      bullets: [
+        'Decodability: most words on a page should blend from sounds your child knows; put books full of unknown words back.',
+        'Match to progress: the book sequence should follow the sounds taught, short-vowel CVC first, then long vowels and digraphs.',
+        'Few words per page: 3–6 words and one sentence to start, with big pictures and big print.',
+        'Audio if possible: listen once, then blend-read, with the recording as a check.',
+      ],
+    },
+    {
+      heading: 'Reading by stage: 4–5 and 5–6',
+      bullets: [
+        'Ages 4–5, short vowels: sentences built from CVC words, like The cat sat. Review the sounds in the book before reading.',
+        'Ages 5–6, next stage: add sh, ch, th and long-vowel words, two or three sentences per page.',
+        'Move on when fluent: reread one book until it flows; fluency matters more than book count.',
+      ],
+    },
+    {
+      heading: 'The blend, read, understand routine',
+      bullets: [
+        'Blend: do not just tell unknown words; point to each letter, sound it out, then blend.',
+        'Read: reread the whole sentence smoothly once the words are solved.',
+        'Understand: ask one question about the picture to check meaning, not just sounds.',
+      ],
+      paragraphs: [
+        'Irregular high-frequency words like the, is and said cannot be blended; teach them as whole words in advance. EnWords has hundreds of word videos and keeps growing, so book words can be checked on word pages for sound and meaning.',
+      ],
+    },
+    {
+      heading: 'No book set at home? Free alternatives',
+      bullets: [
+        'Free decodable passages and printable mini-books matched to the sounds your child knows.',
+        'Homemade sentence cards: 3–5 word sentences from taught sounds with a quick sketch; children love reading their own published book.',
+        'Site stories plus word pages: hear the story and learn the words first, then read decodable sentences.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Making children read picture books alone: hard words force guessing from pictures and kill confidence.',
+        'Jumping levels: low decodability means memorising and guessing, not phonics practice.',
+        'Interrupting every error: finish the sentence, then go back and blend that word.',
+        'Decodable books only: their language is simple, so listening input still needs picture books, songs and cartoons.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start phonics books?',
+      answer:
+        'Once a child knows a few letter sounds and can blend CVC words, often at 4–5. Before that, phonics games and shared stories come first.',
+    },
+    {
+      question: 'Decodable books or graded readers: must we choose one?',
+      answer:
+        'No. Graded readers give a complete ladder, decodable books target blending. On a budget, free decodable material plus picture-book sharing works well.',
+    },
+    {
+      question: 'How do I know a book is too hard?',
+      answer:
+        'More than two or three unblendable words per page, or repeated guessing within a sentence, means step back a level and return when fluent.',
+    },
+    {
+      question: 'My child finds decodable books boring. What helps?',
+      answer:
+        'Keep sessions to 5–10 minutes and follow with a favourite picture book. Letting your child choose the book, or read to a toy, raises willingness.',
+    },
+    {
+      question: 'How do we handle words like the and is that do not blend?',
+      answer:
+        'Teach irregular high-frequency words as whole words on cards in advance, then read them on sight in the book.',
+    },
+    {
+      question: 'How long should we read each day?',
+      answer:
+        'Five to ten minutes with one decodable book, reread over several days until fluent, plus separate picture-book time.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'Phonics for kids: what it is and when to start' },
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/abc-tracing-for-kids', label: 'ABC tracing for kids: letter tracing practice' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: first blending word lists' },
+    { path: '/graded-readers-comparison', label: 'Graded readers compared: ORT, RAZ, Heinemann, Red Rocket' },
+    { path: '/english-stories-for-kids', label: 'English stories for kids: choosing and reading by age' },
+    { path: '/stories', label: 'English stories: short bedtime stories' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-16',
+  updatedLabel: 'Last updated: December 16, 2026',
 }
