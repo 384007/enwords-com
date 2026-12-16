@@ -11,11 +11,58 @@ fi
 # egress; preload undici env proxy.
 export NODE_OPTIONS="--import $PWD/scripts/proxy-preload.mjs ${NODE_OPTIONS:-}"
 # Copy .open-next/cache into .open-next/assets/cdn-cgi/_next_cache for
-# StaticAssetsIncrementalCache, verify cache integrity, then run wrangler deploy.
-./node_modules/.bin/opennextjs-cloudflare populateCache remote
-node scripts/static-cache-check.mjs --require-artifacts
-OPEN_NEXT_DEPLOY=true ./node_modules/.bin/wrangler deploy
+# StaticAssetsIncrementalCache, prune any stale Build IDs, verify cache
+# integrity, run wrangler deploy, and log per-stage timings.
+DEPLOY_T0=$SECONDS
 
+T_STAGE=$SECONDS
+./node_modules/.bin/opennextjs-cloudflare populateCache remote
+echo "[deploy] populateCache remote: $((SECONDS - T_STAGE))s"
+
+# Guard against re-running deploy.sh on a dirty .open-next directory: remove any
+# stale Build ID cache directories so Wrangler never scans or uploads them.
+if [ -s ".open-next/assets/BUILD_ID" ] && [ -d ".open-next/assets/cdn-cgi/_next_cache" ]; then
+  CURRENT_BUILD_ID="$(tr -d '[:space:]' < .open-next/assets/BUILD_ID)"
+  if [ -n "$CURRENT_BUILD_ID" ]; then
+    PRUNED_DIRS=0
+    for d in .open-next/assets/cdn-cgi/_next_cache/*; do
+      [ -d "$d" ] || continue
+      base="$(basename "$d")"
+      if [ "$base" != "$CURRENT_BUILD_ID" ] && [ "$base" != "__fetch" ]; then
+        rm -rf "$d"
+        PRUNED_DIRS=$((PRUNED_DIRS + 1))
+      fi
+    done
+    if [ -d ".open-next/assets/cdn-cgi/_next_cache/__fetch" ]; then
+      for d in .open-next/assets/cdn-cgi/_next_cache/__fetch/*; do
+        [ -d "$d" ] || continue
+        if [ "$(basename "$d")" != "$CURRENT_BUILD_ID" ]; then
+          rm -rf "$d"
+          PRUNED_DIRS=$((PRUNED_DIRS + 1))
+        fi
+      done
+    fi
+    if [ "$PRUNED_DIRS" -gt 0 ]; then
+      echo "[deploy] pruned $PRUNED_DIRS stale Build ID cache dir(s)"
+    fi
+  fi
+fi
+
+T_STAGE=$SECONDS
+node scripts/static-cache-check.mjs --require-artifacts
+echo "[deploy] static-cache-check: $((SECONDS - T_STAGE))s"
+
+if [ -d ".open-next/assets" ]; then
+  ASSET_STATS="$(du -sh .open-next/assets | cut -f1)"
+  ASSET_FILES="$(find .open-next/assets -type f | wc -l | tr -d ' ')"
+  echo "[deploy] uploading $ASSET_FILES asset files ($ASSET_STATS total) via wrangler deploy..."
+fi
+
+T_STAGE=$SECONDS
+OPEN_NEXT_DEPLOY=true ./node_modules/.bin/wrangler deploy
+echo "[deploy] wrangler deploy: $((SECONDS - T_STAGE))s"
+
+T_PURGE=$SECONDS
 ZONE_RESP="$(curl -sS --fail-with-body -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   "https://api.cloudflare.com/client/v4/zones?name=enwords.com")" || {
   echo "ERROR: Worker已部署但purge失败 (zone lookup failed)" >&2
@@ -36,4 +83,4 @@ printf '%s' "$PURGE_RESP" | node -e "let s='';process.stdin.on('data',d=>s+=d).o
   echo "ERROR: Worker已部署但purge失败 (Cloudflare purge API returned success=false)" >&2
   exit 1
 }
-echo "Zone cache purged."
+echo "Zone cache purged. ([deploy] purge: $((SECONDS - T_PURGE))s, total deploy.sh: $((SECONDS - DEPLOY_T0))s)"
