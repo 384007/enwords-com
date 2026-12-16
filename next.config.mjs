@@ -3,7 +3,7 @@ const csp = [
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
-  "media-src 'self' https://videos.enwords.com",
+  "media-src 'self' https://videos.enwords.com blob:",
   "font-src 'self' data:",
   "connect-src 'self'",
   "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://player.vimeo.com",
@@ -18,7 +18,7 @@ const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
-  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(self), geolocation=()' },
 ]
 
 // Edge/CDN cache policy for public localized pages only (leaves llms.txt,

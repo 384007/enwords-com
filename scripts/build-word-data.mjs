@@ -112,6 +112,10 @@ for (const item of queue) {
   const instagramUrl = posted.instagram?.[word] ?? null
   const tiktokUrl = posted.tiktok?.[word] ?? null
   const b2File = b2Manifest.videos?.[word]?.file ?? null
+  const b2File720 =
+    b2Manifest.videos720?.[word]?.file ??
+    b2Manifest.videos?.[`${word}-720p`]?.file ??
+    null
   const b2Poster = b2Manifest.posters?.[word]?.file ?? null
   if (!youtubeUrl && !instagramUrl && !tiktokUrl && !b2File) {
     withoutVideo.push(word)
@@ -144,6 +148,7 @@ for (const item of queue) {
     tiktokUrl,
     thumbnailUrl,
     b2File,
+    ...(b2File720 ? { b2File720 } : {}),
     b2Poster,
   })
 }
@@ -179,6 +184,8 @@ export type WordVideoEntry = {
   thumbnailUrl: string | null
   /** B2 file key served through videos.enwords.com, e.g. "videos/apple.mp4", or null. */
   b2File: string | null
+  /** Optional 720p B2 file key when a 720p encode exists in b2-manifest.json. */
+  b2File720?: string | null
   /** B2 poster file key (sui2 cover), e.g. "posters/apple.jpg", or null. */
   b2Poster: string | null
 }

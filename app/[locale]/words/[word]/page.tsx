@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { preconnect } from 'react-dom'
 import { JsonLd } from '@/components/json-ld'
+import { WordSpeakPractice } from '@/components/word-speak-practice'
 import { WordVideoPlayer } from '@/components/word-video-player'
 import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
 import { findLetterWord } from '@/lib/content/letter-words'
@@ -66,6 +68,9 @@ export async function generateMetadata({ params }: WordPageProps): Promise<Metad
   const { locale, entry } = await loadWord(params)
   const { displayWord, meaning, title, description } = resolveWordVideoMeta(entry, locale)
   const media = resolveWordVideoMedia(entry)
+  if (media.b2Url) {
+    preconnect('https://videos.enwords.com', { crossOrigin: 'anonymous' })
+  }
   const hasVideo = (media.hasB2 || media.hasYt) && Boolean(media.thumbnailUrl)
   const posterImage = media.posterUrl ?? media.thumbnailUrl
   const videoSrcUrl = media.contentUrl ?? media.playerEmbedUrl
@@ -112,6 +117,9 @@ export default async function WordPage({ params }: WordPageProps) {
   const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
   const { displayWord, meaning, title, description } = resolveWordVideoMeta(entry, locale)
   const media = resolveWordVideoMedia(entry)
+  if (media.b2Url) {
+    preconnect('https://videos.enwords.com', { crossOrigin: 'anonymous' })
+  }
   const wordRow = findLetterWord(entry.word)
   const playWord = findPlayWord(entry.word)
   const ipa = wordRow?.ipa ?? playWord?.ipa ?? null
@@ -296,9 +304,12 @@ export default async function WordPage({ params }: WordPageProps) {
             {media.b2Url ? (
               <WordVideoPlayer
                 src={media.b2Url}
+                lowResSrc={media.b2Url720 ?? undefined}
+                defaultQuality={media.preferredQuality}
                 poster={media.posterUrl ?? undefined}
                 title={format(pages.video.iframeTitle, { word: displayWord })}
                 playLabel={locale === 'en' ? `Play ${displayWord} video` : t(`播放 ${displayWord} 视频`)}
+                eager
               />
             ) : media.embedUrl ? (
               <iframe
@@ -403,6 +414,15 @@ export default async function WordPage({ params }: WordPageProps) {
           ) : null}
         </section>
       ) : null}
+
+      <WordSpeakPractice
+        word={entry.word}
+        displayWord={displayWord}
+        ipa={ipa}
+        exampleEn={exampleEn}
+        exampleZh={exampleZh}
+        locale={locale}
+      />
 
       <section aria-labelledby="word-story-title" className="mt-12">
         <h2 id="word-story-title" className="text-xl font-bold">

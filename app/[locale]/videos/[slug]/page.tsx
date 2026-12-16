@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { preconnect } from 'react-dom'
 import { Content } from 'v0-cms/react'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
+import { WordVideoPlayer } from '@/components/word-video-player'
 import { findLetterWord } from '@/lib/content/letter-words'
 import { findPlayWord } from '@/lib/content/play-words'
 import { ZH_EXAMPLE, ZH_TRANSCRIPT, zhForLocale } from '@/lib/content/zh-translations'
@@ -97,6 +99,9 @@ export default async function VideoPage({ params }: VideoPageProps) {
   const t = (text: string) => (locale === 'zh-hant' ? toTraditional(text) : text)
   const media = resolveCmsVideoMedia(video, locale)
   const { copy, wordVideo, embedUrl, b2Url, b2Poster, thumbnailUrl } = media
+  if (b2Url) {
+    preconnect('https://videos.enwords.com', { crossOrigin: 'anonymous' })
+  }
   const wordRow = findLetterWord(video.data.word)
   const playWord = findPlayWord(video.data.word)
   const exampleZh = zhForLocale(ZH_EXAMPLE[video.data.word], locale)
@@ -257,14 +262,15 @@ export default async function VideoPage({ params }: VideoPageProps) {
               referrerPolicy="strict-origin-when-cross-origin"
             />
           ) : b2Url ? (
-            <video
+            <WordVideoPlayer
+              variant="video"
+              eager={false}
               src={b2Url}
+              lowResSrc={media.b2Url720 ?? undefined}
+              defaultQuality={media.preferredQuality}
               poster={b2Poster ?? undefined}
               title={format(pages.video.iframeTitle, { word: copy.word })}
-              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
-              controls
-              playsInline
-              preload="metadata"
+              playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
             />
           ) : (
             <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />

@@ -187,17 +187,49 @@ export function formatIsoDuration(seconds: number | null | undefined): string | 
   return secs === 0 ? `PT${mins}M` : `PT${mins}M${secs}S`
 }
 
+/** Quality priority for frontend playback: 720p first for fast start, 1080p fallback/HD. */
+export const VIDEO_QUALITY_PRIORITY = ['720p', '1080p'] as const
+export type VideoQualityTier = (typeof VIDEO_QUALITY_PRIORITY)[number]
+
+/** Resolve 720p-first playback streams from B2 file keys and verified file dimensions. */
+export function resolvePreferredVideoStream(
+  b2File: string | null | undefined,
+  b2File720: string | null | undefined,
+  fileMeta?: WordVideoFileMeta,
+) {
+  const b2Url = b2VideoUrl(b2File)
+  const explicit720Url = b2VideoUrl(b2File720)
+  const isNative720OrSmaller = typeof fileMeta?.width === 'number' && fileMeta.width > 0 && fileMeta.width <= 720
+  const b2Url720 = explicit720Url ?? (isNative720OrSmaller ? b2Url : null)
+  const preferredUrl = b2Url720 ?? b2Url
+  const hdFallbackUrl = b2Url720 && b2Url && b2Url720 !== b2Url ? b2Url : null
+  const preferredQuality: VideoQualityTier = b2Url720 ? '720p' : '1080p'
+
+  return {
+    b2Url,
+    b2Url720,
+    preferredUrl,
+    hdFallbackUrl,
+    preferredQuality,
+  }
+}
+
 /** Resolve playable media, thumbnail & verified file metadata for a word entry, matching the word page player. */
 export function resolveWordVideoMedia(entry: WordVideoEntry) {
-  const b2Url = b2VideoUrl(entry.b2File)
+  const fileMeta = WORD_VIDEO_META[entry.word]
+  const stream = resolvePreferredVideoStream(entry.b2File, entry.b2File720, fileMeta)
+  const { b2Url } = stream
   const posterUrl = b2PosterUrl(entry.b2Poster)
   const embedUrl = youtubeEmbedUrl(entry.youtubeUrl ?? undefined)
   const hasB2 = Boolean(b2Url && posterUrl)
   const hasYt = Boolean(embedUrl && entry.thumbnailUrl)
-  const fileMeta = WORD_VIDEO_META[entry.word]
   const durationSec = hasB2 ? fileMeta?.durationSec : undefined
   return {
     b2Url,
+    b2Url720: stream.b2Url720,
+    preferredUrl: stream.preferredUrl,
+    hdFallbackUrl: stream.hdFallbackUrl,
+    preferredQuality: stream.preferredQuality,
     posterUrl,
     embedUrl,
     hasB2,
@@ -265,14 +297,16 @@ export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
   const embedUrl = youtubeEmbedUrl(videoUrl) ?? getEmbedUrl(videoUrl)
   const directFileUrl = videoUrl && DIRECT_VIDEO_FILE.test(videoUrl) ? videoUrl : null
   const wordVideo = findWordVideo(video.data.word)
-  const b2Url = b2VideoUrl(wordVideo?.b2File)
+  const fileMetaRaw = wordVideo ? WORD_VIDEO_META[wordVideo.word] : undefined
+  const stream = resolvePreferredVideoStream(wordVideo?.b2File, wordVideo?.b2File720, fileMetaRaw)
+  const b2Url = stream.b2Url
   const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
   const contentUrl = directFileUrl ?? b2Url ?? undefined
   const playerEmbedUrl = embedUrl ?? undefined
   const thumbnailUrl = thumbnail ?? b2Poster ?? wordVideo?.thumbnailUrl ?? null
   const uploadDate = getVideoDate(video) ?? WORD_VIDEO_UPLOAD_DATE
   const playsB2 = Boolean(!embedUrl && !directFileUrl && b2Url && b2Poster)
-  const fileMeta = playsB2 && wordVideo ? WORD_VIDEO_META[wordVideo.word] : undefined
+  const fileMeta = playsB2 ? fileMetaRaw : undefined
   const durationSec = playsB2 ? fileMeta?.durationSec : undefined
   const videoName = copy.meaning
     ? `${copy.word}（${copy.meaning}）· ${copy.storyTitle}`
@@ -282,6 +316,10 @@ export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
     wordVideo,
     embedUrl,
     b2Url,
+    b2Url720: stream.b2Url720,
+    preferredUrl: stream.preferredUrl,
+    hdFallbackUrl: stream.hdFallbackUrl,
+    preferredQuality: stream.preferredQuality,
     b2Poster,
     contentUrl,
     playerEmbedUrl,

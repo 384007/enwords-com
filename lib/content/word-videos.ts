@@ -24,6 +24,8 @@ export type WordVideoEntry = {
   thumbnailUrl: string | null
   /** B2 file key served through videos.enwords.com, e.g. "videos/apple.mp4", or null. */
   b2File: string | null
+  /** Optional 720p B2 file key when a 720p encode exists in b2-manifest.json. */
+  b2File720?: string | null
   /** B2 poster file key (sui2 cover), e.g. "posters/apple.jpg", or null. */
   b2Poster: string | null
 }
