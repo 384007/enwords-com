@@ -1,6 +1,13 @@
 import * as OpenCC from 'opencc-js'
 
-const simplifiedToTaiwan = OpenCC.Converter({ from: 'cn', to: 'twp' })
+let simplifiedToTaiwan: ((text: string) => string) | null = null
+
+function getSimplifiedToTaiwanConverter() {
+  if (!simplifiedToTaiwan) {
+    simplifiedToTaiwan = OpenCC.Converter({ from: 'cn', to: 'twp' })
+  }
+  return simplifiedToTaiwan
+}
 
 const TAIWAN_PHRASE_REPLACEMENTS: readonly [RegExp, string][] = [
   [/輔音/g, '子音'],
@@ -62,7 +69,7 @@ export function toTraditional(text: string) {
   const cached = conversionCache.get(text)
   if (cached !== undefined) return cached
 
-  let result = simplifiedToTaiwan(text)
+  let result = getSimplifiedToTaiwanConverter()(text)
   for (const [pattern, replacement] of TAIWAN_PHRASE_REPLACEMENTS) {
     result = result.replace(pattern, replacement)
   }

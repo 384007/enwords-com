@@ -19,6 +19,10 @@ T_STAGE=$SECONDS
 ./node_modules/.bin/opennextjs-cloudflare populateCache remote
 echo "[deploy] populateCache remote: $((SECONDS - T_STAGE))s"
 
+T_STAGE=$SECONDS
+node scripts/materialize-static-assets.mjs --require
+echo "[deploy] materialize-static-assets: $((SECONDS - T_STAGE))s"
+
 # Guard against re-running deploy.sh on a dirty .open-next directory: remove any
 # stale Build ID cache directories so Wrangler never scans or uploads them.
 if [ -s ".open-next/assets/BUILD_ID" ] && [ -d ".open-next/assets/cdn-cgi/_next_cache" ]; then

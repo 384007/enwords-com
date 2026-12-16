@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "enwords-com",
-  "main": ".open-next/worker.js",
+  "main": "scripts/worker.mjs",
   "compatibility_date": "2026-12-09",
   "compatibility_flags": [
     "nodejs_compat",

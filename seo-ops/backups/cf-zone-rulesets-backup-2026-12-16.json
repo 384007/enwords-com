@@ -1,0 +1,171 @@
+{
+  "zone_id": "0a64ab43a4e5e228290daab32038ed9e",
+  "zone_name": "enwords.com",
+  "backed_up_at": "2026-12-16T08:50:00Z",
+  "rulesets_list": {
+    "result": [
+      {
+        "description": "Created by the Cloudflare security team, this ruleset provides normalization on the URL path",
+        "id": "70339d97bdb34195bbf054b1ebe81f76",
+        "kind": "managed",
+        "last_updated": "2024-08-01T17:37:11.538019Z",
+        "name": "Cloudflare Normalization Ruleset",
+        "phase": "http_request_sanitize",
+        "version": "6"
+      },
+      {
+        "description": "Created by the Cloudflare security team, this ruleset applies default mitigations during HTTP response processing to protect your applications from security threats. It is regularly updated to address new threats and reduce false positives.",
+        "id": "b42644f558d04e41ba6afa4c79b51009",
+        "kind": "managed",
+        "last_updated": "2026-10-21T07:52:48.743926Z",
+        "name": "Cloudflare Managed Response Firewall Default",
+        "phase": "http_response_firewall_custom",
+        "version": "2"
+      },
+      {
+        "description": "Created by the Cloudflare security team, this ruleset is designed to provide protection for free zones",
+        "id": "77454fe2d30c4220b5701f6fdfb893ba",
+        "kind": "managed",
+        "last_updated": "2026-12-15T21:04:32.013854Z",
+        "name": "Cloudflare Managed Free Ruleset",
+        "phase": "http_request_firewall_managed",
+        "source": "firewall_managed",
+        "version": "94"
+      },
+      {
+        "description": "Automatic mitigation of HTTP-based DDoS attacks. Cloudflare routinely adds signatures to address new attack vectors. Additional configuration allows you to customize the sensitivity of each rule and the performed mitigation action.",
+        "id": "4d21379b4f9f4bb088e0729962c8b3cf",
+        "kind": "managed",
+        "last_updated": "2026-12-16T01:03:51.275883Z",
+        "name": "DDoS L7 ruleset",
+        "phase": "ddos_l7",
+        "version": "3585"
+      },
+      {
+        "description": "",
+        "id": "f6fd250a443b4474a5fbae61fb5dd77b",
+        "kind": "zone",
+        "last_updated": "2026-12-12T22:03:22.452562Z",
+        "name": "B2 videos cache",
+        "phase": "http_request_cache_settings",
+        "version": "2"
+      },
+      {
+        "description": "",
+        "id": "b60bb51064bb4a9caa8b421764b859f6",
+        "kind": "zone",
+        "last_updated": "2026-12-12T02:32:28.135316Z",
+        "name": "default",
+        "phase": "http_request_dynamic_redirect",
+        "version": "1"
+      }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "phases": {
+    "http_request_dynamic_redirect": {
+      "result": {
+        "description": "",
+        "id": "b60bb51064bb4a9caa8b421764b859f6",
+        "kind": "zone",
+        "last_updated": "2026-12-12T02:32:28.135316Z",
+        "name": "default",
+        "phase": "http_request_dynamic_redirect",
+        "rules": [
+          {
+            "action": "redirect",
+            "action_parameters": {
+              "from_value": {
+                "preserve_query_string": true,
+                "status_code": 301,
+                "target_url": {
+                  "expression": "concat(\"https://enwords.com\", http.request.uri.path)"
+                }
+              }
+            },
+            "description": "www to apex 301",
+            "enabled": true,
+            "expression": "(http.host eq \"www.enwords.com\")",
+            "id": "8045de32de2247108198c6106387e4a3",
+            "last_updated": "2026-12-12T02:32:28.135316Z",
+            "ref": "8045de32de2247108198c6106387e4a3",
+            "version": "1"
+          }
+        ],
+        "version": "1"
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    },
+    "http_request_cache_settings": {
+      "result": {
+        "description": "",
+        "id": "f6fd250a443b4474a5fbae61fb5dd77b",
+        "kind": "zone",
+        "last_updated": "2026-12-12T22:03:22.452562Z",
+        "name": "B2 videos cache",
+        "phase": "http_request_cache_settings",
+        "rules": [
+          {
+            "action": "set_cache_settings",
+            "action_parameters": {
+              "browser_ttl": {
+                "default": 86400,
+                "mode": "override_origin"
+              },
+              "cache": true,
+              "edge_ttl": {
+                "default": 31536000,
+                "mode": "override_origin"
+              }
+            },
+            "description": "Edge-cache B2 videos",
+            "enabled": true,
+            "expression": "(http.host eq \"videos.enwords.com\")",
+            "id": "8c9a9f65126d4e00979ab31485523206",
+            "last_updated": "2026-12-11T07:36:32.841957Z",
+            "ref": "8c9a9f65126d4e00979ab31485523206",
+            "version": "1"
+          },
+          {
+            "action": "set_cache_settings",
+            "action_parameters": {
+              "browser_ttl": {
+                "mode": "respect_origin"
+              },
+              "cache": true,
+              "edge_ttl": {
+                "default": 86400,
+                "mode": "override_origin"
+              }
+            },
+            "description": "Edge-cache prerendered HTML (Worker re-render intermittently 1102s without it; deploy script purges cache)",
+            "enabled": true,
+            "expression": "(http.host eq \"enwords.com\")",
+            "id": "dde769ab78e746beaa4735b5bd41878c",
+            "last_updated": "2026-12-12T22:03:22.452562Z",
+            "ref": "dde769ab78e746beaa4735b5bd41878c",
+            "version": "1"
+          }
+        ],
+        "version": "2"
+      },
+      "success": true,
+      "errors": [],
+      "messages": []
+    },
+    "http_request_firewall_custom": {
+      "error": 404,
+      "body": "{\n  \"result\": null,\n  \"success\": false,\n  \"errors\": [\n    {\n      \"code\": 10003,\n      \"message\": \"could not find entrypoint ruleset in the http_request_firewall_custom phase\"\n    }\n  ],\n  \"messages\": []\n}\n"
+    }
+  },
+  "pagerules": {
+    "result": [],
+    "success": true,
+    "errors": [],
+    "messages": []
+  }
+}

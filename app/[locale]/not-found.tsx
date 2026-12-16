@@ -1,10 +1,10 @@
 import Link from 'next/link'
-import { getDictionary } from '@/lib/i18n'
 import { LOCALE_META, LOCALES } from '@/lib/i18n/config'
+import { NOT_FOUND_COPY } from '@/lib/i18n/not-found-copy'
 
 export default function NotFound() {
-  const en = getDictionary('en').notFound
-  const zh = getDictionary('zh').notFound
+  const en = NOT_FOUND_COPY.en
+  const zh = NOT_FOUND_COPY.zh
 
   return (
     <div className="mx-auto flex max-w-3xl flex-col items-start gap-6 px-5 py-24 sm:px-8">
@@ -21,7 +21,7 @@ export default function NotFound() {
             href={LOCALE_META[locale].path}
             className="rounded-full bg-primary px-6 py-3 font-bold text-primary-foreground transition hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            {getDictionary(locale).notFound.backHome}
+            {NOT_FOUND_COPY[locale].backHome}
           </Link>
         ))}
       </div>
