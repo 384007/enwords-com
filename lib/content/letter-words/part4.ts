@@ -3,14 +3,17 @@ import type { LetterWordRow } from './types'
 
 export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
   T: [
+    { word: 'tab', ipa: '/tæb/', zh: '拉环', example: 'Pull the tab to open it.', theme: 'everyday-objects' },
     { word: 'taco', ipa: '/ˈtɑkoʊ/', zh: '墨西哥卷饼', example: 'We eat a taco with cheese and beans.', theme: 'food' },
     { word: 'taffy', ipa: '/ˈtæfi/', zh: '软糖', example: 'The pink taffy is soft and sweet.', theme: 'food' },
     { word: 'tag', ipa: '/ˈtæɡ/', zh: '捉人游戏', example: 'We play tag in the park today.', theme: null },
     { word: 'tango', ipa: '/ˈtæŋɡoʊ/', zh: '探戈', example: 'Mom and Dad dance the tango tonight.', theme: null },
     { word: 'tap', ipa: '/ˈtæp/', zh: '水龙头', example: 'Turn the tap and wash your hands.', theme: 'everyday-objects' },
+    { word: 'tar', ipa: '/tɑr/', zh: '沥青', example: 'Tar makes a black road.', theme: null },
     { word: 'taxi', ipa: '/ˈtæksi/', zh: '出租车', example: 'The yellow taxi stops at our house.', theme: 'transport' },
     { word: 'tea', ipa: '/ˈti/', zh: '茶', example: 'Mom drinks hot tea in the morning.', theme: 'food' },
     { word: 'teapot', ipa: '/ˈtipɑt/', zh: '茶壶', example: 'The teapot pours hot tea.', theme: 'everyday-objects' },
+    { word: 'tee', ipa: '/ti/', zh: '球座', example: 'The ball sits on the tee.', theme: null },
     { word: 'television', ipa: '/ˈteləvɪʒən/', zh: '电视机', example: 'We watch cartoons on television.', theme: 'everyday-objects' },
     { word: 'ten', ipa: '/ten/', zh: '十', example: 'Ten fingers to count.', theme: null },
     { word: 'tent', ipa: '/ˈtɛnt/', zh: '帐篷', example: 'We sleep in a tent under stars.', theme: 'everyday-objects' },
@@ -19,6 +22,7 @@ export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
     { word: 'three', ipa: '/θri/', zh: '三', example: 'Three birds sing.', theme: null },
     { word: 'tie', ipa: '/ˈtaɪ/', zh: '领带', example: 'Dad wears a blue tie to work.', theme: 'everyday-objects' },
     { word: 'tin', ipa: '/ˈtɪn/', zh: '罐头', example: 'The tin holds sweet red beans.', theme: 'everyday-objects' },
+    { word: 'tip', ipa: '/tɪp/', zh: '尖端', example: 'Cream comes from the tip.', theme: null },
     { word: 'tire', ipa: '/ˈtaɪɚ/', zh: '轮胎', example: 'The black tire rolls down the road.', theme: null },
     { word: 'toad', ipa: '/ˈtoʊd/', zh: '蟾蜍', example: 'A brown toad hops near the pond.', theme: 'animals' },
     { word: 'toe', ipa: '/ˈtoʊ/', zh: '脚趾', example: 'My little toe hurts a bit today.', theme: 'body-parts' },
@@ -62,6 +66,7 @@ export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
     { word: 'van', ipa: '/ˈvæn/', zh: '货车', example: 'The white van brings boxes to us.', theme: 'transport' },
     { word: 'vane', ipa: '/ˈveɪn/', zh: '风向标', example: 'The vane turns when the wind blows.', theme: null },
     { word: 'vanilla', ipa: '/vəˈnɪlə/', zh: '香草', example: 'I love vanilla ice cream after lunch.', theme: 'food' },
+    { word: 'vat', ipa: '/væt/', zh: '大桶', example: 'Chocolate spins in the vat.', theme: 'everyday-objects' },
     { word: 'vault', ipa: '/ˈvɔlt/', zh: '保险库', example: 'The gold sits safe in the vault.', theme: null },
     { word: 'veal', ipa: '/ˈvil/', zh: '小牛肉', example: 'We eat veal with rice for lunch.', theme: 'food' },
     { word: 'veg', ipa: '/vɛdʒ/', zh: '蔬菜', example: 'Eat your veg to grow big and strong.', theme: 'food' },

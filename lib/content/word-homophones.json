@@ -251,6 +251,12 @@
   "zhHomo": "银行",
   "zhMnemonic": "银行（yínháng），We save coins at the bank."
  },
+ "bar": {
+  "enHomo": "jah-lahn",
+  "enMnemonic": "Jah-lahn — say it to remember 栅栏 (zhàlán), a bar, a long rail of a fence!",
+  "zhHomo": "巴尔",
+  "zhMnemonic": "巴尔（zhàlán），The sheep jump over the bar."
+ },
  "bat": {
   "enHomo": "byen-foo",
   "enMnemonic": "Byen-foo flies at night — flap, flap, little bat!",
@@ -401,6 +407,12 @@
   "zhHomo": "巴普",
   "zhMnemonic": "巴普巴普，轻轻打一下鼓。"
  },
+ "bow": {
+  "enHomo": "gohng",
+  "enMnemonic": "Gohng — say it to remember 弓 (gōng), a bow for shooting arrows!",
+  "zhHomo": "包",
+  "zhMnemonic": "包（gōng），Sui holds a toy bow."
+ },
  "bowl": {
   "enHomo": "wahn",
   "enMnemonic": "Wahn full of rice — hold your bowl with two hands!",
@@ -455,11 +467,29 @@
   "zhHomo": "巴波",
   "zhMnemonic": "巴波巴波，吹泡泡。"
  },
+ "bud": {
+  "enHomo": "hwah-bao",
+  "enMnemonic": "Hwah-bao — say it to remember 花苞 (huābāo), a flower bud, not yet open!",
+  "zhHomo": "巴德",
+  "zhMnemonic": "巴德（huābāo），The bud is opening."
+ },
+ "bug": {
+  "enHomo": "chohng-dzuh",
+  "enMnemonic": "Chohng-dzuh — say it to remember 虫子 (chóngzi), a small bug, an insect!",
+  "zhHomo": "巴格",
+  "zhMnemonic": "巴格（chóngzi），A bug sits on his glasses."
+ },
  "bulb": {
   "enHomo": "dung-pow",
   "enMnemonic": "Dung-pow glows bright — turn on the light bulb!",
   "zhHomo": "巴尔布",
   "zhMnemonic": "巴尔布，灯泡亮亮照房间。"
+ },
+ "bun": {
+  "enHomo": "shyow-ywen myen-bao",
+  "enMnemonic": "Shyow-ywen myen-bao — say it to remember 小圆面包 (xiǎoyuán miànbāo), a small round bun, a bread roll!",
+  "zhHomo": "巴恩",
+  "zhMnemonic": "巴恩（xiǎoyuán miànbāo），The bun is warm and soft."
  },
  "bunk": {
   "enHomo": "shwahng-tsung-chwahng",
@@ -502,6 +532,12 @@
   "enMnemonic": "Dzy-jyen, wave your hand — bye-bye, see you soon!",
   "zhHomo": "拜拜",
   "zhMnemonic": "拜拜拜拜，再见啦！"
+ },
+ "cab": {
+  "enHomo": "choo-dzoo-chuh",
+  "enMnemonic": "Choo-dzoo-chuh — say it to remember 出租车 (chūzūchē), a cab, a taxi car!",
+  "zhHomo": "卡布",
+  "zhMnemonic": "卡布（chūzūchē），The yellow cab comes fast."
  },
  "cactus": {
   "enHomo": "shyen-ren-jahng",
@@ -779,6 +815,12 @@
   "zhHomo": "酷奇",
   "zhMnemonic": "酷奇酷奇，饼干好酷！"
  },
+ "cop": {
+  "enHomo": "jing-chah",
+  "enMnemonic": "Jing-chah — say it to remember 警察 (jǐngchá), a cop, a police officer!",
+  "zhHomo": "卡普",
+  "zhMnemonic": "卡普（jǐngchá），The cop stops the train."
+ },
  "cork": {
   "enHomo": "rwahn-moo-sy",
   "enMnemonic": "Rwahn-moo-sy pops out — pop goes the cork!",
@@ -845,6 +887,12 @@
   "zhHomo": "卡可代尔",
   "zhMnemonic": "卡可代尔，鳄鱼咔嚓咬。"
  },
+ "croissant": {
+  "enHomo": "yahng-jyow-bao",
+  "enMnemonic": "Yahng-jyow-bao — say it to remember 羊角包 (yángjiǎobāo), a croissant, a crescent-shaped pastry!",
+  "zhHomo": "克瓦桑",
+  "zhMnemonic": "克瓦桑（yángjiǎobāo），I eat a croissant."
+ },
  "crown": {
   "enHomo": "hwahng-gwahn",
   "enMnemonic": "Hwahng-gwahn! The king wears a shiny hwahng-gwahn crown!",
@@ -856,6 +904,12 @@
   "enMnemonic": "Yoh-dzai! The tiny yoh-dzai cub snuggles its mom.",
   "zhHomo": "卡布",
   "zhMnemonic": "卡布卡布，小幼崽抱着妈妈。"
+ },
+ "cue": {
+  "enHomo": "shyen-swoh",
+  "enMnemonic": "Shyen-swoh — say it to remember 线索 (xiànsuǒ), a cue, a clue that helps you find something!",
+  "zhHomo": "丘",
+  "zhMnemonic": "丘（xiànsuǒ），The crumbs are a cue."
  },
  "cup": {
   "enHomo": "bay-dzuh",
@@ -910,6 +964,12 @@
   "enMnemonic": "Shoo-shuh-dyen! The shoo-shuh-dyen deli smells yummy.",
   "zhHomo": "得利",
   "zhMnemonic": "得利得利，熟食店里香喷喷。"
+ },
+ "den": {
+  "enHomo": "show-shweh",
+  "enMnemonic": "Show-shweh — say it to remember 兽穴 (shòuxué), a den, an animal's cozy home!",
+  "zhHomo": "得恩",
+  "zhMnemonic": "得恩（shòuxué），The rabbit sleeps in the den."
  },
  "dent": {
   "enHomo": "ow-hun",
@@ -1084,6 +1144,12 @@
   "enMnemonic": "Shah-chyoh! Climb the sandy shah-chyoh dune.",
   "zhHomo": "度恩",
   "zhMnemonic": "度恩度恩，沙丘像小山坡。"
+ },
+ "duo": {
+  "enHomo": "er-chohng-chahng",
+  "enMnemonic": "Er-chohng-chahng — say it to remember 二重唱 (èrchóngchàng), a duo, two people singing or playing together!",
+  "zhHomo": "杜欧",
+  "zhMnemonic": "杜欧（èrchóngchàng），Mom and Dad sing a duo."
  },
  "dye": {
   "enHomo": "rahn",
@@ -1385,6 +1451,12 @@
   "zhHomo": "芙莱格",
   "zhMnemonic": "芙莱格挥挥旗子。"
  },
+ "flamenco": {
+  "enHomo": "foo-lah-mun-guh",
+  "enMnemonic": "Foo-lah-mun-guh — say it to remember 弗拉门戈 (fúlāméngē), flamenco, a Spanish dance with music!",
+  "zhHomo": "弗拉门够",
+  "zhMnemonic": "弗拉门够（fúlāméngē），Dad dances flamenco."
+ },
  "flan": {
   "enHomo": "jyow-tahng-boo-deeng",
   "enMnemonic": "Jyow-tahng-boo-deeng! Wobble, wobble, sweet flan pudding!",
@@ -1457,6 +1529,12 @@
   "zhHomo": "佛特",
   "zhMnemonic": "佛特佛特，堡垒墙高高的。"
  },
+ "fortune": {
+  "enHomo": "yoon-chee",
+  "enMnemonic": "Yoon-chee — say it to remember 运气 (yùnqi), fortune, good luck!",
+  "zhHomo": "佛尔陈",
+  "zhMnemonic": "佛尔陈（yùnqi），Good fortune comes to us."
+ },
  "four": {
   "enHomo": "suh",
   "enMnemonic": "Suh! Suh — four lucky signs on the door.",
@@ -1499,6 +1577,12 @@
   "zhHomo": "范恩",
   "zhMnemonic": "范恩范恩，玩游戏真有乐趣。"
  },
+ "fur": {
+  "enHomo": "mow-pee",
+  "enMnemonic": "Mow-pee — say it to remember 毛皮 (máopí), fur, the soft hair of an animal!",
+  "zhHomo": "弗",
+  "zhMnemonic": "弗（máopí），The rabbit fur is soft."
+ },
  "fuzz": {
   "enHomo": "rong-mow",
   "enMnemonic": "Rong-mow! A peach wears soft rong-mow fuzz.",
@@ -1523,6 +1607,12 @@
   "zhHomo": "盖普",
   "zhMnemonic": "盖普盖普，牙齿有个小缺口。"
  },
+ "gas": {
+  "enHomo": "chee-tee",
+  "enMnemonic": "Chee-tee — say it to remember 气体 (qìtǐ), gas, air-like stuff you cannot see!",
+  "zhHomo": "嘎斯",
+  "zhMnemonic": "嘎斯（qìtǐ），Gas fills the balloon."
+ },
  "gator": {
   "enHomo": "dwahn-wun-uh",
   "enMnemonic": "Dwahn-wun-uh! The dwahn-wun-uh gator opens its big mouth.",
@@ -1540,6 +1630,18 @@
   "enMnemonic": "Bee-hoo! The bee-hoo gecko sticks to the wall.",
   "zhHomo": "给可",
   "zhMnemonic": "给可给可，壁虎趴在墙上。"
+ },
+ "gel": {
+  "enHomo": "ning-jyow",
+  "enMnemonic": "Ning-jyow — say it to remember 凝胶 (níngjiāo), gel, a thick jelly-like stuff!",
+  "zhHomo": "杰欧",
+  "zhMnemonic": "杰欧（níngjiāo），The blue gel is in a jar."
+ },
+ "gelato": {
+  "enHomo": "bing-chee-lin",
+  "enMnemonic": "Bing-chee-lin — say it to remember 冰淇淋 (bīngqílín), gelato, Italian ice cream!",
+  "zhHomo": "杰拉透",
+  "zhMnemonic": "杰拉透（bīngqílín），The gelato is sweet and cold."
  },
  "gem": {
   "enHomo": "bow-shuh",
@@ -1727,6 +1829,12 @@
   "zhHomo": "黑欧喽",
   "zhMnemonic": "黑欧喽，头顶有个亮亮的光环！"
  },
+ "ham": {
+  "enHomo": "hwoh-tway",
+  "enMnemonic": "Hwoh-tway — say it to remember 火腿 (huǒtuǐ), ham, cooked meat from a pig!",
+  "zhHomo": "哈姆",
+  "zhMnemonic": "哈姆（huǒtuǐ），The ham is on the plate."
+ },
  "hamster": {
   "enHomo": "tsahng-shoo",
   "enMnemonic": "Tsahng-shoo! The hamster runs on its wheel — 仓鼠!",
@@ -1847,6 +1955,18 @@
   "zhHomo": "嘻波",
   "zhMnemonic": "嘻波嘻波，河马玩水。"
  },
+ "hog": {
+  "enHomo": "joo",
+  "enMnemonic": "Joo — say it to remember 猪 (zhū), a hog, a big pig!",
+  "zhHomo": "哈格",
+  "zhMnemonic": "哈格（zhū），The hog runs fast."
+ },
+ "hologram": {
+  "enHomo": "chwen-shee ying-shyahng",
+  "enMnemonic": "Chwen-shee ying-shyahng — say it to remember 全息影像 (quánxī yǐngxiàng), a hologram, a floating 3D picture of light!",
+  "zhHomo": "哈洛格拉姆",
+  "zhMnemonic": "哈洛格拉姆（quánxī yǐngxiàng），The hologram lion smiles."
+ },
  "honey": {
   "enHomo": "fung-mee",
   "enMnemonic": "Fung-mee! Bees make sweet honey — 蜂蜜!",
@@ -1882,6 +2002,18 @@
   "enMnemonic": "Fahng-dzuh! This is my house — 房子!",
   "zhHomo": "豪斯",
   "zhMnemonic": "豪斯豪斯，我的小房子。"
+ },
+ "hub": {
+  "enHomo": "loon-goo",
+  "enMnemonic": "Loon-goo — say it to remember 轮毂 (lúngǔ), a hub, the center of a wheel!",
+  "zhHomo": "哈布",
+  "zhMnemonic": "哈布（lúngǔ），The hub is in the middle."
+ },
+ "hue": {
+  "enHomo": "suh-tsai",
+  "enMnemonic": "Suh-tsai — say it to remember 色彩 (sècǎi), a hue, a color or shade!",
+  "zhHomo": "休",
+  "zhMnemonic": "休（sècǎi），Red is a bright hue."
  },
  "huff": {
   "enHomo": "chway-chee",
@@ -2135,6 +2267,12 @@
   "zhHomo": "摘夫",
   "zhMnemonic": "摘夫摘夫，摇摆舞跳起来！"
  },
+ "job": {
+  "enHomo": "gohng-dzwoh",
+  "enMnemonic": "Gohng-dzwoh — say it to remember 工作 (gōngzuò), a job, work that someone does!",
+  "zhHomo": "扎布",
+  "zhMnemonic": "扎布（gōngzuò），Dad has a busy job."
+ },
  "jog": {
   "enHomo": "mahn-pow",
   "enMnemonic": "Mahn-pow! Jog slowly, slow and steady — 慢跑!",
@@ -2164,6 +2302,12 @@
   "enMnemonic": "Roh-dow! Judo throws, then stand tall — 柔道!",
   "zhHomo": "朱都",
   "zhMnemonic": "朱都朱都，柔道摔一摔，站稳稳！"
+ },
+ "jug": {
+  "enHomo": "shway-hoo",
+  "enMnemonic": "Shway-hoo — say it to remember 水壶 (shuǐhú), a jug for holding water or juice!",
+  "zhHomo": "扎格",
+  "zhMnemonic": "扎格（shuǐhú），The jug is full of juice."
  },
  "juggle": {
   "enHomo": "zah-shwah",
@@ -2278,6 +2422,12 @@
   "enMnemonic": "Jeen-lee! Koi fish swim in the pond — 锦鲤!",
   "zhHomo": "阔伊",
   "zhMnemonic": "阔伊阔伊，锦鲤在水里游！"
+ },
+ "lab": {
+  "enHomo": "shur-yen-shur",
+  "enMnemonic": "Shur-yen-shur — say it to remember 实验室 (shíyànshì), a lab, a place for science experiments!",
+  "zhHomo": "拉布",
+  "zhMnemonic": "拉布（shíyànshì），We do experiments in the lab."
  },
  "ladybug": {
   "enHomo": "pyow-chong",
@@ -2464,6 +2614,12 @@
   "enMnemonic": "Tsuh-tyeh! The magnet sticks to the fridge — tsuh-tyeh pulls it tight!",
   "zhHomo": "麦格耐特",
   "zhMnemonic": "麦格耐特，磁铁吸吸。"
+ },
+ "magnifier": {
+  "enHomo": "fahng-dah-jing",
+  "enMnemonic": "Fahng-dah-jing — say it to remember 放大镜 (fàngdàjìng), a magnifier, a glass that makes things look bigger!",
+  "zhHomo": "麦格尼菲尔",
+  "zhMnemonic": "麦格尼菲尔（fàngdàjìng），Sui looks through the magnifier."
  },
  "mako": {
   "enHomo": "hway ching-shah",
@@ -2825,6 +2981,18 @@
   "zhHomo": "奥卡",
   "zhMnemonic": "奥卡，虎鲸游得快！"
  },
+ "orchard": {
+  "enHomo": "gwoh-ywen",
+  "enMnemonic": "Gwoh-ywen — say it to remember 果园 (guǒyuán), an orchard, a place where fruit trees grow!",
+  "zhHomo": "奥彻德",
+  "zhMnemonic": "奥彻德（guǒyuán），Peaches grow in the orchard."
+ },
+ "ore": {
+  "enHomo": "kwahng-shur",
+  "enMnemonic": "Kwahng-shur — say it to remember 矿石 (kuàngshí), ore, rock with metal or crystals inside!",
+  "zhHomo": "奥尔",
+  "zhMnemonic": "奥尔（kuàngshí），The ore shines in the sun."
+ },
  "oryx": {
   "enHomo": "jyen-ling",
   "enMnemonic": "Jyen-ling! The oryx has long straight horns — jyen-ling!",
@@ -2843,6 +3011,12 @@
   "zhHomo": "奥克斯",
   "zhMnemonic": "奥克斯，公牛力气大！"
  },
+ "pad": {
+  "enHomo": "dyen-dzuh",
+  "enMnemonic": "Dyen-dzuh — say it to remember 垫子 (diànzi), a pad, a thick soft mat!",
+  "zhHomo": "帕德",
+  "zhMnemonic": "帕德（diànzi），Sui lands on the pad."
+ },
  "paint": {
   "enHomo": "yen-lyaow",
   "enMnemonic": "Yen-lyaow! Dip your brush in paint — yen-lyaow makes colors!",
@@ -2855,11 +3029,23 @@
   "zhHomo": "佩因特",
   "zhMnemonic": "佩因特（yóuqīgōng），The painter paints the wall blue."
  },
+ "pal": {
+  "enHomo": "hwoh-bahn",
+  "enMnemonic": "Hwoh-bahn — say it to remember 伙伴 (huǒbàn), a pal, a good friend!",
+  "zhHomo": "帕欧",
+  "zhMnemonic": "帕欧（huǒbàn），The robot dog is my pal."
+ },
  "palm": {
   "enHomo": "dzoong-lyoo-shoo",
   "enMnemonic": "Dzoong-lyoo-shoo! The palm tree sways by the sea — dzoong-lyoo-shoo!",
   "zhHomo": "怕姆",
   "zhMnemonic": "怕姆怕姆，棕榈树摇。"
+ },
+ "pan": {
+  "enHomo": "ping-dee-gwoh",
+  "enMnemonic": "Ping-dee-gwoh — say it to remember 平底锅 (píngdǐguō), a pan, a flat pan for frying!",
+  "zhHomo": "潘",
+  "zhMnemonic": "潘（píngdǐguō），The pancake is in the pan."
  },
  "pancake": {
   "enHomo": "jyen-bing",
@@ -2927,6 +3113,12 @@
   "zhHomo": "皮坎",
   "zhMnemonic": "皮坎，山核桃香香脆脆！"
  },
+ "peg": {
+  "enHomo": "ding-dzuh",
+  "enMnemonic": "Ding-dzuh — say it to remember 钉子 (dīngzi), a peg, a short pin pushed into the ground!",
+  "zhHomo": "佩格",
+  "zhMnemonic": "佩格（dīngzi），The peg holds the tent."
+ },
  "pen": {
   "enHomo": "bee",
   "enMnemonic": "Bee! Write with a pen — bee makes words!",
@@ -2993,6 +3185,12 @@
   "zhHomo": "皮金",
   "zhMnemonic": "皮金（gēzi），The pigeon lands on the roof."
  },
+ "pin": {
+  "enHomo": "chyoh-ping",
+  "enMnemonic": "Chyoh-ping — say it to remember 球瓶 (qiúpíng), a bowling pin!",
+  "zhHomo": "拼",
+  "zhMnemonic": "拼（qiúpíng），One pin is still standing."
+ },
  "pineapple": {
   "enHomo": "boh-lwoh",
   "enMnemonic": "Boh-lwoh! The pineapple wears a crown — boh-lwoh!",
@@ -3004,6 +3202,12 @@
   "enMnemonic": "Fun-suh! Pink flowers in spring — fun-suh is pretty!",
   "zhHomo": "品克",
   "zhMnemonic": "品克品克，粉粉的花。"
+ },
+ "pit": {
+  "enHomo": "shun-kung",
+  "enMnemonic": "Shun-kung — say it to remember 深坑 (shēnkēng), a pit, a deep hole in the ground!",
+  "zhHomo": "皮特",
+  "zhMnemonic": "皮特（shēnkēng），Dad sits in the pit."
  },
  "pita": {
   "enHomo": "pee-tah bing",
@@ -3047,6 +3251,12 @@
   "zhHomo": "普拉诗",
   "zhMnemonic": "普拉诗（máoróng），I hug my plush bunny."
  },
+ "pod": {
+  "enHomo": "doh-jyah",
+  "enMnemonic": "Doh-jyah — say it to remember 豆荚 (dòujiá), a pod, the shell that holds peas or seeds!",
+  "zhHomo": "帕德",
+  "zhMnemonic": "帕德（dòujiá），Peas grow in a pod."
+ },
  "pool": {
   "enHomo": "yong-chuh",
   "enMnemonic": "Yong-chuh — say it to remember 泳池 (yǒngchí), a pool, water for swimming!",
@@ -3077,6 +3287,18 @@
   "zhHomo": "泼特儿",
   "zhMnemonic": "泼特儿（chuánsòngmén），The portal glows purple."
  },
+ "postman": {
+  "enHomo": "yoh-dee-ywen",
+  "enMnemonic": "Yoh-dee-ywen — say it to remember 邮递员 (yóudìyuán), a postman, a person who delivers letters!",
+  "zhHomo": "剖斯特曼",
+  "zhMnemonic": "剖斯特曼（yóudìyuán），The postman brings a letter."
+ },
+ "pot": {
+  "enHomo": "gwoh",
+  "enMnemonic": "Gwoh — say it to remember 锅 (guō), a pot for cooking!",
+  "zhHomo": "帕特",
+  "zhMnemonic": "帕特（guō），The pot is hot."
+ },
  "potato": {
   "enHomo": "too-doh",
   "enMnemonic": "Too-doh! A round potato rolls — too-doh!",
@@ -3106,6 +3328,12 @@
   "enMnemonic": "May-joh-shih! The puma runs fast — may-joh-shih!",
   "zhHomo": "普玛",
   "zhMnemonic": "普玛，美洲狮跑得快！"
+ },
+ "pup": {
+  "enHomo": "shyow-goh",
+  "enMnemonic": "Shyow-goh — say it to remember 小狗 (xiǎogǒu), a pup, a young dog!",
+  "zhHomo": "帕普",
+  "zhMnemonic": "帕普（xiǎogǒu），The pup licks my cheek."
  },
  "purple": {
   "enHomo": "dzuh-suh",
@@ -3395,6 +3623,12 @@
   "zhHomo": "赖斯",
   "zhMnemonic": "赖斯赖斯，香香米饭。"
  },
+ "rim": {
+  "enHomo": "loon-ywen",
+  "enMnemonic": "Loon-ywen — say it to remember 轮缘 (lúnyuán), the rim, the outer edge of a wheel!",
+  "zhHomo": "瑞姆",
+  "zhMnemonic": "瑞姆（lúnyuán），The rim shines bright."
+ },
  "rink": {
   "enHomo": "lyoh-beeng-chahng",
   "enMnemonic": "Lyoh-beeng-chahng! Skate round the lyoh-beeng-chahng rink!",
@@ -3460,6 +3694,12 @@
   "enMnemonic": "May-gway! Smell the may-gway rose, so sweet!",
   "zhHomo": "肉丝",
   "zhMnemonic": "肉丝肉丝，玫瑰香香。"
+ },
+ "row": {
+  "enHomo": "hwah-chwahn",
+  "enMnemonic": "Hwah-chwahn — say it to remember 划船 (huáchuán), to row a boat with oars!",
+  "zhHomo": "柔",
+  "zhMnemonic": "柔（huáchuán），We row on the lake."
  },
  "ruby": {
   "enHomo": "hong-bow-shuh",
@@ -3767,6 +4007,12 @@
   "zhHomo": "索伊",
   "zhMnemonic": "索伊索伊，大豆圆圆的！"
  },
+ "spa": {
+  "enHomo": "shway-lyow",
+  "enMnemonic": "Shway-lyow — say it to remember 水疗 (shuǐliáo), a spa, a relaxing place with warm water!",
+  "zhHomo": "斯帕",
+  "zhMnemonic": "斯帕（shuǐliáo），We relax at the spa."
+ },
  "spider": {
   "enHomo": "jir-joo",
   "enMnemonic": "Jir-joo! The jir-joo spider spins a web!",
@@ -3784,6 +4030,12 @@
   "enMnemonic": "Show-dzuh! Scoop soup with a show-dzuh spoon!",
   "zhHomo": "斯普恩",
   "zhMnemonic": "斯普恩，勺子舀汤喝。"
+ },
+ "spy": {
+  "enHomo": "jyen-dyeh",
+  "enMnemonic": "Jyen-dyeh — say it to remember 间谍 (jiàndié), a spy, someone who secretly watches!",
+  "zhHomo": "斯派",
+  "zhMnemonic": "斯派（jiàndié），The little spy hides quietly."
  },
  "square": {
   "enHomo": "juhng-fahng-sheeng",
@@ -3839,6 +4091,12 @@
   "zhHomo": "斯踹木",
   "zhMnemonic": "斯踹木（xīliú），Fish swim in the stream."
  },
+ "sub": {
+  "enHomo": "chyen-shway-ting",
+  "enMnemonic": "Chyen-shway-ting — say it to remember 潜水艇 (qiánshuǐtǐng), a sub, a submarine that goes under water!",
+  "zhHomo": "萨布",
+  "zhMnemonic": "萨布（qiánshuǐtǐng），The sub goes under water."
+ },
  "sun": {
   "enHomo": "tie-yahng",
   "enMnemonic": "Tie-yahng! The tie-yahng sun is warm!",
@@ -3881,6 +4139,12 @@
   "zhHomo": "斯问",
   "zhMnemonic": "斯问斯问，游泳去。"
  },
+ "tab": {
+  "enHomo": "lah-hwahn",
+  "enMnemonic": "Lah-hwahn — say it to remember 拉环 (lāhuán), a tab, the ring you pull to open a can!",
+  "zhHomo": "塔布",
+  "zhMnemonic": "塔布（lāhuán），Pull the tab to open it."
+ },
  "taco": {
   "enHomo": "mwoh-shee-guh-jwen-beeng",
   "enMnemonic": "Mwoh-shee-guh-jwen-beeng! Wrap up a tasty taco!",
@@ -3911,6 +4175,12 @@
   "zhHomo": "泰普",
   "zhMnemonic": "泰普泰普，水龙头滴滴答！"
  },
+ "tar": {
+  "enHomo": "lee-ching",
+  "enMnemonic": "Lee-ching — say it to remember 沥青 (lìqīng), tar, thick black sticky stuff for roads!",
+  "zhHomo": "塔尔",
+  "zhMnemonic": "塔尔（lìqīng），Tar makes a black road."
+ },
  "taxi": {
   "enHomo": "choo-dzoo-chuh",
   "enMnemonic": "Choo-dzoo-chuh! Wave for a choo-dzoo-chuh taxi!",
@@ -3940,6 +4210,12 @@
   "enMnemonic": "Tie-dee-shyohng! Hug your tie-dee-shyohng teddy bear!",
   "zhHomo": "泰迪",
   "zhMnemonic": "泰迪泰迪，泰迪熊抱抱。"
+ },
+ "tee": {
+  "enHomo": "chyoh-dzwoh",
+  "enMnemonic": "Chyoh-dzwoh — say it to remember 球座 (qiúzuò), a tee, a small stand that holds a golf ball!",
+  "zhHomo": "梯",
+  "zhMnemonic": "梯（qiúzuò），The ball sits on the tee."
  },
  "television": {
   "enHomo": "dyen-shuh-jee",
@@ -4000,6 +4276,12 @@
   "enMnemonic": "Gwahn-toh! Open the gwahn-toh tin can!",
   "zhHomo": "廷",
   "zhMnemonic": "廷廷廷，打开小罐头！"
+ },
+ "tip": {
+  "enHomo": "jyen-dwahn",
+  "enMnemonic": "Jyen-dwahn — say it to remember 尖端 (jiānduān), the tip, the pointed end of something!",
+  "zhHomo": "提普",
+  "zhMnemonic": "提普（jiānduān），Cream comes from the tip."
  },
  "tire": {
   "enHomo": "loon-tie",
@@ -4300,6 +4582,12 @@
   "enMnemonic": "Shee-ahng-tsow! Shee-ahng-tsow ice cream smells sweet — vanilla!",
   "zhHomo": "瓦尼拉",
   "zhMnemonic": "瓦尼拉，香草冰淇淋香香。"
+ },
+ "vat": {
+  "enHomo": "dah-tohng",
+  "enMnemonic": "Dah-tohng — say it to remember 大桶 (dàtǒng), a vat, a very big tub or tank!",
+  "zhHomo": "瓦特",
+  "zhMnemonic": "瓦特（dàtǒng），Chocolate spins in the vat."
  },
  "vault": {
   "enHomo": "bow-shee-en-koo",
