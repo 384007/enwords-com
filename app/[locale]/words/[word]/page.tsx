@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/json-ld'
+import { WordVideoPlayer } from '@/components/word-video-player'
 import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
 import { findLetterWord } from '@/lib/content/letter-words'
 import { WORD_VIDEO_SLUGS, findWordVideo, wordVideosByLetter } from '@/lib/content/word-videos'
@@ -234,14 +235,11 @@ export default async function WordPage({ params }: WordPageProps) {
           </h2>
           <div className="mt-3">
             {media.b2Url ? (
-              <video
+              <WordVideoPlayer
                 src={media.b2Url}
                 poster={media.posterUrl ?? undefined}
                 title={format(pages.video.iframeTitle, { word: displayWord })}
-                className="mx-auto block aspect-[9/16] h-auto w-[min(60vw,240px)] max-w-full rounded-3xl border border-border bg-card object-cover md:mx-0 md:w-full"
-                controls
-                playsInline
-                preload="metadata"
+                playLabel={locale === 'en' ? `Play ${displayWord} video` : t(`播放 ${displayWord} 视频`)}
               />
             ) : media.embedUrl ? (
               <iframe
