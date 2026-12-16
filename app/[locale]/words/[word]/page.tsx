@@ -213,9 +213,10 @@ export default async function WordPage({ params }: WordPageProps) {
             )}
           </div>
         </div>
+        <p className="mt-6 text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
       </header>
 
-      <section aria-labelledby="word-video-title" className="mt-6">
+      <section aria-labelledby="word-video-title" className="mt-12">
         <h2 id="word-video-title" className="text-xl font-bold">
           {pages.word.videoHeading}
         </h2>
@@ -225,7 +226,7 @@ export default async function WordPage({ params }: WordPageProps) {
               src={media.b2Url}
               poster={media.posterUrl ?? undefined}
               title={format(pages.video.iframeTitle, { word: displayWord })}
-              className="mx-auto aspect-[9/16] max-h-[80vh] w-full max-w-[420px] rounded-3xl border border-border bg-black"
+              className="mx-auto aspect-[9/16] max-h-[75vh] w-auto max-w-full rounded-3xl border border-border bg-black"
               controls
               playsInline
               preload="metadata"
@@ -288,8 +289,6 @@ export default async function WordPage({ params }: WordPageProps) {
           </p>
         ) : null}
       </section>
-
-      <p className="mt-10 text-lg leading-8 text-muted-foreground text-pretty">{summaryLine}</p>
 
       {ipa || exampleEn || phonics || rhymes.length > 0 ? (
         <section aria-labelledby="word-facts-title" className="mt-12">
