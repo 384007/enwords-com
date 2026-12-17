@@ -5,9 +5,9 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 710. Meanings parsed from captions: 450.
-// YouTube thumbnails verified (HEAD 200): 177; failed/omitted: 0.
-// B2 videos linked: 710; B2 posters linked: 710.
+// Generated entries: 765. Meanings parsed from captions: 505.
+// YouTube thumbnails verified (HEAD 200): 185; failed/omitted: 0.
+// B2 videos linked: 765; B2 posters linked: 765.
 
 export type WordVideoEntry = {
   word: string
@@ -58,6 +58,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/acai.mp4",
     "b2File720": "videos/acai.mp4",
     "b2Poster": "posters/acai.jpg"
+  },
+  {
+    "word": "ace",
+    "letter": "A",
+    "meaning": "王牌",
+    "story": "an ace, the best card. Mom held the club and held her breath, but Sui bent down to pick up a maple leaf, and his shark cap bumped the tee. Pop! The yellow ball flew past the windmill, bounced off Dad's shoe, and dropped into the hole. An ace! Everyone cheered, and Sui raised both little fists.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/ace.mp4",
+    "b2Poster": "posters/ace.jpg"
   },
   {
     "word": "acorn",
@@ -282,6 +295,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/alpaca.mp4",
     "b2File720": "videos/alpaca.mp4",
     "b2Poster": "posters/alpaca.jpg"
+  },
+  {
+    "word": "amp",
+    "letter": "A",
+    "meaning": "安培",
+    "story": "an amp, a unit of electric current. Dad pedaled the generator bike, but the needle only reached the first green mark. Sui clipped a squeaky ball to the little treadmill, and the dog ran like the wind. The needle swept into the gold, twenty lanterns lit at once, and the yard became a festival of amps.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/amp.mp4",
+    "b2File720": "videos/amp.mp4",
+    "b2Poster": "posters/amp.jpg"
   },
   {
     "word": "ape",
@@ -619,6 +646,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/ball.jpg"
   },
   {
+    "word": "ban",
+    "letter": "B",
+    "meaning": "禁令",
+    "story": "a ban, a rule that says no. A big sign said no running by the pond, and Sui read the ban with very serious eyes. Then the ducklings waddled past in a line, slow as tiny trains, and Sui walked beside them, one careful step at a time. The ban stayed, and so did the smiles.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/ban.mp4",
+    "b2Poster": "posters/ban.jpg"
+  },
+  {
     "word": "banjo",
     "letter": "B",
     "meaning": "班卓",
@@ -687,6 +727,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/bat.mp4",
     "b2File720": "videos/bat.mp4",
     "b2Poster": "posters/bat.jpg"
+  },
+  {
+    "word": "bay",
+    "letter": "B",
+    "meaning": "海湾",
+    "story": "a bay, where the sea curves into the land. The bay curved like a blue-green bowl, and Sui turned the winch with all his might. Pop! The little sailboat bounced up, orange floats splashed into the water, and a seal balanced the boat on its nose like a proud sailor. Sui saluted, and the whole bay heard him shout.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/bay.mp4",
+    "b2Poster": "posters/bay.jpg"
   },
   {
     "word": "bed",
@@ -759,6 +812,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/bib.jpg"
   },
   {
+    "word": "bid",
+    "letter": "B",
+    "meaning": "出价",
+    "story": "a bid, an offer to buy. At the garden auction, everyone bid with pinecones. Dad offered one, Mom offered two, and Grandma raised three with a grin. Then Sui lifted a whole basket and made the biggest bid of all — and won a hug, which was the best prize in the yard.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/bid.mp4",
+    "b2Poster": "posters/bid.jpg"
+  },
+  {
     "word": "billionaire",
     "letter": "B",
     "meaning": "亿万富翁",
@@ -799,6 +865,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/bison.mp4",
     "b2File720": "videos/bison.mp4",
     "b2Poster": "posters/bison.jpg"
+  },
+  {
+    "word": "bit",
+    "letter": "B",
+    "meaning": "小块",
+    "story": "a bit, a small piece. Grandma cut the cake into big slices, but Sui pointed to the tiniest corner. \"A bit,\" he said. He ate the little bit slowly, crumb by crumb, then shared the next bit with the dog. Small pieces, big sharing.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/bit.mp4",
+    "b2Poster": "posters/bit.jpg"
   },
   {
     "word": "black",
@@ -843,6 +922,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/blush.jpg"
   },
   {
+    "word": "boa",
+    "letter": "B",
+    "meaning": "蟒蛇",
+    "story": "a boa, a big gentle snake. In the warm greenhouse, a green-and-gold boa rested on its wooden frame, round-eyed and sleepy. Sui loosened the pulley rope to give it a cool breeze, and the boa slid down like a slide and curled softly around Dad's shoulders. \"My scarf!\" Sui announced, patting its tail.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/boa.mp4",
+    "b2Poster": "posters/boa.jpg"
+  },
+  {
     "word": "bob",
     "letter": "B",
     "meaning": "上下浮动",
@@ -875,11 +967,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "B",
     "meaning": "波恩",
     "story": "a bone, a big white bone, hidden under a pile of golden leaves. Behind the house, in the garden, the dry season has piled the leaves high, like a small golden hill. A two-year-old boy crouches at the edge of the pile and puts out one finger. He sees it — under the leaves, a small white thing, moving. The leaves rustle. He does not walk away. He puts both little hands into the leaves and digs. The leaves fly up and fall on his cap, on his shoulders. Under the leaves, a small voice says: dig me. The boy digs faster. And then the bone jumps out — a BIG bone, almost as tall as he is. He takes it with both hands and lifts it high over his head. The golden leaves fly around him, like a rain made of gold. What the earth hides, the hands must find. The hands have found it, and the bone is his.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "3_EENMngIqM",
+    "youtubeUrl": "https://youtube.com/shorts/3_EENMngIqM",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/3_EENMngIqM/hqdefault.jpg",
     "b2File": "videos/bone.mp4",
     "b2File720": "videos/bone.mp4",
     "b2Poster": "posters/bone.jpg"
@@ -1147,6 +1239,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/cake.mp4",
     "b2File720": "videos/cake.mp4",
     "b2Poster": "posters/cake.jpg"
+  },
+  {
+    "word": "cam",
+    "letter": "C",
+    "meaning": "凸轮",
+    "story": "a cam, a turning part that pushes. In Grandpa's wooden toy, a cam turned round and round, lifting a tiny hammer each time its bump came by. Tap, tap, tap went the hammer on the bell. Sui turned the handle faster, and the cam danced, ringing the bell like a happy clock.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cam.mp4",
+    "b2Poster": "posters/cam.jpg"
   },
   {
     "word": "camera",
@@ -1456,6 +1561,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/cod.jpg"
   },
   {
+    "word": "cog",
+    "letter": "C",
+    "meaning": "齿轮",
+    "story": "a cog, a wheel with teeth. One cog had lost its place in the big garden clock, and the hands stood still. Sui carried the cog carefully with both hands and clicked it back between its friends. Tick, tock — the teeth meshed, the hands moved, and the clock told time again.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cog.mp4",
+    "b2Poster": "posters/cog.jpg"
+  },
+  {
     "word": "coil",
     "letter": "C",
     "meaning": "绳圈",
@@ -1539,6 +1657,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/cop.jpg"
   },
   {
+    "word": "corgi",
+    "letter": "C",
+    "meaning": "柯基犬",
+    "story": "a corgi, a dog with short legs. The corgi had short legs, tall ears, and a very big smile. When Sui rolled the ball, the corgi dashed down the path, ears flapping like flags. It brought the ball back, sat down proudly, and waited for one more throw.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/corgi.mp4",
+    "b2Poster": "posters/corgi.jpg"
+  },
+  {
     "word": "cork",
     "letter": "C",
     "meaning": null,
@@ -1585,11 +1716,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "C",
     "meaning": null,
     "story": "Cow means dairy cow (nǎi niú). Cow — Chinese homophone: 靠 (kào), pronounced \"kao.\" On a golden morning in the farmyard, a 2-year-old boy lightly taps an empty wooden milk pail beside him. The pail rings clear as a bell, drawing a tall, gentle cow by the red barn to turn its head and answer \"moo.\" Sound bridges the gap in size, bringing boy and cow together in one warm morning frame before the narrator closes cleanly with \"C for Cow!\"",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "5MuEuSuE5bQ",
+    "youtubeUrl": "https://youtube.com/shorts/5MuEuSuE5bQ",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/5MuEuSuE5bQ/hqdefault.jpg",
     "b2File": "videos/cow.mp4",
     "b2File720": "videos/cow.mp4",
     "b2Poster": "posters/cow.jpg"
@@ -1607,6 +1738,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/cowboy.mp4",
     "b2File720": "videos/cowboy.mp4",
     "b2Poster": "posters/cowboy.jpg"
+  },
+  {
+    "word": "cox",
+    "letter": "C",
+    "meaning": "舵手",
+    "story": "a cox, the person who steers the boat. The little boat rocked on the pond, and everyone rowed in different directions. Sui climbed to the back, held the steering rope, and became the cox. \"Left, right, left!\" he called, and the boat glided straight to the dock, smooth as a duck.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cox.mp4",
+    "b2File720": "videos/cox.mp4",
+    "b2Poster": "posters/cox.jpg"
   },
   {
     "word": "cricket",
@@ -1635,6 +1780,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/croissant.mp4",
     "b2File720": "videos/croissant.mp4",
     "b2Poster": "posters/croissant.jpg"
+  },
+  {
+    "word": "cry",
+    "letter": "C",
+    "meaning": "哭",
+    "story": "to cry, to let tears fall. The little chick lost its mother behind the flowerpots and began to cry, peep, peep, peep. Sui crouched down and peeped back softly until the hen came running. The chick stopped crying, tucked under her wing, and the garden was quiet again.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cry.mp4",
+    "b2Poster": "posters/cry.jpg"
   },
   {
     "word": "cub",
@@ -1677,6 +1835,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/cup.mp4",
     "b2File720": "videos/cup.mp4",
     "b2Poster": "posters/cup.jpg"
+  },
+  {
+    "word": "cut",
+    "letter": "C",
+    "meaning": "切",
+    "story": "to cut, to slice with a blade. The melon was round and green and too big for little hands. Grandma held the knife and showed Sui how to cut, slice by slice, until red triangles stood in a row. Sui picked the smallest slice and bit in — sweet, cool, and crunchy.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cut.mp4",
+    "b2Poster": "posters/cut.jpg"
   },
   {
     "word": "dad",
@@ -1816,6 +1987,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/dent.mp4",
     "b2File720": "videos/dent.mp4",
     "b2Poster": "posters/dent.jpg"
+  },
+  {
+    "word": "dew",
+    "letter": "D",
+    "meaning": "露水",
+    "story": "dew, morning drops on leaves. In the early morning, dew hung on every leaf like tiny glass beads with a piece of sky inside. Grandma held her copper pot and waited drop by drop, but Sui pulled the tallest leaf — and the dew fell in a sparkling little rain, filling the pot to the brim.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/dew.mp4",
+    "b2Poster": "posters/dew.jpg"
   },
   {
     "word": "diary",
@@ -2067,6 +2251,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/drummer.mp4",
     "b2File720": "videos/drummer.mp4",
     "b2Poster": "posters/drummer.jpg"
+  },
+  {
+    "word": "dry",
+    "letter": "D",
+    "meaning": "干",
+    "story": "dry, not wet. After the rain, Sui's shoes squelched and his socks were wet. Mom hung them on the sunny fence, and by lunch the wind had made them dry and warm. Sui put them on and stomped happily — no more squelch, just dry, toasty toes.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/dry.mp4",
+    "b2File720": "videos/dry.mp4",
+    "b2Poster": "posters/dry.jpg"
   },
   {
     "word": "duck",
@@ -2501,6 +2699,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/fashion.jpg"
   },
   {
+    "word": "fat",
+    "letter": "F",
+    "meaning": "脂肪",
+    "story": "fat, the soft part of food and bodies. The garden cat was round and fat from too many sunny naps and second breakfasts. Sui rolled a ball of yarn, and the fat cat waddled, then pounced, then rolled over laughing — well, almost. A little play every day keeps a fat cat happy.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/fat.mp4",
+    "b2Poster": "posters/fat.jpg"
+  },
+  {
     "word": "fawn",
     "letter": "F",
     "meaning": "小鹿",
@@ -2541,6 +2752,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/feather.mp4",
     "b2File720": "videos/feather.mp4",
     "b2Poster": "posters/feather.jpg"
+  },
+  {
+    "word": "fen",
+    "letter": "F",
+    "meaning": "沼泽",
+    "story": "a fen, wet low land with reeds. Beyond the fence lay the fen, where reeds stood in shallow water and frogs sang all afternoon. Sui wore his tall boots and stepped carefully from stone to stone, listening. Ribbit, ribbit — the fen sang back, and a dragonfly landed on his cap.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/fen.mp4",
+    "b2Poster": "posters/fen.jpg"
   },
   {
     "word": "fern",
@@ -2611,6 +2835,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/fig.mp4",
     "b2File720": "videos/fig.mp4",
     "b2Poster": "posters/fig.jpg"
+  },
+  {
+    "word": "fin",
+    "letter": "F",
+    "meaning": "鳍",
+    "story": "a fin, the wing of a fish. In the clear pond, a goldfish waved its fin like a tiny fan. Sui waved back with his whole hand. The fish circled, fin fluttering, and blew a bubble that rose and popped — a hello from under the water.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/fin.mp4",
+    "b2File720": "videos/fin.mp4",
+    "b2Poster": "posters/fin.jpg"
   },
   {
     "word": "fir",
@@ -2840,11 +3078,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "F",
     "meaning": "佛油",
     "story": "a thin sheet of metal paper that wraps food and shines like a mirror. Morning sun falls into the kitchen and lands on the wooden table. On the table lies one sheet of foil, crumpled and dull, with no light in it at all, like a sleeping piece of paper. The small boy stands at the table and looks down at it. He does not walk away — he lifts it with both hands and holds it up to the sunlight by the window. The moment the foil touches the sun, it turns bright, bright as a mirror. The boy leans in, and in the mirror there is a face — his own face, in a blue shark cap, eyes wide open. The face winks at him. He laughs and lifts the foil high above his head, and the face in the mirror laughs too. A sheet that wraps food was hiding a mirror all along; and the mirror was hiding him.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "vsef4C3N438",
+    "youtubeUrl": "https://youtube.com/shorts/vsef4C3N438",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/vsef4C3N438/hqdefault.jpg",
     "b2File": "videos/foil.mp4",
     "b2File720": "videos/foil.mp4",
     "b2Poster": "posters/foil.jpg"
@@ -3157,6 +3395,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/gift.jpg"
   },
   {
+    "word": "gig",
+    "letter": "G",
+    "meaning": "演出",
+    "story": "a gig, a small music show. The garden band had a gig at sunset: Dad on the drum, Mom on the flute, Grandma shaking the bells. Sui stood in front with a wooden spoon microphone and sang the loudest la-la of all. The neighbors clapped, and the gig ended with lemonade.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/gig.mp4",
+    "b2Poster": "posters/gig.jpg"
+  },
+  {
     "word": "ginkgo",
     "letter": "G",
     "meaning": "银杏",
@@ -3436,6 +3687,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/green.jpg"
   },
   {
+    "word": "gut",
+    "letter": "G",
+    "meaning": "肚子",
+    "story": "a gut, the belly inside. All morning Sui built a tower taller than himself. Then his gut rumbled — gurgle, gurgle — louder than the tower falling. \"Lunch!\" said Grandma, and Sui patted his belly and ran to the table, where the soup was already steaming.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/gut.mp4",
+    "b2Poster": "posters/gut.jpg"
+  },
+  {
     "word": "guy",
     "letter": "G",
     "meaning": "家伙",
@@ -3496,11 +3760,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "H",
     "meaning": "火腿",
     "story": "ham, cooked meat from a pig. The silver cover at the far end of the long table lifted, and the ham rode off on a little cart. Dad reached out but could not stop it. Mom moved the candlestick aside, Grandma turned the lazy Susan to make way, and the ham flew over the wine glasses and landed steadily in the lettuce plate in front of Sui. Sui spread his arms and shouted, Ham! The French bulldog licked its lips by the chair, the whole family clapped, and the headline of dinner went to the fastest ham.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "7m4b5k9P9Y4",
+    "youtubeUrl": "https://youtube.com/shorts/7m4b5k9P9Y4",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/7m4b5k9P9Y4/hqdefault.jpg",
     "b2File": "videos/ham.mp4",
     "b2Poster": "posters/ham.jpg"
   },
@@ -3825,6 +4089,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/hula.jpg"
   },
   {
+    "word": "hum",
+    "letter": "H",
+    "meaning": "嗡嗡声",
+    "story": "a hum, a soft buzzing sound. The bees hummed around the lavender, hum, hum, hum, like tiny motors with wings. Sui hummed back, low and soft, and a bee circled his cap once, twice, then went back to work. The whole flower bed sang its gentle hum.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/hum.mp4",
+    "b2Poster": "posters/hum.jpg"
+  },
+  {
     "word": "hump",
     "letter": "H",
     "meaning": null,
@@ -4080,11 +4357,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "I",
     "meaning": null,
     "story": "I is for Iris. 鸢尾花 (yuānwěihuā — sounds like \"yoo-ahn way hwah\", iris) 微风 (wēifēng — sounds like \"way-fung\", soft breeze) 鞠躬 (jūgōng — sounds like \"joo-gung\", bow) 花园 (huāyuán — sounds like \"hwah-yoo-ahn\", garden) 晨光 (chénguāng — sounds like \"chun-gwahng\", morning light) Morning light spills across a sunny garden bed bordered by a low stone edge, where one tall purple iris stands alone in the soft green grass beneath a clear blue sky, its petals catching the warm light as it sways gently from side to side; standing small beside the bed, the two-year-old boy looks up at the tall bloom, eager to dance with it. He reaches out one small hand in invitation, yet the iris is rooted in the soil and can only sway a little on its tall stem, far too gently for a dance; instead of pulling the stem down, he stops reaching, spreads his arms out like petals, and sways softly along with it, and in that quiet moment a soft breeze drifts through the garden and lifts the purple iris into a big, wide sway, its petals fluttering open until the little sway grows into a real dance. Giggling in the sunlit air, the boy sways and dances side to side with the tall purple iris as one; as the dance settles, the tall bloom bows low toward him and the boy bows warmly back, turning the solitary sway of the opening garden into a shared bow held in the bright morning breeze.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "1ucKGlojvxs",
+    "youtubeUrl": "https://youtube.com/shorts/1ucKGlojvxs",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/1ucKGlojvxs/hqdefault.jpg",
     "b2File": "videos/iris.mp4",
     "b2File720": "videos/iris.mp4",
     "b2Poster": "posters/iris.jpg"
@@ -4702,6 +4979,34 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/lab.jpg"
   },
   {
+    "word": "lad",
+    "letter": "L",
+    "meaning": "小伙子",
+    "story": "a lad, a young boy. The lad from next door carried Grandma's basket all the way up the hill, whistling as he went. Sui trotted beside him holding one apple with both hands. \"Teamwork,\" said the lad, and they shared the apple at the top.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lad.mp4",
+    "b2File720": "videos/lad.mp4",
+    "b2Poster": "posters/lad.jpg"
+  },
+  {
+    "word": "lag",
+    "letter": "L",
+    "meaning": "滞后",
+    "story": "to lag, to fall behind. The ducklings marched to the pond in a neat line, but the smallest one began to lag, stopping to look at every flower. Sui walked slowly beside it, step by step, until they reached the water together. Nobody gets left behind.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lag.mp4",
+    "b2File720": "videos/lag.mp4",
+    "b2Poster": "posters/lag.jpg"
+  },
+  {
     "word": "lake",
     "letter": "L",
     "meaning": null,
@@ -5007,6 +5312,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/loom.jpg"
   },
   {
+    "word": "lot",
+    "letter": "L",
+    "meaning": "一批",
+    "story": "a lot, a batch or a great many. Grandma picked a lot of apples — a whole batch from the old tree. Sui counted them into the box: ten, twenty, thirty! A lot of apples means a lot of pie, and Sui was very ready to help.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lot.mp4",
+    "b2File720": "videos/lot.mp4",
+    "b2Poster": "posters/lot.jpg"
+  },
+  {
     "word": "lotus",
     "letter": "L",
     "meaning": "荷花",
@@ -5033,6 +5352,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/love.mp4",
     "b2File720": "videos/love.mp4",
     "b2Poster": "posters/love.jpg"
+  },
+  {
+    "word": "lux",
+    "letter": "L",
+    "meaning": "勒克斯",
+    "story": "lux, a measure of light. The reading corner was dim, so Dad moved the lamp closer and the light grew stronger. \"More lux!\" he said. Sui opened his picture book under the bright glow and could see every whisker on the cat in the story.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lux.mp4",
+    "b2File720": "videos/lux.mp4",
+    "b2Poster": "posters/lux.jpg"
   },
   {
     "word": "lynx",
@@ -5105,6 +5438,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/magenta.jpg"
   },
   {
+    "word": "magic",
+    "letter": "M",
+    "meaning": "魔法",
+    "story": "magic, wonderful tricks and wonder. Grandma waved her scarf and — magic! — a paper star appeared in her hand. Sui waved his scarf too, and a paper moon fluttered out of his sleeve. The garden filled with stars and moons, and everyone agreed: the best magic is shared.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/magic.mp4",
+    "b2Poster": "posters/magic.jpg"
+  },
+  {
     "word": "magnifier",
     "letter": "M",
     "meaning": "放大镜",
@@ -5145,6 +5491,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/manor.mp4",
     "b2File720": "videos/manor.mp4",
     "b2Poster": "posters/manor.jpg"
+  },
+  {
+    "word": "marble",
+    "letter": "M",
+    "meaning": "弹珠",
+    "story": "a marble, a small glass ball. Sui's marble was blue with a white swirl, like a tiny ocean. He set it at the top of the wooden ramp and let go — click, roll, spin! The marble raced down, looped the loop, and landed in the cup with a happy clink.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/marble.mp4",
+    "b2Poster": "posters/marble.jpg"
   },
   {
     "word": "mat",
@@ -5215,6 +5574,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/moa.mp4",
     "b2File720": "videos/moa.mp4",
     "b2Poster": "posters/moa.jpg"
+  },
+  {
+    "word": "mob",
+    "letter": "M",
+    "meaning": "人群",
+    "story": "a mob, a big noisy crowd. When Grandma shook the corn bucket, a mob of ducks came rushing from every corner, quacking like a parade. Sui stood on the step, safe above the feathery mob, and tossed corn left and right so everyone got a share.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/mob.mp4",
+    "b2Poster": "posters/mob.jpg"
   },
   {
     "word": "mole",
@@ -5356,6 +5728,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/mug.jpg"
   },
   {
+    "word": "mum",
+    "letter": "M",
+    "meaning": "菊花",
+    "story": "a mum, a chrysanthemum flower. In the cool autumn garden, the mum opened its yellow petals one by one. Sui counted the blooms and picked the roundest for Mom. \"A mum for Mum,\" he said, and she put it in a cup of water by the window.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/mum.mp4",
+    "b2Poster": "posters/mum.jpg"
+  },
+  {
     "word": "museum",
     "letter": "M",
     "meaning": "博物馆",
@@ -5382,6 +5767,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/music.mp4",
     "b2File720": "videos/music.mp4",
     "b2Poster": "posters/music.jpg"
+  },
+  {
+    "word": "mustache",
+    "letter": "M",
+    "meaning": "胡子",
+    "story": "a mustache, hair above the lip. With a soft brush and cocoa powder, Dad painted a curly mustache above Sui's lip. Sui looked in the mirror, twirled the ends, and spoke in a deep voice: \"More cake, please.\" Everyone laughed, and the mustache got a little cocoa on the cake.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/mustache.mp4",
+    "b2Poster": "posters/mustache.jpg"
   },
   {
     "word": "myna",
@@ -5576,6 +5974,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/nine.mp4",
     "b2File720": "videos/nine.mp4",
     "b2Poster": "posters/nine.jpg"
+  },
+  {
+    "word": "nip",
+    "letter": "N",
+    "meaning": "捏",
+    "story": "a nip, a small pinch. The tidepool shone like a mirror when a red lobster slipped out and — clack! — gave Dad's toe a nip. Sui charged in with his bucket to win the nip back, but squeezed the umbrella spring instead, and the rainbow canopy soared. Then the lobster climbed onto Sui's shoe and nipped his shoelace, like a tiny general signing its name.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/nip.mp4",
+    "b2File720": "videos/nip.mp4",
+    "b2Poster": "posters/nip.jpg"
   },
   {
     "word": "nix",
@@ -5813,6 +6225,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/orange.jpg"
   },
   {
+    "word": "orb",
+    "letter": "O",
+    "meaning": "圆球",
+    "story": "an orb, a round ball or sphere. On Grandma's table sat a glass orb, round as a bubble that never pops. When the lamp lit, the orb glowed and threw rainbow spots on the wall. Sui turned it slowly, and the rainbows danced across his hands.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/orb.mp4",
+    "b2Poster": "posters/orb.jpg"
+  },
+  {
     "word": "orca",
     "letter": "O",
     "meaning": "虎鲸",
@@ -5833,7 +6258,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "an orchard, a place where fruit trees grow. In the morning orchard, peach trees stood in rows. Sui used a tilted solar panel as a slide, and peaches rolled down one after another, fast and round. Dad crouched by a wooden crate reaching to catch them, Mom laughed holding a basket, and Grandma drove a little tractor slowly between the trees, its bed already half full of peaches. Sui spread his arms and shouted, and the peaches rolled even faster. Dad lined the caught peaches in the crate, Mom said this year's peaches were sweet, and Grandma parked the tractor and waved Sui down to eat the biggest one. Sui sat by the crate hugging a peach and took a bite, juice running down his chin.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/suitsui72/reel/DhC5hDdP8jq/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/orchard.mp4",
@@ -5978,6 +6403,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/pastry.mp4",
     "b2File720": "videos/pastry.mp4",
     "b2Poster": "posters/pastry.jpg"
+  },
+  {
+    "word": "pat",
+    "letter": "P",
+    "meaning": "轻拍",
+    "story": "a pat, a gentle tap. The old dog lay in the sun, too sleepy for games. Sui sat beside it and gave its back a soft pat, pat, pat. The dog's tail thumped the ground three times — pat, pat, pat — answering in dog language.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/pat.mp4",
+    "b2Poster": "posters/pat.jpg"
   },
   {
     "word": "pay",
@@ -6177,11 +6615,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "P",
     "meaning": "球瓶",
     "story": "a bowling pin. Lights shone one by one in the bowling alley, and the lane gleamed like a mirror. Dad rolled the ball and nine pins fell, but the pin at the very edge still stood, wobbling, then steadying, as if left there for someone. Sui ran over hugging a blue glass marble, crouched down, and aimed and aimed. The marble bounced out, touched the pin gently, and the pin tilted slowly and finally fell into a burst of cheers. Mom clapped and laughed, Grandma nodded behind them, and the puppy bounced along. Sui raised both little fists, eyes squinting with pride, as if he had won the final point himself.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "OM9hSYQ6d0E",
+    "youtubeUrl": "https://youtube.com/shorts/OM9hSYQ6d0E",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/OM9hSYQ6d0E/hqdefault.jpg",
     "b2File": "videos/pin.mp4",
     "b2Poster": "posters/pin.jpg"
   },
@@ -6302,11 +6740,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "P",
     "meaning": "邮递员",
     "story": "a postman, a person who delivers letters. Colored paper flags swayed gently in the courtyard. Sui stood on a small wooden stool by the front door, a little leather bag over his shoulder, slowly pushing a letter sealed with red wax into the mailbox slot, many identical envelopes scattered at his feet. Dad stood behind him holding a broom, eyes round, as if seeing such a serious postman for the first time. On the stairs Mom held up a crayon drawing of a baby in a shark hat smiling under the sun, and Grandma shook maracas to accompany the delivery. When the letter was delivered, Sui turned around, covered one eye, and giggled. The postman's work was done, and the whole house had received his letters.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "tW9oFeXNsS8",
+    "youtubeUrl": "https://youtube.com/shorts/tW9oFeXNsS8",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/tW9oFeXNsS8/hqdefault.jpg",
     "b2File": "videos/postman.mp4",
     "b2File720": "videos/postman.mp4",
     "b2Poster": "posters/postman.jpg"
@@ -6414,7 +6852,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "a pup, a young dog. A yellow handkerchief lifted, and out of Dad's laundry basket popped a tricolor puppy with striped socks on its ears like two horns. It dragged a wooden cart around the clothes rack, towels flying. Dad hopped on one foot to dodge, Mom caught two towels in midair, Grandma steered the cart around the waterwheel, and dandelion seeds drifted over the clover. At last the pup slid into Sui's arms, its nose pushing his blue glasses crooked, its tongue licking his cheek. Sui hugged the warm bundle of fur tight and shouted, Pup! Spring in the yard suddenly had a heartbeat.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DhDKkLqvAti/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/pup.mp4",
@@ -6989,6 +7427,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/reef.jpg"
   },
   {
+    "word": "ref",
+    "letter": "R",
+    "meaning": "裁判员",
+    "story": "a ref, the referee of a game. For the garden soccer game, Grandma was the ref, with a whistle and very fair eyes. When the ball rolled out, she blew — tweet! — and pointed. Sui saluted the ref and threw the ball back in, and the game went on happily.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/ref.mp4",
+    "b2File720": "videos/ref.mp4",
+    "b2Poster": "posters/ref.jpg"
+  },
+  {
     "word": "relax",
     "letter": "R",
     "meaning": "放松",
@@ -7043,6 +7495,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/rhea.mp4",
     "b2File720": "videos/rhea.mp4",
     "b2Poster": "posters/rhea.jpg"
+  },
+  {
+    "word": "rig",
+    "letter": "R",
+    "meaning": "装备",
+    "story": "a rig, equipment set up for a job. Dad built a rig of ropes and poles to hold the little sail on the toy boat. Sui pulled the last knot tight, the sail filled with wind, and the boat skimmed across the pond. A good rig makes a small boat brave.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/rig.mp4",
+    "b2File720": "videos/rig.mp4",
+    "b2Poster": "posters/rig.jpg"
   },
   {
     "word": "rim",
@@ -7169,6 +7635,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/rooster.mp4",
     "b2File720": "videos/rooster.mp4",
     "b2Poster": "posters/rooster.jpg"
+  },
+  {
+    "word": "rot",
+    "letter": "R",
+    "meaning": "腐烂",
+    "story": "to rot, to go bad and soft. Under the apple tree, fallen leaves began to rot, turning soft and dark. Grandma scooped the rich soil into the flower bed. \"Rot feeds the garden,\" she said, and Sui helped carry the bucket, proud of the smelly treasure.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/rot.mp4",
+    "b2File720": "videos/rot.mp4",
+    "b2Poster": "posters/rot.jpg"
   },
   {
     "word": "row",
@@ -7505,6 +7985,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/sir.jpg"
   },
   {
+    "word": "sit",
+    "letter": "S",
+    "meaning": "坐",
+    "story": "to sit, to rest on a seat. The story was about to begin, so Sui dragged his little stool to the front and sat down with his hands on his knees. \"Sit still, ears open,\" said Grandma, opening the book. Sui sat like a statue — until the funny part made him bounce.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/sit.mp4",
+    "b2Poster": "posters/sit.jpg"
+  },
+  {
     "word": "six",
     "letter": "S",
     "meaning": null,
@@ -7659,6 +8152,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/sock.jpg"
   },
   {
+    "word": "sod",
+    "letter": "S",
+    "meaning": "草皮",
+    "story": "sod, grass with its soil. The bare patch by the gate looked sad and dusty, so Dad laid down fresh sod, green as a carpet. Sui watered it every morning with his small can. In a week, the sod had roots, and the patch was the greenest spot in the yard.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/sod.mp4",
+    "b2File720": "videos/sod.mp4",
+    "b2Poster": "posters/sod.jpg"
+  },
+  {
     "word": "son",
     "letter": "S",
     "meaning": "儿子",
@@ -7699,6 +8206,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/spa.mp4",
     "b2File720": "videos/spa.mp4",
     "b2Poster": "posters/spa.jpg"
+  },
+  {
+    "word": "spit",
+    "letter": "S",
+    "meaning": "吐出",
+    "story": "to spit, to push out from the mouth. Watermelon seeds are not for swallowing. Sui learned to spit them into the little bowl — ptooey! — one, two, three. Grandma counted his seeds and declared him champion of the garden, and the sweet red melon disappeared slice by slice.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/spit.mp4",
+    "b2Poster": "posters/spit.jpg"
   },
   {
     "word": "splash",
@@ -7798,6 +8318,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/stream.jpg"
   },
   {
+    "word": "sty",
+    "letter": "S",
+    "meaning": "猪圈",
+    "story": "a sty, a pen where pigs live. In the farmyard sty, three piglets napped in clean straw, snoring tiny snores. Sui tiptoed to the fence and whispered hello. One piglet opened an eye, oinked softly, and went back to sleep in the warm sty.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/sty.mp4",
+    "b2File720": "videos/sty.mp4",
+    "b2Poster": "posters/sty.jpg"
+  },
+  {
     "word": "sub",
     "letter": "S",
     "meaning": "潜水艇",
@@ -7810,6 +8344,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/sub.mp4",
     "b2File720": "videos/sub.mp4",
     "b2Poster": "posters/sub.jpg"
+  },
+  {
+    "word": "sum",
+    "letter": "S",
+    "meaning": "总和",
+    "story": "a sum, the total when adding. Sui lined up two red apples and three green apples. \"Two plus three,\" said Mom. Sui counted on his fingers and shouted, \"Five! The sum is five!\" Then he ate one, and the sum became four — math is delicious.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/sum.mp4",
+    "b2Poster": "posters/sum.jpg"
   },
   {
     "word": "sun",
@@ -7895,6 +8442,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/taco.jpg"
   },
   {
+    "word": "tad",
+    "letter": "T",
+    "meaning": "小小孩",
+    "story": "a tad, a very small child or amount. The picture frame hung a tad crooked. \"Just a tad to the left,\" said Dad. Sui pushed it a tiny bit, then a tad more, until it hung straight and true. Small moves, perfect picture.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tad.mp4",
+    "b2File720": "videos/tad.mp4",
+    "b2Poster": "posters/tad.jpg"
+  },
+  {
     "word": "taffy",
     "letter": "T",
     "meaning": "太妃糖",
@@ -7921,6 +8482,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/tag.mp4",
     "b2File720": "videos/tag.mp4",
     "b2Poster": "posters/tag.jpg"
+  },
+  {
+    "word": "tam",
+    "letter": "T",
+    "meaning": "贝雷帽",
+    "story": "a tam, a soft round cap. Grandma's needles clicked and a soft round tam grew in her hands, yellow as butter. She set it on Sui's head at a jaunty angle. Sui marched around the garden in his tam, feeling very grown-up and very warm.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tam.mp4",
+    "b2File720": "videos/tam.mp4",
+    "b2Poster": "posters/tam.jpg"
   },
   {
     "word": "tango",
@@ -7963,6 +8538,34 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/tar.mp4",
     "b2File720": "videos/tar.mp4",
     "b2Poster": "posters/tar.jpg"
+  },
+  {
+    "word": "tat",
+    "letter": "T",
+    "meaning": "梭织",
+    "story": "to tat, to make lace with a shuttle. Grandma wound pink thread round a little shuttle, round and round, to tat tiny lace flowers. Sui pulled the thread the way she did — and the ball rolled away, the spool crossed the floor, and the whole porch became a web of lace, with Sui grinning in the middle holding the shuttle high.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tat.mp4",
+    "b2File720": "videos/tat.mp4",
+    "b2Poster": "posters/tat.jpg"
+  },
+  {
+    "word": "tax",
+    "letter": "T",
+    "meaning": "税",
+    "story": "a tax, money paid for shared things. At the pretend market, every toy apple cost one coin, and one extra coin went into the tax jar. \"Tax fixes our road and lights our lamps,\" said Mom. Sui paid his coin proudly and the jar filled up for the whole town.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tax.mp4",
+    "b2File720": "videos/tax.mp4",
+    "b2Poster": "posters/tax.jpg"
   },
   {
     "word": "taxi",
@@ -8119,6 +8722,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/tie.jpg"
   },
   {
+    "word": "til",
+    "letter": "T",
+    "meaning": "芝麻",
+    "story": "til, sesame seeds. Grandma sprinkled til — tiny sesame seeds — over the warm buns. Sui counted the seeds on his bun, lost count at twenty, and took a bite instead. Crunch, crunch: the til made every bite toasty and nutty.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/til.mp4",
+    "b2File720": "videos/til.mp4",
+    "b2Poster": "posters/til.jpg"
+  },
+  {
     "word": "tin",
     "letter": "T",
     "meaning": null,
@@ -8175,6 +8792,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/toad.jpg"
   },
   {
+    "word": "tod",
+    "letter": "T",
+    "meaning": "狐狸",
+    "story": "a tod, an old word for a fox. At dusk a tod slipped through the hedge, red tail low and ears high. Sui held his breath and watched the fox pause, listen, and vanish into the long grass. \"Good night, tod,\" he whispered to the empty hedge.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tod.mp4",
+    "b2File720": "videos/tod.mp4",
+    "b2Poster": "posters/tod.jpg"
+  },
+  {
     "word": "toe",
     "letter": "T",
     "meaning": "脚趾",
@@ -8217,6 +8848,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/tom.jpg"
   },
   {
+    "word": "ton",
+    "letter": "T",
+    "meaning": "吨",
+    "story": "a ton, a very heavy weight. The giant pumpkin was so big that Dad groaned lifting it. \"It weighs a ton!\" he puffed. Sui pushed from behind with all his might, and together they rolled the ton of pumpkin to the porch, where it became the king of autumn.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/ton.mp4",
+    "b2Poster": "posters/ton.jpg"
+  },
+  {
     "word": "top",
     "letter": "T",
     "meaning": null,
@@ -8229,6 +8873,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/top.mp4",
     "b2File720": "videos/top.mp4",
     "b2Poster": "posters/top.jpg"
+  },
+  {
+    "word": "tor",
+    "letter": "T",
+    "meaning": "石山",
+    "story": "a tor, a rocky hill. Fog lay over the heather while everyone rested on the rocks, but Sui climbed for the highest stone of the tor as if it had waited for him all along. At the top he raised both arms, the mist thinned, and the rocky hill showed its face.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/tor.mp4",
+    "b2File720": "videos/tor.mp4",
+    "b2Poster": "posters/tor.jpg"
   },
   {
     "word": "tornado",
@@ -8638,11 +9296,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "U",
     "meaning": null,
     "story": "One sunny morning under the grape arbor, a single purple grape slips loose and rolls down the stone path. Watch sui chase the rolling Uva past the flowerbeds, tiptoe in a wobbly circle, peek through the vine leaves, and lift the grape gently into the morning light.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "iSmSUzp---Q",
+    "youtubeUrl": "https://youtube.com/shorts/iSmSUzp---Q",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/iSmSUzp---Q/hqdefault.jpg",
     "b2File": "videos/uva.mp4",
     "b2File720": "videos/uva.mp4",
     "b2Poster": "posters/uva.jpg"
@@ -8968,6 +9626,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/viper.jpg"
   },
   {
+    "word": "vow",
+    "letter": "V",
+    "meaning": "誓言",
+    "story": "a vow, a serious promise. Sui put his hand on his heart and made a vow: \"I will share my stickers.\" It was a serious promise. When his cousin came, Sui opened the sticker book wide — a vow kept is the best kind.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/vow.mp4",
+    "b2File720": "videos/vow.mp4",
+    "b2Poster": "posters/vow.jpg"
+  },
+  {
     "word": "wad",
     "letter": "W",
     "meaning": "泥团",
@@ -9021,6 +9693,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/walk.mp4",
     "b2File720": "videos/walk.mp4",
     "b2Poster": "posters/walk.jpg"
+  },
+  {
+    "word": "wand",
+    "letter": "W",
+    "meaning": "魔杖",
+    "story": "a wand, a magic stick. With a wave of the wand, Grandma turned the garden lights on one by one — well, Dad flipped the switch, but the wand made it magic. Sui waved it at the moon and whispered good night, and the stars seemed to twinkle back.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/wand.mp4",
+    "b2Poster": "posters/wand.jpg"
   },
   {
     "word": "wash",
@@ -9077,6 +9762,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/waterfall.mp4",
     "b2File720": "videos/waterfall.mp4",
     "b2Poster": "posters/waterfall.jpg"
+  },
+  {
+    "word": "way",
+    "letter": "W",
+    "meaning": "路",
+    "story": "a way, a path or road. Two paths crossed in the garden, and Sui had to choose. \"This way,\" he said, pointing to the stepping stones, and led everyone hop, hop, hop to the pond. The way you choose can be the fun part.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/way.mp4",
+    "b2File720": "videos/way.mp4",
+    "b2Poster": "posters/way.jpg"
   },
   {
     "word": "web",
@@ -9190,6 +9889,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/win.jpg"
   },
   {
+    "word": "wit",
+    "letter": "W",
+    "meaning": "机智",
+    "story": "wit, quick clever thinking. \"What has hands but cannot clap?\" asked Grandma. Sui thought, grinned, and used his wit: \"A clock!\" Everyone cheered. Quick wit turns a tricky riddle into a happy shout.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/wit.mp4",
+    "b2File720": "videos/wit.mp4",
+    "b2Poster": "posters/wit.jpg"
+  },
+  {
     "word": "wiz",
     "letter": "W",
     "meaning": "奇才",
@@ -9230,6 +9943,19 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/worm.mp4",
     "b2File720": "videos/worm.mp4",
     "b2Poster": "posters/worm.jpg"
+  },
+  {
+    "word": "wow",
+    "letter": "W",
+    "meaning": "哇",
+    "story": "wow, a word of amazement. Dad blew a bubble bigger than Sui's head, and it floated up, shining with rainbows. \"Wow!\" Sui breathed, hands in the air. The bubble drifted over the fence, over the roof, and popped in the sky — wow, indeed.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/wow.mp4",
+    "b2Poster": "posters/wow.jpg"
   },
   {
     "word": "wren",
@@ -9521,6 +10247,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/yeti.mp4",
     "b2File720": "videos/yeti.mp4",
     "b2Poster": "posters/yeti.jpg"
+  },
+  {
+    "word": "yin",
+    "letter": "Y",
+    "meaning": "阴",
+    "story": "yin, the quiet dark half of balance. Grandma showed Sui the round symbol where yin, the quiet dark half, curls around the bright half. \"Rest and play, night and day — they belong together,\" she said. Sui traced the curve with his finger, calm as evening.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/yin.mp4",
+    "b2File720": "videos/yin.mp4",
+    "b2Poster": "posters/yin.jpg"
   },
   {
     "word": "yip",
