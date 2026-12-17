@@ -29,12 +29,17 @@ export const SOCIAL_LINKS = [
   { label: 'Pinterest', url: 'https://www.pinterest.com/abclearningkids/' },
 ] as const
 
-/** Live third-party directory profiles (verified 2026-12-16), used only in
- *  the Organization sameAs JSON-LD so search engines and AI answers can tie
- *  these authority listings to enwords.com as one entity. Not shown in the
- *  footer. Add a profile here only after its public page is live. */
+/** Live third-party directory profiles (verified 2026-12-17), used in the
+ *  Organization sameAs JSON-LD and llms.txt Directory profiles so search
+ *  engines and AI answers can tie these authority listings to enwords.com as
+ *  one entity. Not shown in the footer. Add a profile here only after its
+ *  public page is live. */
 export const DIRECTORY_PROFILES = [
   'https://www.crunchbase.com/organization/enwords',
   'https://peerlist.io/company/enwords',
   'https://launchpad.scienceofapps.com/p/enwords',
+  'https://toolfound.com/tool/enwords',
+  'https://greateststartups.com/enwords',
+  'https://getcosmiq.app/education-apps/enwords',
+  'https://www.indiehackers.com/product/enwords',
 ] as const
