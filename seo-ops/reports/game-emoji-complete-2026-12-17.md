@@ -43,96 +43,80 @@
 
 ---
 
-## 四、Emoji 与透明图逐词核验结果
+## 四、Emoji 与透明图逐词核验结果（2026-12-17 16:35 Flow 37 词批次验收后更新）
 
 ### 4.1 总体分布（母集 863 词）
 
 | 分类 | 词数 | 说明 |
 | :--- | :---: | :--- |
-| 已有合格 emoji 风透明图（`.webp`） | **385** | `public/images/words/*.webp` 与 `lib/content/word-images.json` **385/385 1:1 完全对齐**（缺失 0、孤立 0、路径错误 0）；全数 `512×512` RGBA 透明底，经 7 张拼图全量目视核验：**0 张白底、0 张含文字、0 张损坏**（其中 369 词兼有 emoji、16 词仅图无 emoji） |
-| 仅有真 Unicode emoji（无图，无需新生） | **439** | 460 仅 emoji 词扣除 21 个下方清单 B 条目后为 439 词（含已直修的 `judge` `🧑‍⚖️`、`flex` `💪`，及 25 组合理同义复用如 `cab/taxi` `🚕`、`x-ray/xray` `🩻`、`island/isle` `🏝️`、`watermelon/xigua` `🍉`、`christmas/xmas` `🎄`、`yum/yummy` `😋`、`jigsaw/puzzle` `🧩`、`dog/pup` `🐶` 等） |
-| **清单 A：真没 emoji 又没图（缺口）** | **18** | 零 emoji 且零透明图，当前在游戏卡片中退化显示首字母块，**需报 sui3 派 Flow 新生** |
-| **清单 B：近似冒充 / 非真 emoji（缺口）** | **21** | 19 词为借代或非彩色符号 + 2 词高版本 Unicode 兼容性提示；当前**保留现有 emoji 兜底**以免页面空白，**建议报 sui3 派 Flow 新生** |
-| **合计母集** | **863** | `385 + 439 + 18 + 21 = 863`（注：清单 B 含 `harp`/`lime` 2 词高版本兼容项；纯缺口为 `18 + 19 = 37` 词，含兼容项共 **39** 词） |
+| 已有合格 emoji 风透明图（`.webp`） | **416** | `public/images/words/*.webp` 与 `lib/content/word-images.json` **416/416 1:1 完全对齐**（原 385 + 本批合格入站 **31**；缺失 0、孤立 0、路径错误 0）；全数 `512×512` RGBA 透明底、0 张白底、0 张含文字、0 张损坏（其中 **387** 词兼有 emoji、**29** 词仅图无 emoji） |
+| 仅有真 Unicode emoji（无图，无需新生） | **439** | 442 仅 emoji 词扣除 1 个剩余清单 B1 条目（`zed`）与 2 个高版本兼容条目（`harp`/`lime`）后为 439 词 |
+| **剩余清单 A：真没 emoji 又没图（缺口）** | **5** | 原 18 词本批入站 13 词，**剔除 5 词**：`bar`、`cue`、`pad`、`peg`、`tee`（仍显示首字母块，待按站内词义重出） |
+| **剩余清单 B：近似冒充 / 非真 emoji（缺口）** | **3** | 原 21 词本批入站 18 词；余 **1** 个纯缺口 `zed`（本批图含字母 `Z` 剔除，保留 `Ⓩ` 兜底）+ **2** 个高版本兼容项（`harp` `🪉`、`lime` `🍋‍🟩`） |
+| **合计母集** | **863** | `416 + 439 + 5 + 3 = 863`（纯缺口由 37 词降至 **6** 词：`5` 清单 A + `1` `zed`；含兼容项共 **8** 词） |
 
-### 4.2 现有 16 个「仅有合格透明图、无 emoji」词（已覆盖，无需新建）
+### 4.2 本批 Flow 37 词逐张目视验收明细（`sess-4106807865`）
 
-`catapult`、`gray`、`indri`、`jade`、`magenta`、`nappy`、`navy`、`porch`、`puffin`、`ruby`、`silver`、`steamer`、`thorn`、`turquoise`、`velvet`、`waterfall`。
+- **合格入站（31 词）**：原图均已核实为 `2048×2048` RGBA 真透明底、无白底、无文字，原图归档至 `~/workspace/enwords-emoji-originals/<word>.png`，转 `512×512` RGBA WebP 入 `public/images/words/<word>.webp` 并登记 `lib/content/word-images.json`（`385 → 416`）：
+  - **清单 A 入站（13 词）**：`bud`、`den`、`fur`、`gas`、`gel`、`hologram`、`hub`、`ore`、`sub`、`tab`、`tar`、`tip`、`vat`（连同原有 16 词合计 **29** 个仅图无 emoji 词：`catapult`、`gray`、`indri`、`jade`、`magenta`、`nappy`、`navy`、`porch`、`puffin`、`ruby`、`silver`、`steamer`、`thorn`、`turquoise`、`velvet`、`waterfall` + 本批 13 词）。
+  - **清单 B1 入站（18 词）**：`bun`、`bye`、`draw`、`duo`、`fizz`、`grass`、`hue`、`jelly`、`jewel`、`orchard`、`pal`、`pink`、`postman`、`river`、`rim`、`sky`、`veg`、`yule`（保留 `word-emoji.json` 兜底字段，`play-words.ts` 优先渲染新 WebP 图）。
+- **不合格剔除、不入站、不重生（6 词，保留于下表剩余清单）**：
 
-### 4.3 剩余清单 A：真没 emoji 又没图（18 词，需派 Flow 新生透明图）
+| 序号 | 词条 | 站内词义 / 例句 | 收到原图内容 | 剔除原因 |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | `bar` | 栅栏 (`The sheep jump over the bar.`) | 巧克力棒 (`Chocolate_bar_emoji_illustration`) | 主人明令不用：画成 chocolate bar（巧克力已有 `🍫`），与「栅栏」词义不符 |
+| 2 | `zed` | 字母Z (`We say "zed" for the last letter.`) | 黄色立体字母 `Z` (`Emoji_style_letter_Z`) | 图含字母 `Z`（有文字，不符合全站「无文字」图规且游戏选图会直接漏字）；暂保留 `Ⓩ` 兜底 |
+| 3 | `tee` | 球座 (`The ball sits on the tee.`) | 素色蓝色 T 恤 (`Plain_t_shirt_icon`) | 词义错位：画成 T 恤（T 恤已有 `👕`）而非高尔夫球座 |
+| 4 | `pad` | 垫子 (`Sui lands on the pad.`) | 黄色螺旋记事本 (`Notepad_emoji_flat_illustration`) | 词义错位：画成记事本（记事本已有 `🗒️`/`📝`）而非体操/缓冲垫子 |
+| 5 | `cue` | 线索 (`The crumbs are a cue.`) | 台球杆 (`Billiard_cue_stick_emoji_illustr`) | 词义错位：画成台球杆而非侦探线索（如放大镜/饼干渣提示） |
+| 6 | `peg` | 钉子 (`The peg holds the tent.`) | 木质晾衣夹 (`Wooden_clothes_peg_icon`) | 词义错位：画成晾衣夹而非固定帐篷的地钉/木钉 |
 
-| 词条 | 中文 | 例句 | 当前呈现 |
-| :--- | :--- | :--- | :--- |
-| `bar` | 栅栏 | The sheep jump over the bar. | 字母块 `B` |
-| `bud` | 花苞 | The bud is opening. | 字母块 `B` |
-| `cue` | 线索 | The crumbs are a cue. | 字母块 `C` |
-| `den` | 兽穴 | The rabbit sleeps in the den. | 字母块 `D` |
-| `fur` | 毛皮 | The rabbit fur is soft. | 字母块 `F` |
-| `gas` | 气体 | Gas fills the balloon. | 字母块 `G` |
-| `gel` | 凝胶 | The blue gel is in a jar. | 字母块 `G` |
-| `hologram` | 全息影像 | The hologram lion smiles. | 字母块 `H` |
-| `hub` | 轮毂 | The hub is in the middle. | 字母块 `H` |
-| `ore` | 矿石 | The ore shines in the sun. | 字母块 `O` |
-| `pad` | 垫子 | Sui lands on the pad. | 字母块 `P` |
-| `peg` | 钉子 | The peg holds the tent. | 字母块 `P` |
-| `sub` | 潜水艇 | The sub goes under water. | 字母块 `S` |
-| `tab` | 拉环 | Pull the tab to open it. | 字母块 `T` |
-| `tar` | 沥青 | Tar makes a black road. | 字母块 `T` |
-| `tee` | 球座 | The ball sits on the tee. | 字母块 `T` |
-| `tip` | 尖端 | Cream comes from the tip. | 字母块 `T` |
-| `vat` | 大桶 | Chocolate spins in the vat. | 字母块 `V` |
+### 4.3 剩余清单 A：真没 emoji 又没图（5 词，待按站内词义补图）
 
-### 4.4 剩余清单 B：近似冒充 / 非真 emoji（21 词，建议派 Flow 新生透明图）
+| 词条 | 中文 | 例句 | 当前呈现 | 提示词纠偏要点 |
+| :--- | :--- | :--- | :--- | :--- |
+| `bar` | 栅栏 | The sheep jump over the bar. | 字母块 `B` | 须画木质横栏/牧场栅栏（禁画 chocolate bar） |
+| `cue` | 线索 | The crumbs are a cue. | 字母块 `C` | 须画线索意象如放大镜找饼干渣（禁画台球杆） |
+| `pad` | 垫子 | Sui lands on the pad. | 字母块 `P` | 须画软体体操垫/着陆垫（禁画记事本） |
+| `peg` | 钉子 | The peg holds the tent. | 字母块 `P` | 须画帐篷地钉/木钉（禁画晾衣夹） |
+| `tee` | 球座 | The ball sits on the tee. | 字母块 `T` | 须画高尔夫球座（禁画 T 恤） |
 
-#### B1. 明显近似冒充 / 符号替代（19 词）
+### 4.4 剩余清单 B：近似冒充 / 非真 emoji（3 词）
 
-| 序号 | 词条 | 中文 | 当前 emoji | 冒充/问题说明 |
+#### B1. 剩余待定 / 剔除项（1 词）
+
+| 序号 | 词条 | 中文 | 当前 emoji | 说明 |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | `zed` | 字母Z | `Ⓩ` | 黑白 Unicode 圈字符号（U+24CF），非彩色 emoji |
-| 2 | `orchard` | 果园 | `🍑` | 单颗桃子借代果园（与 `peach` 重） |
-| 3 | `postman` | 邮递员 | `📬` | 邮箱借代邮递员 |
-| 4 | `rim` | 轮缘 | `🛞` | 整只轮胎借代轮缘（与 `tire` 重） |
-| 5 | `duo` | 二重唱 | `🎤` | 单支麦克风借代二重唱（与 `sing` 重） |
-| 6 | `bun` | 小圆面包 | `🍞` | 切片吐司借代小圆面包（与 `bread` 重） |
-| 7 | `pink` | 粉色 | `🎀` | 蝴蝶结丝带借代粉色（其他无圆点颜色 `gray/magenta/navy/silver/turquoise` 均已配透明色块图） |
-| 8 | `hue` | 色彩 | `🎨` | 调色盘借代色彩（与 `paint` 重） |
-| 9 | `fizz` | 嘶嘶声 | `🫧` | 肥皂泡泡借代汽水嘶嘶声（与 `bubble` 重） |
-| 10 | `grass` | 草 | `🌱` | 单株嫩芽借代草地 |
-| 11 | `jelly` | 果冻 | `🍮` | 焦糖布丁借代果冻（与 `flan` 重，且例句为涂吐司的果冻酱） |
-| 12 | `veg` | 蔬菜 | `🥦` | 单颗西兰花借代蔬菜总称（与 `broccoli` 重） |
-| 13 | `draw` | 画 | `🖼️` | 装裱画框借代画画动作 |
-| 14 | `sky` | 天空 | `🌌` | 银河夜空借代蓝天白云（例句：`The blue sky holds soft white clouds.`） |
-| 15 | `river` | 小河 | `🏞️` | 国家公园山景借代小河 |
-| 16 | `yule` | 圣诞节 | `🎅` | 圣诞老人借代圣诞烛节（例句：`We light candles at yule each year.`） |
-| 17 | `pal` | 伙伴 | `🤝` | 握手借代伙伴（例句：`The robot dog is my pal.`） |
-| 18 | `bye` | 再见 | `🙋` | 举手提问动作借代挥手告别 |
-| 19 | `jewel` | 宝石 | `💍` | 戒指借代红色宝石（例句：`The crown has a bright red jewel.`） |
+| 1 | `zed` | 字母Z | `Ⓩ` | 本批 `Emoji_style_letter_Z` 因含字母 `Z` 剔除；待主人拍板是否破例使用字母 Z 风格图或另定无文字表现方案 |
 
 #### B2. 高版本 Unicode 兼容性提示（2 词，可选派 Flow 补图）
 
 | 序号 | 词条 | 中文 | 当前 emoji | 说明 |
 | :---: | :--- | :--- | :---: | :--- |
-| 20 | `harp` | 竖琴 | `🪉` | Unicode 16.0（2024），老旧系统/字体易显示方块 `□` |
-| 21 | `lime` | 青柠檬 | `🍋‍🟩` | Unicode 15.1 ZWJ 序列，老旧设备易退化拆分为 `🍋🟩` |
+| 2 | `harp` | 竖琴 | `🪉` | Unicode 16.0（2024），老旧系统/字体易显示方块 `□` |
+| 3 | `lime` | 青柠檬 | `🍋‍🟩` | Unicode 15.1 ZWJ 序列，老旧设备易退化拆分为 `🍋🟩` |
 
 ---
 
-## 五、构建、静态检查与页面 200 实测证据
+## 五、构建与静态检查实测证据（31 图入站后重跑）
 
-1. `npx tsc --noEmit`：**PASS**（0 错误）
-2. `pnpm run build`：**PASS**（`4,939 / 4,939` 全静态页面生成成功，耗时 3m20s）
-3. `node scripts/index-health.mjs --quiet`：**PASS**（`sitemap` 4,919 URL、11/11 模板、365/365 抽检 + 8/8 护栏、0 问题）
-4. `node scripts/tw-conversion-test.mjs`：**PASS**（90/90 passed, 0 failed）
-5. `node scripts/copy-lint.mjs`：**PASS**（0 hits）
-6. `node scripts/jsonld-check.mjs --quiet`：**PASS**（11/11 模板 + 11/11 HTML 样本）
-7. `node scripts/frozen-core-check.mjs --quiet`：**PASS**（26 路由 0 diff）
-8. `pnpm run ops:check`：**PASS**（含 `pinyin-integrity-check`: 863 play slugs / 863 pinyin / 863 homophones, 0 gaps；`story-consistency-check`: 27 stories PASS）
-9. 本地构建产物实测（`next start -p 3099` 抽查 **31 个 URL**）：**31/31 HTTP 200**，全部游戏页含 9 种玩法标签、图/emoji、en 区中文意思+带调拼音+英文谐音+切英文按钮、无顶部按钮、词页↔游戏页互链；4 张 `.webp` 均 `RIFF/WEBP OK`
-10. 线上生产抽查（`https://enwords.com` 6 个现有页面/图片 URL）：**6/6 HTTP 200**（新增 48 词及本次修复将于 2026-12-18 周五批量部署上线）
+1. 词图与原图校验：**416 / 416 1:1 对齐**（31 张新增 `.webp` 均为 `512×512` RGBA、`RIFF/WEBP` 有效头且经透明拼图目视复核无白底无文字；`~/workspace/enwords-emoji-originals/` 对应 31 张 `2048×2048` RGBA 原图完整落盘；`word-image-check.mjs` 核验 `missing: 0, orphan: 0, play refs: 416/416, words refs: 410/416`）。
+2. `npx tsc --noEmit`：**PASS**（0 错误）
+3. `pnpm run build`：**PASS**（`4,939 / 4,939` 全静态页面生成成功，耗时 3m43s）
+4. `node scripts/index-health.mjs --quiet`：**PASS**（`sitemap` 4,919 URL、11/11 模板、365/365 抽检 + 8/8 护栏、Issues: 0）
+5. `node scripts/tw-conversion-test.mjs`：**PASS**（90/90 passed, 0 failed）
+6. `node scripts/copy-lint.mjs`：**PASS**（0 hits）
+7. `node scripts/jsonld-check.mjs --quiet`：**PASS**（11/11 模板 + 11/11 HTML 样本）
+8. `node scripts/frozen-core-check.mjs --quiet`：**PASS**（26 路由 0 diff）
+9. `pnpm run ops:check`：**PASS**（`gsc-weekly` 16/16、`observation-clock` 10/10、`ai-citation-check` 5/5、`pinyin-integrity-check` 6/6 & 863 slugs / 863 pinyin / 863 homophones 0 gaps、`story-consistency-check` 34/34 & 27 stories PASS）
 
 ---
 
 ## 六、待后续调度事项（给 sui3）
 
-1. **派 Flow 生图**：共 **37 词**（清单 A 18 词 + 清单 B1 19 词；若连同高版本兼容 B2 2 词 `harp`/`lime` 共 **39 词**），要求 512×512 RGBA 透明底、emoji 风格、无文字、无白底；已有 385 张图全部合格，**严禁重生**。
-2. **批量部署**：本次改动仅提交推送代码与报告，**未部署**，按计划排入 **2026-12-18（周五）** 批量部署。
+1. **按纠正后词义重出剩余 6 词（可选再加 B2 2 词）**：
+   - **清单 A 5 词（重画，禁止再画误义）**：`bar`（栅栏，禁画 chocolate bar）、`cue`（线索，禁画台球杆）、`pad`（垫子，禁画记事本）、`peg`（钉子/帐篷地钉，禁画晾衣夹）、`tee`（高尔夫球座，禁画 T 恤）。
+   - **清单 B1 1 词（待主人拍板）**：`zed`（本批已出 `Emoji_style_letter_Z` 含字母 `Z` 暂剔除，待定是否破例入站或改无文字方案；原图未动，仍保留于 `~/workspace/browser_downloads/sess-4106807865/`）。
+   - **清单 B2 2 词（高版本兼容可选项）**：`harp`（`🪉`）、`lime`（`🍋‍🟩`）。
+   - 已有 **416** 张合格 `.webp` **严禁重生**。
+2. **批量部署**：本次改动仅提交推送 31 张词图、`word-images.json` 与本报告，**未部署**，按计划排入 **2026-12-18（周五）** 批量部署。
