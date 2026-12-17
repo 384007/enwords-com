@@ -3028,6 +3028,7 @@ export const ENGLISH_STORIES_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/english-picture-books-for-kids', label: 'English picture books for kids: choosing by age' },
     { path: '/stories', label: 'English stories: short bedtime stories' },
     { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
     { path: '/christmas-songs-for-kids', label: 'Christmas songs for kids: easy songs by age' },
@@ -3144,6 +3145,8 @@ export const PHONICS_GAMES_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/spelling-games-for-kids', label: 'Spelling games for kids: how to play at home' },
+    { path: '/phonics-videos-for-kids', label: 'Phonics videos for kids: choosing and watching' },
     { path: '/phonics-for-kids', label: 'Phonics for kids: what it is and when to start' },
     { path: '/abc-tracing-for-kids', label: 'ABC tracing for kids: letter tracing practice' },
     { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
@@ -3387,4 +3390,342 @@ export const PHONICS_BOOKS_EN: GuideContent = {
   ],
   updatedAt: '2026-12-16',
   updatedLabel: 'Last updated: December 16, 2026',
+}
+
+export const SPELLING_GAMES_EN: GuideContent = {
+  meta: {
+    title: 'Spelling Games for Kids: How to Play at Home (Ages 4–6)',
+    description:
+      'Spelling games for kids ages 4 to 6: hear-and-pick the first letter, fill the missing letter, build CVC words with letter cards, plus a 10-minute daily routine.',
+  },
+  breadcrumbName: 'Spelling games for kids',
+  eyebrow: 'Spelling games for kids · Build-a-word play',
+  h1: 'Spelling Games for Kids: A Guide for Ages 4–6',
+  summary:
+    'Short answer: spelling games suit ages 4 to 6 once a child knows common letter sounds. Start with hearing and picking the first letter, then filling a missing letter, then building whole short words like cat and dog with letter cards. Ten minutes a day and three to five words at a time is plenty; hearing the right sound matters more than spelling the whole word perfectly.',
+  sections: [
+    {
+      heading: 'What spelling games practise, and how they differ from phonics',
+      paragraphs: [
+        'Phonics is reading direction: see letters, say sounds. Spelling is the reverse: hear sounds, choose letters. Practising both directions locks in the sound-to-letter match. Spelling games turn that into hear-and-pick, fill-the-gap and build-the-word play.',
+        'Before spelling games, a child should hear common letter sounds and recognise letter shapes. If letter sounds are still shaky, play phonics games and letter tracing first.',
+      ],
+    },
+    {
+      heading: 'By age: 4, 5 and 6',
+      bullets: [
+        'Age 4, pick the first letter: say /b/ and let your child choose b from b, d and p cards for ball. One letter only, high success rate.',
+        'Age 5, fill the missing letter: show c_t and d_g; your child hears the word and picks the vowel a or o. Start with CVC words; the vowel is the key skill.',
+        'Age 6, build the whole word: hear the word, build it with letter cards or magnetic letters, then read it back to check. Add sight words like the and and later.',
+      ],
+    },
+    {
+      heading: 'Four spelling games to play at home',
+      bullets: [
+        'Hold up the card: say a sound, your child holds up the matching letter card; say a word, they hold up its first letter.',
+        'Missing-letter puzzle: write a word with one letter blanked out and offer three candidate letters to choose from.',
+        'Letter-card building: scramble c, a, t; your child listens and orders the cards, then blends c-a-t out loud.',
+        'Word games on this site: every word page has listen-and-tap and spelling-style games, and the word video confirms pronunciation right after.',
+      ],
+    },
+    {
+      heading: 'Which words first? Start with CVC words',
+      paragraphs: [
+        'Start with regular CVC words (consonant-vowel-consonant) like cat, dog, pig, bus and hen, where letters say what they should. Group by short vowel: short a first (cat, bag, map), then short o and short i, then short e and short u.',
+        'Irregular high-frequency words (the, said, was) should not be forced through spelling games; learn those as sight words by whole-word recognition.',
+      ],
+    },
+    {
+      heading: 'A 10-minute daily routine',
+      bullets: [
+        'Minutes 1–3, warm up: quick round of today’s letter sounds with hold-up-the-card.',
+        'Minutes 4–8, spell: build three to five words from the same group; read each one after building; if wrong, hint only the wrong sound.',
+        'Minutes 9–10, finish: pick one word spelled correctly and watch its word video or read a short sentence with it.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Starting with long words: apple and banana are long and irregular; begin with three-letter words.',
+        'Redoing the whole word after one error: point to the single wrong sound and let your child swap that letter.',
+        'Spelling without reading back: building and reading are two halves of the same loop.',
+        'Turning spelling into a test: timers and scores make children fear spelling; keep it a game.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start spelling games?',
+      answer:
+        'Around age 4, once common letter sounds are familiar, start with picking the first letter; age 5 for missing-letter games; age 6 for building whole short words. If letter sounds are not ready, do phonics and letter recognition first.',
+    },
+    {
+      question: 'Do we need to buy materials or an app for spelling games?',
+      answer:
+        'No. Letter cards can be handwritten on paper, and every word page on this site has free spelling-style games. Magnetic letters are handy but optional.',
+    },
+    {
+      question: 'My child keeps missing the middle vowel. What helps?',
+      answer:
+        'The vowel is the hardest sound to hear in CVC words. Stretch the word slowly (c-aaa-t) and practise filling only the vowel gap before building whole words.',
+    },
+    {
+      question: 'Which comes first, phonics or spelling?',
+      answer:
+        'Phonics first (see letters, say sounds). Once letter sounds are solid, add spelling (hear sounds, pick letters). Alternating both directions works better than either alone.',
+    },
+    {
+      question: 'How many words a day is right?',
+      answer:
+        'Three to five words from one group in about 10 minutes, repeated over several days until fluent, then move to the next group. Fewer words, well learned, beats a long list.',
+    },
+    {
+      question: 'How do spelling games fit with tracing and flashcards?',
+      answer:
+        'Tracing builds letter shapes, flashcards build whole-word recognition, spelling games build hear-and-build skill. Rotating the same words through all three during a week makes them stick.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/phonics-videos-for-kids', label: 'Phonics videos for kids: choosing and watching' },
+    { path: '/english-picture-books-for-kids', label: 'English picture books for kids: choosing by age' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: first blending word lists' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: the first 40' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/game', label: 'Word games: listen, tap and spell' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-17',
+  updatedLabel: 'Last updated: December 17, 2026',
+}
+
+export const PHONICS_VIDEOS_EN: GuideContent = {
+  meta: {
+    title: 'Phonics Videos for Kids: How to Choose and Watch (Ages 3–6)',
+    description:
+      'Phonics videos for kids ages 3 to 6: what makes a good letter-sound video, the order to watch in, co-watching tips and how long to watch each day.',
+  },
+  breadcrumbName: 'Phonics videos for kids',
+  eyebrow: 'Phonics videos for kids · Letter-sound videos',
+  h1: 'Phonics Videos for Kids: Choosing and Watching, Ages 3–6',
+  summary:
+    'Short answer: choose short phonics videos that teach one letter sound at a time, slowly and clearly, with example words, and watch them in a planned order rather than random autoplay. Ages 3 to 4 sing along with letter-sound songs; ages 4 to 6 watch letter-sound videos and repeat the words. About 10 minutes at a time, co-watching and replaying the words in real life afterwards, beats leaving a child alone with a playlist.',
+  sections: [
+    {
+      heading: 'What a good phonics video looks like: four checks',
+      bullets: [
+        'One letter sound per video: just the sound of b with ball and bus, not all 26 letters crammed into one episode.',
+        'Slow, clean sounds: the letter sound is said crisply (/b/, not “buh”) so a child can copy it.',
+        'Picture matches sound: the letter or word on screen is the one being said, without fast cuts and sound effects stealing attention.',
+        'Short episodes: a few minutes each, easy to rewatch, instead of a 30-minute autoplay chain.',
+      ],
+      paragraphs: [
+        'The word videos on this site follow the same idea: hundreds of short videos and still growing, one word per video with pronunciation and an example sentence, so you can pick example words by letter and watch together.',
+      ],
+    },
+    {
+      heading: 'By age: 3–4, 4–5 and 5–6',
+      bullets: [
+        'Ages 3–4, listen and sing: letter-sound songs with actions; the goal is familiarity with sounds, not letter recognition.',
+        'Ages 4–5, match sound and shape: single letter-sound videos; pause so your child can point to the letter and repeat the example word, b—ball.',
+        'Ages 5–6, blend along: CVC blending videos; sound out c-a-t together, then let your child read it alone.',
+      ],
+    },
+    {
+      heading: 'Watching order: letter sounds that build words, not just A to Z',
+      paragraphs: [
+        'Alphabet order suits the ABC song, but for phonics it helps to start with sounds that immediately build words: s, a, t, p, i, n can already make sat, pin and tap, so children blend real words early and feel successful.',
+        'Pair each letter sound with two or three example-word videos and stay with one sound for a few days before adding the next. Watching all 26 letters in one day leads to mixing them up.',
+      ],
+    },
+    {
+      heading: 'Co-watching: before, during and after',
+      bullets: [
+        'Before: name today’s letter sound and put the letter card or a real object (a ball) beside you.',
+        'During: pause at example words and let your child repeat before continuing; stop if attention fades instead of pushing through.',
+        'After: replay today’s words with real objects, actions or the word games on this site; using words right after watching makes them stick.',
+        'Turn off autoplay: when one video ends, you choose the next, not the platform.',
+      ],
+    },
+    {
+      heading: 'How long each day?',
+      paragraphs: [
+        'About 10 minutes of phonics video at a time is enough: two or three short videos, repeating the words, then one quick game. Keep screen time minimal under age 2; for ages 3 to 6, treat video as a learning tool in short, co-watched sessions and let total screen time follow your family’s own limits. Co-watching and replaying matter more than minutes watched.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Watching without repeating: silent watching does not fix letter sounds in memory; repeat the example words every time.',
+        'Random browsing: b today, z tomorrow, a colours song next means no accumulation.',
+        'Using video instead of interaction: video models pronunciation; parents ask, point and praise. Both jobs matter.',
+        'Expecting one video to teach everything: all-26-letters videos suit review, not first learning.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start watching phonics videos?',
+      answer:
+        'Around age 3 for letter-sound songs to sing along with; around 4 for letter sounds with example words; ages 5 to 6 for blending short words. Under age 2, keep screens minimal and favour songs and picture books.',
+    },
+    {
+      question: 'Are free phonics videos good enough?',
+      answer:
+        'Yes. Pick free short videos that teach one clear letter sound with example words. The hundreds of word videos on this site (still growing) can be chosen by letter for co-watching, with no need to buy a course first.',
+    },
+    {
+      question: 'ABC song first, or letter-sound videos first?',
+      answer:
+        'The ABC song teaches letter names; phonics needs letter sounds. Sing the ABC song around age 3 to learn the letters, then shift focus to sounds from age 4. They can run in parallel.',
+    },
+    {
+      question: 'My child watches but will not repeat. What helps?',
+      answer:
+        'Co-watch and model repeating, pause and wait before continuing, and make repeating a game (hold up a card or clap when they say it). Do not force it; joining the song parts is a fine start.',
+    },
+    {
+      question: 'How many phonics videos a day?',
+      answer:
+        'Two or three short videos, about 10 minutes total, staying with one letter sound for a few days. A quick game or real-object replay afterwards beats watching more videos.',
+    },
+    {
+      question: 'How do videos fit with phonics games and decodable books?',
+      answer:
+        'Videos model the sound, games practise hearing and picking letters, decodable books practise blending alone. Meeting the same letter sound all three ways in one week makes it stick.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'Phonics for kids: what it is and when to start' },
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
+    { path: '/spelling-games-for-kids', label: 'Spelling games for kids: how to play at home' },
+    { path: '/english-picture-books-for-kids', label: 'English picture books for kids: choosing by age' },
+    { path: '/letters', label: 'Letters A–Z: sounds and example words' },
+    { path: '/videos', label: 'All videos: letter stories and word videos' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/phonics-song-for-kids', label: 'Phonics song for kids: singing along' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-17',
+  updatedLabel: 'Last updated: December 17, 2026',
+}
+
+export const PICTURE_BOOKS_EN: GuideContent = {
+  meta: {
+    title: 'English Picture Books for Kids: Choosing by Age (2–6)',
+    description:
+      'English picture books for kids ages 2 to 6: how to choose by age, co-reading methods, and how picture books differ from graded readers and decodable books.',
+  },
+  breadcrumbName: 'English picture books for kids',
+  eyebrow: 'English picture books for kids · Read together',
+  h1: 'English Picture Books for Kids: A Guide for Ages 2–6',
+  summary:
+    'Short answer: choose English picture books by age — big pictures, few words and repeated sentences at ages 2 to 3; simple plots and rhyme at 4 to 5; story books with short sentences a child can read along with at 5 to 6. Read together 10 to 15 minutes a day, reread the same book for several days, point at pictures, ask questions and let your child join the repeated lines. That beats racing through many different books.',
+  sections: [
+    {
+      heading: 'Picture books vs story books vs graded readers',
+      paragraphs: [
+        'In a picture book the images carry the story and text is light, which suits co-reading and building a feel for English. Graded readers control vocabulary and sentence length by level, suiting a child practising reading alone. Decodable books use only letter sounds already taught, suiting blending practice. The three do different jobs and can run in parallel.',
+        'This page covers choosing and co-reading picture books; graded reader comparisons and decodable book choices have their own pages on this site.',
+      ],
+    },
+    {
+      heading: 'Choosing by age: 2–3, 4–5 and 5–6',
+      bullets: [
+        'Ages 2–3, big pictures, few words: one sentence or even one word per page, repeated patterns (I see a cat. I see a dog.), sturdy board books.',
+        'Ages 4–5, simple plot plus rhyme: a beginning and end, repeated lines and rhyming words so your child can predict and join in.',
+        'Ages 5–6, read-along story books: mostly short sentences, new words guessable from pictures; your child finger-reads the repeated lines while you read the hard ones.',
+      ],
+    },
+    {
+      heading: 'Five checks when picking a picture book',
+      bullets: [
+        'Pictures tell the story: cover the text and the images alone still show what happens, so new words have visual support.',
+        'Repeated sentence patterns: the same structure returns often enough for a child to join in after a few hearings.',
+        'Low new-word density: at most one or two new words per page; more turns reading into dictionary work.',
+        'Everyday topics: animals, food, family and daily actions that can be replayed with real objects afterwards.',
+        'Your child wants rereads: a book happily reread for days is worth more than a famous one your child ignores.',
+      ],
+    },
+    {
+      heading: 'Co-reading method: point, ask, join in, replay',
+      bullets: [
+        'Point and say: when you read cat, point at the cat in the picture so sound and image bind together.',
+        'Ask simple questions: What is this? Answers in your home language are fine; understanding comes before output.',
+        'Join the repeated lines: pause at repeated sentences and let your child finish the last word or two.',
+        'Replay afterwards: act out or show three to five words from the book with real objects or the word videos on this site.',
+        'Reread for several days: day one for the story, day two for joining in, day three for finishing lines — that progression is the learning.',
+      ],
+    },
+    {
+      heading: 'Reading English picture books when your own English is limited',
+      paragraphs: [
+        'Choose simple, repetitive books with audio, and listen once before reading aloud; check tricky words on the word pages of this site. You can also tell the story first in your home language, then read the English lines — once the plot is clear, the English is easier to follow. Your job is co-reading and interaction; audio and video can model pronunciation.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Starting with text-heavy books: few pictures and dense text lose young children quickly.',
+        'Translating every sentence: it breaks the story; rely on pictures first and explain only key words when needed.',
+        'Quizzing words right after reading: turning co-reading into a test makes children dread books; replay through play instead.',
+        'Never rereading: repetition is where picture books do their work; switching books too fast wastes it.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'What age should kids start English picture books?',
+      answer:
+        'Around age 2 with big-picture board books; ages 4 to 5 for plot and rhyme; ages 5 to 6 for read-along story books. Age is a guide — sitting happily and wanting to listen matters more.',
+    },
+    {
+      question: 'Picture books or graded readers first?',
+      answer:
+        'Picture books first for interest and language feel; add graded readers or decodable books once letter sounds begin. On a budget, borrow books or pair with the free stories on this site.',
+    },
+    {
+      question: 'How long should we read picture books each day?',
+      answer:
+        'Ten to fifteen minutes a day, rereading the same book for several days. A fixed bedtime slot works well, and word videos can replay new words afterwards.',
+    },
+    {
+      question: 'My child only looks at pictures and ignores the English. What helps?',
+      answer:
+        'Follow their lead: point at pictures and name things in English as you go, and choose books with bigger pictures and more repetition. Build the habit that books are fun first, then add more English.',
+    },
+    {
+      question: 'Should I pre-teach new words in a picture book?',
+      answer:
+        'No. Point, mime and let your child guess while reading, then replay three to five words with objects or word videos afterwards. Too many new words means the book is too hard; pick a simpler one.',
+    },
+    {
+      question: 'What if we have no English picture books?',
+      answer:
+        'Co-read the free English stories and bedtime mystery stories on this site, paired with word videos, or borrow from a library. Build the co-reading habit first and add books gradually.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/english-stories-for-kids', label: 'English stories for kids: choosing and reading by age' },
+    { path: '/stories', label: 'English stories: short bedtime stories' },
+    { path: '/graded-readers-comparison', label: 'Graded readers compared: ORT, RAZ, Heinemann, Red Rocket' },
+    { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
+    { path: '/spelling-games-for-kids', label: 'Spelling games for kids: how to play at home' },
+    { path: '/phonics-videos-for-kids', label: 'Phonics videos for kids: choosing and watching' },
+    { path: '/words', label: 'Basic English words for kids: full word list' },
+    { path: '/free-resources', label: 'Free English resources for kids' },
+    { path: '/age-guide', label: 'English by age: ages 2–6 guide' },
+    { path: '/parents', label: 'Guides for parents' },
+  ],
+  updatedAt: '2026-12-17',
+  updatedLabel: 'Last updated: December 17, 2026',
 }
