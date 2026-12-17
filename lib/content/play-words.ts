@@ -10,6 +10,7 @@ import wordEmoji from './word-emoji.json'
 import wordImages from './word-images.json'
 import wordPinyin from './word-pinyin.json'
 import wordHomophones from './word-homophones.json'
+import { ZH_EXAMPLE } from './zh-translations'
 import { WORDS_BY_LETTER, hasWordPage } from './letter-words'
 import { toTraditional } from '@/lib/i18n/traditional'
 import type { Letter } from '@/lib/letters'
@@ -79,10 +80,16 @@ const homophoneFor = (slug: string): HomophoneRow =>
 const pinyinFor = (slug: string): PinyinRow =>
   (wordPinyin as Record<string, PinyinRow>)[slug] ?? { pinyin: '', plain: slug, initial: letterOf(slug) }
 
+const FALLBACK_EXAMPLE_ZH: Record<string, string> = {
+  cliff: '我们站在悬崖边看大海。',
+  lantern: '晚上提着红灯笼走。',
+}
+
 const bySlug = new Map<string, PlayWord>()
 
 for (const row of gameWords as GameWordRow[]) {
-  bySlug.set(row.slug, {
+  const exZh = row.exampleZh || ZH_EXAMPLE[row.slug] || FALLBACK_EXAMPLE_ZH[row.slug] || null
+  const entry = {
     slug: row.slug,
     word: capitalize(row.slug),
     letter: letterOf(row.slug),
@@ -95,7 +102,7 @@ for (const row of gameWords as GameWordRow[]) {
     emoji: row.emoji || (wordEmoji as Record<string, string>)[row.slug] || null,
     image: (wordImages as Record<string, string>)[row.slug] ?? null,
     exampleEn: row.exampleEn,
-    exampleZh: row.exampleZh || null,
+    exampleZh: exZh,
     exampleZht: row.exampleZht || null,
     phonics: row.phonics || null,
     rhymes: row.rhymes,
@@ -107,7 +114,11 @@ for (const row of gameWords as GameWordRow[]) {
     distractors: row.distractors,
     hasVideoPage: hasWordPage(row.slug),
     source: 'game',
-  })
+  } satisfies PlayWord
+  if (!entry.exampleZht && exZh) {
+    defineLazyTraditional(entry as unknown as Record<string, unknown>, 'exampleZht', () => toTraditional(exZh))
+  }
+  bySlug.set(row.slug, entry)
 }
 
 for (const rows of Object.values(WORDS_BY_LETTER)) {
@@ -121,6 +132,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
       existing.source = 'both'
     } else {
       const homophone = homophoneFor(row.word)
+      const exZh = ZH_EXAMPLE[row.word] ?? FALLBACK_EXAMPLE_ZH[row.word] ?? null
       const entry = {
         slug: row.word,
         word: capitalize(row.word),
@@ -134,7 +146,7 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         emoji: (wordEmoji as Record<string, string>)[row.word] ?? null,
         image: (wordImages as Record<string, string>)[row.word] ?? null,
         exampleEn: row.example,
-        exampleZh: null,
+        exampleZh: exZh,
         exampleZht: null,
         phonics: null,
         rhymes: [],
@@ -147,10 +159,13 @@ for (const rows of Object.values(WORDS_BY_LETTER)) {
         hasVideoPage: hasWordPage(row.word),
         source: 'site',
       } satisfies PlayWord
-      // Defer OpenCC conversion on site-only rows until a zh-hant page actually reads zht/mnemonicZht.
+      // Defer OpenCC conversion on site-only rows until a zh-hant page actually reads zht/mnemonicZht/exampleZht.
       defineLazyTraditional(entry as unknown as Record<string, unknown>, 'zht', () => toTraditional(row.zh))
       defineLazyTraditional(entry as unknown as Record<string, unknown>, 'mnemonicZht', () =>
         homophone.zhMnemonic ? toTraditional(homophone.zhMnemonic) : null,
+      )
+      defineLazyTraditional(entry as unknown as Record<string, unknown>, 'exampleZht', () =>
+        exZh ? toTraditional(exZh) : null,
       )
       bySlug.set(row.word, entry)
     }
@@ -174,7 +189,9 @@ PLAY_WORDS.forEach((word, index) => {
   else BY_LETTER.set(word.letter, [word])
 })
 
-const PICTURED_WORDS: PlayWord[] = PLAY_WORDS.filter((word) => word.emoji)
+const hasPicture = (word: PlayWord) => Boolean(word.emoji || word.image)
+const visualKey = (word: PlayWord) => word.image ?? word.emoji ?? word.letter
+const PICTURED_WORDS: PlayWord[] = PLAY_WORDS.filter(hasPicture)
 
 export function playWordsForLetter(letter: Letter): PlayWord[] {
   return BY_LETTER.get(letter) ?? []
@@ -195,24 +212,32 @@ export function nextPlayWord(slug: string): PlayWord {
 export function gameOptionsFor(target: PlayWord): PlayWord[] {
   const picked: PlayWord[] = [target]
   const seen = new Set([target.slug])
-  const tryAdd = (candidate: PlayWord | undefined) => {
-    if (candidate && !seen.has(candidate.slug) && picked.length < 3) {
-      picked.push(candidate)
-      seen.add(candidate.slug)
-    }
+  const seenVisual = new Set([visualKey(target)])
+  const seenZh = new Set([target.zh])
+  const tryAdd = (candidate: PlayWord | undefined, strict = true) => {
+    if (!candidate || seen.has(candidate.slug) || picked.length >= 3) return
+    if (strict && (seenVisual.has(visualKey(candidate)) || seenZh.has(candidate.zh))) return
+    picked.push(candidate)
+    seen.add(candidate.slug)
+    seenVisual.add(visualKey(candidate))
+    seenZh.add(candidate.zh)
   }
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
-  const pool = target.emoji
-    ? PLAY_WORDS.filter((word) => word.letter === target.letter)
-    : PLAY_WORDS.filter((word) => word.letter !== target.letter && word.emoji)
+  const pool = hasPicture(target)
+    ? PLAY_WORDS.filter((word) => word.letter === target.letter && hasPicture(word))
+    : PLAY_WORDS.filter((word) => word.letter !== target.letter && hasPicture(word))
   // Deterministic stride pick so rebuilds produce identical pages.
   const start = INDEX_BY_SLUG.get(target.slug) ?? -1
   for (let i = 1; picked.length < 3 && i <= pool.length; i += 1) {
     tryAdd(pool[(start + i * 7) % pool.length])
   }
-  for (const word of PLAY_WORDS) {
+  for (const word of PICTURED_WORDS) {
     if (picked.length >= 3) break
     tryAdd(word)
+  }
+  for (const word of PLAY_WORDS) {
+    if (picked.length >= 3) break
+    tryAdd(word, false)
   }
   const hash = [...target.slug].reduce((acc, ch) => acc * 31 + ch.charCodeAt(0), 7)
   return picked
@@ -224,17 +249,21 @@ export function gameOptionsFor(target: PlayWord): PlayWord[] {
 /**
  * Word pool for the full adventure game modes (memory, sorting, rescue):
  * the target first, then its listen-and-tap options, then deterministic
- * neighbours — emoji-cued words preferred so
- * cards are recognisable. Stable across rebuilds.
+ * neighbours — emoji-cued or image-cued words preferred so
+ * cards are recognisable and unambiguous. Stable across rebuilds.
  */
 export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
   const picked: PlayWord[] = [target]
   const seen = new Set([target.slug])
-  const tryAdd = (candidate: PlayWord | undefined) => {
-    if (candidate && !seen.has(candidate.slug) && picked.length < count) {
-      picked.push(candidate)
-      seen.add(candidate.slug)
-    }
+  const seenVisual = new Set([visualKey(target)])
+  const seenZh = new Set([target.zh])
+  const tryAdd = (candidate: PlayWord | undefined, strict = true) => {
+    if (!candidate || seen.has(candidate.slug) || picked.length >= count) return
+    if (strict && (seenVisual.has(visualKey(candidate)) || seenZh.has(candidate.zh))) return
+    picked.push(candidate)
+    seen.add(candidate.slug)
+    seenVisual.add(visualKey(candidate))
+    seenZh.add(candidate.zh)
   }
   for (const option of gameOptionsFor(target)) tryAdd(option)
   for (const slug of target.distractors) tryAdd(bySlug.get(slug))
@@ -244,7 +273,7 @@ export function gamePoolFor(target: PlayWord, count = 8): PlayWord[] {
     tryAdd(pictured[(start + i * 13) % pictured.length])
   }
   for (let i = 1; picked.length < count && i <= PLAY_WORDS.length; i += 1) {
-    tryAdd(PLAY_WORDS[(start + i * 7) % PLAY_WORDS.length])
+    tryAdd(PLAY_WORDS[(start + i * 7) % PLAY_WORDS.length], false)
   }
   return picked
 }

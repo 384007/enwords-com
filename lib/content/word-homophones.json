@@ -32,8 +32,8 @@
  "africa": {
   "enHomo": "fay-joh",
   "enMnemonic": "Fay-joh — say it to remember 非洲 (Fēizhōu), Africa, a very big continent!",
-  "zhHomo": "非洲",
-  "zhMnemonic": "非洲（Fēizhōu），Africa has lions and elephants."
+  "zhHomo": "艾弗里卡",
+  "zhMnemonic": "艾弗里卡（Fēizhōu），Africa has lions and elephants."
  },
  "ahem": {
   "enHomo": "ah-hung",
@@ -182,8 +182,8 @@
  "avocado": {
   "enHomo": "nyoh-yoh-gwoh",
   "enMnemonic": "Nyoh-yoh-gwoh — say it to remember 牛油果 (niúyóuguǒ), an avocado, a green creamy fruit!",
-  "zhHomo": "牛油果",
-  "zhMnemonic": "牛油果（niúyóuguǒ），The avocado is soft and green."
+  "zhHomo": "阿瓦卡多",
+  "zhMnemonic": "阿瓦卡多（niúyóuguǒ），The avocado is soft and green."
  },
  "axe": {
   "enHomo": "foo-toh",
@@ -248,8 +248,8 @@
  "bank": {
   "enHomo": "yin-hahng",
   "enMnemonic": "Yin-hahng — say it to remember 银行 (yínháng), a bank, where money is kept safe!",
-  "zhHomo": "银行",
-  "zhMnemonic": "银行（yínháng），We save coins at the bank."
+  "zhHomo": "班克",
+  "zhMnemonic": "班克（yínháng），We save coins at the bank."
  },
  "bar": {
   "enHomo": "jah-lahn",
@@ -320,8 +320,8 @@
  "billionaire": {
   "enHomo": "ee-wahn foo-wung",
   "enMnemonic": "Ee-wahn foo-wung — say it to remember 亿万富翁 (yìwàn fùwēng), a billionaire, a very, very rich person!",
-  "zhHomo": "亿万富翁",
-  "zhMnemonic": "亿万富翁（yìwàn fùwēng），The billionaire shares his toys."
+  "zhHomo": "比尔利奈尔",
+  "zhMnemonic": "比尔利奈尔（yìwàn fùwēng），The billionaire shares his toys."
  },
  "bin": {
   "enHomo": "lah-jee-tong",
@@ -560,8 +560,8 @@
  "camera": {
   "enHomo": "shuh-ying-jee",
   "enMnemonic": "Shuh-ying-jee — say it to remember 摄影机 (shèyǐngjī), a camera, a machine that films movies!",
-  "zhHomo": "摄影机",
-  "zhMnemonic": "摄影机（shèyǐngjī），The camera rolls down the street."
+  "zhHomo": "凯美拉",
+  "zhMnemonic": "凯美拉（shèyǐngjī），The camera rolls down the street."
  },
  "can": {
   "enHomo": "tyeh-gwahn",
@@ -674,8 +674,8 @@
  "chess": {
   "enHomo": "gwoh-jee shyahng-chee",
   "enMnemonic": "Gwoh-jee shyahng-chee — say it to remember 国际象棋 (guójì xiàngqí), chess, a board game for two players!",
-  "zhHomo": "国际象棋",
-  "zhMnemonic": "国际象棋（guójì xiàngqí），We play chess together."
+  "zhHomo": "切斯",
+  "zhMnemonic": "切斯（guójì xiàngqí），We play chess together."
  },
  "chicken": {
   "enHomo": "jee",
@@ -698,8 +698,8 @@
  "christmas": {
   "enHomo": "shung-dahn-jyeh",
   "enMnemonic": "Shung-dahn-jyeh — say it to remember 圣诞节 (Shèngdànjié), Christmas, a winter holiday with lights!",
-  "zhHomo": "圣诞节",
-  "zhMnemonic": "圣诞节（Shèngdànjié），Christmas lights twinkle."
+  "zhHomo": "克瑞斯莫斯",
+  "zhMnemonic": "克瑞斯莫斯（Shèngdànjié），Christmas lights twinkle."
  },
  "circle": {
   "enHomo": "ywen-shing",
@@ -800,8 +800,8 @@
  "conductor": {
   "enHomo": "juh-hway-jyah",
   "enMnemonic": "Juh-hway-jyah — say it to remember 指挥家 (zhǐhuījiā), a conductor, who leads the music!",
-  "zhHomo": "指挥家",
-  "zhMnemonic": "指挥家（zhǐhuījiā），The conductor lifts his baton."
+  "zhHomo": "康达克特",
+  "zhMnemonic": "康达克特（zhǐhuījiā），The conductor lifts his baton."
  },
  "coo": {
   "enHomo": "goo-goo-jyow",
@@ -848,8 +848,8 @@
  "courage": {
   "enHomo": "yong-chee",
   "enMnemonic": "Yong-chee — say it to remember 勇气 (yǒngqì), courage, being brave in your heart!",
-  "zhHomo": "勇气",
-  "zhMnemonic": "勇气（yǒngqì），Courage helps you try."
+  "zhHomo": "卡瑞吉",
+  "zhMnemonic": "卡瑞吉（yǒngqì），Courage helps you try."
  },
  "cow": {
   "enHomo": "ny-nyoh",
@@ -878,8 +878,8 @@
  "cricket": {
   "enHomo": "bahn-chyoh",
   "enMnemonic": "Bahn-chyoh — say it to remember 板球 (bǎnqiú), cricket, a bat-and-ball game!",
-  "zhHomo": "板球",
-  "zhMnemonic": "板球（bǎnqiú），Hit the cricket ball!"
+  "zhHomo": "克瑞克特",
+  "zhMnemonic": "克瑞克特（bǎnqiú），Hit the cricket ball!"
  },
  "crocodile": {
   "enHomo": "uh-yoo",
@@ -944,8 +944,8 @@
  "deal": {
   "enHomo": "jyow-ee",
   "enMnemonic": "Jyow-ee — say it to remember 交易 (jiāoyì), a deal, an agreement to swap or buy!",
-  "zhHomo": "交易",
-  "zhMnemonic": "交易（jiāoyì），Shake hands, it is a deal!"
+  "zhHomo": "迪尔",
+  "zhMnemonic": "迪尔（jiāoyì），Shake hands, it is a deal!"
  },
  "decal": {
   "enHomo": "tyeh-juh",
@@ -1034,8 +1034,8 @@
  "director": {
   "enHomo": "dow-yen",
   "enMnemonic": "Dow-yen — say it to remember 导演 (dǎoyǎn), a director, the boss of a movie!",
-  "zhHomo": "导演",
-  "zhMnemonic": "导演（dǎoyǎn），The director says, action!"
+  "zhHomo": "迪莱克特",
+  "zhMnemonic": "迪莱克特（dǎoyǎn），The director says, action!"
  },
  "dish": {
   "enHomo": "pahn-dzuh",
@@ -1100,14 +1100,14 @@
  "drive": {
   "enHomo": "ky-chuh",
   "enMnemonic": "Ky-chuh — say it to remember 开车 (kāichē), to drive, to make a car go!",
-  "zhHomo": "开车",
-  "zhMnemonic": "开车（kāichē），Drive the little car."
+  "zhHomo": "拽夫",
+  "zhMnemonic": "拽夫（kāichē），Drive the little car."
  },
  "driver": {
   "enHomo": "suh-jee",
   "enMnemonic": "Suh-jee — say it to remember 司机 (sījī), a driver, a person who drives!",
-  "zhHomo": "司机",
-  "zhMnemonic": "司机（sījī），The driver waves hello."
+  "zhHomo": "拽弗",
+  "zhMnemonic": "拽弗（sījī），The driver waves hello."
  },
  "drizzle": {
   "enHomo": "mow-mow-yoo",
@@ -1286,14 +1286,14 @@
  "emperor": {
   "enHomo": "hwahng-dee",
   "enMnemonic": "Hwahng-dee — say it to remember 皇帝 (huángdì), an emperor, a king of a big empire!",
-  "zhHomo": "皇帝",
-  "zhMnemonic": "皇帝（huángdì），The emperor sits on a golden chair."
+  "zhHomo": "艾姆珀勒",
+  "zhMnemonic": "艾姆珀勒（huángdì），The emperor sits on a golden chair."
  },
  "empire": {
   "enHomo": "dee-gwoh",
   "enMnemonic": "Dee-gwoh — say it to remember 帝国 (dìguó), an empire, a very big kingdom!",
-  "zhHomo": "帝国",
-  "zhMnemonic": "帝国（dìguó），The empire has many cities."
+  "zhHomo": "艾姆派尔",
+  "zhMnemonic": "艾姆派尔（dìguó），The empire has many cities."
  },
  "enoki": {
   "enHomo": "jeen-jun-goo",
@@ -1352,8 +1352,8 @@
  "fashion": {
   "enHomo": "shuh-shahng",
   "enMnemonic": "Shuh-shahng — say it to remember 时尚 (shíshàng), fashion, pretty clothes and style!",
-  "zhHomo": "时尚",
-  "zhMnemonic": "时尚（shíshàng），Fashion is fun to wear."
+  "zhHomo": "法申",
+  "zhMnemonic": "法申（shíshàng），Fashion is fun to wear."
  },
  "fawn": {
   "enHomo": "shyow-loo",
@@ -1382,8 +1382,8 @@
  "festival": {
   "enHomo": "jyeh-ruh",
   "enMnemonic": "Jyeh-ruh — say it to remember 节日 (jiérì), a festival, a happy celebration day!",
-  "zhHomo": "节日",
-  "zhMnemonic": "节日（jiérì），The festival is full of lights."
+  "zhHomo": "费斯提弗",
+  "zhMnemonic": "费斯提弗（jiérì），The festival is full of lights."
  },
  "fig": {
   "enHomo": "woo-hwah-gwoh",
@@ -1652,8 +1652,8 @@
  "ghost": {
   "enHomo": "yoh-ling",
   "enMnemonic": "Yoh-ling — say it to remember 幽灵 (yōulíng), a ghost, a friendly spirit!",
-  "zhHomo": "幽灵",
-  "zhMnemonic": "幽灵（yōulíng），The little ghost says hello."
+  "zhHomo": "高斯特",
+  "zhMnemonic": "高斯特（yōulíng），The little ghost says hello."
  },
  "gift": {
   "enHomo": "lee-woo",
@@ -1790,8 +1790,8 @@
  "gray": {
   "enHomo": "hway-suh",
   "enMnemonic": "Hway-suh — say it to remember 灰色 (huīsè), gray, the color of clouds!",
-  "zhHomo": "灰色",
-  "zhMnemonic": "灰色（huīsè），Gray clouds bring rain."
+  "zhHomo": "格雷",
+  "zhMnemonic": "格雷（huīsè），Gray clouds bring rain."
  },
  "green": {
   "enHomo": "lyoo-suh",
@@ -1886,8 +1886,8 @@
  "hazel": {
   "enHomo": "jun-dzuh",
   "enMnemonic": "Jun-dzuh — say it to remember 榛子 (zhēnzi), a hazel nut!",
-  "zhHomo": "榛子",
-  "zhMnemonic": "榛子（zhēnzi），The hazel nut is small and round."
+  "zhHomo": "黑泽尔",
+  "zhMnemonic": "黑泽尔（zhēnzi），The hazel nut is small and round."
  },
  "heap": {
   "enHomo": "ee-dway",
@@ -2108,8 +2108,8 @@
  "indri": {
   "enHomo": "dah hoo-hoh",
   "enMnemonic": "Dah hoo-hoh — say it to remember 大狐猴 (dà húhóu), an indri, a big singing lemur!",
-  "zhHomo": "大狐猴",
-  "zhMnemonic": "大狐猴（dà húhóu），The indri sings in the tree."
+  "zhHomo": "因德里",
+  "zhMnemonic": "因德里（dà húhóu），The indri sings in the tree."
  },
  "inlay": {
   "enHomo": "shyahng-chyen",
@@ -2192,8 +2192,8 @@
  "jade": {
   "enHomo": "yoo",
   "enMnemonic": "Yoo — say it to remember 玉 (yù), jade, a green stone!",
-  "zhHomo": "玉",
-  "zhMnemonic": "玉（yù），The jade stone glows green."
+  "zhHomo": "杰德",
+  "zhMnemonic": "杰德（yù），The jade stone glows green."
  },
  "jaguar": {
   "enHomo": "may-joh-bow",
@@ -2336,8 +2336,8 @@
  "kale": {
   "enHomo": "yoo-ee gahn-lahn",
   "enMnemonic": "Yoo-ee gahn-lahn — say it to remember 羽衣甘蓝 (yǔyī gānlán), kale, a curly green vegetable!",
-  "zhHomo": "羽衣甘蓝",
-  "zhMnemonic": "羽衣甘蓝（yǔyī gānlán），Kale is green and crunchy."
+  "zhHomo": "凯尔",
+  "zhMnemonic": "凯尔（yǔyī gānlán），Kale is green and crunchy."
  },
  "kangaroo": {
   "enHomo": "dye-shoo",
@@ -2456,8 +2456,8 @@
  "larch": {
   "enHomo": "lwoh-yeh-song",
   "enMnemonic": "Lwoh-yeh-song — say it to remember 落叶松 (luòyèsōng), a larch, a tall tree with golden needles!",
-  "zhHomo": "落叶松",
-  "zhMnemonic": "落叶松（luòyèsōng），The larch drops golden needles."
+  "zhHomo": "拉奇",
+  "zhMnemonic": "拉奇（luòyèsōng），The larch drops golden needles."
  },
  "lark": {
   "enHomo": "yoon-chweh",
@@ -2468,8 +2468,8 @@
  "launch": {
   "enHomo": "fah-shuh",
   "enMnemonic": "Fah-shuh — say it to remember 发射 (fāshè), to launch, to send something flying up!",
-  "zhHomo": "发射",
-  "zhMnemonic": "发射（fāshè），Launch the rocket!"
+  "zhHomo": "朗奇",
+  "zhMnemonic": "朗奇（fāshè），Launch the rocket!"
  },
  "lazy": {
   "enHomo": "lahn-dwoh",
@@ -2522,8 +2522,8 @@
  "lime": {
   "enHomo": "ching ning-mung",
   "enMnemonic": "Ching ning-mung — say it to remember 青柠檬 (qīng níngméng), a lime, a small green fruit!",
-  "zhHomo": "青柠檬",
-  "zhMnemonic": "青柠檬（qīng níngméng），The lime makes my mouth pucker."
+  "zhHomo": "莱姆",
+  "zhMnemonic": "莱姆（qīng níngméng），The lime makes my mouth pucker."
  },
  "lion": {
   "enHomo": "shuh-dzuh",
@@ -2606,8 +2606,8 @@
  "magenta": {
   "enHomo": "yahng-hong-suh",
   "enMnemonic": "Yahng-hong-suh — say it to remember 洋红色 (yánghóngsè), magenta, a bright pink-purple color!",
-  "zhHomo": "洋红色",
-  "zhMnemonic": "洋红色（yánghóngsè），Magenta flowers bloom."
+  "zhHomo": "马真塔",
+  "zhMnemonic": "马真塔（yánghóngsè），Magenta flowers bloom."
  },
  "magnet": {
   "enHomo": "tsuh-tyeh",
@@ -2624,8 +2624,8 @@
  "mako": {
   "enHomo": "hway ching-shah",
   "enMnemonic": "Hway ching-shah — say it to remember 灰鲭鲨 (huī qīngshā), a mako shark!",
-  "zhHomo": "灰鲭鲨",
-  "zhMnemonic": "灰鲭鲨（huī qīngshā），The mako shark swims fast."
+  "zhHomo": "马科",
+  "zhMnemonic": "马科（huī qīngshā），The mako shark swims fast."
  },
  "mango": {
   "enHomo": "mahng-gwoh",
@@ -2636,8 +2636,8 @@
  "manor": {
   "enHomo": "jwahng-ywen",
   "enMnemonic": "Jwahng-ywen — say it to remember 庄园 (zhuāngyuán), a manor, a big house with land!",
-  "zhHomo": "庄园",
-  "zhMnemonic": "庄园（zhuāngyuán），The manor has a big garden."
+  "zhHomo": "迈纳",
+  "zhMnemonic": "迈纳（zhuāngyuán），The manor has a big garden."
  },
  "map": {
   "enHomo": "dee-too",
@@ -2720,8 +2720,8 @@
  "moonlight": {
   "enHomo": "yweh-gwahng",
   "enMnemonic": "Yweh-gwahng — say it to remember 月光 (yuèguāng), moonlight, the soft light of the moon!",
-  "zhHomo": "月光",
-  "zhMnemonic": "月光（yuèguāng），Moonlight shines on the bed."
+  "zhHomo": "木恩莱特",
+  "zhMnemonic": "木恩莱特（yuèguāng），Moonlight shines on the bed."
  },
  "moose": {
   "enHomo": "twoh-loo",
@@ -2756,8 +2756,8 @@
  "movie": {
   "enHomo": "dyen-ying",
   "enMnemonic": "Dyen-ying — say it to remember 电影 (diànyǐng), a movie, a story on a screen!",
-  "zhHomo": "电影",
-  "zhMnemonic": "电影（diànyǐng），We watch a movie together."
+  "zhHomo": "穆维",
+  "zhMnemonic": "穆维（diànyǐng），We watch a movie together."
  },
  "mow": {
   "enHomo": "guh-tsaow",
@@ -2780,8 +2780,8 @@
  "museum": {
   "enHomo": "boh-woo-gwahn",
   "enMnemonic": "Boh-woo-gwahn — say it to remember 博物馆 (bówùguǎn), a museum, a house full of old treasures!",
-  "zhHomo": "博物馆",
-  "zhMnemonic": "博物馆（bówùguǎn），The museum has a big dinosaur."
+  "zhHomo": "缪齐厄姆",
+  "zhMnemonic": "缪齐厄姆（bówùguǎn），The museum has a big dinosaur."
  },
  "mushroom": {
   "enHomo": "moh-goo",
@@ -2822,8 +2822,8 @@
  "nappy": {
   "enHomo": "nyow-boo",
   "enMnemonic": "Nyow-boo — say it to remember 尿布 (niàobù), a nappy, a baby diaper!",
-  "zhHomo": "尿布",
-  "zhMnemonic": "尿布（niàobù），The white nappy flaps in the wind."
+  "zhHomo": "纳皮",
+  "zhMnemonic": "纳皮（niàobù），The white nappy flaps in the wind."
  },
  "navel": {
   "enHomo": "doo-chee",
@@ -2834,8 +2834,8 @@
  "navy": {
   "enHomo": "dzahng-ching-suh",
   "enMnemonic": "Dzahng-ching-suh — say it to remember 藏青色 (zàngqīngsè), navy, a deep dark blue!",
-  "zhHomo": "藏青色",
-  "zhMnemonic": "藏青色（zàngqīngsè），Navy is dark blue."
+  "zhHomo": "内维",
+  "zhMnemonic": "内维（zàngqīngsè），Navy is dark blue."
  },
  "necklace": {
   "enHomo": "shyahng-lyen",
@@ -2942,8 +2942,8 @@
  "olla": {
   "enHomo": "tow-gwahn",
   "enMnemonic": "Tow-gwahn — say it to remember 陶罐 (táoguàn), an olla, a round clay pot!",
-  "zhHomo": "陶罐",
-  "zhMnemonic": "陶罐（táoguàn），The olla holds cool water."
+  "zhHomo": "欧拉",
+  "zhMnemonic": "欧拉（táoguàn），The olla holds cool water."
  },
  "one": {
   "enHomo": "ee",
@@ -3260,8 +3260,8 @@
  "pool": {
   "enHomo": "yong-chuh",
   "enMnemonic": "Yong-chuh — say it to remember 泳池 (yǒngchí), a pool, water for swimming!",
-  "zhHomo": "泳池",
-  "zhMnemonic": "泳池（yǒngchí），Splash in the pool!"
+  "zhHomo": "普尔",
+  "zhMnemonic": "普尔（yǒngchí），Splash in the pool!"
  },
  "pop": {
   "enHomo": "baow-ky",
@@ -3308,8 +3308,8 @@
  "president": {
   "enHomo": "dzong-tong",
   "enMnemonic": "Dzong-tong — say it to remember 总统 (zǒngtǒng), a president, the leader of a country!",
-  "zhHomo": "总统",
-  "zhMnemonic": "总统（zǒngtǒng），The president waves to everyone."
+  "zhHomo": "普瑞兹登特",
+  "zhMnemonic": "普瑞兹登特（zǒngtǒng），The president waves to everyone."
  },
  "puffin": {
   "enHomo": "hye-ying",
@@ -3392,8 +3392,8 @@
  "quaver": {
   "enHomo": "bah-fun yin-foo",
   "enMnemonic": "Bah-fun yin-foo — say it to remember 八分音符 (bāfēn yīnfú), a quaver, a music note!",
-  "zhHomo": "八分音符",
-  "zhMnemonic": "八分音符（bāfēn yīnfú），The quaver hops on the music lines."
+  "zhHomo": "奎弗",
+  "zhMnemonic": "奎弗（bāfēn yīnfú），The quaver hops on the music lines."
  },
  "quay": {
   "enHomo": "mah-toh",
@@ -3500,8 +3500,8 @@
  "race": {
   "enHomo": "bee-sigh",
   "enMnemonic": "Bee-sigh — say it to remember 比赛 (bǐsài), a race, running to see who is fastest!",
-  "zhHomo": "比赛",
-  "zhMnemonic": "比赛（bǐsài），Ready, set, race!"
+  "zhHomo": "瑞斯",
+  "zhMnemonic": "瑞斯（bǐsài），Ready, set, race!"
  },
  "radio": {
   "enHomo": "shoh-yeen-jee",
@@ -3602,8 +3602,8 @@
  "relax": {
   "enHomo": "fahng-song",
   "enMnemonic": "Fahng-song — say it to remember 放松 (fàngsōng), to relax, to rest and feel calm!",
-  "zhHomo": "放松",
-  "zhMnemonic": "放松（fàngsōng），Sit down and relax."
+  "zhHomo": "瑞莱克斯",
+  "zhMnemonic": "瑞莱克斯（fàngsōng），Sit down and relax."
  },
  "restaurant": {
   "enHomo": "tsahn-ting",
@@ -3704,8 +3704,8 @@
  "ruby": {
   "enHomo": "hong-bow-shuh",
   "enMnemonic": "Hong-bow-shuh — say it to remember 红宝石 (hóngbǎoshí), a ruby, a red gemstone!",
-  "zhHomo": "红宝石",
-  "zhMnemonic": "红宝石（hóngbǎoshí），The ruby sparkles red."
+  "zhHomo": "鲁比",
+  "zhMnemonic": "鲁比（hóngbǎoshí），The ruby sparkles red."
  },
  "ruler": {
   "enHomo": "chir-dzuh",
@@ -3728,8 +3728,8 @@
  "sailboat": {
   "enHomo": "fahn-chwahn",
   "enMnemonic": "Fahn-chwahn — say it to remember 帆船 (fānchuán), a sailboat, a boat with a big sail!",
-  "zhHomo": "帆船",
-  "zhMnemonic": "帆船（fānchuán），The sailboat rides the wind."
+  "zhHomo": "赛尔博特",
+  "zhMnemonic": "赛尔博特（fānchuán），The sailboat rides the wind."
  },
  "salad": {
   "enHomo": "shah-lah",
@@ -3872,8 +3872,8 @@
  "silver": {
   "enHomo": "yin-suh",
   "enMnemonic": "Yin-suh — say it to remember 银色 (yínsè), silver, a shiny gray color!",
-  "zhHomo": "银色",
-  "zhMnemonic": "银色（yínsè），The silver spoon shines."
+  "zhHomo": "西尔弗",
+  "zhMnemonic": "西尔弗（yínsè），The silver spoon shines."
  },
  "sing": {
   "enHomo": "chahng-guh",
@@ -3908,8 +3908,8 @@
  "skunk": {
   "enHomo": "choh-yoh",
   "enMnemonic": "Choh-yoh — say it to remember 臭鼬 (chòuyòu), a skunk, a black-and-white animal!",
-  "zhHomo": "臭鼬",
-  "zhMnemonic": "臭鼬（chòuyòu），The skunk lifts its tail."
+  "zhHomo": "斯康克",
+  "zhMnemonic": "斯康克（chòuyòu），The skunk lifts its tail."
  },
  "sky": {
   "enHomo": "tyen-kohng",
@@ -4052,8 +4052,8 @@
  "stage": {
   "enHomo": "woo-tie",
   "enMnemonic": "Woo-tie — say it to remember 舞台 (wǔtái), a stage, where performers stand!",
-  "zhHomo": "舞台",
-  "zhMnemonic": "舞台（wǔtái），She sings on the stage."
+  "zhHomo": "斯泰吉",
+  "zhMnemonic": "斯泰吉（wǔtái），She sings on the stage."
  },
  "star": {
   "enHomo": "sheeng-sheeng",
@@ -4064,8 +4064,8 @@
  "station": {
   "enHomo": "chuh-jahn",
   "enMnemonic": "Chuh-jahn — say it to remember 车站 (chēzhàn), a station, where trains stop!",
-  "zhHomo": "车站",
-  "zhMnemonic": "车站（chēzhàn），The train stops at the station."
+  "zhHomo": "斯泰申",
+  "zhMnemonic": "斯泰申（chēzhàn），The train stops at the station."
  },
  "steamer": {
   "enHomo": "jung-long",
@@ -4250,8 +4250,8 @@
  "thorn": {
   "enHomo": "tsuh",
   "enMnemonic": "Tsuh — say it to remember 刺 (cì), a thorn, a sharp point on a rose!",
-  "zhHomo": "刺",
-  "zhMnemonic": "刺（cì），Careful, the thorn is sharp."
+  "zhHomo": "索恩",
+  "zhMnemonic": "索恩（cì），Careful, the thorn is sharp."
  },
  "three": {
   "enHomo": "sahn",
@@ -4406,8 +4406,8 @@
  "turquoise": {
   "enHomo": "lyoo-song-shuh suh",
   "enMnemonic": "Lyoo-song-shuh suh — say it to remember 绿松石色 (lǜsōngshí sè), turquoise, a blue-green color!",
-  "zhHomo": "绿松石色",
-  "zhMnemonic": "绿松石色（lǜsōngshí sè），Turquoise is blue and green."
+  "zhHomo": "特奎斯",
+  "zhMnemonic": "特奎斯（lǜsōngshí sè），Turquoise is blue and green."
  },
  "turtle": {
   "enHomo": "woo-gway",
@@ -4550,8 +4550,8 @@
  "uva": {
   "enHomo": "poo-tow",
   "enMnemonic": "Poo-tow — say it to remember 葡萄 (pútáo), uva, a grape!",
-  "zhHomo": "葡萄",
-  "zhMnemonic": "葡萄（pútáo），The purple uva rolls away."
+  "zhHomo": "优瓦",
+  "zhMnemonic": "优瓦（pútáo），The purple uva rolls away."
  },
  "vale": {
   "enHomo": "shahn-goo",
@@ -4622,8 +4622,8 @@
  "velvet": {
   "enHomo": "tyen-uh-rong",
   "enMnemonic": "Tyen-uh-rong — say it to remember 天鹅绒 (tiān’éróng), velvet, soft thick cloth!",
-  "zhHomo": "天鹅绒",
-  "zhMnemonic": "天鹅绒（tiān’éróng），Velvet feels soft."
+  "zhHomo": "维尔维特",
+  "zhMnemonic": "维尔维特（tiān’éróng），Velvet feels soft."
  },
  "venice": {
   "enHomo": "way-nee-suh",

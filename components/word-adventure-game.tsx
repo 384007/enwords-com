@@ -50,7 +50,7 @@ function toView(word: GameWord, direction: Direction): ViewWord {
       ...word,
       spellText: word.slug.replace(/[^a-z]/g, ''),
       blankText: word.slug,
-      sentence: sentence.length >= 3 && sentence.length <= 8 ? sentence : ['I', 'see', 'a', word.word.toLowerCase()],
+      sentence: sentence.length >= 2 && sentence.length <= 10 ? sentence : ['I', 'see', 'a', word.word.toLowerCase()],
       pinyinLabel: null,
       homoLabel: word.zhHomo || null,
       homoMnemonic: word.zhMnemonic || null,
