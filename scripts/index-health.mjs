@@ -268,6 +268,28 @@ function extractGuideProse(blockSrc) {
   return texts.join('\n')
 }
 
+function parseZhStoryMap(zhTransSrc) {
+  const zhStoryMatch = zhTransSrc.match(
+    /export const ZH_STORY:\s*Record<string,\s*string>\s*=\s*(\{[\s\S]*?\n\})\r?\n/,
+  )
+  if (!zhStoryMatch) {
+    throw new Error('Failed to locate ZH_STORY export block in lib/content/zh-translations.ts')
+  }
+  // gen_ts.py emits a valid TS object literal with a trailing comma before `}`;
+  // normalize only that trailing comma before JSON.parse and fail-closed on any other error.
+  const normalizedJson = zhStoryMatch[1].replace(/,(\s*\})$/, '$1')
+  const parsed = JSON.parse(normalizedJson)
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || Object.keys(parsed).length === 0) {
+    throw new Error('Parsed ZH_STORY in lib/content/zh-translations.ts is empty or not an object')
+  }
+  for (const [k, v] of Object.entries(parsed)) {
+    if (typeof v !== 'string') {
+      throw new Error(`Invalid non-string ZH_STORY value for key "${k}"`)
+    }
+  }
+  return parsed
+}
+
 function computeTemplateContentStats(data, trilingualGuideCount, guideTargetsCount) {
   // 1. Stories (16 zh source files)
   const storiesDir = path.join(ROOT, 'app', '[locale]', 'stories')
@@ -325,9 +347,8 @@ function computeTemplateContentStats(data, trilingualGuideCount, guideTargetsCou
   const wvEnSim = jaccardStats(wvSample, enShingles)
 
   const zhTransSrc = readRepoFile('lib/content/zh-translations.ts')
-  const zhStoryMatch = zhTransSrc.match(/export const ZH_STORY: Record<string, string> = (\{[\s\S]*?\n\})\n/)
-  const zhStoryObj = zhStoryMatch ? JSON.parse(zhStoryMatch[1]) : {}
-  const zhStories = Object.values(zhStoryObj).map((s) => stripUrlsAndTags(String(s)))
+  const zhStoryObj = parseZhStoryMap(zhTransSrc)
+  const zhStories = Object.values(zhStoryObj).map((s) => stripUrlsAndTags(s))
   const wvZhCounts = zhStories.map(countZhChars)
 
   // 5. CMS videos (6 published bodies)
