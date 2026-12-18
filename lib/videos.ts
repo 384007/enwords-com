@@ -290,6 +290,30 @@ export function wordVideoSitemapDescription(entry: WordVideoEntry, locale: Local
   return trimExcerpt(`${description} ${localizedStory}`, 360)
 }
 
+/**
+ * Pilot watch-page word list for video-sitemap.xml (2026-12-18).
+ * 9 words x 3 locales = 27 canonical watch pages (within the 20-30 page pilot).
+ * Includes core A-F anchors (apple, ball, dog, egg, fish) and top GSC
+ * word pages (eat, acai, yeti, acorn). Expand after GSC confirms watch-page indexing.
+ */
+export const PILOT_WATCH_WORDS = [
+  'apple',
+  'ball',
+  'dog',
+  'egg',
+  'fish',
+  'eat',
+  'acai',
+  'yeti',
+  'acorn',
+] as const
+
+const PILOT_WATCH_WORD_SET = new Set<string>(PILOT_WATCH_WORDS)
+
+export function isPilotWatchWord(word: string): boolean {
+  return PILOT_WATCH_WORD_SET.has(word)
+}
+
 /** Resolve playable media, thumbnail, uploadDate and localized title for a CMS video page & video-sitemap. */
 export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
   const { videoUrl, thumbnail } = video.data
@@ -301,11 +325,11 @@ export function resolveCmsVideoMedia(video: VideoEntry, locale: Locale) {
   const stream = resolvePreferredVideoStream(wordVideo?.b2File, wordVideo?.b2File720, fileMetaRaw)
   const b2Url = stream.b2Url
   const b2Poster = b2PosterUrl(wordVideo?.b2Poster)
-  const contentUrl = directFileUrl ?? b2Url ?? undefined
-  const playerEmbedUrl = embedUrl ?? undefined
-  const thumbnailUrl = thumbnail ?? b2Poster ?? wordVideo?.thumbnailUrl ?? null
+  const playsB2 = Boolean(b2Url && b2Poster)
+  const contentUrl = playsB2 ? (b2Url as string) : (directFileUrl ?? undefined)
+  const playerEmbedUrl = !playsB2 && !directFileUrl ? (embedUrl ?? undefined) : undefined
+  const thumbnailUrl = (playsB2 ? b2Poster : null) ?? thumbnail ?? b2Poster ?? wordVideo?.thumbnailUrl ?? null
   const uploadDate = getVideoDate(video) ?? WORD_VIDEO_UPLOAD_DATE
-  const playsB2 = Boolean(!embedUrl && !directFileUrl && b2Url && b2Poster)
   const fileMeta = playsB2 ? fileMetaRaw : undefined
   const durationSec = playsB2 ? fileMeta?.durationSec : undefined
   const videoName = copy.meaning

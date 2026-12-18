@@ -13,7 +13,7 @@ type WordVideoPlayerProps = {
   poster?: string
   title: string
   playLabel: string
-  variant?: 'word' | 'video'
+  variant?: 'word' | 'video' | 'watch'
   eager?: boolean
   qualityLabels?: {
     q720: string
@@ -43,7 +43,7 @@ export function WordVideoPlayer({
   poster,
   title,
   playLabel,
-  variant = 'word',
+  variant = 'watch',
   eager = true,
   qualityLabels,
 }: WordVideoPlayerProps) {
@@ -184,14 +184,18 @@ export function WordVideoPlayer({
     }
   }
 
-  const wrapperClass =
-    variant === 'video'
-      ? 'relative mx-auto w-[min(78vw,340px)] max-w-full'
-      : 'relative mx-auto w-[min(60vw,240px)] max-w-full md:mx-0 md:w-full'
+  const wrapperClass = 'relative -mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full'
 
   return (
     <div ref={containerRef} className={wrapperClass}>
-      <div className="relative">
+      <div className="relative h-[clamp(260px,52dvh,400px)] w-full overflow-hidden border-y border-border bg-neutral-950 sm:h-[clamp(300px,54vh,480px)] sm:rounded-3xl sm:border">
+        {activePoster ? (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 scale-110 bg-cover bg-center opacity-25 blur-2xl"
+            style={{ backgroundImage: `url("${activePoster}")` }}
+          />
+        ) : null}
         <video
           ref={videoRef}
           src={shouldAttachSrc ? activeSrc : undefined}
@@ -199,7 +203,7 @@ export function WordVideoPlayer({
           data-quality={quality}
           poster={activePoster}
           title={title}
-          className="block aspect-[9/16] h-auto w-full rounded-3xl border border-border bg-card object-cover"
+          className="relative z-10 block h-full w-full bg-transparent object-contain"
           controls
           playsInline
           preload="none"
@@ -213,15 +217,15 @@ export function WordVideoPlayer({
             type="button"
             onClick={handlePlay}
             aria-label={playLabel}
-            className="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/45 bg-black/40 text-white shadow-lg backdrop-blur-xs transition hover:scale-105 hover:bg-black/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring active:scale-95"
+            className="absolute left-1/2 top-1/2 z-20 grid size-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/45 bg-black/50 text-white shadow-lg backdrop-blur-xs transition hover:scale-105 hover:bg-black/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring active:scale-95 sm:size-20"
           >
-            <Play className="ml-1 size-7 fill-current" aria-hidden="true" />
+            <Play className="ml-1 size-7 fill-current sm:size-8" aria-hidden="true" />
           </button>
         )}
       </div>
 
       {hasDualQuality && (
-        <div className="mt-2 flex items-center justify-center gap-1.5 text-xs">
+        <div className="mt-2.5 flex items-center justify-center gap-1.5 px-4 text-xs sm:px-0">
           <button
             type="button"
             onClick={() => switchQuality('720p')}

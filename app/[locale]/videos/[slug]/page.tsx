@@ -150,7 +150,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
     'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
-    <article className="mx-auto max-w-3xl px-5 py-12 sm:px-8 sm:py-16">
+    <article className="mx-auto max-w-6xl px-4 py-3 sm:px-8 sm:py-5 2xl:max-w-[76vw]">
       <JsonLd
         data={pageGraph({
           locale,
@@ -167,7 +167,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
         })}
       />
 
-      <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
+      <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground sm:text-sm">
         <Link
           href={localePath(locale, `/letters/${letterToSlug(letter)}`)}
           className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
@@ -182,25 +182,61 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </Link>
       </nav>
 
-      <header className="mt-8 flex items-center gap-6">
-        <span
-          aria-hidden="true"
-          className="grid size-24 shrink-0 place-items-center rounded-3xl bg-primary text-6xl font-bold text-primary-foreground"
-        >
-          {letter}
-        </span>
-        <div>
-          <p className="text-sm font-semibold text-accent">
-            {format(pages.video.wordEyebrow, { letter })}
-            {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
-          </p>
-          <h1 className="mt-1 text-4xl font-bold text-balance sm:text-5xl">{copy.word}</h1>
-          {copy.meaning && <p className="mt-2 text-lg text-muted-foreground">{copy.meaning}</p>}
-          {copy.summary && <p className="mt-3 text-base leading-7 text-muted-foreground text-pretty">{copy.summary}</p>}
+      <header className="mt-2 sm:mt-3">
+        <p className="text-xs font-semibold text-accent sm:text-sm">
+          {format(pages.video.wordEyebrow, { letter })}
+          {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
+        </p>
+        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <h1 className="text-2xl font-bold leading-tight text-balance sm:text-4xl">{copy.word}</h1>
+          {copy.meaning && <p className="text-base font-medium text-muted-foreground sm:text-lg">{copy.meaning}</p>}
         </div>
       </header>
 
-      <section aria-labelledby="word-table-title" className="mt-12">
+      <section aria-labelledby="video-title" className="mt-3 sm:mt-4">
+        <h2 id="video-title" className="sr-only">
+          {pages.video.videoHeading}
+        </h2>
+        {b2Url ? (
+          <WordVideoPlayer
+            variant="watch"
+            eager
+            src={b2Url}
+            lowResSrc={media.b2Url720 ?? undefined}
+            defaultQuality={media.preferredQuality}
+            poster={b2Poster ?? undefined}
+            title={format(pages.video.iframeTitle, { word: copy.word })}
+            playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
+          />
+        ) : embedUrl ? (
+          <div className="-mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full">
+            <div className="relative h-[clamp(260px,52dvh,400px)] w-full overflow-hidden border-y border-border bg-neutral-950 sm:h-[clamp(300px,54vh,480px)] sm:rounded-3xl sm:border">
+              <iframe
+                src={embedUrl}
+                title={format(pages.video.iframeTitle, { word: copy.word })}
+                className="block h-full w-full border-0"
+                sandbox="allow-scripts allow-same-origin allow-presentation"
+                allow="fullscreen; picture-in-picture"
+                allowFullScreen
+                loading="eager"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div>
+          </div>
+        ) : (
+          <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
+        )}
+        {hasPlayableVideo && (
+          <p className="mt-3 text-sm text-muted-foreground">
+            {locale === 'en'
+              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
+          </p>
+        )}
+        {copy.summary && <p className="mt-3 text-base leading-7 text-muted-foreground text-pretty">{copy.summary}</p>}
+      </section>
+
+      <section aria-labelledby="word-table-title" className="mt-10">
         <h2 id="word-table-title" className="text-xl font-bold">
           {pages.video.wordTableHeading}
         </h2>
@@ -243,46 +279,6 @@ export default async function VideoPage({ params }: VideoPageProps) {
             {exampleZh ? <p className="mt-1 text-muted-foreground">{exampleZh}</p> : null}
           </div>
         ) : null}
-      </section>
-
-      <section aria-labelledby="video-title" className="mt-12">
-        <h2 id="video-title" className="text-xl font-bold">
-          {pages.video.videoHeading}
-        </h2>
-        <div className="mt-4">
-          {embedUrl ? (
-            <iframe
-              src={embedUrl}
-              title={format(pages.video.iframeTitle, { word: copy.word })}
-              className="aspect-video w-full rounded-3xl border border-border"
-              sandbox="allow-scripts allow-same-origin allow-presentation"
-              allow="fullscreen; picture-in-picture"
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          ) : b2Url ? (
-            <WordVideoPlayer
-              variant="video"
-              eager={false}
-              src={b2Url}
-              lowResSrc={media.b2Url720 ?? undefined}
-              defaultQuality={media.preferredQuality}
-              poster={b2Poster ?? undefined}
-              title={format(pages.video.iframeTitle, { word: copy.word })}
-              playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
-            />
-          ) : (
-            <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
-          )}
-        </div>
-        {hasPlayableVideo && (
-          <p className="mt-3 text-sm text-muted-foreground">
-            {locale === 'en'
-              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
-              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
-          </p>
-        )}
       </section>
 
       <section aria-labelledby="transcript-title" className="mt-12">

@@ -1,6 +1,7 @@
 import { LOCALES, localePath, type Locale } from '@/lib/i18n/config'
 import {
   getPublishedVideos,
+  isPilotWatchWord,
   resolveCmsVideoMedia,
   resolveWordVideoMedia,
   resolveWordVideoTitle,
@@ -69,14 +70,12 @@ export async function GET() {
   const videos = await getPublishedVideos()
   const seenContentUrlsByLocale = new Set<string>()
 
-  // Word pages take priority as the canonical watch page for each mp4:
-  // all three locales are preserved, and each (locale, contentUrl) pair is
-  // registered so duplicate CMS entries sharing the same mp4 are skipped.
-  // B2 entries use content_loc only (the mp4). player_loc must not equal
-  // the page <loc> — Google flagged all 1,419 entries for that
-  // (GSC 2026-12-13). Publication date & duration come from real B2 batch
-  // records and probed MP4 headers.
+  // Pilot watch-page rollout (2026-12-18): list only the 27 pilot watch pages
+  // (9 PILOT_WATCH_WORDS x 3 locales) instead of all word pages at once.
+  // Word watch pages claim each (locale, contentUrl) pair first so list, letter,
+  // game, and duplicate CMS pages are excluded from video-sitemap.xml.
   const wordEntries = WORD_VIDEO_ENTRIES.flatMap((entry) => {
+    if (!isPilotWatchWord(entry.word)) return []
     const media = resolveWordVideoMedia(entry)
     if ((!media.hasB2 && !media.hasYt) || !media.thumbnailUrl) return []
     return LOCALES.flatMap((locale) => {
@@ -101,9 +100,11 @@ export async function GET() {
     })
   })
 
-  // Keep independent CMS videos whose contentUrl does not collide with any word page mp4.
-  const cmsEntries = videos.flatMap((video) =>
-    LOCALES.flatMap((locale) => {
+  // Only include independent CMS watch pages in the pilot set whose contentUrl
+  // does not collide with any word watch page mp4.
+  const cmsEntries = videos.flatMap((video) => {
+    if (!isPilotWatchWord(video.data.word)) return []
+    return LOCALES.flatMap((locale) => {
       const media = resolveCmsVideoMedia(video, locale)
       if ((!media.contentUrl && !media.playerEmbedUrl) || !media.thumbnailUrl) return []
       if (media.contentUrl) {
@@ -122,8 +123,8 @@ export async function GET() {
         publicationDate: media.uploadDate,
       })
       return node ? [node] : []
-    }),
-  )
+    })
+  })
 
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
