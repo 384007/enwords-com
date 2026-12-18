@@ -305,3 +305,95 @@
    # 4. 如需开放评论区，在确认 D1 与上述 Secrets 就绪后，带 NEXT_PUBLIC_ENABLE_COMMENTS=true 重新构建并部署
    NEXT_PUBLIC_ENABLE_COMMENTS=true pnpm run deploy
    ```
+
+
+---
+
+## 六、第四轮并发原子化、Nonce 持久化与播放器真实 E2E 加固（2026-12-18）
+
+- **状态**：已完成全部 4 项修复、并发/E2E 自测脚本入库与校验，本轮仅本地 commit（**未部署、未 push、未建远端 D1、未设线上 Secrets**）
+- **基线**：`9d09af0`；本轮最终 commit hash 见本次交付摘要与 `git log -1`
+
+### 1. 本轮修复明细
+
+#### 1) P1 评论限流与去重原子化（消灭 D1/KV 先读后写 TOCTOU）
+- **文件**：[lib/server/storage.ts](../../lib/server/storage.ts)、[app/api/comments/route.ts](../../app/api/comments/route.ts)、[migrations/0003_atomic_guards.sql](../../migrations/0003_atomic_guards.sql)
+- **改动**：
+  - 将原 `checkAndRecordCommentPostLimits` + `addWordComment` 合并为单次原子调用 `createWordCommentWithGuards()`，消除检查与写入之间的竞态窗口。
+  - **D1 单事务原子执行（`db.batch` + `INSERT ... SELECT ... WHERE ... RETURNING` + 部分唯一索引）**：
+    - 在 [migrations/0003_atomic_guards.sql](../../migrations/0003_atomic_guards.sql) 新增 `word_comments.normalized_body` 列、作者活跃评论部分唯一索引 `idx_word_comments_author_dedup (author_key, normalized_body) WHERE normalized_body IS NOT NULL AND COALESCE(status, 'approved') != 'rejected'`，以及 `idx_word_comments_word_dedup (word, created_at DESC, normalized_body)`。
+    - `createWordCommentWithGuards` 在单次 `db.batch` 事务中执行 3 条语句：
+      1. `INSERT INTO word_comments ... SELECT ... WHERE ... RETURNING id`：在同一条 SQL 写锁内原子校验钱包 30s 冷却、IP 10 分钟 5 条上限、单钱包单词上限 3 条、单钱包全站上限 30 条、作者活跃重复及同词 24 小时重复；
+      2. `INSERT INTO comment_rate_limits ... SELECT ... WHERE EXISTS (SELECT 1 FROM word_comments WHERE id = ?) ON CONFLICT(bucket_key) DO UPDATE ...`（钱包计数）；
+      3. `INSERT INTO comment_rate_limits ... SELECT ... WHERE EXISTS (SELECT 1 FROM word_comments WHERE id = ?) ON CONFLICT(bucket_key) DO UPDATE ...`（IP 窗口自动重置或原子累加）。
+    - 仅当评论真正写入成功时才更新限流计数；若 `WHERE` 未命中或触发唯一约束，通过只读批量诊断精确返回 `429`（含 `Retry-After`）或 `409 DUPLICATE_COMMENT`。
+  - 同步原子化 `toggleCommentLike`（乐观 CAS `WHERE liked_by_json = ? RETURNING id`）、`deleteWordComment`（`DELETE ... WHERE ... RETURNING id`）、`moderateWordComment`（`UPDATE ... WHERE ... RETURNING id`）及 `adminDeleteWordComment`（`DELETE ... WHERE ... RETURNING id`）。
+  - **生产禁用 KV 写入并 Fail Closed**：KV `get`/`put` 无法保证并发原子性，移除生产 KV 写回退路径；当无 D1 `DB` 绑定（即使存在 `KV` / `ENWORDS_KV` 绑定）且非本地开发文件系统模式时，`isCommunityStorageAvailable()` 返回 `false` 且所有写操作抛出 `StorageUnavailableError`（接口返回 `503`）。仅保留非生产本地 Node `.data/community.json` 开发回退并加进程内锁 `withDevStoreLock` 串行化。
+
+#### 2) P1 生产 Nonce 持久化与单次消费原子化（禁止内存回退）
+- **文件**：[lib/server/storage.ts](../../lib/server/storage.ts)、[app/api/auth/nonce/route.ts](../../app/api/auth/nonce/route.ts)、[app/api/auth/verify/route.ts](../../app/api/auth/verify/route.ts)、[migrations/0003_atomic_guards.sql](../../migrations/0003_atomic_guards.sql)
+- **改动**：
+  - 移除 `consumeAuthNonce` 中的内存 `Map`（`__enwordsUsedNonces`）回退及 KV `GET → PUT` 路径；新增 `isAuthStorageAvailable()` 与 `issueAuthNonce()`。
+  - 在 [migrations/0003_atomic_guards.sql](../../migrations/0003_atomic_guards.sql) 新增 `auth_nonce_challenges (nonce TEXT PRIMARY KEY, expires_at INTEGER NOT NULL, issued_at TEXT NOT NULL)`。
+  - `POST /api/auth/nonce`：校验 `hasAuthSecret()` 与 `isAuthStorageAvailable()`，无 D1 绑定时在生产直接返回 `503`；有 D1 时将挑战写入 `auth_nonce_challenges` 并清理过期挑战。
+  - `POST /api/auth/verify`：无 D1 绑定时返回 `503`；`consumeAuthNonce` 在 D1 上使用原子 `DELETE FROM auth_nonce_challenges WHERE nonce = ? AND expires_at >= ? RETURNING nonce` 消费挑战（只允许已签发且未过期且未消费的 nonce 成功 1 次）；`upsertWalletProfile` 若抛出 `StorageUnavailableError` 同样返回 `503`（不再静默吞错签发会话）。
+  - 修复 `getCloudflareBindings()` 在 Node 生产模式（`next start`）下未注入 Worker `__cloudflare-context__` 时触发 `@opennextjs/cloudflare` 回退拉起本地 Wrangler dev D1 代理的隐患（`NODE_ENV === 'production' && !hasActiveCfContext` 时返回 `null`，确保生产 `next start` 无 D1 严格 fail-closed `503`）。
+
+#### 3) P2 播放器真实浏览器 E2E 自动化脚本入库
+- **文件**：[scripts/player-e2e.mjs](../../scripts/player-e2e.mjs)
+- **改动**：
+  - 新增可重复执行的 Playwright 无头浏览器脚本 `scripts/player-e2e.mjs`（支持 `--base-url=...` 或自动启停 `next start` 生产构建产物；在存在代理环境变量时自动通过 Range 能力桥接真实远程 `videos.enwords.com` MP4/poster 资产）。
+  - 覆盖 `/en/words/apple` 与 `/en/videos/a-apple`（`1440×780` 几何检查 + `390×664` 完整交互断言）：
+    - `idle`：`controls=false`、`paused=true`、`ended=false`、`preload="metadata"`、`data-quality="720p"`、单颗播放键；
+    - **播放**：点击播放键后 `controls=true`、`paused=false`、`currentTime` 前进且解码 `720×1280`；
+    - **暂停续播**：暂停后等待 `500ms` 断言 `paused=true`、`controls=true`、时间冻结；恢复播放后断言 `paused=false` 且从原暂停位置继续推进（未归零）；
+    - **720p/1080p 清晰度核查**：显式核查全部 `765` 条 `WORD_VIDEO_ENTRIES`，当前 `b2File === b2File720`（仅 720p 单流，无独立 1080p B2 文件）；`WordVideoPlayer` 组件已内置 `hasDualQuality`（`lowResSrc && lowResSrc !== src`）切换 UI 与续播逻辑，单流页面按设计不渲染冗余切换按钮（页内切换按钮数断言为 `0`，`<video data-quality="720p">`），脚本与本报告均已如实说明；
+    - **自然播完 + 重播**：拖至片尾自然触发 `ended` 后断言 `controls=false`、单颗重播键出现；点击重播后断言重新从 `0s` 附近起播、`controls=true`、`ended=false`。
+
+#### 4) P1 并发与 Fail-Closed 自测脚本入库
+- **文件**：[scripts/security-atomic-selftest.mjs](../../scripts/security-atomic-selftest.mjs)
+- **改动**：新增可重复执行的自测脚本，覆盖无 D1 生产 `503`、KV-only 拒绝、`next dev` + Wrangler 本地 D1 真实 HTTP 并发重放与限流去重并发验证（测试结束自动清理测试数据）。
+
+---
+
+### 2. 第四轮验证证据（全部在最后一次代码改动后执行）
+
+1. **TypeScript 与生产构建**：
+   - `pnpm exec tsc --noEmit`：退出码 `0`。
+   - `pnpm run build`：退出码 `0`，`5653/5653` 静态页面生成成功，**0** 错误。
+2. **Wrangler 本地 D1 Migration**：
+   - `yes | ./node_modules/.bin/wrangler d1 migrations apply enwords-community --local`：成功应用 `0003_atomic_guards.sql`（7 条 SQL 语句执行成功）。
+   - `./node_modules/.bin/wrangler d1 migrations list enwords-community --local`：`No migrations to apply`。
+3. **P1 安全与并发原子化自测（`node scripts/security-atomic-selftest.mjs`）**：
+   - **1A（生产 `next start` 无密钥无 D1）**：`POST /api/auth/nonce` → `503`、`POST /api/auth/verify` → `503`、`GET /api/comments?word=apple` → `200 {"comments":[],"disabled":true}`、`POST/PATCH/DELETE /api/comments` → `503`、`GET/PATCH/DELETE /api/admin/comments` → `503`。
+   - **1B（生产 `next start` 设 `AUTH_SECRET`/`ADMIN_SECRET` 但无 D1）**：`POST /api/auth/nonce` → `503`、`POST /api/auth/verify` → `503`、`GET /api/admin/comments` → `503`（零内存回退）。
+   - **2（仅绑定 KV 无 D1）**：`isAuthStorageAvailable()` 与 `isCommunityStorageAvailable()` 均为 `false`，`issueAuthNonce` / `consumeAuthNonce` / `createWordCommentWithGuards` 均抛出 `StorageUnavailableError`。
+   - **3A（顺序 Nonce 重放，`next dev` + Wrangler 本地 D1）**：第 1 次 `POST /api/auth/verify` → **`200`**，同 nonce 第 2 次重放 → **`401`**。
+   - **3B（并发同 Nonce，8 并发 `POST /api/auth/verify`）**：**恰好 `1` 个 `200`**、**`7` 个 `401`**。
+   - **3C（并发钱包冷却，同钱包 6 并发 `POST /api/comments`）**：**恰好 `1` 个 `201`**、**`5` 个 `429 WALLET_COOLDOWN`**。
+   - **3D（并发 IP 限频，同 IP 下 10 个不同钱包 10 并发 `POST /api/comments`）**：**恰好 `5` 个 `201`**、**`5` 个 `429 IP_RATE_LIMIT`**。
+   - **3E（并发重复拦截，6 个钱包跨 2 个 IP 并发发送空白/大小写变体相同内容）**：**恰好 `1` 个 `201`**、**`5` 个 `409 DUPLICATE_COMMENT`**。
+   - **3F（并发单钱包单词上限 3 条，5 并发 D1 `createWordCommentWithGuards`）**：**恰好 `3` 个成功**、**`2` 个 `WALLET_WORD_LIMIT`**。
+4. **P2 播放器真实浏览器 E2E（`node scripts/player-e2e.mjs`）**：
+   - `/en/words/apple`：`quality=720p (toggleButtons=0) | play=0.36s | pause=0.36s -> resume=0.73s | duration=10.03s | replay=0.16s` → **PASS**。
+   - `/en/videos/a-apple`：`quality=720p (toggleButtons=0) | play=0.36s | pause=0.37s -> resume=0.72s | duration=10.03s | replay=0.16s` → **PASS**。
+   - 720p/1080p 说明：`765/765` 词条均为单一 720p 流（`b2File === b2File720`），故页面不渲染假切换按钮。
+5. **SEO 校验子集**：
+   - `node scripts/index-health.mjs --quiet`：sitemap `5633`（重复 `0`），`11/11` 模板 `365/365` PASS，护栏 `8/8` PASS，问题 `0`。
+   - `node scripts/tw-conversion-test.mjs`：`95 passed, 0 failed`。
+   - `node scripts/copy-lint.mjs`：`Total hits: 0`。
+   - `node scripts/jsonld-check.mjs --quiet`：`PASS`（`11/11` 模板与 HTML 抽样）。
+   - `node scripts/frozen-core-check.mjs --quiet` 与 `--from-html --quiet`：`26/26` 冻结核心页 `Diffs: 0 | Scope mismatch: 0`。
+   - `node scripts/static-cache-check.mjs --quiet`：`PASS`（`5653` `.cache` 文件，BuildID `I4bMi4YP-rwKmKNMeKH76`）。
+
+---
+
+### 3. 远端 D1 / Secrets 未就绪说明（如实保持，未自行创建或设置）
+
+- **本轮未部署、未 push、未自行创建远端 D1、未设置任何线上 Secrets**。
+- 远端 Cloudflare D1（`enwords-community`）仍未创建，[wrangler.jsonc](../../wrangler.jsonc) 仍未填入 `database_id`；线上 `AUTH_SECRET` 与 `ADMIN_SECRET` 仍未配置。
+- 上线前需按顺序执行：
+  1. `./node_modules/.bin/wrangler d1 create enwords-community` 并回填 `wrangler.jsonc` `database_id`；
+  2. `./node_modules/.bin/wrangler d1 migrations apply enwords-community --remote`（含 `0001`、`0002` 及本轮新增 `0003_atomic_guards.sql`）；
+  3. `./node_modules/.bin/wrangler secret put AUTH_SECRET` 与 `ADMIN_SECRET`；
+  4. 确认就绪后再按需开启 `NEXT_PUBLIC_ENABLE_COMMENTS=true` 部署。

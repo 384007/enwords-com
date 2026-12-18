@@ -7,8 +7,13 @@ import {
   hasAuthSecret,
   readNonceCookie,
 } from '@/lib/server/auth-session'
-import { consumeAuthNonce, StorageUnavailableError, upsertWalletProfile } from '@/lib/server/storage'
-import { resolveChainBadge, SUPPORTED_LOGIN_CHAINS, walletProfileKey, type ChainFamily } from '@/lib/web3/chains'
+import {
+  consumeAuthNonce,
+  isAuthStorageAvailable,
+  StorageUnavailableError,
+  upsertWalletProfile,
+} from '@/lib/server/storage'
+import { resolveChainBadge, SUPPORTED_LOGIN_CHAINS, type ChainFamily } from '@/lib/web3/chains'
 import { makeSessionPayload, validateSignInMessageClaims, verifyWalletLoginSignature } from '@/lib/web3/verify'
 
 export const dynamic = 'force-dynamic'
@@ -25,7 +30,7 @@ const VerifySchema = z.object({
 })
 
 export async function POST(request: Request) {
-  if (!(await hasAuthSecret())) {
+  if (!(await hasAuthSecret()) || !(await isAuthStorageAvailable())) {
     return NextResponse.json({ error: 'Authentication service is not configured' }, { status: 503 })
   }
 
@@ -61,7 +66,15 @@ export async function POST(request: Request) {
   }
 
   // Consume nonce before signature check so every login challenge is strictly single-use.
-  const nonceConsumed = await consumeAuthNonce(nonceCookie.nonce, nonceCookie.exp)
+  let nonceConsumed = false
+  try {
+    nonceConsumed = await consumeAuthNonce(nonceCookie.nonce)
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Authentication service is not configured' }, { status: 503 })
+    }
+    throw err
+  }
   if (!nonceConsumed) {
     const res = NextResponse.json({ error: 'Login challenge already used. Please try again.' }, { status: 401 })
     clearNonceCookie(res)
@@ -83,15 +96,7 @@ export async function POST(request: Request) {
   }
 
   const resolvedChain = resolveChainBadge(chainFamily as ChainFamily, chainId, chainName)
-  let profile = {
-    key: walletProfileKey(chainFamily as ChainFamily, address),
-    address: address.trim(),
-    chainFamily: chainFamily as ChainFamily,
-    chainId,
-    chainName: resolvedChain.fullName,
-    walletName,
-    displayName: null as string | null,
-  }
+  let profile
   try {
     profile = await upsertWalletProfile({
       address,
@@ -101,7 +106,10 @@ export async function POST(request: Request) {
       walletName,
     })
   } catch (err) {
-    if (!(err instanceof StorageUnavailableError)) throw err
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Authentication service is not configured' }, { status: 503 })
+    }
+    throw err
   }
 
   const sessionPayload = makeSessionPayload({

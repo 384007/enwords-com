@@ -4,8 +4,7 @@ import { findWordVideo } from '@/lib/content/word-videos'
 import { isCommentsEnabled } from '@/lib/features'
 import { getAuthenticatedWallet } from '@/lib/server/auth-session'
 import {
-  addWordComment,
-  checkAndRecordCommentPostLimits,
+  createWordCommentWithGuards,
   deleteWordComment,
   isCommunityStorageAvailable,
   listWordComments,
@@ -132,37 +131,11 @@ export async function POST(request: Request) {
   }
 
   const ipBucketKey = await resolveIpBucketKey(request)
-  try {
-    const guard = await checkAndRecordCommentPostLimits({
-      word,
-      authorKey: session.profileKey,
-      body: cleanBody,
-      ipBucketKey,
-    })
-    if (!guard.ok) {
-      return NextResponse.json(
-        { error: guard.error, code: guard.code },
-        {
-          status: guard.status,
-          headers: {
-            'Cache-Control': 'no-store',
-            ...(guard.retryAfterSeconds ? { 'Retry-After': String(guard.retryAfterSeconds) } : {}),
-          },
-        },
-      )
-    }
-  } catch (err) {
-    if (err instanceof StorageUnavailableError) {
-      return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
-    }
-    throw err
-  }
-
   const hasExternalLink = containsUnapprovedExternalLink(cleanBody)
 
-  let comment
+  let result
   try {
-    comment = await addWordComment({
+    result = await createWordCommentWithGuards({
       word,
       authorKey: session.profileKey,
       authorAddress: session.address,
@@ -172,6 +145,7 @@ export async function POST(request: Request) {
       body: cleanBody,
       locale: parsed.data.locale ?? 'en',
       status: hasExternalLink ? 'pending' : 'approved',
+      ipBucketKey,
     })
   } catch (err) {
     if (err instanceof StorageUnavailableError) {
@@ -179,6 +153,21 @@ export async function POST(request: Request) {
     }
     throw err
   }
+
+  if (!result.ok) {
+    return NextResponse.json(
+      { error: result.error, code: result.code },
+      {
+        status: result.status,
+        headers: {
+          'Cache-Control': 'no-store',
+          ...(result.retryAfterSeconds ? { 'Retry-After': String(result.retryAfterSeconds) } : {}),
+        },
+      },
+    )
+  }
+
+  const comment = result.comment
 
   if (hasExternalLink) {
     return NextResponse.json(
