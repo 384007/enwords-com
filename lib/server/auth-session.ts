@@ -84,6 +84,10 @@ export class AuthSecretMissingError extends Error {
   }
 }
 
+export async function hasAuthSecret(): Promise<boolean> {
+  return (await resolveAuthSecret()) !== null
+}
+
 export async function signTokenPayload<T extends object>(data: T): Promise<string> {
   const secret = await resolveAuthSecret()
   if (!secret) throw new AuthSecretMissingError()

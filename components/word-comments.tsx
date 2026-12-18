@@ -1,8 +1,9 @@
 'use client'
 
 import { Check, Edit3, Loader2, LogIn, MessageSquareText, Send, ThumbsUp, Trash2 } from 'lucide-react'
-import { Fragment, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useAuth } from '@/components/auth/auth-context'
+import { isCommentsEnabled } from '@/lib/features'
 import type { Locale } from '@/lib/i18n/config'
 import { toTraditionalDeep } from '@/lib/i18n/traditional'
 import type { PublicWordComment } from '@/lib/server/storage'
@@ -210,11 +211,15 @@ function renderCommentBody(body: string): ReactNode {
 }
 
 export function WordComments({ word, displayWord, locale }: WordCommentsProps) {
+  const commentsEnabled = isCommentsEnabled()
   const { user, openLoginModal, updateDisplayName } = useAuth()
   const copy = getCommentsCopy(locale)
 
+  const sectionRef = useRef<HTMLElement>(null)
+  const [hasEnteredView, setHasEnteredView] = useState(false)
+  const [commentsDisabled, setCommentsDisabled] = useState(!commentsEnabled)
   const [comments, setComments] = useState<PublicWordComment[]>([])
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(commentsEnabled)
   const [sortBy, setSortBy] = useState<'newest' | 'top'>('newest')
   const [body, setBody] = useState('')
   const [submitting, setSubmitting] = useState(false)
@@ -226,11 +231,42 @@ export function WordComments({ word, displayWord, locale }: WordCommentsProps) {
   const [draftName, setDraftName] = useState('')
   const [savingName, setSavingName] = useState(false)
 
+  useEffect(() => {
+    if (!commentsEnabled || hasEnteredView) return
+    const el = sectionRef.current
+    if (!el) return
+    if (typeof IntersectionObserver === 'undefined') {
+      setHasEnteredView(true)
+      return
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setHasEnteredView(true)
+          observer.disconnect()
+        }
+      },
+      { rootMargin: '200px 0px', threshold: 0.01 },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [commentsEnabled, hasEnteredView])
+
   const loadComments = useCallback(async () => {
+    if (!commentsEnabled) return
     try {
       const res = await fetch(`/api/comments?word=${encodeURIComponent(word)}`, { cache: 'no-store' })
+      if (res.status === 503) {
+        setCommentsDisabled(true)
+        return
+      }
       if (res.ok) {
-        const data = (await res.json()) as { comments: PublicWordComment[] }
+        const data = (await res.json()) as { comments?: PublicWordComment[]; disabled?: boolean }
+        if (data.disabled) {
+          setCommentsDisabled(true)
+          setComments([])
+          return
+        }
         setComments(data.comments ?? [])
       }
     } catch {
@@ -238,11 +274,12 @@ export function WordComments({ word, displayWord, locale }: WordCommentsProps) {
     } finally {
       setLoading(false)
     }
-  }, [word])
+  }, [commentsEnabled, word])
 
   useEffect(() => {
+    if (!commentsEnabled || !hasEnteredView) return
     void loadComments()
-  }, [loadComments, user?.profileKey])
+  }, [commentsEnabled, hasEnteredView, loadComments, user?.profileKey])
 
   // Immediately reflect display-name edits from header or inline editor across visible comments
   const displayComments = useMemo(() => {
@@ -362,8 +399,12 @@ export function WordComments({ word, displayWord, locale }: WordCommentsProps) {
 
   const charsRemaining = Math.max(0, 500 - body.length)
 
+  if (!commentsEnabled || commentsDisabled) {
+    return null
+  }
+
   return (
-    <section aria-labelledby="word-comments-title" className="mt-14">
+    <section ref={sectionRef} aria-labelledby="word-comments-title" className="mt-14">
       <div className="ew-glass-card p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-border/70 pb-5">
           <div>

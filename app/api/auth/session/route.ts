@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { clearSessionCookies, getAuthenticatedWallet } from '@/lib/server/auth-session'
-import { getWalletProfile } from '@/lib/server/storage'
+import { getWalletProfile, StorageUnavailableError } from '@/lib/server/storage'
 
 export const dynamic = 'force-dynamic'
 
@@ -10,7 +10,12 @@ export async function GET() {
     return NextResponse.json({ user: null }, { status: 200, headers: { 'Cache-Control': 'no-store' } })
   }
 
-  const profile = await getWalletProfile(session.profileKey)
+  let profile = null
+  try {
+    profile = await getWalletProfile(session.profileKey)
+  } catch (err) {
+    if (!(err instanceof StorageUnavailableError)) throw err
+  }
   return NextResponse.json(
     {
       user: {

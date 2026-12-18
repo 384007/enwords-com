@@ -108,6 +108,30 @@
   --brand-shadow-block: 0 10px 24px -6px rgb(16 0 34 / 0.55);
   --brand-shadow-glow-primary: 0 12px 28px -6px rgb(138 0 246 / 0.38);
   --brand-shadow-glow-accent: 0 10px 24px -6px rgb(248 193 83 / 0.28);
+
+  /* Portrait watch-page chrome reserve (measured max + 8px) */
+  --watch-chrome: 151px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --watch-chrome: 247px;
+  }
+}
+
+@media (max-width: 639px) {
+  body:has([data-watch-page]) .ew-site-header {
+    position: static;
+  }
+
+  body:has([data-watch-page]) .ew-site-header-top {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  body:has([data-watch-page]) .ew-site-header-nav {
+    display: none;
+  }
 }
 
 /* Locale-aware CJK font stacks (zero external font download, zero CLS) */

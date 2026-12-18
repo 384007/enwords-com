@@ -467,12 +467,18 @@ export type SessionTokenPayload = {
   exp: number
 }
 
+export const SIGN_IN_DOMAIN = 'enwords.com'
+export const SIGN_IN_URI = 'https://enwords.com'
+export const SIGN_IN_MAX_AGE_MS = 10 * 60 * 1000
+
 export function buildSignInMessage(params: {
   address: string
   chainName: string
   chainId: string
   nonce: string
   issuedAt: string
+  domain?: string
+  uri?: string
 }): string {
   return [
     'Welcome to EnWords!',
@@ -480,11 +486,79 @@ export function buildSignInMessage(params: {
     'Sign this message to verify wallet ownership and join word discussions.',
     'This signature is free and does not send any blockchain transaction.',
     '',
+    `Domain: ${params.domain ?? SIGN_IN_DOMAIN}`,
+    `URI: ${params.uri ?? SIGN_IN_URI}`,
     `Address: ${params.address}`,
     `Network: ${params.chainName} (${params.chainId})`,
     `Nonce: ${params.nonce}`,
     `Issued At: ${params.issuedAt}`,
   ].join('\n')
+}
+
+export function validateSignInMessageClaims(input: {
+  message: string
+  expectedAddress: string
+  expectedNonce: string
+  nowMs?: number
+}): { ok: boolean; reason?: string } {
+  const fields = new Map<string, string>()
+  const trackedKeys = new Set(['Domain', 'URI', 'Address', 'Nonce', 'Issued At'])
+
+  for (const rawLine of input.message.split(/\r?\n/)) {
+    const colonIdx = rawLine.indexOf(':')
+    if (colonIdx <= 0) continue
+    const key = rawLine.slice(0, colonIdx).trim()
+    if (!trackedKeys.has(key)) continue
+    if (fields.has(key)) {
+      return { ok: false, reason: `Duplicate ${key} field in sign-in message` }
+    }
+    fields.set(key, rawLine.slice(colonIdx + 1).trim())
+  }
+
+  const domain = fields.get('Domain')
+  if (domain !== SIGN_IN_DOMAIN) {
+    return { ok: false, reason: 'Invalid sign-in domain' }
+  }
+
+  const rawUri = fields.get('URI')
+  if (!rawUri) {
+    return { ok: false, reason: 'Missing sign-in URI' }
+  }
+  try {
+    const parsedUri = new URL(rawUri)
+    const host = parsedUri.hostname.toLowerCase()
+    if (parsedUri.protocol !== 'https:' || (host !== SIGN_IN_DOMAIN && !host.endsWith(`.${SIGN_IN_DOMAIN}`))) {
+      return { ok: false, reason: 'Invalid sign-in URI' }
+    }
+  } catch {
+    return { ok: false, reason: 'Malformed sign-in URI' }
+  }
+
+  const msgAddress = fields.get('Address')
+  const expectedAddr = input.expectedAddress.trim()
+  const addrMatches = expectedAddr.startsWith('0x')
+    ? msgAddress?.toLowerCase() === expectedAddr.toLowerCase()
+    : msgAddress === expectedAddr
+  if (!msgAddress || !addrMatches) {
+    return { ok: false, reason: 'Sign-in address mismatch' }
+  }
+
+  const nonce = fields.get('Nonce')
+  if (!nonce || nonce !== input.expectedNonce) {
+    return { ok: false, reason: 'Sign-in nonce mismatch' }
+  }
+
+  const issuedAt = fields.get('Issued At')
+  const issuedAtMs = issuedAt ? Date.parse(issuedAt) : Number.NaN
+  const now = input.nowMs ?? Date.now()
+  if (!Number.isFinite(issuedAtMs)) {
+    return { ok: false, reason: 'Missing or invalid Issued At timestamp' }
+  }
+  if (issuedAtMs > now + 60_000 || now - issuedAtMs > SIGN_IN_MAX_AGE_MS) {
+    return { ok: false, reason: 'Sign-in message expired (Issued At outside 10-minute window)' }
+  }
+
+  return { ok: true }
 }
 
 export function makeSessionPayload(input: {

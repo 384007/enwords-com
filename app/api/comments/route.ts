@@ -1,8 +1,16 @@
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
 import { findWordVideo } from '@/lib/content/word-videos'
+import { isCommentsEnabled } from '@/lib/features'
 import { getAuthenticatedWallet } from '@/lib/server/auth-session'
-import { addWordComment, deleteWordComment, listWordComments, toggleCommentLike } from '@/lib/server/storage'
+import {
+  addWordComment,
+  deleteWordComment,
+  isCommunityStorageAvailable,
+  listWordComments,
+  StorageUnavailableError,
+  toggleCommentLike,
+} from '@/lib/server/storage'
 
 export const dynamic = 'force-dynamic'
 
@@ -20,9 +28,25 @@ export async function GET(request: Request) {
   if (!word) {
     return NextResponse.json({ error: 'Unknown word' }, { status: 400 })
   }
-  const session = await getAuthenticatedWallet()
-  const comments = await listWordComments(word, session?.profileKey ?? null)
-  return NextResponse.json({ comments }, { status: 200, headers: { 'Cache-Control': 'no-store' } })
+  if (!isCommentsEnabled() || !(await isCommunityStorageAvailable())) {
+    return NextResponse.json(
+      { comments: [], disabled: true },
+      { status: 200, headers: { 'Cache-Control': 'no-store' } },
+    )
+  }
+  try {
+    const session = await getAuthenticatedWallet()
+    const comments = await listWordComments(word, session?.profileKey ?? null)
+    return NextResponse.json({ comments, disabled: false }, { status: 200, headers: { 'Cache-Control': 'no-store' } })
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json(
+        { comments: [], disabled: true },
+        { status: 200, headers: { 'Cache-Control': 'no-store' } },
+      )
+    }
+    throw err
+  }
 }
 
 const PostCommentSchema = z.object({
@@ -62,6 +86,13 @@ function containsUnapprovedExternalLink(text: string): boolean {
 }
 
 export async function POST(request: Request) {
+  if (!isCommentsEnabled()) {
+    return NextResponse.json({ error: 'Comments are currently disabled' }, { status: 503 })
+  }
+  if (!(await isCommunityStorageAvailable())) {
+    return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+  }
+
   const session = await getAuthenticatedWallet()
   if (!session) {
     return NextResponse.json({ error: 'Connect a Web3 wallet to post a comment' }, { status: 401 })
@@ -91,17 +122,25 @@ export async function POST(request: Request) {
 
   const hasExternalLink = containsUnapprovedExternalLink(cleanBody)
 
-  const comment = await addWordComment({
-    word,
-    authorKey: session.profileKey,
-    authorAddress: session.address,
-    authorChainFamily: session.chainFamily,
-    authorChainId: session.chainId,
-    authorChainName: session.chainName,
-    body: cleanBody,
-    locale: parsed.data.locale ?? 'en',
-    status: hasExternalLink ? 'pending' : 'approved',
-  })
+  let comment
+  try {
+    comment = await addWordComment({
+      word,
+      authorKey: session.profileKey,
+      authorAddress: session.address,
+      authorChainFamily: session.chainFamily,
+      authorChainId: session.chainId,
+      authorChainName: session.chainName,
+      body: cleanBody,
+      locale: parsed.data.locale ?? 'en',
+      status: hasExternalLink ? 'pending' : 'approved',
+    })
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+    }
+    throw err
+  }
 
   if (hasExternalLink) {
     return NextResponse.json(
@@ -122,6 +161,13 @@ const LikeSchema = z.object({
 })
 
 export async function PATCH(request: Request) {
+  if (!isCommentsEnabled()) {
+    return NextResponse.json({ error: 'Comments are currently disabled' }, { status: 503 })
+  }
+  if (!(await isCommunityStorageAvailable())) {
+    return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+  }
+
   const session = await getAuthenticatedWallet()
   if (!session) {
     return NextResponse.json({ error: 'Connect a Web3 wallet to like comments' }, { status: 401 })
@@ -144,11 +190,19 @@ export async function PATCH(request: Request) {
     return NextResponse.json({ error: 'Unknown word' }, { status: 400 })
   }
 
-  const result = await toggleCommentLike({
-    word,
-    commentId: parsed.data.commentId,
-    viewerKey: session.profileKey,
-  })
+  let result
+  try {
+    result = await toggleCommentLike({
+      word,
+      commentId: parsed.data.commentId,
+      viewerKey: session.profileKey,
+    })
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+    }
+    throw err
+  }
   if (!result.ok) {
     return NextResponse.json({ error: 'Comment not found' }, { status: 404 })
   }
@@ -156,6 +210,13 @@ export async function PATCH(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  if (!isCommentsEnabled()) {
+    return NextResponse.json({ error: 'Comments are currently disabled' }, { status: 503 })
+  }
+  if (!(await isCommunityStorageAvailable())) {
+    return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+  }
+
   const session = await getAuthenticatedWallet()
   if (!session) {
     return NextResponse.json({ error: 'Wallet login required' }, { status: 401 })
@@ -168,11 +229,19 @@ export async function DELETE(request: Request) {
     return NextResponse.json({ error: 'Invalid parameters' }, { status: 400 })
   }
 
-  const deleted = await deleteWordComment({
-    word,
-    commentId,
-    authorKey: session.profileKey,
-  })
+  let deleted: boolean
+  try {
+    deleted = await deleteWordComment({
+      word,
+      commentId,
+      authorKey: session.profileKey,
+    })
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+    }
+    throw err
+  }
   if (!deleted) {
     return NextResponse.json({ error: 'Comment not found or forbidden' }, { status: 404 })
   }

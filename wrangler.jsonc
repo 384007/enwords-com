@@ -17,6 +17,13 @@
       "service": "enwords-com"
     }
   ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "enwords-community",
+      "migrations_dir": "migrations"
+    }
+  ],
   "observability": {
     "enabled": true
   },

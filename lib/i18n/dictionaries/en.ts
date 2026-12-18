@@ -168,7 +168,7 @@ export const en: Dictionary = {
   home: {
     hero: {
       chip: 'Ages 2–6 · Free · No ads · No sign-up',
-      titleStart: 'EnWords: Free ',
+      titleStart: 'EnWords — Free ',
       titleHighlight: 'English for kids',
       titleEnd: ': ABC videos to start with the very first letter',
       lead: 'Free English for kids aged 2 to 6 with no ads and no sign-up: each short ABC video teaches one letter, one word and one tiny story, easy for parents and children to repeat at home.',

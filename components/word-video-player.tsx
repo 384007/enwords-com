@@ -38,7 +38,7 @@ function parseSeekParam(): number | null {
 
 /**
  * 9:16 portrait video player sized to fit the first viewport cleanly,
- * with SSR <video src/poster/width/height/playsInline>, preload="none",
+ * with SSR <video src/poster/width/height/playsInline>, preload="metadata" when eager,
  * single-button state machine (idle -> play -> native controls -> replay),
  * off-screen & hidden-tab auto-pause, and 720p-first quality fallback.
  */
@@ -52,6 +52,7 @@ export function WordVideoPlayer({
   title,
   playLabel,
   replayLabel,
+  eager = true,
   qualityLabels,
 }: WordVideoPlayerProps) {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -134,8 +135,8 @@ export function WordVideoPlayer({
     if (playerState === 'ended' || video.ended) {
       video.currentTime = 0
     }
-    setPlayerState('active')
     const playPromise = video.play()
+    setPlayerState('active')
     if (playPromise !== undefined) {
       playPromise.catch(() => {
         setPlayerState(video.ended ? 'ended' : 'idle')
@@ -165,7 +166,7 @@ export function WordVideoPlayer({
 
   return (
     <div ref={containerRef} className="relative mx-auto w-full">
-      <div className="relative mx-auto aspect-[9/16] w-[min(100%,calc((100svh-230px)*9/16),420px)] overflow-hidden rounded-3xl border border-border bg-card">
+      <div className="relative mx-auto aspect-[9/16] w-[min(100%,max(220px,calc((100svh-var(--watch-chrome,247px))*9/16)),420px)] overflow-hidden rounded-3xl border border-border bg-card">
         <video
           ref={videoRef}
           src={activeSrc}
@@ -174,10 +175,10 @@ export function WordVideoPlayer({
           width={width}
           height={height}
           title={title}
-          className="block h-full w-full object-cover"
+          className="block w-full h-full object-cover"
           controls={playerState === 'active'}
           playsInline
-          preload="none"
+          preload={eager ? 'metadata' : 'none'}
           onPlay={() => setPlayerState('active')}
           onEnded={() => setPlayerState('ended')}
           onError={handleError}

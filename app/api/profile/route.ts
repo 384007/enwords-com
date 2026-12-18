@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
-import { attachSessionCookie, getAuthenticatedWallet } from '@/lib/server/auth-session'
-import { upsertWalletProfile } from '@/lib/server/storage'
+import { attachSessionCookie, AuthSecretMissingError, getAuthenticatedWallet } from '@/lib/server/auth-session'
+import { StorageUnavailableError, upsertWalletProfile } from '@/lib/server/storage'
 import { resolveChainBadge, sanitizeDisplayName } from '@/lib/web3/chains'
 import { makeSessionPayload } from '@/lib/web3/verify'
 
@@ -38,14 +38,22 @@ export async function PATCH(request: Request) {
   const cleanDisplayName =
     parsed.data.displayName !== undefined ? sanitizeDisplayName(parsed.data.displayName) || null : undefined
 
-  const profile = await upsertWalletProfile({
-    address: session.address,
-    chainFamily: session.chainFamily,
-    chainId: nextChainId,
-    chainName: nextChainName,
-    walletName: session.walletName,
-    displayName: cleanDisplayName,
-  })
+  let profile
+  try {
+    profile = await upsertWalletProfile({
+      address: session.address,
+      chainFamily: session.chainFamily,
+      chainId: nextChainId,
+      chainName: nextChainName,
+      walletName: session.walletName,
+      displayName: cleanDisplayName,
+    })
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Profile storage is not configured' }, { status: 503 })
+    }
+    throw err
+  }
 
   const res = NextResponse.json(
     {
@@ -63,16 +71,23 @@ export async function PATCH(request: Request) {
   )
 
   if (parsed.data.chainId || parsed.data.chainName) {
-    await attachSessionCookie(
-      res,
-      makeSessionPayload({
-        address: profile.address,
-        chainFamily: profile.chainFamily,
-        chainId: profile.chainId,
-        chainName: profile.chainName,
-        walletName: profile.walletName,
-      }),
-    )
+    try {
+      await attachSessionCookie(
+        res,
+        makeSessionPayload({
+          address: profile.address,
+          chainFamily: profile.chainFamily,
+          chainId: profile.chainId,
+          chainName: profile.chainName,
+          walletName: profile.walletName,
+        }),
+      )
+    } catch (err) {
+      if (err instanceof AuthSecretMissingError) {
+        return NextResponse.json({ error: 'Authentication service is not configured' }, { status: 503 })
+      }
+      throw err
+    }
   }
 
   return res

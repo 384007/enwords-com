@@ -7,6 +7,7 @@ import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
 import { WordComments } from '@/components/word-comments'
 import { WordVideoPlayer } from '@/components/word-video-player'
+import { isCommentsEnabled } from '@/lib/features'
 import { findLetterWord } from '@/lib/content/letter-words'
 import { findPlayWord } from '@/lib/content/play-words'
 import { ZH_EXAMPLE, ZH_TRANSCRIPT, zhForLocale } from '@/lib/content/zh-translations'
@@ -151,7 +152,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
     'inline-block rounded-full border border-border px-4 py-2 font-semibold transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
   return (
-    <article className="mx-auto max-w-6xl px-4 py-3 sm:px-8 sm:py-5 2xl:max-w-[76vw]">
+    <article data-watch-page="true" className="mx-auto max-w-6xl px-4 py-2 sm:px-8 sm:py-3 2xl:max-w-[76vw]">
       <JsonLd
         data={pageGraph({
           locale,
@@ -189,7 +190,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </Link>
       </nav>
 
-      <header className="mt-2 sm:mt-3">
+      <header className="mt-1.5 sm:mt-2">
         <p className="text-xs font-semibold text-accent sm:text-sm">
           {format(pages.video.wordEyebrow, { letter })}
           {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
@@ -200,7 +201,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </div>
       </header>
 
-      <section aria-labelledby="video-title" className="mt-3 sm:mt-4">
+      <section aria-labelledby="video-title" className="mt-2 sm:mt-3">
         <h2 id="video-title" className="sr-only">
           {pages.video.videoHeading}
         </h2>
@@ -219,7 +220,7 @@ export default async function VideoPage({ params }: VideoPageProps) {
             replayLabel={locale === 'en' ? `Replay ${copy.word} video` : t(`重播 ${copy.word} 视频`)}
           />
         ) : embedUrl ? (
-          <div className="mx-auto aspect-[9/16] w-[min(100%,calc((100svh-230px)*9/16),420px)] overflow-hidden rounded-3xl border border-border bg-card">
+          <div className="mx-auto aspect-[9/16] w-[min(100%,max(220px,calc((100svh-var(--watch-chrome,247px))*9/16)),420px)] overflow-hidden rounded-3xl border border-border bg-card">
             <iframe
               src={embedUrl}
               title={format(pages.video.iframeTitle, { word: copy.word })}
@@ -311,7 +312,9 @@ export default async function VideoPage({ params }: VideoPageProps) {
         ) : null}
       </section>
 
-      {wordVideo ? <WordComments word={wordVideo.word} displayWord={copy.word} locale={locale} /> : null}
+      {isCommentsEnabled() && wordVideo ? (
+        <WordComments word={wordVideo.word} displayWord={copy.word} locale={locale} />
+      ) : null}
 
       <nav aria-labelledby="video-keep-title" className="mt-12 border-t border-border pt-8">
         <h2 id="video-keep-title" className="text-xl font-bold">

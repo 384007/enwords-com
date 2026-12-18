@@ -1,9 +1,15 @@
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
-import { attachSessionCookie, AuthSecretMissingError, clearNonceCookie, readNonceCookie } from '@/lib/server/auth-session'
-import { upsertWalletProfile } from '@/lib/server/storage'
-import { resolveChainBadge, type ChainFamily } from '@/lib/web3/chains'
-import { makeSessionPayload, verifyWalletLoginSignature } from '@/lib/web3/verify'
+import {
+  attachSessionCookie,
+  AuthSecretMissingError,
+  clearNonceCookie,
+  hasAuthSecret,
+  readNonceCookie,
+} from '@/lib/server/auth-session'
+import { StorageUnavailableError, upsertWalletProfile } from '@/lib/server/storage'
+import { resolveChainBadge, walletProfileKey, type ChainFamily } from '@/lib/web3/chains'
+import { makeSessionPayload, validateSignInMessageClaims, verifyWalletLoginSignature } from '@/lib/web3/verify'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,6 +36,10 @@ const VerifySchema = z.object({
 })
 
 export async function POST(request: Request) {
+  if (!(await hasAuthSecret())) {
+    return NextResponse.json({ error: 'Authentication service is not configured' }, { status: 503 })
+  }
+
   let body: unknown
   try {
     body = await request.json()
@@ -44,8 +54,17 @@ export async function POST(request: Request) {
 
   const { address, chainFamily, chainId, chainName, walletName, message, signature, publicKey } = parsed.data
   const nonceCookie = await readNonceCookie()
-  if (!nonceCookie || !message.includes(`Nonce: ${nonceCookie.nonce}`)) {
+  if (!nonceCookie) {
     return NextResponse.json({ error: 'Login challenge expired. Please try again.' }, { status: 401 })
+  }
+
+  const claimsCheck = validateSignInMessageClaims({
+    message,
+    expectedAddress: address,
+    expectedNonce: nonceCookie.nonce,
+  })
+  if (!claimsCheck.ok) {
+    return NextResponse.json({ error: claimsCheck.reason || 'Invalid sign-in message claims' }, { status: 401 })
   }
 
   const verification = await verifyWalletLoginSignature({
@@ -61,13 +80,26 @@ export async function POST(request: Request) {
   }
 
   const resolvedChain = resolveChainBadge(chainFamily as ChainFamily, chainId, chainName)
-  const profile = await upsertWalletProfile({
-    address,
+  let profile = {
+    key: walletProfileKey(chainFamily as ChainFamily, address),
+    address: address.trim(),
     chainFamily: chainFamily as ChainFamily,
     chainId,
     chainName: resolvedChain.fullName,
     walletName,
-  })
+    displayName: null as string | null,
+  }
+  try {
+    profile = await upsertWalletProfile({
+      address,
+      chainFamily: chainFamily as ChainFamily,
+      chainId,
+      chainName: resolvedChain.fullName,
+      walletName,
+    })
+  } catch (err) {
+    if (!(err instanceof StorageUnavailableError)) throw err
+  }
 
   const sessionPayload = makeSessionPayload({
     address: profile.address,

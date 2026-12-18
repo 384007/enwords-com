@@ -45,6 +45,12 @@ export type PublicWordComment = {
   createdAt: string
 }
 
+export class StorageUnavailableError extends Error {
+  constructor() {
+    super('Persistent community storage (D1/KV) is not configured')
+  }
+}
+
 type MemoryStore = {
   profiles: Record<string, WalletProfile>
   commentsByWord: Record<string, WordComment[]>
@@ -60,7 +66,6 @@ type D1PreparedStatement = {
 
 type D1Like = {
   prepare(sql: string): D1PreparedStatement
-  exec?(sql: string): Promise<unknown>
 }
 
 type KVLike = {
@@ -70,7 +75,10 @@ type KVLike = {
 
 declare global {
   var __enwordsCommunityStore: MemoryStore | undefined
-  var __enwordsD1Ready: boolean | undefined
+}
+
+function allowDevLocalFallback(): boolean {
+  return process.env.NODE_ENV !== 'production' && !process.env.CF_PAGES && !process.env.WORKERS_RS
 }
 
 function getMemoryStore(): MemoryStore {
@@ -106,9 +114,10 @@ async function getNodeFs(): Promise<{
   filePath: string
   dirPath: string
 } | null> {
-  // Only use local filesystem persistence in Node.js server/dev environments (not Workers).
+  // Only use local filesystem persistence in non-production Node.js dev environments.
+  if (!allowDevLocalFallback()) return null
   try {
-    if (typeof process === 'undefined' || !process.versions?.node || process.env.CF_PAGES || process.env.WORKERS_RS) {
+    if (typeof process === 'undefined' || !process.versions?.node) {
       return null
     }
     const fs = await import('node:fs/promises')
@@ -128,12 +137,13 @@ async function getNodeFs(): Promise<{
   }
 }
 
-async function ensureNodeLoaded(): Promise<MemoryStore> {
+async function ensureDevNodeLoaded(): Promise<MemoryStore> {
+  const nodeFs = await getNodeFs()
+  if (!nodeFs) throw new StorageUnavailableError()
+
   const store = getMemoryStore()
   if (store.loadedFromFile) return store
   store.loadedFromFile = true
-  const nodeFs = await getNodeFs()
-  if (!nodeFs) return store
   try {
     const raw = await nodeFs.readFile(nodeFs.filePath, 'utf8')
     const parsed = JSON.parse(raw) as Partial<MemoryStore>
@@ -149,71 +159,27 @@ async function ensureNodeLoaded(): Promise<MemoryStore> {
   return store
 }
 
-async function persistNodeStore(store: MemoryStore): Promise<void> {
+async function persistDevNodeStore(store: MemoryStore): Promise<void> {
   const nodeFs = await getNodeFs()
-  if (!nodeFs) return
-  try {
-    await nodeFs.mkdir(nodeFs.dirPath, { recursive: true })
-    await nodeFs.writeFile(
-      nodeFs.filePath,
-      JSON.stringify({ profiles: store.profiles, commentsByWord: store.commentsByWord }, null, 2),
-      'utf8',
-    )
-  } catch {
-    // Ignore read-only filesystem errors.
-  }
+  if (!nodeFs) throw new StorageUnavailableError()
+  await nodeFs.mkdir(nodeFs.dirPath, { recursive: true })
+  await nodeFs.writeFile(
+    nodeFs.filePath,
+    JSON.stringify({ profiles: store.profiles, commentsByWord: store.commentsByWord }, null, 2),
+    'utf8',
+  )
 }
 
-async function ensureD1Schema(db: D1Like): Promise<void> {
-  if (globalThis.__enwordsD1Ready) return
-  await db
-    .prepare(
-      `CREATE TABLE IF NOT EXISTS wallet_profiles (
-        profile_key TEXT PRIMARY KEY,
-        address TEXT NOT NULL,
-        chain_family TEXT NOT NULL,
-        chain_id TEXT NOT NULL,
-        chain_name TEXT NOT NULL,
-        wallet_name TEXT NOT NULL,
-        display_name TEXT,
-        created_at TEXT NOT NULL,
-        updated_at TEXT NOT NULL
-      )`,
-    )
-    .run()
-  await db
-    .prepare(
-      `CREATE TABLE IF NOT EXISTS word_comments (
-        id TEXT PRIMARY KEY,
-        word TEXT NOT NULL,
-        author_key TEXT NOT NULL,
-        author_address TEXT NOT NULL,
-        author_chain_family TEXT NOT NULL,
-        author_chain_id TEXT NOT NULL,
-        author_chain_name TEXT NOT NULL,
-        body TEXT NOT NULL,
-        locale TEXT NOT NULL,
-        status TEXT NOT NULL DEFAULT 'approved',
-        liked_by_json TEXT NOT NULL DEFAULT '[]',
-        created_at TEXT NOT NULL
-      )`,
-    )
-    .run()
-  try {
-    await db.prepare(`ALTER TABLE word_comments ADD COLUMN status TEXT NOT NULL DEFAULT 'approved'`).run()
-  } catch {
-    // Column already exists on newer tables
-  }
-  await db
-    .prepare(`CREATE INDEX IF NOT EXISTS idx_word_comments_word_created ON word_comments (word, created_at DESC)`)
-    .run()
-  globalThis.__enwordsD1Ready = true
+export async function isCommunityStorageAvailable(): Promise<boolean> {
+  const cf = await getCloudflareBindings()
+  if (cf?.db || cf?.kv) return true
+  const nodeFs = await getNodeFs()
+  return nodeFs !== null
 }
 
 export async function getWalletProfile(key: string): Promise<WalletProfile | null> {
   const cf = await getCloudflareBindings()
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     const row = await cf.db
       .prepare('SELECT * FROM wallet_profiles WHERE profile_key = ?')
       .bind(key)
@@ -235,7 +201,7 @@ export async function getWalletProfile(key: string): Promise<WalletProfile | nul
     const val = (await cf.kv.get(`profile:${key}`, 'json')) as WalletProfile | null
     return val ?? null
   }
-  const store = await ensureNodeLoaded()
+  const store = await ensureDevNodeLoaded()
   return store.profiles[key] ?? null
 }
 
@@ -247,6 +213,11 @@ export async function upsertWalletProfile(input: {
   walletName: string
   displayName?: string | null
 }): Promise<WalletProfile> {
+  const cf = await getCloudflareBindings()
+  if (!cf?.db && !cf?.kv && !(await getNodeFs())) {
+    throw new StorageUnavailableError()
+  }
+
   const key = walletProfileKey(input.chainFamily, input.address)
   const existing = await getWalletProfile(key)
   const now = new Date().toISOString()
@@ -269,9 +240,7 @@ export async function upsertWalletProfile(input: {
     updatedAt: now,
   }
 
-  const cf = await getCloudflareBindings()
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     await cf.db
       .prepare(
         `INSERT INTO wallet_profiles (profile_key, address, chain_family, chain_id, chain_name, wallet_name, display_name, created_at, updated_at)
@@ -304,9 +273,9 @@ export async function upsertWalletProfile(input: {
     return profile
   }
 
-  const store = await ensureNodeLoaded()
+  const store = await ensureDevNodeLoaded()
   store.profiles[key] = profile
-  await persistNodeStore(store)
+  await persistDevNodeStore(store)
   return profile
 }
 
@@ -315,7 +284,6 @@ export async function listWordComments(word: string, viewerKey?: string | null):
   const cf = await getCloudflareBindings()
 
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     const { results } = await cf.db
       .prepare(
         `SELECT c.*, p.display_name
@@ -380,7 +348,7 @@ export async function listWordComments(word: string, viewerKey?: string | null):
     }))
   }
 
-  const store = await ensureNodeLoaded()
+  const store = await ensureDevNodeLoaded()
   const list = (store.commentsByWord[slug] ?? []).filter((c) => (c.status ?? 'approved') === 'approved')
   return list.map((c) => ({
     id: c.id,
@@ -410,6 +378,11 @@ export async function addWordComment(input: {
   locale: string
   status?: CommentStatus
 }): Promise<PublicWordComment> {
+  const cf = await getCloudflareBindings()
+  if (!cf?.db && !cf?.kv && !(await getNodeFs())) {
+    throw new StorageUnavailableError()
+  }
+
   const slug = input.word.trim().toLowerCase()
   const status: CommentStatus = input.status ?? 'approved'
   const comment: WordComment = {
@@ -428,10 +401,8 @@ export async function addWordComment(input: {
   }
 
   const profile = await getWalletProfile(input.authorKey)
-  const cf = await getCloudflareBindings()
 
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     await cf.db
       .prepare(
         `INSERT INTO word_comments
@@ -457,10 +428,10 @@ export async function addWordComment(input: {
     const next = [comment, ...existing].slice(0, 200)
     await cf.kv.put(`comments:${slug}`, JSON.stringify(next))
   } else {
-    const store = await ensureNodeLoaded()
+    const store = await ensureDevNodeLoaded()
     const existing = store.commentsByWord[slug] ?? []
     store.commentsByWord[slug] = [comment, ...existing].slice(0, 200)
-    await persistNodeStore(store)
+    await persistDevNodeStore(store)
   }
 
   return {
@@ -489,7 +460,6 @@ export async function toggleCommentLike(input: {
   const cf = await getCloudflareBindings()
 
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     const row = await cf.db
       .prepare('SELECT liked_by_json FROM word_comments WHERE id = ? AND word = ?')
       .bind(input.commentId, slug)
@@ -522,7 +492,7 @@ export async function toggleCommentLike(input: {
     return { ok: true, likeCount: target.likedBy.length, likedByMe: !exists }
   }
 
-  const store = await ensureNodeLoaded()
+  const store = await ensureDevNodeLoaded()
   const list = (store.commentsByWord[slug] ?? []).filter((c) => (c.status ?? 'approved') === 'approved')
   const target = list.find((c) => c.id === input.commentId)
   if (!target) return { ok: false, likeCount: 0, likedByMe: false }
@@ -530,7 +500,7 @@ export async function toggleCommentLike(input: {
   target.likedBy = exists
     ? target.likedBy.filter((k) => k !== input.viewerKey)
     : [...target.likedBy, input.viewerKey]
-  await persistNodeStore(store)
+  await persistDevNodeStore(store)
   return { ok: true, likeCount: target.likedBy.length, likedByMe: !exists }
 }
 
@@ -543,7 +513,6 @@ export async function deleteWordComment(input: {
   const cf = await getCloudflareBindings()
 
   if (cf?.db) {
-    await ensureD1Schema(cf.db)
     const row = await cf.db
       .prepare('SELECT author_key FROM word_comments WHERE id = ? AND word = ?')
       .bind(input.commentId, slug)
@@ -561,11 +530,11 @@ export async function deleteWordComment(input: {
     return true
   }
 
-  const store = await ensureNodeLoaded()
+  const store = await ensureDevNodeLoaded()
   const list = (store.commentsByWord[slug] ?? []).filter((c) => (c.status ?? 'approved') === 'approved')
   const target = list.find((c) => c.id === input.commentId)
   if (!target || target.authorKey !== input.authorKey) return false
   store.commentsByWord[slug] = list.filter((c) => c.id !== input.commentId)
-  await persistNodeStore(store)
+  await persistDevNodeStore(store)
   return true
 }
