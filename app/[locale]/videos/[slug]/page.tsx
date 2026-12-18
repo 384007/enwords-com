@@ -5,6 +5,7 @@ import { preconnect } from 'react-dom'
 import { Content } from 'v0-cms/react'
 import { ComingSoon } from '@/components/coming-soon'
 import { JsonLd } from '@/components/json-ld'
+import { WordComments } from '@/components/word-comments'
 import { WordVideoPlayer } from '@/components/word-video-player'
 import { findLetterWord } from '@/lib/content/letter-words'
 import { findPlayWord } from '@/lib/content/play-words'
@@ -169,6 +170,12 @@ export default async function VideoPage({ params }: VideoPageProps) {
 
       <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground sm:text-sm">
         <Link
+          href={localePath(locale)}
+          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          EnWords
+        </Link>
+        <Link
           href={localePath(locale, `/letters/${letterToSlug(letter)}`)}
           className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
@@ -205,23 +212,24 @@ export default async function VideoPage({ params }: VideoPageProps) {
             lowResSrc={media.b2Url720 ?? undefined}
             defaultQuality={media.preferredQuality}
             poster={b2Poster ?? undefined}
+            width={media.width ?? 720}
+            height={media.height ?? 1280}
             title={format(pages.video.iframeTitle, { word: copy.word })}
             playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
+            replayLabel={locale === 'en' ? `Replay ${copy.word} video` : t(`重播 ${copy.word} 视频`)}
           />
         ) : embedUrl ? (
-          <div className="-mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full">
-            <div className="relative h-[clamp(260px,52dvh,400px)] w-full overflow-hidden border-y border-border bg-neutral-950 sm:h-[clamp(300px,54vh,480px)] sm:rounded-3xl sm:border">
-              <iframe
-                src={embedUrl}
-                title={format(pages.video.iframeTitle, { word: copy.word })}
-                className="block h-full w-full border-0"
-                sandbox="allow-scripts allow-same-origin allow-presentation"
-                allow="fullscreen; picture-in-picture"
-                allowFullScreen
-                loading="eager"
-                referrerPolicy="strict-origin-when-cross-origin"
-              />
-            </div>
+          <div className="mx-auto aspect-[9/16] w-[min(100%,calc((100svh-230px)*9/16),420px)] overflow-hidden rounded-3xl border border-border bg-card">
+            <iframe
+              src={embedUrl}
+              title={format(pages.video.iframeTitle, { word: copy.word })}
+              className="block h-full w-full border-0"
+              sandbox="allow-scripts allow-same-origin allow-presentation"
+              allow="fullscreen; picture-in-picture"
+              allowFullScreen
+              loading="eager"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         ) : (
           <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
@@ -302,6 +310,8 @@ export default async function VideoPage({ params }: VideoPageProps) {
           />
         ) : null}
       </section>
+
+      {wordVideo ? <WordComments word={wordVideo.word} displayWord={copy.word} locale={locale} /> : null}
 
       <nav aria-labelledby="video-keep-title" className="mt-12 border-t border-border pt-8">
         <h2 id="video-keep-title" className="text-xl font-bold">

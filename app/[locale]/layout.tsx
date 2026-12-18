@@ -5,6 +5,7 @@ import '../globals.css'
 import { JsonLd } from '@/components/json-ld'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
+import { AuthProvider } from '@/components/auth/auth-context'
 import { getDictionary, resolveLocale } from '@/lib/i18n'
 import { LOCALE_META, LOCALES } from '@/lib/i18n/config'
 import { siteGraph } from '@/lib/seo/schema'
@@ -102,11 +103,13 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         >
           {dict.common.skipToContent}
         </a>
-        <SiteHeader locale={locale} dict={dict} />
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-        <SiteFooter locale={locale} dict={dict} />
+        <AuthProvider locale={locale}>
+          <SiteHeader locale={locale} dict={dict} />
+          <main id="main" className="flex-1">
+            {children}
+          </main>
+          <SiteFooter locale={locale} dict={dict} />
+        </AuthProvider>
         <JsonLd data={siteGraph(locale, dict.meta.home.description)} />
       </body>
     </html>

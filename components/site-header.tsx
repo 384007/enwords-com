@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { LanguageSwitcher } from '@/components/language-switcher'
 import { SiteNav, type NavItem } from '@/components/site-nav'
+import { HeaderAuthButton } from '@/components/auth/header-auth-button'
 import { earlyEnglishPath, localePath, type Locale } from '@/lib/i18n/config'
 import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
 
@@ -24,39 +25,43 @@ export function SiteHeader({ locale, dict }: SiteHeaderProps) {
   ]
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 pt-3 pb-2 sm:px-8">
+    <header className="sticky top-0 z-40 border-b border-border/80 bg-[#240049]/85 shadow-[0_8px_32px_-12px_rgba(0,0,0,0.55)] backdrop-blur-xl">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-4 pt-3 pb-2.5 sm:px-8">
         <Link
           href={localePath(locale)}
-          className="flex items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          aria-label="EnWords"
+          className="group flex min-w-0 items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
           <Image
             src="/icons/icon-96x96.png?v=20261214b"
-            alt=""
+            alt="EnWords"
             width={40}
             height={40}
-            aria-hidden="true"
-            className="size-10 shrink-0 object-contain"
+            className="size-10 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105"
           />
-          <span className="flex flex-col leading-tight">
-            <span className="text-lg font-bold">
+          <span className="flex min-w-0 flex-col leading-tight">
+            <span className="text-lg font-bold tracking-tight">
               <span className="text-foreground">En</span>
               <span className="text-accent">Words</span>
             </span>
-            <span className="text-xs text-muted-foreground">{dict.common.tagline}</span>
+            <span className="hidden truncate text-xs text-muted-foreground sm:block">{dict.common.tagline}</span>
           </span>
         </Link>
-        <LanguageSwitcher
-          currentLocale={locale}
-          label={dict.common.languageSwitch}
-          names={{
-            zh: dict.languages.simplified,
-            'zh-hant': dict.languages.traditional,
-            en: dict.languages.english,
-          }}
-        />
+
+        <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
+          <LanguageSwitcher
+            currentLocale={locale}
+            label={dict.common.languageSwitch}
+            names={{
+              zh: dict.languages.simplified,
+              'zh-hant': dict.languages.traditional,
+              en: dict.languages.english,
+            }}
+          />
+          <HeaderAuthButton locale={locale} />
+        </div>
       </div>
-      <div className="mx-auto w-full max-w-6xl px-5 pb-3 sm:px-8">
+      <div className="mx-auto w-full max-w-6xl border-t border-border/40 px-4 py-2 sm:px-8">
         <SiteNav items={navItems} label={dict.common.mainNav} />
       </div>
     </header>

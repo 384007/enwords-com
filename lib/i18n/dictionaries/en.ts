@@ -82,7 +82,7 @@ export const en: Dictionary = {
     learnParentPhrases: 'Parent-child English phrases',
     learnAge6Plus: 'English for ages 6+ beginners',
     learnEnwordsComparison: 'EnWords vs other platforms',
-    about: 'About us',
+    about: 'About EnWords',
     contact: 'Contact',
     privacy: 'Privacy policy',
     disclosure: 'Disclosure',
@@ -90,9 +90,9 @@ export const en: Dictionary = {
   meta: {
     keywords: ['kids learn English', 'kids English', 'ABC letters', 'early English', 'English for toddlers', 'ABC videos'],
     home: {
-      title: 'English for Kids: Free A–Z Alphabet Videos | EnWords',
+      title: 'EnWords – Free English A–Z Alphabet Videos for Kids',
       description:
-        'Free English for kids aged 2 to 6: hundreds of ABC alphabet videos (still growing), each teaching one letter, one word and one short story for learning at home.',
+        'EnWords is a free A–Z English video site for kids aged 2 to 6: hundreds of ABC alphabet videos, each teaching one letter, one word and one short story for learning at home.',
     },
     letters: {
       title: 'A–Z Alphabet Videos for Kids Learning English',
@@ -168,7 +168,7 @@ export const en: Dictionary = {
   home: {
     hero: {
       chip: 'Ages 2–6 · Free · No ads · No sign-up',
-      titleStart: 'Free ',
+      titleStart: 'EnWords: Free ',
       titleHighlight: 'English for kids',
       titleEnd: ': ABC videos to start with the very first letter',
       lead: 'Free English for kids aged 2 to 6 with no ads and no sign-up: each short ABC video teaches one letter, one word and one tiny story, easy for parents and children to repeat at home.',

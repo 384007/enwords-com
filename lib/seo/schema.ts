@@ -1,10 +1,11 @@
 import { LOCALE_META, LOCALES, localePath, type Locale } from '@/lib/i18n/config'
-import { CONTACT_EMAIL, DIRECTORY_PROFILES, SITE, SOCIAL_LINKS } from '@/lib/site'
+import { CONTACT_EMAIL, SITE, SOCIAL_LINKS } from '@/lib/site'
 
 const SCHEMA_CONTEXT = 'https://schema.org'
 const ORGANIZATION_ID = `${SITE.url}/#organization`
 const WEBSITE_ID = `${SITE.url}/#website`
 const DEFAULT_IMAGE = `${SITE.url}/images/og-enwords.png`
+const SITE_ALTERNATE_NAMES = ['enwords', 'EnWords.com', 'enwords.com'] as const
 
 /** Supported site languages as BCP 47 tags, aligned with LOCALE_META. */
 const SITE_LANGUAGES = LOCALES.map((item) => LOCALE_META[item].htmlLang)
@@ -71,11 +72,12 @@ export function siteGraph(locale: Locale, description: string) {
         '@type': 'EducationalOrganization',
         '@id': ORGANIZATION_ID,
         name: SITE.name,
-        url: SITE.url,
+        alternateName: [...SITE_ALTERNATE_NAMES],
+        url: pageUrl('en', ''),
         logo: absoluteUrl('/icon.png?v=20261214b'),
         description,
         email: CONTACT_EMAIL,
-        sameAs: [...SOCIAL_LINKS.map((link) => link.url), ...DIRECTORY_PROFILES],
+        sameAs: SOCIAL_LINKS.map((link) => link.url),
         knowsAbout: KNOWS_ABOUT[locale],
         knowsLanguage: SITE_LANGUAGES,
       },
@@ -83,6 +85,7 @@ export function siteGraph(locale: Locale, description: string) {
         '@type': 'WebSite',
         '@id': WEBSITE_ID,
         name: SITE.name,
+        alternateName: [...SITE_ALTERNATE_NAMES],
         url: pageUrl(locale, ''),
         description,
         inLanguage: LOCALE_META[locale].htmlLang,
@@ -155,7 +158,7 @@ export function pageGraph({
       itemListElement: crumbs.map((crumb, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        name: crumb.name,
+        name: index === 0 ? SITE.name : crumb.name,
         item: absoluteUrl(crumb.path),
       })),
     },

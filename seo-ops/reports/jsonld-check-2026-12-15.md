@@ -32,12 +32,12 @@
 
 | 模板类型 | 抽样 URL | JSON-LD 块数 | 节点总数 | `Organization` 定义数 | `@id` 值 | `@id` 冲突 | 结果 |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: | :--- |
-| 首页 | `/en` | 2 | 6 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
+| 首页 | `/en` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 栏目枢纽页 | `/en/words` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 字母详情页 | `/en/letters/a` | 2 | 6 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
-| 单词详情页 | `/en/words/apple` | 2 | 6 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
+| 单词详情页 | `/en/words/apple` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 主题词表页 | `/en/words/animals` | 2 | 6 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
-| 游戏详情页 | `/en/play/apple` | 2 | 6 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
+| 游戏详情页 | `/en/play/apple` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 睡前故事页 | `/zh/stories/swimming-pool-mystery` | 3 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 家长问答页 | `/zh/parents/teach-english-words` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |
 | 指南与专题页 | `/zh/age-guide` | 2 | 7 | 1 | `https://enwords.com/#organization` | 0 | **PASS** |

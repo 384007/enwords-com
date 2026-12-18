@@ -70,6 +70,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/ace.mp4",
+    "b2File720": "videos/ace.mp4",
     "b2Poster": "posters/ace.jpg"
   },
   {
@@ -349,6 +350,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/apple.mp4",
+    "b2File720": "videos/apple.mp4",
     "b2Poster": "posters/apple.jpg"
   },
   {
@@ -656,6 +658,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/ban.mp4",
+    "b2File720": "videos/ban.mp4",
     "b2Poster": "posters/ban.jpg"
   },
   {
@@ -739,6 +742,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/bay.mp4",
+    "b2File720": "videos/bay.mp4",
     "b2Poster": "posters/bay.jpg"
   },
   {
@@ -822,6 +826,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/bid.mp4",
+    "b2File720": "videos/bid.mp4",
     "b2Poster": "posters/bid.jpg"
   },
   {
@@ -877,6 +882,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/bit.mp4",
+    "b2File720": "videos/bit.mp4",
     "b2Poster": "posters/bit.jpg"
   },
   {
@@ -932,6 +938,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/boa.mp4",
+    "b2File720": "videos/boa.mp4",
     "b2Poster": "posters/boa.jpg"
   },
   {
@@ -1141,6 +1148,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/bug.mp4",
+    "b2File720": "videos/bug.mp4",
     "b2Poster": "posters/bug.jpg"
   },
   {
@@ -1224,6 +1232,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cab.mp4",
+    "b2File720": "videos/cab.mp4",
     "b2Poster": "posters/cab.jpg"
   },
   {
@@ -1251,6 +1260,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cam.mp4",
+    "b2File720": "videos/cam.mp4",
     "b2Poster": "posters/cam.jpg"
   },
   {
@@ -1376,6 +1386,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7718023207579651380",
     "thumbnailUrl": "https://i.ytimg.com/vi/OlyAWWhpFgg/hqdefault.jpg",
     "b2File": "videos/cave.mp4",
+    "b2File720": "videos/cave.mp4",
     "b2Poster": "posters/cave.jpg"
   },
   {
@@ -1571,6 +1582,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cog.mp4",
+    "b2File720": "videos/cog.mp4",
     "b2Poster": "posters/cog.jpg"
   },
   {
@@ -1654,6 +1666,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cop.mp4",
+    "b2File720": "videos/cop.mp4",
     "b2Poster": "posters/cop.jpg"
   },
   {
@@ -1667,6 +1680,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/corgi.mp4",
+    "b2File720": "videos/corgi.mp4",
     "b2Poster": "posters/corgi.jpg"
   },
   {
@@ -1792,6 +1806,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cry.mp4",
+    "b2File720": "videos/cry.mp4",
     "b2Poster": "posters/cry.jpg"
   },
   {
@@ -1847,6 +1862,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cut.mp4",
+    "b2File720": "videos/cut.mp4",
     "b2Poster": "posters/cut.jpg"
   },
   {
@@ -1972,6 +1988,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/den.mp4",
+    "b2File720": "videos/den.mp4",
     "b2Poster": "posters/den.jpg"
   },
   {
@@ -1999,6 +2016,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/dew.mp4",
+    "b2File720": "videos/dew.mp4",
     "b2Poster": "posters/dew.jpg"
   },
   {
@@ -2138,6 +2156,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7710660571183451444",
     "thumbnailUrl": "https://i.ytimg.com/vi/CyrH0I3OW90/hqdefault.jpg",
     "b2File": "videos/dog.mp4",
+    "b2File720": "videos/dog.mp4",
     "b2Poster": "posters/dog.jpg"
   },
   {
@@ -2459,6 +2478,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/egg.mp4",
+    "b2File720": "videos/egg.mp4",
     "b2Poster": "posters/egg.jpg"
   },
   {
@@ -2486,6 +2506,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/eland.mp4",
+    "b2File720": "videos/eland.mp4",
     "b2Poster": "posters/eland.jpg"
   },
   {
@@ -2709,6 +2730,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/fat.mp4",
+    "b2File720": "videos/fat.mp4",
     "b2Poster": "posters/fat.jpg"
   },
   {
@@ -2764,6 +2786,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/fen.mp4",
+    "b2File720": "videos/fen.mp4",
     "b2Poster": "posters/fen.jpg"
   },
   {
@@ -2875,6 +2898,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/fish.mp4",
+    "b2File720": "videos/fish.mp4",
     "b2Poster": "posters/fish.jpg"
   },
   {
@@ -3210,6 +3234,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/fur.mp4",
+    "b2File720": "videos/fur.mp4",
     "b2Poster": "posters/fur.jpg"
   },
   {
@@ -3405,6 +3430,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/gig.mp4",
+    "b2File720": "videos/gig.mp4",
     "b2Poster": "posters/gig.jpg"
   },
   {
@@ -3586,6 +3612,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/gorge.mp4",
+    "b2File720": "videos/gorge.mp4",
     "b2Poster": "posters/gorge.jpg"
   },
   {
@@ -3697,6 +3724,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/gut.mp4",
+    "b2File720": "videos/gut.mp4",
     "b2Poster": "posters/gut.jpg"
   },
   {
@@ -3766,6 +3794,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": "https://i.ytimg.com/vi/7m4b5k9P9Y4/hqdefault.jpg",
     "b2File": "videos/ham.mp4",
+    "b2File720": "videos/ham.mp4",
     "b2Poster": "posters/ham.jpg"
   },
   {
@@ -4003,6 +4032,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/hoof.mp4",
+    "b2File720": "videos/hoof.mp4",
     "b2Poster": "posters/hoof.jpg"
   },
   {
@@ -4030,6 +4060,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/hub.mp4",
+    "b2File720": "videos/hub.mp4",
     "b2Poster": "posters/hub.jpg"
   },
   {
@@ -4099,6 +4130,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/hum.mp4",
+    "b2File720": "videos/hum.mp4",
     "b2Poster": "posters/hum.jpg"
   },
   {
@@ -4350,6 +4382,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/iota.mp4",
+    "b2File720": "videos/iota.mp4",
     "b2Poster": "posters/iota.jpg"
   },
   {
@@ -4517,6 +4550,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/jasmine.mp4",
+    "b2File720": "videos/jasmine.mp4",
     "b2Poster": "posters/jasmine.jpg"
   },
   {
@@ -4768,6 +4802,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/juice.mp4",
+    "b2File720": "videos/juice.mp4",
     "b2Poster": "posters/juice.jpg"
   },
   {
@@ -4823,6 +4858,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/kazoo.mp4",
+    "b2File720": "videos/kazoo.mp4",
     "b2Poster": "posters/kazoo.jpg"
   },
   {
@@ -4920,6 +4956,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/kite.mp4",
+    "b2File720": "videos/kite.mp4",
     "b2Poster": "posters/kite.jpg"
   },
   {
@@ -5227,6 +5264,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/lime.mp4",
+    "b2File720": "videos/lime.mp4",
     "b2Poster": "posters/lime.jpg"
   },
   {
@@ -5240,6 +5278,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/lion.mp4",
+    "b2File720": "videos/lion.mp4",
     "b2Poster": "posters/lion.jpg"
   },
   {
@@ -5309,6 +5348,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/loom.mp4",
+    "b2File720": "videos/loom.mp4",
     "b2Poster": "posters/loom.jpg"
   },
   {
@@ -5448,6 +5488,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/magic.mp4",
+    "b2File720": "videos/magic.mp4",
     "b2Poster": "posters/magic.jpg"
   },
   {
@@ -5503,6 +5544,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/marble.mp4",
+    "b2File720": "videos/marble.mp4",
     "b2Poster": "posters/marble.jpg"
   },
   {
@@ -5586,6 +5628,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/mob.mp4",
+    "b2File720": "videos/mob.mp4",
     "b2Poster": "posters/mob.jpg"
   },
   {
@@ -5627,6 +5670,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/moon.mp4",
+    "b2File720": "videos/moon.mp4",
     "b2Poster": "posters/moon.jpg"
   },
   {
@@ -5738,6 +5782,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/mum.mp4",
+    "b2File720": "videos/mum.mp4",
     "b2Poster": "posters/mum.jpg"
   },
   {
@@ -5779,6 +5824,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/mustache.mp4",
+    "b2File720": "videos/mustache.mp4",
     "b2Poster": "posters/mustache.jpg"
   },
   {
@@ -5792,6 +5838,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/myna.mp4",
+    "b2File720": "videos/myna.mp4",
     "b2Poster": "posters/myna.jpg"
   },
   {
@@ -5875,6 +5922,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/navel.mp4",
+    "b2File720": "videos/navel.mp4",
     "b2Poster": "posters/navel.jpg"
   },
   {
@@ -6098,6 +6146,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/octopus.mp4",
+    "b2File720": "videos/octopus.mp4",
     "b2Poster": "posters/octopus.jpg"
   },
   {
@@ -6153,6 +6202,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/okra.mp4",
+    "b2File720": "videos/okra.mp4",
     "b2Poster": "posters/okra.jpg"
   },
   {
@@ -6194,6 +6244,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719756588394876168",
     "thumbnailUrl": "https://i.ytimg.com/vi/KWCG0ZnsumI/hqdefault.jpg",
     "b2File": "videos/onyx.mp4",
+    "b2File720": "videos/onyx.mp4",
     "b2Poster": "posters/onyx.jpg"
   },
   {
@@ -6235,6 +6286,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/orb.mp4",
+    "b2File720": "videos/orb.mp4",
     "b2Poster": "posters/orb.jpg"
   },
   {
@@ -6360,6 +6412,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/pan.mp4",
+    "b2File720": "videos/pan.mp4",
     "b2Poster": "posters/pan.jpg"
   },
   {
@@ -6415,6 +6468,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/pat.mp4",
+    "b2File720": "videos/pat.mp4",
     "b2Poster": "posters/pat.jpg"
   },
   {
@@ -6456,6 +6510,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/peach.mp4",
+    "b2File720": "videos/peach.mp4",
     "b2Poster": "posters/peach.jpg"
   },
   {
@@ -6553,6 +6608,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/piano.mp4",
+    "b2File720": "videos/piano.mp4",
     "b2Poster": "posters/piano.jpg"
   },
   {
@@ -6594,6 +6650,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/pig.mp4",
+    "b2File720": "videos/pig.mp4",
     "b2Poster": "posters/pig.jpg"
   },
   {
@@ -6621,6 +6678,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": "https://i.ytimg.com/vi/OM9hSYQ6d0E/hqdefault.jpg",
     "b2File": "videos/pin.mp4",
+    "b2File720": "videos/pin.mp4",
     "b2Poster": "posters/pin.jpg"
   },
   {
@@ -6760,6 +6818,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/pot.mp4",
+    "b2File720": "videos/pot.mp4",
     "b2Poster": "posters/pot.jpg"
   },
   {
@@ -6829,6 +6888,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/puma.mp4",
+    "b2File720": "videos/puma.mp4",
     "b2Poster": "posters/puma.jpg"
   },
   {
@@ -6870,6 +6930,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/qin.mp4",
+    "b2File720": "videos/qin.mp4",
     "b2Poster": "posters/qin.jpg"
   },
   {
@@ -6939,6 +7000,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/quarry.mp4",
+    "b2File720": "videos/quarry.mp4",
     "b2Poster": "posters/quarry.jpg"
   },
   {
@@ -6994,6 +7056,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/queen.mp4",
+    "b2File720": "videos/queen.mp4",
     "b2Poster": "posters/queen.jpg"
   },
   {
@@ -7035,6 +7098,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/quiche.mp4",
+    "b2File720": "videos/quiche.mp4",
     "b2Poster": "posters/quiche.jpg"
   },
   {
@@ -7076,6 +7140,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/quilt.mp4",
+    "b2File720": "videos/quilt.mp4",
     "b2Poster": "posters/quilt.jpg"
   },
   {
@@ -7285,6 +7350,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/rainbow.mp4",
+    "b2File720": "videos/rainbow.mp4",
     "b2Poster": "posters/rainbow.jpg"
   },
   {
@@ -7368,6 +7434,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7576190339919818002",
     "thumbnailUrl": null,
     "b2File": "videos/rat.mp4",
+    "b2File720": "videos/rat.mp4",
     "b2Poster": "posters/rat.jpg"
   },
   {
@@ -7829,6 +7896,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/sea.mp4",
+    "b2File720": "videos/sea.mp4",
     "b2Poster": "posters/sea.jpg"
   },
   {
@@ -7926,6 +7994,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719850590703324429",
     "thumbnailUrl": "https://i.ytimg.com/vi/3sFGR0Eg5Us/hqdefault.jpg",
     "b2File": "videos/shrub.mp4",
+    "b2File720": "videos/shrub.mp4",
     "b2Poster": "posters/shrub.jpg"
   },
   {
@@ -7995,6 +8064,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/sit.mp4",
+    "b2File720": "videos/sit.mp4",
     "b2Poster": "posters/sit.jpg"
   },
   {
@@ -8218,6 +8288,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/spit.mp4",
+    "b2File720": "videos/spit.mp4",
     "b2Poster": "posters/spit.jpg"
   },
   {
@@ -8245,6 +8316,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/spy.mp4",
+    "b2File720": "videos/spy.mp4",
     "b2Poster": "posters/spy.jpg"
   },
   {
@@ -8356,6 +8428,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/sum.mp4",
+    "b2File720": "videos/sum.mp4",
     "b2Poster": "posters/sum.jpg"
   },
   {
@@ -8369,6 +8442,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/sun.mp4",
+    "b2File720": "videos/sun.mp4",
     "b2Poster": "posters/sun.jpg"
   },
   {
@@ -8858,6 +8932,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/ton.mp4",
+    "b2File720": "videos/ton.mp4",
     "b2Poster": "posters/ton.jpg"
   },
   {
@@ -8927,6 +9002,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/toy.mp4",
+    "b2File720": "videos/toy.mp4",
     "b2Poster": "posters/toy.jpg"
   },
   {
@@ -9094,6 +9170,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/ufo.mp4",
+    "b2File720": "videos/ufo.mp4",
     "b2Poster": "posters/ufo.jpg"
   },
   {
@@ -9107,6 +9184,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719756056498277633",
     "thumbnailUrl": "https://i.ytimg.com/vi/kL1SEByrZQ8/hqdefault.jpg",
     "b2File": "videos/ugh.mp4",
+    "b2File720": "videos/ugh.mp4",
     "b2Poster": "posters/ugh.jpg"
   },
   {
@@ -9344,6 +9422,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/van.mp4",
+    "b2File720": "videos/van.mp4",
     "b2Poster": "posters/van.jpg"
   },
   {
@@ -9497,6 +9576,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719784166174313748",
     "thumbnailUrl": "https://i.ytimg.com/vi/ZqMEGlH2KfE/hqdefault.jpg",
     "b2File": "videos/vent.mp4",
+    "b2File720": "videos/vent.mp4",
     "b2Poster": "posters/vent.jpg"
   },
   {
@@ -9650,6 +9730,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719821623334849810",
     "thumbnailUrl": "https://i.ytimg.com/vi/xTCvur8tcag/hqdefault.jpg",
     "b2File": "videos/wad.mp4",
+    "b2File720": "videos/wad.mp4",
     "b2Poster": "posters/wad.jpg"
   },
   {
@@ -9705,6 +9786,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/wand.mp4",
+    "b2File720": "videos/wand.mp4",
     "b2Poster": "posters/wand.jpg"
   },
   {
@@ -9788,6 +9870,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/web.mp4",
+    "b2File720": "videos/web.mp4",
     "b2Poster": "posters/web.jpg"
   },
   {
@@ -9955,6 +10038,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/wow.mp4",
+    "b2File720": "videos/wow.mp4",
     "b2Poster": "posters/wow.jpg"
   },
   {
@@ -10094,6 +10178,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/xray.mp4",
+    "b2File720": "videos/xray.mp4",
     "b2Poster": "posters/xray.jpg"
   },
   {
@@ -10135,6 +10220,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/yak.mp4",
+    "b2File720": "videos/yak.mp4",
     "b2Poster": "posters/yak.jpg"
   },
   {
@@ -10162,6 +10248,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719849543528942849",
     "thumbnailUrl": "https://i.ytimg.com/vi/9MW-ZhmHxlQ/hqdefault.jpg",
     "b2File": "videos/yap.mp4",
+    "b2File720": "videos/yap.mp4",
     "b2Poster": "posters/yap.jpg"
   },
   {
@@ -10343,6 +10430,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/yucca.mp4",
+    "b2File720": "videos/yucca.mp4",
     "b2Poster": "posters/yucca.jpg"
   },
   {
@@ -10426,6 +10514,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719876680894008628",
     "thumbnailUrl": "https://i.ytimg.com/vi/byRI_TiVYJQ/hqdefault.jpg",
     "b2File": "videos/zany.mp4",
+    "b2File720": "videos/zany.mp4",
     "b2Poster": "posters/zany.jpg"
   },
   {
@@ -10453,6 +10542,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/zeal.mp4",
+    "b2File720": "videos/zeal.mp4",
     "b2Poster": "posters/zeal.jpg"
   },
   {
@@ -10634,6 +10724,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/zoo.mp4",
+    "b2File720": "videos/zoo.mp4",
     "b2Poster": "posters/zoo.jpg"
   },
   {

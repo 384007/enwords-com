@@ -17,8 +17,8 @@
   },
   "ace": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -177,8 +177,8 @@
   },
   "apple": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -353,11 +353,18 @@
   },
   "ban": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
+  },
+  "banana": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280
   },
   "banjo": {
     "durationSec": 10,
@@ -401,8 +408,8 @@
   },
   "bay": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -449,8 +456,8 @@
   },
   "bid": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -481,8 +488,8 @@
   },
   "bit": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -513,8 +520,8 @@
   },
   "boa": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -633,8 +640,8 @@
   },
   "bug": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -681,8 +688,8 @@
   },
   "cab": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -697,8 +704,8 @@
   },
   "cam": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -769,8 +776,8 @@
   },
   "cave": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -815,6 +822,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "cherry": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "chess": {
     "durationSec": 10,
     "width": 720,
@@ -838,6 +852,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
+  },
+  "circle": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "clam": {
     "durationSec": 10,
@@ -881,8 +902,8 @@
   },
   "cog": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -929,16 +950,16 @@
   },
   "cop": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
   },
   "corgi": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1009,8 +1030,8 @@
   },
   "cry": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1041,8 +1062,8 @@
   },
   "cut": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1113,8 +1134,8 @@
   },
   "den": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -1127,10 +1148,17 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "desert": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "dew": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1209,8 +1237,8 @@
   },
   "dog": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -1393,8 +1421,8 @@
   },
   "egg": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -1407,10 +1435,17 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "eight": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "eland": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -1537,8 +1572,8 @@
   },
   "fat": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1569,8 +1604,8 @@
   },
   "fen": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -1633,8 +1668,8 @@
   },
   "fish": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -1662,6 +1697,13 @@
     "posterWidth": 720,
     "posterHeight": 1280,
     "uploadDate": "2026-12-17T00:00:00+08:00"
+  },
+  "five": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280
   },
   "fix": {
     "durationSec": 10,
@@ -1825,8 +1867,8 @@
   },
   "fur": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -1937,8 +1979,8 @@
   },
   "gig": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -2041,8 +2083,8 @@
   },
   "gorge": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2070,6 +2112,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
+  },
+  "grape": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "gravity": {
     "durationSec": 10,
@@ -2105,8 +2154,8 @@
   },
   "gut": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -2145,8 +2194,8 @@
   },
   "ham": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -2198,6 +2247,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "heart": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "heel": {
     "durationSec": 10,
@@ -2281,8 +2337,8 @@
   },
   "hoof": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2295,10 +2351,17 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "horse": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "hub": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -2337,8 +2400,8 @@
   },
   "hum": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -2481,8 +2544,8 @@
   },
   "iota": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2577,8 +2640,8 @@
   },
   "jasmine": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2721,8 +2784,8 @@
   },
   "juice": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2753,8 +2816,8 @@
   },
   "kazoo": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2809,8 +2872,8 @@
   },
   "kite": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -2943,6 +3006,13 @@
     "posterHeight": 1280,
     "uploadDate": "2026-12-17T00:00:00+08:00"
   },
+  "lemon": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "leo": {
     "durationSec": 10,
     "width": 720,
@@ -2985,16 +3055,16 @@
   },
   "lime": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
   },
   "lion": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3033,8 +3103,8 @@
   },
   "loom": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3113,8 +3183,8 @@
   },
   "magic": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3145,8 +3215,8 @@
   },
   "marble": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3193,8 +3263,8 @@
   },
   "mob": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3217,8 +3287,8 @@
   },
   "moon": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3281,8 +3351,8 @@
   },
   "mum": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3305,16 +3375,16 @@
   },
   "mustache": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
   },
   "myna": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3361,8 +3431,8 @@
   },
   "navel": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3398,6 +3468,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "net": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "nib": {
     "durationSec": 10,
@@ -3489,8 +3566,8 @@
   },
   "octopus": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3521,8 +3598,8 @@
   },
   "okra": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3535,6 +3612,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
   },
+  "one": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "onion": {
     "durationSec": 10,
     "width": 720,
@@ -3545,8 +3629,8 @@
   },
   "onyx": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3569,8 +3653,8 @@
   },
   "orb": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3607,6 +3691,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "owl": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "ox": {
     "durationSec": 10,
     "width": 720,
@@ -3641,8 +3732,8 @@
   },
   "pan": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -3673,8 +3764,8 @@
   },
   "pat": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -3697,8 +3788,8 @@
   },
   "peach": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
@@ -3753,8 +3844,8 @@
   },
   "piano": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3777,8 +3868,8 @@
   },
   "pig": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3793,11 +3884,18 @@
   },
   "pin": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
+  },
+  "pink": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "pit": {
     "durationSec": 10,
@@ -3873,8 +3971,8 @@
   },
   "pot": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
@@ -3913,8 +4011,8 @@
   },
   "puma": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3935,10 +4033,17 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
   },
+  "purple": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "qin": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -3977,8 +4082,8 @@
   },
   "quarry": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4009,8 +4114,8 @@
   },
   "queen": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4033,8 +4138,8 @@
   },
   "quiche": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4057,8 +4162,8 @@
   },
   "quilt": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4177,8 +4282,8 @@
   },
   "rainbow": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4225,8 +4330,8 @@
   },
   "rat": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4383,6 +4488,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-15T00:00:00+08:00"
   },
+  "rose": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "rot": {
     "durationSec": 10,
     "width": 720,
@@ -4489,8 +4601,8 @@
   },
   "sea": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4545,8 +4657,8 @@
   },
   "shrub": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -4585,8 +4697,8 @@
   },
   "sit": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -4713,8 +4825,8 @@
   },
   "spit": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -4729,11 +4841,18 @@
   },
   "spy": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-16T00:00:00+08:00"
+  },
+  "square": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "stage": {
     "durationSec": 10,
@@ -4742,6 +4861,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
+  },
+  "star": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "station": {
     "durationSec": 10,
@@ -4793,16 +4919,16 @@
   },
   "sum": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
   },
   "sun": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5007,6 +5133,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "tiger": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "til": {
     "durationSec": 10,
     "width": 720,
@@ -5081,8 +5214,8 @@
   },
   "ton": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -5121,11 +5254,18 @@
   },
   "toy": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "triangle": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "trophy": {
     "durationSec": 10,
@@ -5217,16 +5357,16 @@
   },
   "ufo": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
   "ugh": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5238,6 +5378,13 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "umbrella": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "ump": {
     "durationSec": 10,
@@ -5361,8 +5508,8 @@
   },
   "van": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5449,8 +5596,8 @@
   },
   "vent": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5527,6 +5674,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "volcano": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "vow": {
     "durationSec": 10,
     "width": 720,
@@ -5537,8 +5691,8 @@
   },
   "wad": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5569,8 +5723,8 @@
   },
   "wand": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -5617,11 +5771,18 @@
   },
   "web": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "whale": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "wheat": {
     "durationSec": 10,
@@ -5713,8 +5874,8 @@
   },
   "wow": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
@@ -5793,8 +5954,8 @@
   },
   "xray": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5817,8 +5978,8 @@
   },
   "yak": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5833,8 +5994,8 @@
   },
   "yap": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5903,6 +6064,13 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
   },
+  "yo-yo": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
+  },
   "yodel": {
     "durationSec": 10,
     "width": 720,
@@ -5937,8 +6105,8 @@
   },
   "yucca": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -5985,8 +6153,8 @@
   },
   "zany": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
@@ -6001,11 +6169,18 @@
   },
   "zeal": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "zebra": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920
   },
   "zed": {
     "durationSec": 10,
@@ -6105,8 +6280,8 @@
   },
   "zoo": {
     "durationSec": 10,
-    "width": 1080,
-    "height": 1920,
+    "width": 720,
+    "height": 1280,
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"

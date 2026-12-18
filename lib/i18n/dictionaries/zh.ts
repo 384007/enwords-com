@@ -80,7 +80,7 @@ export const zh = {
     learnParentPhrases: '亲子英语口语句库',
     learnAge6Plus: '6 岁+零基础衔接',
     learnEnwordsComparison: 'EnWords 与其他平台对比',
-    about: '关于我们',
+    about: '关于 EnWords',
     contact: '联系我们',
     privacy: '隐私政策',
     disclosure: '披露声明',

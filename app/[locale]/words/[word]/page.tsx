@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { preconnect } from 'react-dom'
 import { JsonLd } from '@/components/json-ld'
+import { WordComments } from '@/components/word-comments'
 import { WordSpeakPractice } from '@/components/word-speak-practice'
 import { WordVideoPlayer } from '@/components/word-video-player'
 import { localizeBedtimeStoryText, storiesForWord } from '@/lib/content/bedtime-stories'
@@ -232,6 +233,12 @@ export default async function WordPage({ params }: WordPageProps) {
 
       <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground sm:text-sm">
         <Link
+          href={localePath(locale)}
+          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          EnWords
+        </Link>
+        <Link
           href={localePath(locale, '/words')}
           className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
@@ -275,24 +282,25 @@ export default async function WordPage({ params }: WordPageProps) {
             lowResSrc={media.b2Url720 ?? undefined}
             defaultQuality={media.preferredQuality}
             poster={media.posterUrl ?? undefined}
+            width={media.width ?? 720}
+            height={media.height ?? 1280}
             title={format(pages.video.iframeTitle, { word: displayWord })}
             playLabel={locale === 'en' ? `Play ${displayWord} video` : t(`播放 ${displayWord} 视频`)}
+            replayLabel={locale === 'en' ? `Replay ${displayWord} video` : t(`重播 ${displayWord} 视频`)}
             eager
           />
         ) : media.embedUrl ? (
-          <div className="-mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full">
-            <div className="relative h-[clamp(260px,52dvh,400px)] w-full overflow-hidden border-y border-border bg-neutral-950 sm:h-[clamp(300px,54vh,480px)] sm:rounded-3xl sm:border">
-              <iframe
-                src={media.embedUrl}
-                title={format(pages.video.iframeTitle, { word: displayWord })}
-                className="block h-full w-full border-0"
-                sandbox="allow-scripts allow-same-origin allow-presentation"
-                allow="fullscreen; picture-in-picture"
-                allowFullScreen
-                loading="eager"
-                referrerPolicy="strict-origin-when-cross-origin"
-              />
-            </div>
+          <div className="mx-auto aspect-[9/16] w-[min(100%,calc((100svh-230px)*9/16),420px)] overflow-hidden rounded-3xl border border-border bg-card">
+            <iframe
+              src={media.embedUrl}
+              title={format(pages.video.iframeTitle, { word: displayWord })}
+              className="block h-full w-full border-0"
+              sandbox="allow-scripts allow-same-origin allow-presentation"
+              allow="fullscreen; picture-in-picture"
+              allowFullScreen
+              loading="eager"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         ) : null}
         {(media.b2Url || media.embedUrl) && (
@@ -471,6 +479,8 @@ export default async function WordPage({ params }: WordPageProps) {
           </ul>
         </section>
       ) : null}
+
+      <WordComments word={entry.word} displayWord={displayWord} locale={locale} />
 
       <nav aria-labelledby="word-keep-title" className="mt-12 border-t border-border pt-8">
         <h2 id="word-keep-title" className="text-xl font-bold">

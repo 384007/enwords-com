@@ -1,6 +1,6 @@
 'use client'
 
-import { Play } from 'lucide-react'
+import { Play, RotateCcw } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import type { VideoQualityTier } from '@/lib/videos'
 
@@ -11,8 +11,11 @@ type WordVideoPlayerProps = {
   lowResSrc?: string
   defaultQuality?: VideoQualityTier
   poster?: string
+  width?: number
+  height?: number
   title: string
   playLabel: string
+  replayLabel?: string
   variant?: 'word' | 'video' | 'watch'
   eager?: boolean
   qualityLabels?: {
@@ -20,6 +23,8 @@ type WordVideoPlayerProps = {
     q1080: string
   }
 }
+
+type PlayerState = 'idle' | 'active' | 'ended'
 
 function parseSeekParam(): number | null {
   if (typeof window === 'undefined') return null
@@ -32,19 +37,21 @@ function parseSeekParam(): number | null {
 }
 
 /**
- * 9:16 video player with poster-first display, preload="none", viewport lazy
- * attachment, off-screen & hidden-tab auto-pause, playsInline, and 720p-first
- * quality selection with automatic 1080p error fallback.
+ * 9:16 portrait video player sized to fit the first viewport cleanly,
+ * with SSR <video src/poster/width/height/playsInline>, preload="none",
+ * single-button state machine (idle -> play -> native controls -> replay),
+ * off-screen & hidden-tab auto-pause, and 720p-first quality fallback.
  */
 export function WordVideoPlayer({
   src,
   lowResSrc,
   defaultQuality,
   poster,
+  width = 720,
+  height = 1280,
   title,
   playLabel,
-  variant = 'watch',
-  eager = true,
+  replayLabel,
   qualityLabels,
 }: WordVideoPlayerProps) {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -56,35 +63,9 @@ export function WordVideoPlayer({
   const initialQuality: VideoQualityTier = lowResSrc ? '720p' : (defaultQuality ?? '1080p')
 
   const [quality, setQuality] = useState<VideoQualityTier>(initialQuality)
-  const [isPlaying, setIsPlaying] = useState(false)
-  const [hasPlayIntent, setHasPlayIntent] = useState(false)
-  const [isNearViewport, setIsNearViewport] = useState(eager)
+  const [playerState, setPlayerState] = useState<PlayerState>('idle')
 
   const activeSrc = quality === '720p' && lowResSrc ? lowResSrc : src
-  const shouldAttachSrc = isNearViewport || hasPlayIntent
-  const activePoster = isNearViewport || hasPlayIntent ? poster : undefined
-
-  // Lazy-attach video src (and below-fold poster) when approaching the viewport.
-  useEffect(() => {
-    if (isNearViewport) return
-    const el = containerRef.current
-    if (!el || typeof IntersectionObserver === 'undefined') {
-      setIsNearViewport(true)
-      return
-    }
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setIsNearViewport(true)
-          observer.disconnect()
-        }
-      },
-      { rootMargin: '200px 0px' },
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
-  }, [isNearViewport])
 
   // Off-screen auto-pause + background tab auto-pause.
   useEffect(() => {
@@ -124,12 +105,11 @@ export function WordVideoPlayer({
     const seconds = parseSeekParam()
     if (seconds === null) return
     pendingSeekRef.current = seconds
-    setIsNearViewport(true)
   }, [])
 
   useEffect(() => {
     const video = videoRef.current
-    if (!video || !shouldAttachSrc) return
+    if (!video) return
 
     const applySeek = () => {
       const targetTime = pendingSeekRef.current
@@ -140,27 +120,25 @@ export function WordVideoPlayer({
       pendingSeekRef.current = null
       if (shouldResumeRef.current) {
         shouldResumeRef.current = false
-        video.play().catch(() => setIsPlaying(false))
+        video.play().catch(() => setPlayerState('idle'))
       }
     }
 
     if (video.readyState >= 1) applySeek()
     else video.addEventListener('loadedmetadata', applySeek, { once: true })
-  }, [shouldAttachSrc, activeSrc])
+  }, [activeSrc])
 
   function handlePlay() {
     const video = videoRef.current
     if (!video) return
-    setHasPlayIntent(true)
-    setIsNearViewport(true)
-    if (!video.getAttribute('src')) {
-      video.setAttribute('src', activeSrc)
-      video.load()
+    if (playerState === 'ended' || video.ended) {
+      video.currentTime = 0
     }
+    setPlayerState('active')
     const playPromise = video.play()
     if (playPromise !== undefined) {
       playPromise.catch(() => {
-        setIsPlaying(false)
+        setPlayerState(video.ended ? 'ended' : 'idle')
       })
     }
   }
@@ -168,12 +146,10 @@ export function WordVideoPlayer({
   function switchQuality(nextQuality: VideoQualityTier) {
     if (nextQuality === quality) return
     const video = videoRef.current
-    if (video) {
+    if (video && playerState === 'active') {
       pendingSeekRef.current = video.currentTime > 0 ? video.currentTime : pendingSeekRef.current
       shouldResumeRef.current = !video.paused && !video.ended
     }
-    setHasPlayIntent(true)
-    setIsNearViewport(true)
     setQuality(nextQuality)
   }
 
@@ -184,48 +160,46 @@ export function WordVideoPlayer({
     }
   }
 
-  const wrapperClass = 'relative -mx-4 w-[calc(100%+2rem)] sm:mx-0 sm:w-full'
+  const showOverlayButton = playerState !== 'active'
+  const overlayLabel = playerState === 'ended' ? (replayLabel ?? playLabel) : playLabel
 
   return (
-    <div ref={containerRef} className={wrapperClass}>
-      <div className="relative h-[clamp(260px,52dvh,400px)] w-full overflow-hidden border-y border-border bg-neutral-950 sm:h-[clamp(300px,54vh,480px)] sm:rounded-3xl sm:border">
-        {activePoster ? (
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 scale-110 bg-cover bg-center opacity-25 blur-2xl"
-            style={{ backgroundImage: `url("${activePoster}")` }}
-          />
-        ) : null}
+    <div ref={containerRef} className="relative mx-auto w-full">
+      <div className="relative mx-auto aspect-[9/16] w-[min(100%,calc((100svh-230px)*9/16),420px)] overflow-hidden rounded-3xl border border-border bg-card">
         <video
           ref={videoRef}
-          src={shouldAttachSrc ? activeSrc : undefined}
-          data-src={activeSrc}
+          src={activeSrc}
           data-quality={quality}
-          poster={activePoster}
+          poster={poster}
+          width={width}
+          height={height}
           title={title}
-          className="relative z-10 block h-full w-full bg-transparent object-contain"
-          controls
+          className="block h-full w-full object-cover"
+          controls={playerState === 'active'}
           playsInline
           preload="none"
-          onPlay={() => setIsPlaying(true)}
-          onPause={() => setIsPlaying(false)}
-          onEnded={() => setIsPlaying(false)}
+          onPlay={() => setPlayerState('active')}
+          onEnded={() => setPlayerState('ended')}
           onError={handleError}
         />
-        {!isPlaying && (
+        {showOverlayButton && (
           <button
             type="button"
             onClick={handlePlay}
-            aria-label={playLabel}
-            className="absolute left-1/2 top-1/2 z-20 grid size-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/45 bg-black/50 text-white shadow-lg backdrop-blur-xs transition hover:scale-105 hover:bg-black/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring active:scale-95 sm:size-20"
+            aria-label={overlayLabel}
+            className="absolute left-1/2 top-1/2 z-10 grid size-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-white/45 bg-black/50 text-white shadow-lg backdrop-blur-xs transition hover:scale-105 hover:bg-black/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring active:scale-95 sm:size-20"
           >
-            <Play className="ml-1 size-7 fill-current sm:size-8" aria-hidden="true" />
+            {playerState === 'ended' ? (
+              <RotateCcw className="size-7 sm:size-8" aria-hidden="true" />
+            ) : (
+              <Play className="ml-1 size-7 fill-current sm:size-8" aria-hidden="true" />
+            )}
           </button>
         )}
       </div>
 
       {hasDualQuality && (
-        <div className="mt-2.5 flex items-center justify-center gap-1.5 px-4 text-xs sm:px-0">
+        <div className="mt-2.5 flex items-center justify-center gap-1.5 text-xs">
           <button
             type="button"
             onClick={() => switchQuality('720p')}

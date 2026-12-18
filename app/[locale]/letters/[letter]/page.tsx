@@ -111,6 +111,15 @@ export default async function LetterPage({ params }: LetterPageProps) {
         <ol className="flex items-center gap-2">
           <li>
             <Link
+              href={localePath(locale)}
+              className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+            >
+              EnWords
+            </Link>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <Link
               href={localePath(locale, '/letters')}
               className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
             >
