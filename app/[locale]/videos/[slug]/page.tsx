@@ -193,111 +193,123 @@ export default async function VideoPage({ params }: VideoPageProps) {
         </Link>
       </nav>
 
-      <header className="mt-1.5 sm:mt-2">
-        <p className="truncate text-xs font-semibold text-accent sm:text-sm">
-          {format(pages.video.wordEyebrow, { letter })}
-          {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
-        </p>
-        <div className="mt-0.5 flex min-w-0 items-baseline gap-x-3">
-          <h1 className="min-w-0 max-w-full shrink-0 truncate text-2xl font-bold leading-tight sm:text-4xl">
-            {copy.word}
-          </h1>
-          {copy.meaning && (
-            <p className="min-w-0 flex-1 truncate text-base font-medium text-muted-foreground sm:text-lg">
-              {copy.meaning}
+      <div className="mt-1.5 grid grid-cols-1 gap-y-2 sm:mt-2 sm:gap-y-3 lg:mt-4 lg:grid-cols-[clamp(220px,calc((100svh-var(--watch-chrome,247px))*9/16),360px)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-10 lg:gap-y-5">
+        <header className="min-w-0 lg:col-start-2 lg:row-start-1">
+          <p className="truncate text-xs font-semibold text-accent sm:text-sm">
+            {format(pages.video.wordEyebrow, { letter })}
+            {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
+          </p>
+          <div className="mt-0.5 flex min-w-0 items-baseline gap-x-3 lg:flex-wrap lg:gap-y-1">
+            <h1 className="min-w-0 max-w-full shrink-0 truncate text-2xl font-bold leading-tight sm:text-4xl lg:whitespace-normal lg:text-5xl">
+              {copy.word}
+            </h1>
+            {copy.meaning && (
+              <p className="min-w-0 flex-1 truncate text-base font-medium text-muted-foreground sm:text-lg lg:flex-none lg:whitespace-normal lg:text-xl">
+                {copy.meaning}
+              </p>
+            )}
+          </div>
+        </header>
+
+        <section
+          aria-labelledby="video-title"
+          className="min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2"
+        >
+          <h2 id="video-title" className="sr-only">
+            {pages.video.videoHeading}
+          </h2>
+          {b2Url ? (
+            <WordVideoPlayer
+              variant="watch"
+              eager
+              src={b2Url}
+              lowResSrc={media.b2Url720 ?? undefined}
+              defaultQuality={media.preferredQuality}
+              poster={b2Poster ?? undefined}
+              width={media.width ?? 720}
+              height={media.height ?? 1280}
+              title={format(pages.video.iframeTitle, { word: copy.word })}
+              playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
+              replayLabel={locale === 'en' ? `Replay ${copy.word} video` : t(`重播 ${copy.word} 视频`)}
+            />
+          ) : embedUrl ? (
+            <div className="mx-auto aspect-[9/16] w-[min(100%,max(220px,calc((100svh-var(--watch-chrome,247px))*9/16)),420px)] overflow-hidden rounded-3xl border border-border bg-card">
+              <iframe
+                src={embedUrl}
+                title={format(pages.video.iframeTitle, { word: copy.word })}
+                className="block h-full w-full border-0"
+                sandbox="allow-scripts allow-same-origin allow-presentation"
+                allow="fullscreen; picture-in-picture"
+                allowFullScreen
+                loading="eager"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div>
+          ) : (
+            <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
+          )}
+          {hasPlayableVideo && (
+            <p className="mt-3 text-sm text-muted-foreground">
+              {locale === 'en'
+                ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
+                : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
             </p>
           )}
-        </div>
-      </header>
+        </section>
 
-      <section aria-labelledby="video-title" className="mt-2 sm:mt-3">
-        <h2 id="video-title" className="sr-only">
-          {pages.video.videoHeading}
-        </h2>
-        {b2Url ? (
-          <WordVideoPlayer
-            variant="watch"
-            eager
-            src={b2Url}
-            lowResSrc={media.b2Url720 ?? undefined}
-            defaultQuality={media.preferredQuality}
-            poster={b2Poster ?? undefined}
-            width={media.width ?? 720}
-            height={media.height ?? 1280}
-            title={format(pages.video.iframeTitle, { word: copy.word })}
-            playLabel={locale === 'en' ? `Play ${copy.word} video` : t(`播放 ${copy.word} 视频`)}
-            replayLabel={locale === 'en' ? `Replay ${copy.word} video` : t(`重播 ${copy.word} 视频`)}
-          />
-        ) : embedUrl ? (
-          <div className="mx-auto aspect-[9/16] w-[min(100%,max(220px,calc((100svh-var(--watch-chrome,247px))*9/16)),420px)] overflow-hidden rounded-3xl border border-border bg-card">
-            <iframe
-              src={embedUrl}
-              title={format(pages.video.iframeTitle, { word: copy.word })}
-              className="block h-full w-full border-0"
-              sandbox="allow-scripts allow-same-origin allow-presentation"
-              allow="fullscreen; picture-in-picture"
-              allowFullScreen
-              loading="eager"
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          </div>
-        ) : (
-          <ComingSoon title={pages.video.comingTitle} message={pages.video.comingMessage} />
-        )}
-        {hasPlayableVideo && (
-          <p className="mt-3 text-sm text-muted-foreground">
-            {locale === 'en'
-              ? 'Free short ABC video for ages 2–6 · no ads, no sign-up · AI-assisted.'
-              : t('免费 ABC 短视频（2–6 岁 · 无广告免注册 · AI 辅助生成）。')}
-          </p>
-        )}
-        {copy.summary && <p className="mt-3 text-base leading-7 text-muted-foreground text-pretty">{copy.summary}</p>}
-      </section>
-
-      <section aria-labelledby="word-table-title" className="mt-10">
-        <h2 id="word-table-title" className="text-xl font-bold">
-          {pages.video.wordTableHeading}
-        </h2>
-        <div className="mt-4 overflow-x-auto rounded-3xl border border-border bg-card">
-          <table className="w-full text-left">
-            <thead className="border-b border-border text-sm text-muted-foreground">
-              <tr>
-                <th scope="col" className="px-5 py-3 font-semibold">
-                  {pages.video.wordColumn}
-                </th>
-                <th scope="col" className="px-5 py-3 font-semibold">
-                  {pages.video.letterColumn}
-                </th>
-                {wordRow?.ipa && (
+        <section
+          aria-labelledby="word-table-title"
+          className="mt-6 min-w-0 lg:col-start-2 lg:row-start-2 lg:mt-0"
+        >
+          {copy.summary && (
+            <p className="mb-5 text-base leading-7 text-muted-foreground text-pretty lg:text-lg lg:leading-8">
+              {copy.summary}
+            </p>
+          )}
+          <h2 id="word-table-title" className="text-xl font-bold">
+            {pages.video.wordTableHeading}
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-3xl border border-border bg-card">
+            <table className="w-full text-left">
+              <thead className="border-b border-border text-sm text-muted-foreground">
+                <tr>
                   <th scope="col" className="px-5 py-3 font-semibold">
-                    {locale === 'en' ? 'Phonetic' : t('音标')}
+                    {pages.video.wordColumn}
                   </th>
-                )}
-                {copy.meaning && (
                   <th scope="col" className="px-5 py-3 font-semibold">
-                    {pages.video.meaningColumn}
+                    {pages.video.letterColumn}
                   </th>
-                )}
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className="px-5 py-4 text-lg font-bold">{copy.word}</td>
-                <td className="px-5 py-4">{letter}</td>
-                {wordRow?.ipa && <td className="px-5 py-4 whitespace-nowrap">{wordRow.ipa}</td>}
-                {copy.meaning && <td className="px-5 py-4 text-muted-foreground">{copy.meaning}</td>}
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        {wordRow?.example ? (
-          <div className="mt-4 rounded-3xl border border-border bg-card p-5">
-            <p className="text-sm font-semibold text-muted-foreground">{locale === 'en' ? 'Example sentence' : t('例句')}</p>
-            <p className="mt-1 text-lg font-semibold">{wordRow.example}</p>
-            {exampleZh ? <p className="mt-1 text-muted-foreground">{exampleZh}</p> : null}
+                  {wordRow?.ipa && (
+                    <th scope="col" className="px-5 py-3 font-semibold">
+                      {locale === 'en' ? 'Phonetic' : t('音标')}
+                    </th>
+                  )}
+                  {copy.meaning && (
+                    <th scope="col" className="px-5 py-3 font-semibold">
+                      {pages.video.meaningColumn}
+                    </th>
+                  )}
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="px-5 py-4 text-lg font-bold">{copy.word}</td>
+                  <td className="px-5 py-4">{letter}</td>
+                  {wordRow?.ipa && <td className="px-5 py-4 whitespace-nowrap">{wordRow.ipa}</td>}
+                  {copy.meaning && <td className="px-5 py-4 text-muted-foreground">{copy.meaning}</td>}
+                </tr>
+              </tbody>
+            </table>
           </div>
-        ) : null}
-      </section>
+          {wordRow?.example ? (
+            <div className="mt-4 rounded-3xl border border-border bg-card p-5">
+              <p className="text-sm font-semibold text-muted-foreground">{locale === 'en' ? 'Example sentence' : t('例句')}</p>
+              <p className="mt-1 text-lg font-semibold">{wordRow.example}</p>
+              {exampleZh ? <p className="mt-1 text-muted-foreground">{exampleZh}</p> : null}
+            </div>
+          ) : null}
+        </section>
+      </div>
 
       <section aria-labelledby="transcript-title" className="mt-12">
         <h2 id="transcript-title" className="text-xl font-bold">
