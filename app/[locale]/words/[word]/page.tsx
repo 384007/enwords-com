@@ -232,29 +232,32 @@ export default async function WordPage({ params }: WordPageProps) {
         })}
       />
 
-      <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground sm:text-sm">
+      <nav
+        aria-label={common.breadcrumb}
+        className="flex flex-nowrap items-center gap-x-4 overflow-x-auto whitespace-nowrap text-xs text-muted-foreground sm:text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
         <Link
           href={localePath(locale)}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           EnWords
         </Link>
         <Link
           href={localePath(locale, '/words')}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           {pages.word.backToWords}
         </Link>
         <Link
           href={localePath(locale, `/letters/${entry.letter.toLowerCase()}`)}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           {format(pages.word.backToLetter, { letter: entry.letter })}
         </Link>
         {theme ? (
           <Link
             href={localePath(locale, `/words/${theme}`)}
-            className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+            className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
           >
             {themeLabel(theme, locale)}
           </Link>
@@ -262,13 +265,17 @@ export default async function WordPage({ params }: WordPageProps) {
       </nav>
 
       <header className="mt-1.5 sm:mt-2">
-        <p className="text-xs font-semibold text-accent sm:text-sm">
+        <p className="truncate text-xs font-semibold text-accent sm:text-sm">
           {pages.word.eyebrow} · {entry.letter}
           {ipa ? ` · ${ipa}` : ''}
         </p>
-        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h1 className="text-2xl font-bold leading-tight text-balance sm:text-4xl">{displayWord}</h1>
-          {meaning && <p className="text-base font-medium text-muted-foreground sm:text-lg">{meaning}</p>}
+        <div className="mt-0.5 flex min-w-0 items-baseline gap-x-3">
+          <h1 className="min-w-0 max-w-full shrink-0 truncate text-2xl font-bold leading-tight sm:text-4xl">
+            {displayWord}
+          </h1>
+          {meaning && (
+            <p className="min-w-0 flex-1 truncate text-base font-medium text-muted-foreground sm:text-lg">{meaning}</p>
+          )}
         </div>
       </header>
 

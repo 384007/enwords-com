@@ -5,7 +5,7 @@ const SCHEMA_CONTEXT = 'https://schema.org'
 const ORGANIZATION_ID = `${SITE.url}/#organization`
 const WEBSITE_ID = `${SITE.url}/#website`
 const DEFAULT_IMAGE = `${SITE.url}/images/og-enwords.png`
-const SITE_ALTERNATE_NAMES = ['enwords', 'EnWords.com', 'enwords.com'] as const
+const SITE_ALTERNATE_NAMES = ['enwords', 'En Words', 'en words', 'EnWords.com', 'enwords.com'] as const
 
 /** Supported site languages as BCP 47 tags, aligned with LOCALE_META. */
 const SITE_LANGUAGES = LOCALES.map((item) => LOCALE_META[item].htmlLang)

@@ -21,6 +21,7 @@
     {
       "binding": "DB",
       "database_name": "enwords-community",
+      "database_id": "69066e2e-1d4f-4c63-b630-4caee8998f60",
       "migrations_dir": "migrations"
     }
   ],

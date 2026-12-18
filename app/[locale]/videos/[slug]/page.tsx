@@ -169,35 +169,44 @@ export default async function VideoPage({ params }: VideoPageProps) {
         })}
       />
 
-      <nav aria-label={common.breadcrumb} className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground sm:text-sm">
+      <nav
+        aria-label={common.breadcrumb}
+        className="flex flex-nowrap items-center gap-x-4 overflow-x-auto whitespace-nowrap text-xs text-muted-foreground sm:text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
         <Link
           href={localePath(locale)}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           EnWords
         </Link>
         <Link
           href={localePath(locale, `/letters/${letterToSlug(letter)}`)}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           {format(pages.video.backToLetter, { letter })}
         </Link>
         <Link
           href={localePath(locale, '/videos')}
-          className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
+          className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
           {locale === 'en' ? 'All videos' : t('全部视频')}
         </Link>
       </nav>
 
       <header className="mt-1.5 sm:mt-2">
-        <p className="text-xs font-semibold text-accent sm:text-sm">
+        <p className="truncate text-xs font-semibold text-accent sm:text-sm">
           {format(pages.video.wordEyebrow, { letter })}
           {wordRow?.ipa ? ` · ${wordRow.ipa}` : ''}
         </p>
-        <div className="mt-0.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h1 className="text-2xl font-bold leading-tight text-balance sm:text-4xl">{copy.word}</h1>
-          {copy.meaning && <p className="text-base font-medium text-muted-foreground sm:text-lg">{copy.meaning}</p>}
+        <div className="mt-0.5 flex min-w-0 items-baseline gap-x-3">
+          <h1 className="min-w-0 max-w-full shrink-0 truncate text-2xl font-bold leading-tight sm:text-4xl">
+            {copy.word}
+          </h1>
+          {copy.meaning && (
+            <p className="min-w-0 flex-1 truncate text-base font-medium text-muted-foreground sm:text-lg">
+              {copy.meaning}
+            </p>
+          )}
         </div>
       </header>
 

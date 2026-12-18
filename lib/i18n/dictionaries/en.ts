@@ -171,7 +171,7 @@ export const en: Dictionary = {
       titleStart: 'EnWords — Free ',
       titleHighlight: 'English for kids',
       titleEnd: ': ABC videos to start with the very first letter',
-      lead: 'Free English for kids aged 2 to 6 with no ads and no sign-up: each short ABC video teaches one letter, one word and one tiny story, easy for parents and children to repeat at home.',
+      lead: 'EnWords (also searched as En Words) helps kids learn English words A–Z with free, ad-free ABC videos for ages 2 to 6: each short video teaches one letter, one word and one tiny story, easy for parents and children to repeat at home.',
       primaryCta: 'Start with the letter A',
       secondaryCta: 'Browse all letters',
       trust: ['Completely free', 'No ads', 'No sign-up or login', 'Simple, repeatable English', 'Hundreds of videos, still growing'],

@@ -397,3 +397,69 @@
   2. `./node_modules/.bin/wrangler d1 migrations apply enwords-community --remote`（含 `0001`、`0002` 及本轮新增 `0003_atomic_guards.sql`）；
   3. `./node_modules/.bin/wrangler secret put AUTH_SECRET` 与 `ADMIN_SECRET`；
   4. 确认就绪后再按需开启 `NEXT_PUBLIC_ENABLE_COMMENTS=true` 部署。
+
+
+---
+
+## 七、第五轮首屏防截断扫描、“En Words” 品牌词对齐与远端 D1 / Secrets 就绪核验（2026-12-18）
+
+- **状态**：已完成全部代码改动核验、全量布局扫描、远端 Cloudflare D1 与 Worker Secrets 实态核验、`tsc`/`build`/`seo:check` 全量校验，并已本地 commit（**未 push、未 deploy**）
+- **基线**：`9092395`；本轮最终 commit hash 见本次交付摘要与 `git log -1`
+
+### 1. 本轮改动明细
+
+1. **“En Words” 搜索别名与 AI 语料对齐**：
+   - [lib/seo/schema.ts](../../lib/seo/schema.ts)：`SITE_ALTERNATE_NAMES` 新增 `'En Words'` 与 `'en words'`（`['enwords', 'En Words', 'en words', 'EnWords.com', 'enwords.com']`）。
+   - [lib/i18n/dictionaries/en.ts](../../lib/i18n/dictionaries/en.ts)：英文首页 Hero `lead` 首句加入 `EnWords (also searched as En Words) helps kids learn English words A–Z with free, ad-free ABC videos for ages 2 to 6...`（未触碰 frozen-core title/description/h1 护栏）。
+   - [app/llms.txt/route.ts](../../app/llms.txt/route.ts) 与 [app/llms-full.txt/route.ts](../../app/llms-full.txt/route.ts)：首段导语同步补充 `(also written "En Words", enwords.com)`。
+2. **词页与单视频页首屏防换行溢出修复**：
+   - [app/[locale]/words/[word]/page.tsx](../../app/[locale]/words/[word]/page.tsx) 与 [app/[locale]/videos/[slug]/page.tsx](../../app/[locale]/videos/[slug]/page.tsx)：
+     - 面包屑 `<nav>` 改为单行横向防换行容器（`flex-nowrap items-center gap-x-4 overflow-x-auto whitespace-nowrap`，子链接 `shrink-0`），消除超长主题面包屑在 `360px` 宽度下折行挤压首屏播放器的问题。
+     - `<header>` 眉标 `<p>`、主标题 `<h1>` 与释义 `<p>` 收口为单行 `truncate`（`min-w-0` + `flex-1 truncate`），保证任何词条下 `h1Bottom` 恒稳在首屏播放器上方，不被多行标题顶出视口。
+3. **自动化最坏情况首屏布局扫描脚本入库**：
+   - [scripts/watch-layout-check.mjs](../../scripts/watch-layout-check.mjs) 与 [package.json](../../package.json)（新增 `"layout:check": "node scripts/watch-layout-check.mjs"`）：扫描全部 `765` 个词条（及已发布 CMS 视频页），自动挑选最长词、最长释义、最长 IPA、最长主题面包屑与综合最坏词条，在真实 `next start` 生产产物下覆盖 `360×560`、`390×664`、`640×900` 三个视口，逐项断言 `playerWidth >= 220`、`h1Bottom < playerTop`、`playerBottom <= innerHeight + 1`。
+4. **远端 D1 配置回填**：
+   - [wrangler.jsonc](../../wrangler.jsonc)：填入已创建的远端 D1 数据库 `enwords-community` 的 `database_id`：`69066e2e-1d4f-4c63-b630-4caee8998f60`。
+
+---
+
+### 2. 远端 Cloudflare D1 与 Worker Secrets 实态核验结果
+
+1. **远端 D1 数据库（`wrangler d1 list`）**：
+   - 数据库 `enwords-community` 已存在（`uuid`: `69066e2e-1d4f-4c63-b630-4caee8998f60`，`created_at`: `2026-12-18T13:36:42.442Z`，`version`: `production`），且已回填至 [wrangler.jsonc](../../wrangler.jsonc)。
+2. **远端 D1 Migrations（`wrangler d1 migrations list enwords-community --remote` & `wrangler d1 execute ... --remote`）**：
+   - 状态：`No migrations to apply!`
+   - 查询远端 `d1_migrations` 与 `sqlite_master` 确认 3 个迁移均已落地：`0001_community.sql`（`2026-12-18 13:38:05`）、`0002_moderation_and_security.sql`（`2026-12-18 13:38:06`）、`0003_atomic_guards.sql`（`2026-12-18 13:38:07`）；业务表 `auth_nonce_challenges`、`auth_nonces`、`comment_rate_limits`、`wallet_profiles`、`word_comments` 均已就绪。
+3. **远端 Worker Secrets（`wrangler secret list`，仅核验名称与类型，未打印密钥值）**：
+   - `AUTH_SECRET`（`secret_text`）：已配置。
+   - `ADMIN_SECRET`（`secret_text`）：已配置。
+
+---
+
+### 3. 第五轮验证证据（全部在最终提交前直接运行通过）
+
+1. **TypeScript 类型检查**：
+   - `pnpm exec tsc --noEmit`：退出码 `0`。
+2. **生产构建**：
+   - `pnpm run build`：退出码 `0`，生成 `5653/5653` 静态页面（BuildID `I4bMi4YP-rwKmKNMeKH76`），**0** 错误。
+3. **首屏最坏情况布局扫描（`pnpm run layout:check`）**：
+   - 扫描 `765` 词条 → 精选 `15` 个最坏词条与 CMS 视频路由（`48` 路由 × `3` 视口 = **`144` 项检查**）：
+     - `360x560`：`48/48 PASS`（`maxPlayerTop=143.0`，`maxPlayerBottom=552.0/560`，`minWidth=230.1`）
+     - `390x664`：`48/48 PASS`（`maxPlayerTop=143.0`，`maxPlayerBottom=656.0/664`，`minWidth=288.6`）
+     - `640x900`：`48/48 PASS`（`maxPlayerTop=239.0`，`maxPlayerBottom=892.0/900`，`minWidth=367.3`）
+   - 总计：**`144/144` PASS**。
+4. **全量 SEO 与运营自检（`pnpm run seo:check` + `node scripts/frozen-core-check.mjs --from-html --quiet`）**：
+   - `index-health.mjs --quiet`：sitemap `5633`（重复 `0`），`11/11` 模板，`365/365` PASS，护栏 `8/8` PASS，Issues `0`。
+   - `tw-conversion-test.mjs`：`95 passed, 0 failed`。
+   - `copy-lint.mjs`：`Total hits: 0`（扫描 `19` 词库文件、`2` `llms` 源、`116` app 文件）。
+   - `jsonld-check.mjs --quiet`：`PASS (11/11 templates verified in source, 11/11 HTML samples)`。
+   - `sitemap-diff.mjs --quiet`：`prev=4357, current=5633, added=1276, removed=0`。
+   - `frozen-core-check.mjs --quiet` & `--from-html --quiet`：`26` 冻结核心路由，`Diffs: 0 | Scope mismatch: 0`。
+   - `static-cache-check.mjs --quiet`：`PASS`（`5653 .cache` 文件，BuildID `I4bMi4YP-rwKmKNMeKH76`，`5/5` 抽样有效）。
+   - `ops:check`：`gsc-weekly` `16/16`、`observation-clock` `10/10`、`ai-citation-check` `5/5`、`pinyin-integrity-check` `6/6` + `980` 词行 PASS、`story-consistency-check` `34/34` + `27` 故事 PASS。
+
+---
+
+### 4. 当前状态说明
+
+- 本轮已完成全部本地验证、远端 D1 建库/迁移核验与 Secrets 就绪核验，仅做本地 commit，**未执行 `git push`，未执行线上部署（`deploy`）**。

@@ -368,7 +368,7 @@ export function GET() {
   const lines: string[] = [
     '# EnWords — Full Machine-Readable Reference',
     '',
-    '> EnWords (enwords.com) is a free, ad-free, no-sign-up English early-learning site for children aged 2 to 6 at the zero-base stage and Chinese-speaking families learning alongside them, offering hundreds of short A–Z letter and word videos (still growing), per-word listening and spelling games, printable flashcards and worksheets, word lists, short stories, and parent guides.',
+    '> EnWords (also written "En Words", enwords.com) is a free, ad-free, no-sign-up English early-learning site for children aged 2 to 6 at the zero-base stage and Chinese-speaking families learning alongside them, offering hundreds of short A–Z letter and word videos (still growing), per-word listening and spelling games, printable flashcards and worksheets, word lists, short stories, and parent guides.',
     '',
     `Link index version: ${absoluteUrl('/llms.txt')}`,
     '',
