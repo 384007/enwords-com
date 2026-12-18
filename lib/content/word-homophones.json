@@ -233,6 +233,12 @@
   "zhHomo": "安特",
   "zhMnemonic": "安特安特，阿姨抱抱我。"
  },
+ "aura": {
+  "enHomo": "gwahng hwahn",
+  "enMnemonic": "Gwahng hwahn — say it to remember 光环 (guāng huán), an aura, a soft glowing ring of light around a person!",
+  "zhHomo": "奥拉",
+  "zhMnemonic": "奥拉（guāng huán），A golden aura glows around Dad."
+ },
  "ave": {
   "enHomo": "dah-jyeh",
   "enMnemonic": "Dah-jyeh — say it to remember 大街 (dà jiē), ave, short for avenue, a broad street!",
@@ -820,6 +826,12 @@
   "enMnemonic": "Choo-shuh wears a tall hat — the chef cooks yummy food!",
   "zhHomo": "谢夫",
   "zhMnemonic": "谢夫谢夫，厨师帽子高高的。"
+ },
+ "cheongsam": {
+  "enHomo": "chee pow",
+  "enMnemonic": "Chee pow — say it to remember 旗袍 (qí páo), a cheongsam, a traditional Chinese dress with a high collar!",
+  "zhHomo": "齐跑",
+  "zhMnemonic": "齐跑（qí páo），The girl wears a red cheongsam."
  },
  "cherry": {
   "enHomo": "ying-tow",
@@ -3065,6 +3077,12 @@
   "zhHomo": "览吃",
   "zhMnemonic": "览吃览吃，午饭香香。"
  },
+ "lunchbox": {
+  "enHomo": "woo tsahn huh",
+  "enMnemonic": "Woo tsahn huh — say it to remember 午餐盒 (wǔ cān hé), a lunchbox, a box for carrying a meal!",
+  "zhHomo": "朗奇博克斯",
+  "zhMnemonic": "朗奇博克斯（wǔ cān hé），Sui carries his lunchbox downstairs."
+ },
  "lux": {
   "enHomo": "luh-kuh-suh",
   "enMnemonic": "Luh-kuh-suh — say it to remember 勒克斯 (lè kè sī), lux, a measure of light!",
@@ -4852,6 +4870,12 @@
   "enMnemonic": "Woo-tie — say it to remember 舞台 (wǔtái), a stage, where performers stand!",
   "zhHomo": "斯泰吉",
   "zhMnemonic": "斯泰吉（wǔtái），She sings on the stage."
+ },
+ "staircase": {
+  "enHomo": "loh tee",
+  "enMnemonic": "Loh tee — say it to remember 楼梯 (lóu tī), a staircase, steps that go up and down inside a building!",
+  "zhHomo": "斯泰尔凯斯",
+  "zhMnemonic": "斯泰尔凯斯（lóu tī），Sui walks down the staircase."
  },
  "star": {
   "enHomo": "sheeng-sheeng",

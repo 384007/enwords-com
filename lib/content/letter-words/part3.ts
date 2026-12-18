@@ -203,6 +203,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'splash', ipa: '/splæʃ/', zh: '水花', example: 'Splash! The duck jumps in.', theme: 'nature' },
     { word: 'spy', ipa: '/spaɪ/', zh: '间谍', example: 'The little spy hides quietly.', theme: null },
     { word: 'stage', ipa: '/steɪdʒ/', zh: '舞台', example: 'She sings on the stage.', theme: null },
+    { word: 'staircase', ipa: '/ˈstɛrˌkeɪs/', zh: '楼梯', example: 'Sui walks down the staircase.', theme: 'everyday-objects' },
     { word: 'station', ipa: '/ˈsteɪʃən/', zh: '车站', example: 'The train stops at the station.', theme: 'transport' },
     { word: 'steamer', ipa: '/ˈstimər/', zh: '蒸笼', example: 'Buns cook in the steamer.', theme: 'food' },
     { word: 'strawberry', ipa: '/ˈstrɔˌber.i/', zh: '草莓', example: 'The strawberry is sweet.', theme: 'food' },

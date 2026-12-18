@@ -194,6 +194,11 @@
   "pinyin": "ā yí",
   "plain": "ayi"
  },
+ "aura": {
+  "initial": "G",
+  "pinyin": "guāng huán",
+  "plain": "guanghuan"
+ },
  "ave": {
   "initial": "D",
   "pinyin": "dà jiē",
@@ -683,6 +688,11 @@
   "initial": "C",
   "pinyin": "chú shī",
   "plain": "chushi"
+ },
+ "cheongsam": {
+  "initial": "Q",
+  "pinyin": "qí páo",
+  "plain": "qipao"
  },
  "cherry": {
   "initial": "Y",
@@ -2554,6 +2564,11 @@
   "pinyin": "wǔ fàn",
   "plain": "wufan"
  },
+ "lunchbox": {
+  "initial": "W",
+  "pinyin": "wǔ cān hé",
+  "plain": "wucanhe"
+ },
  "lux": {
   "initial": "L",
   "pinyin": "lè kè sī",
@@ -4043,6 +4058,11 @@
   "initial": "W",
   "pinyin": "wǔtái",
   "plain": "wutai"
+ },
+ "staircase": {
+  "initial": "L",
+  "pinyin": "lóu tī",
+  "plain": "louti"
  },
  "star": {
   "initial": "X",

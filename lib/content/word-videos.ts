@@ -5,9 +5,9 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 820. Meanings parsed from captions: 558.
+// Generated entries: 825. Meanings parsed from captions: 563.
 // YouTube thumbnails verified (HEAD 200): 195; failed/omitted: 0.
-// B2 videos linked: 820; B2 posters linked: 820.
+// B2 videos linked: 825; B2 posters linked: 825.
 
 export type WordVideoEntry = {
   word: string
@@ -548,6 +548,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/aunt.mp4",
     "b2File720": "videos/aunt.mp4",
     "b2Poster": "posters/aunt.jpg"
+  },
+  {
+    "word": "aura",
+    "letter": "A",
+    "meaning": "光环",
+    "story": "an aura, a soft glowing ring of light around a person. In the garden, Dad sits cross-legged on a stone bench with his eyes closed, while Mom and Grandma watch beside the flowers. Sui tiptoes up behind him holding a big green leaf fan, and a soft golden aura begins to glow around Dad. Tiny rings of light swirl past his face, the dandelion seeds float through the warm air, and everyone bursts out laughing. At last Sui stands alone on the stone path, waving his leaf fan high, as if the happy aura has followed him. An aura is the light you can almost see around someone who feels calm and joyful.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/aura.mp4",
+    "b2File720": "videos/aura.mp4",
+    "b2Poster": "posters/aura.jpg"
   },
   {
     "word": "ave",
@@ -1694,6 +1708,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/chef.mp4",
     "b2File720": "videos/chef.mp4",
     "b2Poster": "posters/chef.jpg"
+  },
+  {
+    "word": "cheongsam",
+    "letter": "C",
+    "meaning": "旗袍",
+    "story": "a cheongsam, a traditional Chinese dress with a high collar. Inside the warm old house, the family sits around a table while Sui stands in the doorway with his lunchbox, looking toward the staircase. There a girl in a deep-red floral cheongsam comes down the steps, one hand on the rail, the flowers on her dress blooming in the soft light. Sui turns to look at her, and she stops beside him by the carved banister. A cheongsam carries old stories in its flowers, and every step makes the story walk again.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cheongsam.mp4",
+    "b2File720": "videos/cheongsam.mp4",
+    "b2Poster": "posters/cheongsam.jpg"
   },
   {
     "word": "chess",
@@ -5770,6 +5798,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/log.jpg"
   },
   {
+    "word": "lollipop",
+    "letter": "L",
+    "meaning": "棒棒糖",
+    "story": "a lollipop, a round sweet on a stick. On the green staircase, Sui holds up a small orange lollipop and offers it to the girl in the floral cheongsam. She turns and walks away down the hallway, and Sui stays by the rail, watching her go. Then he leans against the wall in round sunglasses, lollipop in hand, trying very hard to look cool and not sad at all. A lollipop is sweet, but sometimes the sweetest part is wanting to share it with a friend.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lollipop.mp4",
+    "b2File720": "videos/lollipop.mp4",
+    "b2Poster": "posters/lollipop.jpg"
+  },
+  {
     "word": "loo",
     "letter": "L",
     "meaning": "厕所",
@@ -5852,6 +5894,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/love.mp4",
     "b2File720": "videos/love.mp4",
     "b2Poster": "posters/love.jpg"
+  },
+  {
+    "word": "lunchbox",
+    "letter": "L",
+    "meaning": "午餐盒",
+    "story": "a lunchbox, a box for carrying a meal. Sui carries a mint-green lunchbox through the old hallway, holding its handle tight as warm lamps glow on the green walls. On the staircase he meets a girl in a red floral cheongsam, and she is carrying a cream lunchbox too. They walk down together, two lunchboxes swinging gently, like two little secrets nobody has opened yet. A lunchbox carries more than food; it carries the happy question of what delicious thing is waiting inside.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/lunchbox.mp4",
+    "b2File720": "videos/lunchbox.mp4",
+    "b2Poster": "posters/lunchbox.jpg"
   },
   {
     "word": "lux",
@@ -8988,6 +9044,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/stage.mp4",
     "b2File720": "videos/stage.mp4",
     "b2Poster": "posters/stage.jpg"
+  },
+  {
+    "word": "staircase",
+    "letter": "S",
+    "meaning": "楼梯",
+    "story": "a staircase, steps that go up and down inside a building. In an old building with green walls and tall glass windows, Sui walks along the quiet hallway carrying a little mint-green lunchbox. At the staircase he meets a girl in a pale floral cheongsam, holding a small basket and resting one hand on the wooden rail. They come down the stone steps side by side, slow and careful, until they stop by the carved banister and look toward the camera. A staircase is not just steps; it is where two small journeys meet, one step at a time.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/staircase.mp4",
+    "b2File720": "videos/staircase.mp4",
+    "b2Poster": "posters/staircase.jpg"
   },
   {
     "word": "station",
