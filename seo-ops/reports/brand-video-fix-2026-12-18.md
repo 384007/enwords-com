@@ -100,3 +100,101 @@
 2. **线上生产环境鉴权密钥配置**：`lib/server/auth-session.ts` 依赖运行环境注入 `AUTH_SECRET` 或 `ENWORDS_AUTH_SECRET`（及 Cloudflare D1/KV 绑定用于持久化评论与昵称），部署时需确认 Worker Secrets 与绑定就绪；未配置时写操作接口返回 `503`（不降级伪造会话）。
 3. **浏览器真实点击交互未在无头浏览器跑端到端自动化**：单键状态机播放/暂停/播完重播与钱包弹窗懒加载已通过静态源码核对、首屏 JS chunk 审计及 `next start` SSR HTML 实测，真实浏览器端播放状态切换与钱包签名流可在上线前由验收方人工点击复核。
 4. **工作区遗留无关未跟踪文件未纳入本次提交**：`seo-ops/reports/` 下非本轮任务产生的 `vc-*`、`enwords-*.pdf`、`free-backlink-ledger-2026-12-16.md`、`drive-intake-2026-12-17-1605.md`、`blockchain-plan-2026-12-17.md` 保留在工作区未提交。
+
+---
+
+## 四、第二轮验收阻断项与建议修复（2026-12-18）
+
+- **代码修复 Commit Hash**：`9dd5d0e`（`9dd5d0e296e18f3055fa65bee280b4318d916554`，基线 `6989daf`；本报告随后续文档提交入库，**未部署**）
+
+### 1. 本轮改动明细
+
+#### Gemini 有条件通过项（全部修复）
+1. **播放器宽度 220px 最小兜底与 `--watch-chrome`**：
+   - [components/word-video-player.tsx](../../components/word-video-player.tsx)、[app/[locale]/words/[word]/page.tsx](../../app/[locale]/words/[word]/page.tsx)、[app/[locale]/videos/[slug]/page.tsx](../../app/[locale]/videos/[slug]/page.tsx)：播放器与 iframe 容器宽度统一改为 `w-[min(100%,max(220px,calc((100svh-var(--watch-chrome,247px))*9/16)),420px)]`。
+   - [app/globals.css](../../app/globals.css)、[components/site-header.tsx](../../components/site-header.tsx)：移动端（`< 640px`）观看页（`body:has([data-watch-page])`）取消头部 `sticky`、收紧顶栏内边距并收起二级导航行 `.ew-site-header-nav`（页内已提供完整面包屑与底栏导航）；结合紧致化间距（`py-2 sm:py-3`、`mt-1.5 sm:mt-2`、`mt-2 sm:mt-3`），按 Playwright 实测 `playerTop` 最大值 `+ 8px` 设定 `--watch-chrome: 151px`（`< 640px`，实测 `143 + 8`）与 `247px`（`>= 640px`，实测 `239 + 8`）。
+2. **`preload="metadata"`、严格 9:16 poster 与 `<video>` class**：
+   - 核验 [lib/content/word-video-meta.json](../../lib/content/word-video-meta.json) 全部 **790** 条词目：`width/height` 与 `posterWidth/posterHeight` 缺失数为 `0`、偏离 `9:16` 数为 `0`。
+   - [components/word-video-player.tsx](../../components/word-video-player.tsx)：`<video>` `className="block w-full h-full object-cover"`，`preload={eager ? 'metadata' : 'none'}`（`eager` 默认 `true`，生效且 SSR 与运行期均为 `preload="metadata"`）。
+3. **点击同步播控与 `ended` 单重播键**：
+   - `handlePlay()` 在按钮 `onClick` 内同步调用 `video.play()` 并切换至 `active`（不依赖 `setState` 后 `useEffect` 起播）；`ended` 状态 `controls={playerState === 'active'}` 为 `false`，仅保留 1 个重播按钮（`RotateCcw` + `replayLabel`）。
+
+#### Claude 阻断项（全部修复）
+4. **生产缺 D1/KV 绑定 Fail Closed + Wrangler D1 配置与迁移文件**：
+   - [lib/server/storage.ts](../../lib/server/storage.ts)：移除请求路径 DDL（不再在请求中执行 `CREATE TABLE` / `ALTER TABLE` / `CREATE INDEX`）；新增 `StorageUnavailableError` 与 `isCommunityStorageAvailable()`，仅当 `NODE_ENV !== 'production'` 且非 Workers 运行时才允许本地 `.data/community.json` 开发回退；**生产环境无 `DB`（D1）或 `ENWORDS_KV`/`KV` 绑定时禁止任何内存回退**，所有写操作直接抛出 `StorageUnavailableError`。
+   - [app/api/comments/route.ts](../../app/api/comments/route.ts)：无绑定或评论关闭时，`GET` 返回 HTTP `200` `{ comments: [], disabled: true }`，`POST` / `PATCH` / `DELETE` 返回 HTTP `503`。
+   - [app/api/profile/route.ts](../../app/api/profile/route.ts)：无绑定时 `PATCH` 返回 HTTP `503`。
+   - [app/api/auth/session/route.ts](../../app/api/auth/session/route.ts)、[app/api/auth/verify/route.ts](../../app/api/auth/verify/route.ts)、[lib/server/auth-session.ts](../../lib/server/auth-session.ts)：保持 `AUTH_SECRET` 缺失时 `/api/auth/nonce` 与 `/api/auth/verify` 返回 HTTP `503`；在 D1/KV 尚未绑定时，登录态通过 `AUTH_SECRET` 签名 Cookie 维持（不向内存假写 DB）。
+   - [wrangler.jsonc](../../wrangler.jsonc)：补充 `d1_databases`（`binding: "DB"`、`database_name: "enwords-community"`、`migrations_dir: "migrations"`）；新增 [migrations/0001_community.sql](../../migrations/0001_community.sql) 建表与索引迁移脚本。
+5. **230px 魔法数实测与 `--watch-chrome` 校准**：见下方 Playwright 实测表。
+6. **评论 Feature Flag 默认关闭（保留登录入口）**：
+   - 新增 [lib/features.ts](../../lib/features.ts)：`isCommentsEnabled()` 仅当 `process.env.NEXT_PUBLIC_ENABLE_COMMENTS === 'true'` 时返回 `true`，默认 `false`。
+   - [app/[locale]/words/[word]/page.tsx](../../app/[locale]/words/[word]/page.tsx)、[app/[locale]/videos/[slug]/page.tsx](../../app/[locale]/videos/[slug]/page.tsx)、[components/word-comments.tsx](../../components/word-comments.tsx)：flag 关闭时页面不挂载评论区与表单、前端不发起 `/api/comments` 请求；头部 `Sign in` / `登录` / `登入` 入口保留。
+
+#### 建议修复（一并落地）
+- **登录签名声明校验**：[lib/web3/verify.ts](../../lib/web3/verify.ts) `buildSignInMessage` 补充 `Domain: enwords.com` 与 `URI: https://enwords.com`；新增 `validateSignInMessageClaims` 并在 [app/api/auth/verify/route.ts](../../app/api/auth/verify/route.ts) 验签前逐行校验 `Domain=enwords.com`、`URI`（`https:` 且属于 `enwords.com` 域）、`Address`、`Nonce` 与 `Issued At`（10 分钟窗口，禁止重复字段）。
+- **评论按可见性懒加载**：[components/word-comments.tsx](../../components/word-comments.tsx) 在 flag 开启后通过 `IntersectionObserver`（`rootMargin: '200px 0px'`）滚到可见时再请求 `/api/comments`；若服务端返回 `disabled: true` 或 `503` 则隐藏评论表单。
+- **`eager` 参数生效**：[components/word-video-player.tsx](../../components/word-video-player.tsx) 解构 `eager = true` 控制 `preload={eager ? 'metadata' : 'none'}`。
+- **首页 `/en` H1 双冒号改破折号**：[lib/i18n/dictionaries/en.ts](../../lib/i18n/dictionaries/en.ts) `titleStart` 改为 `'EnWords — Free '`（H1：`EnWords — Free English for kids: ABC videos to start with the very first letter`），并同步更新 [seo-ops/data/frozen-core-meta.json](../data/frozen-core-meta.json)。
+
+---
+
+### 2. Playwright 6 组视口实测表（最终构建产物 `next start`）
+
+- **测试条件**：`chromium_headless_shell-1243`，分别实测 `/en/words/apple`、`/en/videos/a-apple`、`/zh/words/apple`（三者几何尺寸完全一致）；同时断言 `评论区=无`、`/api/comments 请求=0`、头部登录按钮存在。
+- **实测 Chrome 上界与 `--watch-chrome`**：`< 640px` 实测 `playerTop = 143px` → `--watch-chrome: 151px`（`143 + 8`）；`>= 640px` 实测 `playerTop = 239px` → `--watch-chrome: 247px`（`239 + 8`）。
+
+| 视口 | `--watch-chrome` | Header 高 | H1 bottom | 播放器 top | 播放器 bottom | 播放器宽×高 (px) | 宽高比 | 误差 | `width ≥ 220` | `bottom ≤ innerHeight` | `H1 < top` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `360×560` | `151px` | `57px` | `135px` | `143px` | `552px` | `230.1 × 409` | `0.5625` | `0.000%` | PASS | PASS (`552 ≤ 560`) | PASS (`135 < 143`) |
+| `390×664` | `151px` | `57px` | `135px` | `143px` | `656px` | `288.6 × 513` | `0.5625` | `0.000%` | PASS | PASS (`656 ≤ 664`) | PASS (`135 < 143`) |
+| `412×780` | `151px` | `57px` | `135px` | `143px` | `772px` | `353.8 × 629` | `0.5625` | `0.000%` | PASS | PASS (`772 ≤ 780`) | PASS (`135 < 143`) |
+| `768×1024` | `247px` | `120px` | `227px` | `239px` | `985.7px` | `420 × 746.7` | `0.5625` | `0.001%` | PASS | PASS (`985.7 ≤ 1024`) | PASS (`227 < 239`) |
+| `1366×650` | `247px` | `120px` | `227px` | `239px` | `642px` | `226.7 × 403` | `0.5625` | `0.000%` | PASS | PASS (`642 ≤ 650`) | PASS (`227 < 239`) |
+| `1440×780` | `247px` | `120px` | `227px` | `239px` | `772px` | `299.8 × 533` | `0.5625` | `0.000%` | PASS | PASS (`772 ≤ 780`) | PASS (`227 < 239`) |
+
+---
+
+### 3. 第二轮验证证据（全部在最后一次代码改动后执行）
+
+1. **TypeScript 与生产构建**：
+   - `pnpm exec tsc --noEmit`：退出码 `0`。
+   - `pnpm run build`：退出码 `0`，`5653/5653` 静态页面生成完成。
+2. **SEO 校验子集**：
+   - `node scripts/index-health.mjs --quiet`：sitemap `5633`（重复 `0`），`11/11` 模板 `365/365` PASS，护栏 `8/8` PASS，问题 `0`。
+   - `node scripts/tw-conversion-test.mjs`：`95 passed, 0 failed`。
+   - `node scripts/copy-lint.mjs`：`Total hits: 0`。
+   - `node scripts/jsonld-check.mjs --quiet`：`PASS`（`11/11` 模板与 HTML 抽样）。
+   - `node scripts/frozen-core-check.mjs --update-frozen`、`--from-html` 与默认 TS 模式：`26/26` 冻结核心页 `Diffs: 0 | Scope mismatch: 0`。
+   - `node scripts/static-cache-check.mjs --quiet`：`PASS`（`5653` `.cache` 文件，BuildID `I4bMi4YP-rwKmKNMeKH76`）。
+3. **Playwright 无头浏览器交互与全断言（`390×664`，加载真实 `apple.mp4` 6,409,847 bytes 与 `apple.jpg` 262,472 bytes）**：
+   - `idle`：`controls=false`、`paused=true`、`ended=false`、`preload="metadata"`、`class="block w-full h-full object-cover"`、覆盖按钮数 `1`（`aria-label="Play Apple video"`）。
+   - 点击播放 → `active`：`controls=true`、`paused=false`、`ended=false`、覆盖按钮数 `0`。
+   - 播至结尾 → `ended`：`controls=false`、`paused=true`、`ended=true`、覆盖按钮数 `1`（`aria-label="Replay Apple video"`）。
+   - 点击重播 → `replayed`：`controls=true`、`paused=false`、`ended=false`、覆盖按钮数 `0`。
+   - `/en` 首页 `<h1>` 实测：`EnWords — Free English for kids: ABC videos to start with the very first letter`。
+   - 18 组视口×路由实测：全部 `0` 次 `/api/comments` 请求、无 `#word-comments-title`、头部登录按钮正常显示。
+4. **Fail-Closed 与签名校验实测（`next start`）**：
+   - 无 `AUTH_SECRET` 且无 D1/KV（端口 `3099`）：`GET /api/comments?word=apple` → `200 {"comments":[],"disabled":true}`；`POST` / `PATCH` / `DELETE /api/comments` → `503`；`POST /api/auth/nonce` → `503`；`POST /api/auth/verify` → `503`。
+   - 配置测试用 `AUTH_SECRET` 且无 D1/KV（端口 `3100`）：`POST /api/auth/nonce` → `200`；伪造 `Domain: evil.com` 的 `POST /api/auth/verify` → `401`。
+   - `validateSignInMessageClaims` 单元测试（`Domain=evil.com`、`URI=https://evil.com/phish`、`Issued At` 超过 10 分钟或超前 > 60s）全部拒绝，合法载荷通过。
+5. **Wrangler D1 Migration 校验与密钥扫描**：
+   - `./node_modules/.bin/wrangler d1 migrations list enwords-community --local`：正常识别 `0001_community.sql`。
+   - 扫描变更代码与配置目录无硬编码密钥或私钥泄露。
+
+---
+
+### 4. 未完成项与后续人工操作清单
+
+1. **未执行线上部署**：按要求仅完成本地修复、校验与 commit，未运行 `pnpm run deploy` / `wrangler deploy` 与 `git push`。
+2. **真实 Cloudflare D1 数据库尚未在远端账号创建（需账号操作）**：
+   - 当前 `wrangler.jsonc` 已配置 `binding: "DB"`、`database_name: "enwords-community"`、`migrations_dir: "migrations"`，但尚未在 Cloudflare 账号执行建库与远端迁移，也未写入真实 `database_id`。
+   - 后续创建与迁移命令（在已登录或配置 `CLOUDFLARE_API_TOKEN` 的环境中执行）：
+     ```bash
+     ./node_modules/.bin/wrangler d1 create enwords-community
+     # 将返回的 database_id 填入 wrangler.jsonc 的 d1_databases[0].database_id
+     ./node_modules/.bin/wrangler d1 migrations apply enwords-community --remote
+     ```
+3. **Worker Secret 与评论 Feature Flag 后续开启条件**：
+   - 上线前需确认 Worker Secret `AUTH_SECRET`（或 `ENWORDS_AUTH_SECRET`）已配置，未配置时登录签名相关写接口将保持 `503`。
+   - 当前 `NEXT_PUBLIC_ENABLE_COMMENTS` 默认关闭；下一版本需在完成 **真实 D1 绑定 + 接口限频 + 评论默认 `pending` 待审 + 后台审核接口** 后，再配置 `NEXT_PUBLIC_ENABLE_COMMENTS=true` 重新构建开放。
