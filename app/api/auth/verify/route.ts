@@ -7,26 +7,15 @@ import {
   hasAuthSecret,
   readNonceCookie,
 } from '@/lib/server/auth-session'
-import { StorageUnavailableError, upsertWalletProfile } from '@/lib/server/storage'
-import { resolveChainBadge, walletProfileKey, type ChainFamily } from '@/lib/web3/chains'
+import { consumeAuthNonce, StorageUnavailableError, upsertWalletProfile } from '@/lib/server/storage'
+import { resolveChainBadge, SUPPORTED_LOGIN_CHAINS, walletProfileKey, type ChainFamily } from '@/lib/web3/chains'
 import { makeSessionPayload, validateSignInMessageClaims, verifyWalletLoginSignature } from '@/lib/web3/verify'
 
 export const dynamic = 'force-dynamic'
 
 const VerifySchema = z.object({
   address: z.string().min(16).max(128),
-  chainFamily: z.enum([
-    'evm',
-    'solana',
-    'bitcoin',
-    'ton',
-    'sui',
-    'aptos',
-    'tron',
-    'cosmos',
-    'starknet',
-    'polkadot',
-  ]),
+  chainFamily: z.enum(SUPPORTED_LOGIN_CHAINS),
   chainId: z.string().min(1).max(64),
   chainName: z.string().min(1).max(64),
   walletName: z.string().min(1).max(64),
@@ -61,10 +50,22 @@ export async function POST(request: Request) {
   const claimsCheck = validateSignInMessageClaims({
     message,
     expectedAddress: address,
+    expectedChainFamily: chainFamily as ChainFamily,
+    expectedChainId: chainId,
     expectedNonce: nonceCookie.nonce,
   })
   if (!claimsCheck.ok) {
-    return NextResponse.json({ error: claimsCheck.reason || 'Invalid sign-in message claims' }, { status: 401 })
+    const res = NextResponse.json({ error: claimsCheck.reason || 'Invalid sign-in message claims' }, { status: 401 })
+    clearNonceCookie(res)
+    return res
+  }
+
+  // Consume nonce before signature check so every login challenge is strictly single-use.
+  const nonceConsumed = await consumeAuthNonce(nonceCookie.nonce, nonceCookie.exp)
+  if (!nonceConsumed) {
+    const res = NextResponse.json({ error: 'Login challenge already used. Please try again.' }, { status: 401 })
+    clearNonceCookie(res)
+    return res
   }
 
   const verification = await verifyWalletLoginSignature({
@@ -76,7 +77,9 @@ export async function POST(request: Request) {
   })
 
   if (!verification.ok) {
-    return NextResponse.json({ error: verification.reason || 'Signature verification failed' }, { status: 401 })
+    const res = NextResponse.json({ error: verification.reason || 'Signature verification failed' }, { status: 401 })
+    clearNonceCookie(res)
+    return res
   }
 
   const resolvedChain = resolveChainBadge(chainFamily as ChainFamily, chainId, chainName)

@@ -198,3 +198,110 @@
 3. **Worker Secret 与评论 Feature Flag 后续开启条件**：
    - 上线前需确认 Worker Secret `AUTH_SECRET`（或 `ENWORDS_AUTH_SECRET`）已配置，未配置时登录签名相关写接口将保持 `503`。
    - 当前 `NEXT_PUBLIC_ENABLE_COMMENTS` 默认关闭；下一版本需在完成 **真实 D1 绑定 + 接口限频 + 评论默认 `pending` 待审 + 后台审核接口** 后，再配置 `NEXT_PUBLIC_ENABLE_COMMENTS=true` 重新构建开放。
+
+
+---
+
+## 五、第三轮安全加固、审核闭环与实体核查修复（2026-12-18）
+
+- **状态**：已完成全部 5 项修复与自测，本轮仅本地 commit（**未部署、未 push、未建远端 D1、未设线上 Secrets**）
+- **基线**：`5ca5e34`（代码 `9dd5d0e`）；本轮最终 commit hash 见本次交付摘要与 `git log -1`
+
+### 1. 本轮修复明细
+
+#### 1) P1 钱包签名绕过修复与登录链收口
+- **文件**：[lib/web3/verify.ts](../../lib/web3/verify.ts)、[lib/web3/chains.ts](../../lib/web3/chains.ts)、[lib/web3/i18n.ts](../../lib/web3/i18n.ts)、[components/web3/wallet-context.tsx](../../components/web3/wallet-context.tsx)、[components/web3/chain-icons.tsx](../../components/web3/chain-icons.tsx)、[app/api/auth/verify/route.ts](../../app/api/auth/verify/route.ts)、[lib/server/storage.ts](../../lib/server/storage.ts)
+- **改动**：
+  - 删除 `lib/web3/verify.ts` 中的 `provider-signed` 兜底及 `return { ok: true, verifiedMode: 'provider-signed' }` 放行路径；`verifyWalletLoginSignature` 仅返回 `'cryptographic'`。
+  - **每链真服务端验签且公钥绑定地址**：
+    - `evm`：EIP-191 `personal_sign` 恢复 secp256k1 非压缩公钥，`keccak256` 后 20 字节比对登录地址；
+    - `solana`：校验地址 Base58 解码为 32 字节 Ed25519 公钥并执行 Web Crypto `Ed25519` 验签；同时修复原 `decodeFlexibleBytes` 将 88 字符 Base58 签名误按 Base64 解码为 66 字节的缺陷（改为按 64 字节长度优先解码 hex/Base58/Base64）；
+    - `tron`：新增双重 SHA-256 Base58Check 校验和校验（25 字节、`0x41` 前缀），TIP-191（及 EIP-191 回退）恢复 secp256k1 公钥比对 20 字节 TRON 地址载荷。
+  - **暂未实现服务端验签的链全面移除**：从 `SUPPORTED_LOGIN_CHAINS` / `CHAIN_FAMILIES` / `WALLET_CATALOG` / `discoverNonEvmWallets()` / `ChainGlyph` / UI 文案及后端 `VerifySchema` 移除 `aptos`、`sui`、`ton`、`bitcoin`、`cosmos`、`starknet`、`polkadot`（前端不展示，后端 `400` 拒绝）。
+  - **Claims 核验与 Nonce 用后失效**：`validateSignInMessageClaims` 核验 `Domain`（`enwords.com`）、`URI`（`https://enwords.com` 域）、`Address`、`Network` 内嵌 `chainId`（且校验 `isValidChainIdForFamily`）、`Nonce`、`Issued At`（10 分钟窗口，禁止重复字段）；新增 `consumeAuthNonce`（写入 D1 `auth_nonces` / KV `nonce:<id>` / 本地 `.data/community.json` 及进程内去重），`/api/auth/verify` 验证 claims 后立即消费 nonce 并在 401/200 响应均清除 nonce cookie，重放同一 nonce 返回 `401`。
+
+#### 2) P1 `pending` 评论审核闭环（独立管理员鉴权，缺失 Fail Closed）
+- **文件**：[lib/server/admin-auth.ts](../../lib/server/admin-auth.ts)、[app/api/admin/comments/route.ts](../../app/api/admin/comments/route.ts)、[lib/server/storage.ts](../../lib/server/storage.ts)、[app/api/comments/route.ts](../../app/api/comments/route.ts)、[migrations/0002_moderation_and_security.sql](../../migrations/0002_moderation_and_security.sql)
+- **改动**：
+  - 新增独立管理员鉴权 `requireAdminSecret()`：读取 `ADMIN_SECRET`（或 `ENWORDS_ADMIN_SECRET`），**不回退 `AUTH_SECRET`、无开发默认密钥，缺失时严格返回 `503`**；`Authorization: Bearer <secret>` 或 `x-admin-secret` 缺失/错误时返回 `401`。
+  - 新增管理员接口 `/api/admin/comments`：
+    - `GET /api/admin/comments?status=pending|approved|rejected|all&word=...&limit=...`：查看待审/已审/已拒评论；
+    - `PATCH /api/admin/comments`（`{ word, commentId, action: 'approve' | 'reject' }`）：批准或拒绝，更新 `status` 与 `moderatedAt`；
+    - `DELETE /api/admin/comments?word=...&commentId=...`：删除评论。
+  - `POST /api/comments` 含外链标记 `status: 'pending'` 并返回 `202 { pendingModeration: true, commentId }`；公开 `GET /api/comments` 仅返回 `approved`；`toggleCommentLike` 仅允许对 `approved` 评论点赞；修复本地 JSON 模式下 `deleteWordComment` 过滤掉同词 `pending` 评论的隐患。
+  - `NEXT_PUBLIC_ENABLE_COMMENTS` 保持默认关闭（`false`）。
+
+#### 3) P2 评论四重限流与防刷
+- **文件**：[lib/server/storage.ts](../../lib/server/storage.ts)、[app/api/comments/route.ts](../../app/api/comments/route.ts)、[migrations/0002_moderation_and_security.sql](../../migrations/0002_moderation_and_security.sql)
+- **改动**：在 `POST /api/comments` 接入 `checkAndRecordCommentPostLimits`（持久化至 D1 `comment_rate_limits` / KV / 本地 `.data/community.json`）：
+  1. **钱包冷却**：同钱包发帖间隔 `< 30s` 返回 `429 WALLET_COOLDOWN` + `Retry-After`；
+  2. **IP 限频**：按 SHA-256 脱敏 IP 桶限制每 10 分钟最多 `5` 条，超限返回 `429 IP_RATE_LIMIT` + `Retry-After`；
+  3. **重复内容拦截**：标准化（trim + 空白折叠 + 小写）后，同钱包已有相同活跃评论或同词 24 小时内已有相同活跃评论返回 `409 DUPLICATE_COMMENT`；
+  4. **单钱包数量限制**：单钱包单词最多 `3` 条活跃评论（`429 WALLET_WORD_LIMIT`）、全站累计最多 `30` 条（`429 WALLET_TOTAL_LIMIT`）。
+
+#### 4) `sameAs` 6 账号公开资料核对与清理
+- **文件**：[lib/site.ts](../../lib/site.ts)（同步驱动 [lib/seo/schema.ts](../../lib/seo/schema.ts) `sameAs`、[components/site-footer.tsx](../../components/site-footer.tsx)、[app/[locale]/contact/page.tsx](../../app/[locale]/contact/page.tsx)、[app/llms.txt/route.ts](../../app/llms.txt/route.ts)、[app/llms-full.txt/route.ts](../../app/llms-full.txt/route.ts)）
+- **核对结果**：
+
+| 平台 | 原登记 URL | 公开核查结果（2026-12-18 实抓 + 站外跟踪台账对照） | 处理结论 |
+| --- | --- | --- | --- |
+| YouTube | `https://www.youtube.com/@dytsui-b9i/` | HTTP `200`，频道名 `dytsui`，公开简介介绍 EnWords 儿童 ABC phonics 视频并链接 `https://enwords.com`（`sameAs: ["https://enwords.com"]`） | **保留** |
+| Pinterest | `https://www.pinterest.com/abclearningkids/` | HTTP `200`，公开资料为 `ABC Learning \| Learn English for Kids \| ABC phonics`，已认领官网 `enwords.com`（`website_url: "http://enwords.com"`） | **保留** |
+| Facebook | `https://www.facebook.com/fang.tsui.165` | HTTP `200`，`og:title` 为个人资料 `"Fang Tsui"`，公开元数据无 EnWords 品牌或官网关联 | **已移除（不符合）** |
+| X | `https://x.com/bitetf/` | 公开抓取 HTTP `403` 不可读取（历史台账亦为 `403 inaccessible`），Handle `@bitetf` 与 EnWords 无公开对应关系 | **已移除（无法核实）** |
+| TikTok | `https://www.tiktok.com/@bitcoinlion` | 公开抓取 HTTP `403` 拦截；历史只读记录显示昵称 `"凌空發瑞雲"` 且简介无 `enwords.com` 链接 | **已移除（无法公开核实 / 不符合）** |
+| Instagram | `https://www.instagram.com/suitsui72/` | 未登录访问返回 `"Login • Instagram"` 登录墙，无法对外公开读取资料；历史只读记录亦显示无 `enwords.com` 外部链接 | **已移除（无法公开核实）** |
+
+---
+
+### 2. 第三轮验证证据（全部在最后一次代码改动后执行）
+
+1. **TypeScript 与生产构建**：
+   - `pnpm exec tsc --noEmit`：退出码 `0`。
+   - `pnpm run build`：退出码 `0`，`5653/5653` 静态页面生成成功，`/api/admin/comments` 正常注册，**0** 错误。
+2. **SEO 校验子集**：
+   - `node scripts/index-health.mjs --quiet`：sitemap `5633`（重复 `0`），`11/11` 模板 `365/365` PASS，护栏 `8/8` PASS，问题 `0`。
+   - `node scripts/tw-conversion-test.mjs`：`95 passed, 0 failed`。
+   - `node scripts/copy-lint.mjs`：`Total hits: 0`。
+   - `node scripts/jsonld-check.mjs --quiet`：`PASS`（`11/11` 模板与 HTML 抽样）。
+   - `node scripts/frozen-core-check.mjs --quiet` 与 `--from-html --quiet`：`26/26` 冻结核心页 `Diffs: 0 | Scope mismatch: 0`。
+   - `node scripts/static-cache-check.mjs --quiet`：`PASS`（`5653` `.cache` 文件，BuildID `I4bMi4YP-rwKmKNMeKH76`）。
+3. **Wrangler 本地 D1 Migration 校验**：
+   - `./node_modules/.bin/wrangler d1 migrations apply enwords-community --local`：`0001_community.sql` 与 `0002_moderation_and_security.sql` 均成功应用，之后 `wrangler d1 migrations list enwords-community --local` 输出 `No migrations to apply`。
+4. **加密验签、单次 Nonce、审核闭环与限流自测（`Part A` 本地 `.data/community.json` + `Part B` `next dev` Wrangler 本地 D1 HTTP 实测，测试后已清理测试数据）**：
+   - **Part A（加密与本地 JSON 存储）**：真实 secp256k1（EVM/TRON）与 Ed25519（Solana）签名通过，错地址拒绝；`aptos/sui/ton/bitcoin/cosmos/starknet/polkadot` 全部拒绝；`chainId` / `Domain` 不匹配拒绝；本地 `.data/community.json` 上单次 nonce（第 1 次 `true`、第 2 次 `false`）、`pending → approve → 公开可见`、`pending → reject → 公开不可见`、`adminDelete` 及单钱包 3 条限制全部通过。
+   - **Part B（HTTP 实测，端口 `3105`，`NEXT_PUBLIC_ENABLE_COMMENTS=true`）**：
+     - 伪造地址 + 任意签名 + 有效 nonce 调 `POST /api/auth/verify` → **`401`**，响应不含 `enwords_web3_session` cookie；
+     - 7 条已移除链（`aptos`/`sui`/`ton`/`bitcoin`/`cosmos`/`starknet`/`polkadot`）调 `POST /api/auth/verify` → 全部 **`400`** 拒绝；
+     - 真实 EVM 与 Solana 签名登录 → **`200`** 建会话；重放同一有效 nonce 再次调 `POST /api/auth/verify` → **`401`**；
+     - 无鉴权或错误 secret 调 `GET /api/admin/comments` → **`401`**；
+     - 含外链评论 `POST /api/comments` → **`202`**（公开 `GET /api/comments` 不可见）；管理员 `GET ?status=pending` 可见 → `PATCH approve` 后公开 `GET` 可见 → 第二条含外链评论 `PATCH reject` 后公开 `GET` 不可见 → `DELETE` 后彻底移除；
+     - 限流实测：同钱包立即连发第 2 条 → **`429 WALLET_COOLDOWN`**（含 `Retry-After`）；同 IP 5 个不同钱包发帖均 `201`，第 6 个钱包发帖 → **`429 IP_RATE_LIMIT`**（含 `Retry-After`）；标准化重复内容 → **`409 DUPLICATE_COMMENT`**；同钱包同词已有 3 条后第 4 条 → **`429 WALLET_WORD_LIMIT`**。
+5. **生产构建产物 `next start` 实测（端口 `3108` / `3109`）与 Chunk/密钥扫描**：
+   - 无 `AUTH_SECRET`、无 `ADMIN_SECRET`、无 D1 绑定（`3108`）：`GET/PATCH/DELETE /api/admin/comments` 均 **`503`**；`POST /api/auth/nonce` 与 `/api/auth/verify` **`503`**；`GET /api/comments?word=apple` 返回 `200 {"comments":[],"disabled":true}`，`POST /api/comments` **`503`**；`/en/words/apple` 不含 `#word-comments-title`。
+   - 仅设测试用 `AUTH_SECRET`、无 `ADMIN_SECRET`（`3109`）：`GET /api/admin/comments` 仍 **`503`**（独立鉴权 fail-closed）；有效 nonce + 伪造地址 + 任意签名调 `POST /api/auth/verify` → **`401`** 且不设会话 cookie；`aptos` 载荷 → **`400`**。
+   - `/en` JSON-LD `sameAs` 仅含 `["https://www.youtube.com/@dytsui-b9i/","https://www.pinterest.com/abclearningkids/"]`；`/en`、`/en/contact`、`/llms.txt` 均不含已移除的 4 个账号；`.next/static/chunks/*.js` 全部 19 个客户端 chunk 均不含 `provider-signed` 及已移除钱包名称；源码密钥扫描干净。
+
+---
+
+### 3. 生产绑定未完成项与部署前必执行命令（如实保持，尚未执行）
+
+1. **当前未执行项（等待主人拍板部署时操作）**：
+   - **未部署 / 未 push**：未运行 `pnpm run deploy` / `wrangler deploy`，未执行 `git push`。
+   - **远端 Cloudflare D1 尚未创建**：[wrangler.jsonc](../../wrangler.jsonc) 中 `d1_databases[0]` 仍未写入真实 `database_id`，远端尚无 `enwords-community` 数据库。
+   - **远端 Worker Secrets 尚未设置**：生产环境尚未配置 `AUTH_SECRET` 与 `ADMIN_SECRET`（在未配置前，登录写接口与管理员审核接口将保持 `503` fail-closed）。
+2. **部署前人工/授权执行命令清单**：
+   ```bash
+   # 1. 创建远端 D1 数据库，并将输出的 database_id 填入 wrangler.jsonc 的 d1_databases[0].database_id
+   ./node_modules/.bin/wrangler d1 create enwords-community
+
+   # 2. 对远端 D1 执行两轮全部迁移（0001_community.sql 与 0002_moderation_and_security.sql）
+   ./node_modules/.bin/wrangler d1 migrations apply enwords-community --remote
+
+   # 3. 设置生产 Worker 密钥（交互输入随机强密钥，禁止进仓库）
+   ./node_modules/.bin/wrangler secret put AUTH_SECRET
+   ./node_modules/.bin/wrangler secret put ADMIN_SECRET
+
+   # 4. 如需开放评论区，在确认 D1 与上述 Secrets 就绪后，带 NEXT_PUBLIC_ENABLE_COMMENTS=true 重新构建并部署
+   NEXT_PUBLIC_ENABLE_COMMENTS=true pnpm run deploy
+   ```

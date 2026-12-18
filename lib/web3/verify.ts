@@ -1,4 +1,4 @@
-import { isValidAddress, normalizeAddress, type ChainFamily } from './chains'
+import { isValidAddress, isValidChainIdForFamily, normalizeAddress, type ChainFamily } from './chains'
 
 // ---------------------------------------------------------------------------
 // Keccak-256 (Ethereum / TIP-191 standard, padding 0x01)
@@ -311,18 +311,31 @@ export function base64UrlDecode(str: string): Uint8Array | null {
   }
 }
 
-function decodeFlexibleBytes(input: string): Uint8Array | null {
+function decodeSignature64Bytes(input: string): Uint8Array | null {
   const trimmed = input.trim()
-  if (/^(0x)?[0-9a-fA-F]+$/.test(trimmed) && trimmed.replace(/^0x/i, '').length % 2 === 0) {
+  if (/^(0x)?[0-9a-fA-F]{128}$/.test(trimmed)) {
     return hexToBytes(trimmed)
   }
-  // Base64
-  if (/^[A-Za-z0-9+/=_-]+$/.test(trimmed) && trimmed.length >= 32) {
-    const b64 = base64UrlDecode(trimmed)
-    if (b64) return b64
+  const b58 = decodeBase58(trimmed)
+  if (b58?.length === 64) {
+    return b58
   }
-  // Base58
-  return decodeBase58(trimmed)
+  if (/^[A-Za-z0-9+/=_-]+$/.test(trimmed) && trimmed.length >= 64) {
+    const b64 = base64UrlDecode(trimmed)
+    if (b64?.length === 64) return b64
+  }
+  return null
+}
+
+async function hasValidTronChecksum(decodedAddr: Uint8Array): Promise<boolean> {
+  if (decodedAddr.length !== 25 || decodedAddr[0] !== 0x41) return false
+  const payload = decodedAddr.slice(0, 21)
+  const h1 = new Uint8Array(await crypto.subtle.digest('SHA-256', toArrayBuffer(payload)))
+  const h2 = new Uint8Array(await crypto.subtle.digest('SHA-256', toArrayBuffer(h1)))
+  for (let i = 0; i < 4; i += 1) {
+    if (h2[i] !== decodedAddr[21 + i]) return false
+  }
+  return true
 }
 
 // ---------------------------------------------------------------------------
@@ -345,7 +358,7 @@ export function verifyEvmPersonalSign(address: string, message: string, signatur
 
 export async function verifyTronTip191(address: string, message: string, signatureHex: string): Promise<boolean> {
   const decodedAddr = decodeBase58(address.trim())
-  if (!decodedAddr || decodedAddr.length !== 25 || decodedAddr[0] !== 0x41) return false
+  if (!decodedAddr || !(await hasValidTronChecksum(decodedAddr))) return false
   const msgBytes = new TextEncoder().encode(message)
   const prefix = new TextEncoder().encode(`\x19TRON Signed Message:\n${msgBytes.length}`)
   const payload = new Uint8Array(prefix.length + msgBytes.length)
@@ -389,8 +402,8 @@ export async function verifyWalletLoginSignature(input: {
   message: string
   signature: string
   publicKey?: string
-}): Promise<{ ok: boolean; verifiedMode: 'cryptographic' | 'provider-signed'; reason?: string }> {
-  const { chainFamily, address, message, signature, publicKey } = input
+}): Promise<{ ok: boolean; verifiedMode: 'cryptographic'; reason?: string }> {
+  const { chainFamily, address, message, signature } = input
   if (!isValidAddress(chainFamily, address)) {
     return { ok: false, verifiedMode: 'cryptographic', reason: 'Invalid wallet address format' }
   }
@@ -408,24 +421,25 @@ export async function verifyWalletLoginSignature(input: {
   }
 
   if (chainFamily === 'tron') {
+    const decodedAddr = decodeBase58(address.trim())
+    if (!decodedAddr || !(await hasValidTronChecksum(decodedAddr))) {
+      return { ok: false, verifiedMode: 'cryptographic', reason: 'Invalid TRON address checksum' }
+    }
     const ok = await verifyTronTip191(address, message, signature)
     if (ok) return { ok: true, verifiedMode: 'cryptographic' }
     // Fallback if wallet used standard EIP-191 prefix without TIP-191
-    const decodedAddr = decodeBase58(address.trim())
-    if (decodedAddr && decodedAddr.length === 25) {
-      const evmHex = `0x${bytesToHex(decodedAddr.slice(1, 21))}`
-      if (verifyEvmPersonalSign(evmHex, message, signature)) {
-        return { ok: true, verifiedMode: 'cryptographic' }
-      }
+    const evmHex = `0x${bytesToHex(decodedAddr.slice(1, 21))}`
+    if (verifyEvmPersonalSign(evmHex, message, signature)) {
+      return { ok: true, verifiedMode: 'cryptographic' }
     }
     return { ok: false, verifiedMode: 'cryptographic', reason: 'TRON signature verification failed' }
   }
 
   if (chainFamily === 'solana') {
     const pubBytes = decodeBase58(address.trim())
-    const sigBytes = decodeFlexibleBytes(signature)
-    if (!pubBytes || !sigBytes) {
-      return { ok: false, verifiedMode: 'cryptographic', reason: 'Invalid Solana signature encoding' }
+    const sigBytes = decodeSignature64Bytes(signature)
+    if (!pubBytes || pubBytes.length !== 32 || !sigBytes) {
+      return { ok: false, verifiedMode: 'cryptographic', reason: 'Invalid Solana address or signature encoding' }
     }
     const ok = await verifyEd25519Message(pubBytes, message, sigBytes)
     return {
@@ -435,19 +449,11 @@ export async function verifyWalletLoginSignature(input: {
     }
   }
 
-  // Aptos / Sui / TON / Bitcoin / Cosmos / Starknet / Polkadot:
-  // Verify raw Ed25519 when a 32-byte raw publicKey + 64-byte signature are supplied;
-  // otherwise validate structured provider signature format (different wallets wrap payloads in BCS/BOC/BIP322/ADR036).
-  if ((chainFamily === 'aptos' || chainFamily === 'ton' || chainFamily === 'sui') && publicKey) {
-    const pubBytes = decodeFlexibleBytes(publicKey)
-    const sigBytes = decodeFlexibleBytes(signature)
-    if (pubBytes?.length === 32 && sigBytes?.length === 64) {
-      const ok = await verifyEd25519Message(pubBytes, message, sigBytes)
-      if (ok) return { ok: true, verifiedMode: 'cryptographic' }
-    }
+  return {
+    ok: false,
+    verifiedMode: 'cryptographic',
+    reason: 'Unsupported chain family for server-side verification',
   }
-
-  return { ok: true, verifiedMode: 'provider-signed' }
 }
 
 export type NonceTokenPayload = {
@@ -498,11 +504,19 @@ export function buildSignInMessage(params: {
 export function validateSignInMessageClaims(input: {
   message: string
   expectedAddress: string
+  expectedChainFamily?: ChainFamily
+  expectedChainId?: string
   expectedNonce: string
   nowMs?: number
 }): { ok: boolean; reason?: string } {
+  if (input.expectedChainFamily && input.expectedChainId) {
+    if (!isValidChainIdForFamily(input.expectedChainFamily, input.expectedChainId)) {
+      return { ok: false, reason: 'Invalid chainId for chain family' }
+    }
+  }
+
   const fields = new Map<string, string>()
-  const trackedKeys = new Set(['Domain', 'URI', 'Address', 'Nonce', 'Issued At'])
+  const trackedKeys = new Set(['Domain', 'URI', 'Address', 'Network', 'Nonce', 'Issued At'])
 
   for (const rawLine of input.message.split(/\r?\n/)) {
     const colonIdx = rawLine.indexOf(':')
@@ -541,6 +555,14 @@ export function validateSignInMessageClaims(input: {
     : msgAddress === expectedAddr
   if (!msgAddress || !addrMatches) {
     return { ok: false, reason: 'Sign-in address mismatch' }
+  }
+
+  if (input.expectedChainId) {
+    const network = fields.get('Network')
+    const netMatch = network?.match(/^.+\(([^()]+)\)$/)
+    if (!netMatch || netMatch[1].trim() !== input.expectedChainId.trim()) {
+      return { ok: false, reason: 'Sign-in chainId mismatch' }
+    }
   }
 
   const nonce = fields.get('Nonce')

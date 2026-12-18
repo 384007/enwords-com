@@ -1,14 +1,6 @@
-export type ChainFamily =
-  | 'evm'
-  | 'solana'
-  | 'bitcoin'
-  | 'ton'
-  | 'sui'
-  | 'aptos'
-  | 'tron'
-  | 'cosmos'
-  | 'starknet'
-  | 'polkadot'
+export const SUPPORTED_LOGIN_CHAINS = ['evm', 'solana', 'tron'] as const
+
+export type ChainFamily = (typeof SUPPORTED_LOGIN_CHAINS)[number]
 
 export type ChainFamilyMeta = {
   id: ChainFamily
@@ -49,54 +41,6 @@ export const CHAIN_FAMILIES: readonly ChainFamilyMeta[] = [
     },
   },
   {
-    id: 'bitcoin',
-    label: 'Bitcoin',
-    shortLabel: 'BTC',
-    color: '#F7931A',
-    badgeBg: 'rgba(247, 147, 26, 0.16)',
-    description: {
-      en: 'Unisat, OKX BTC, Xverse, Leather',
-      zh: 'Unisat、OKX BTC、Xverse、Leather',
-      'zh-hant': 'Unisat、OKX BTC、Xverse、Leather',
-    },
-  },
-  {
-    id: 'ton',
-    label: 'TON',
-    shortLabel: 'TON',
-    color: '#0098EA',
-    badgeBg: 'rgba(0, 152, 234, 0.16)',
-    description: {
-      en: 'Tonkeeper, OpenMask, MyTonWallet, OKX TON',
-      zh: 'Tonkeeper、OpenMask、MyTonWallet、OKX TON',
-      'zh-hant': 'Tonkeeper、OpenMask、MyTonWallet、OKX TON',
-    },
-  },
-  {
-    id: 'sui',
-    label: 'Sui',
-    shortLabel: 'SUI',
-    color: '#4DA2FF',
-    badgeBg: 'rgba(77, 162, 255, 0.16)',
-    description: {
-      en: 'Sui Wallet, Suiet, OKX Sui',
-      zh: 'Sui Wallet、Suiet、OKX Sui',
-      'zh-hant': 'Sui Wallet、Suiet、OKX Sui',
-    },
-  },
-  {
-    id: 'aptos',
-    label: 'Aptos',
-    shortLabel: 'APT',
-    color: '#2DD4BF',
-    badgeBg: 'rgba(45, 212, 191, 0.16)',
-    description: {
-      en: 'Petra, Martian, Pontem, OKX Aptos',
-      zh: 'Petra、Martian、Pontem、OKX Aptos',
-      'zh-hant': 'Petra、Martian、Pontem、OKX Aptos',
-    },
-  },
-  {
     id: 'tron',
     label: 'TRON',
     shortLabel: 'TRX',
@@ -106,42 +50,6 @@ export const CHAIN_FAMILIES: readonly ChainFamilyMeta[] = [
       en: 'TronLink, OKX TRON',
       zh: 'TronLink、OKX TRON',
       'zh-hant': 'TronLink、OKX TRON',
-    },
-  },
-  {
-    id: 'cosmos',
-    label: 'Cosmos / IBC',
-    shortLabel: 'ATOM',
-    color: '#8B93FF',
-    badgeBg: 'rgba(139, 147, 255, 0.16)',
-    description: {
-      en: 'Keplr, Leap (Cosmos Hub, Osmosis, Celestia)',
-      zh: 'Keplr、Leap（Cosmos Hub、Osmosis、Celestia）',
-      'zh-hant': 'Keplr、Leap（Cosmos Hub、Osmosis、Celestia）',
-    },
-  },
-  {
-    id: 'starknet',
-    label: 'Starknet',
-    shortLabel: 'STRK',
-    color: '#EC796B',
-    badgeBg: 'rgba(236, 121, 107, 0.16)',
-    description: {
-      en: 'Argent X, Braavos',
-      zh: 'Argent X、Braavos',
-      'zh-hant': 'Argent X、Braavos',
-    },
-  },
-  {
-    id: 'polkadot',
-    label: 'Polkadot',
-    shortLabel: 'DOT',
-    color: '#E6007A',
-    badgeBg: 'rgba(230, 0, 122, 0.16)',
-    description: {
-      en: 'Polkadot.js, Talisman, SubWallet',
-      zh: 'Polkadot.js、Talisman、SubWallet',
-      'zh-hant': 'Polkadot.js、Talisman、SubWallet',
     },
   },
 ] as const
@@ -364,9 +272,23 @@ export function resolveChainBadge(family: ChainFamily, chainId?: string | null, 
   }
 }
 
+export function isValidChainIdForFamily(family: ChainFamily, chainId: string): boolean {
+  const id = chainId.trim()
+  switch (family) {
+    case 'evm':
+      return /^eip155:[1-9]\d*$/.test(id)
+    case 'solana':
+      return id === 'solana:mainnet'
+    case 'tron':
+      return id === 'tron:mainnet'
+    default:
+      return false
+  }
+}
+
 export function normalizeAddress(family: ChainFamily, address: string): string {
   const trimmed = address.trim()
-  if (family === 'evm' || family === 'starknet' || family === 'sui' || family === 'aptos') {
+  if (family === 'evm') {
     return trimmed.toLowerCase()
   }
   return trimmed
@@ -384,21 +306,8 @@ export function isValidAddress(family: ChainFamily, address: string): boolean {
       return /^0x[0-9a-fA-F]{40}$/.test(a)
     case 'solana':
       return /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a)
-    case 'bitcoin':
-      return /^(bc1|tb1|[13mn2])[a-zA-HJ-NP-Z0-9]{25,87}$/.test(a)
-    case 'ton':
-      return /^(EQ|UQ|kQ|0Q|-1:|0:)[A-Za-z0-9_-]{40,66}$/.test(a)
-    case 'sui':
-    case 'aptos':
-      return /^0x[0-9a-fA-F]{32,64}$/.test(a)
     case 'tron':
       return /^T[1-9A-HJ-NP-Za-km-z]{33}$/.test(a)
-    case 'cosmos':
-      return /^[a-z0-9]{2,16}1[a-z0-9]{30,80}$/.test(a)
-    case 'starknet':
-      return /^0x[0-9a-fA-F]{50,66}$/.test(a)
-    case 'polkadot':
-      return /^[1-9A-HJ-NP-Za-km-z]{45,52}$/.test(a)
     default:
       return false
   }
@@ -541,147 +450,11 @@ export const WALLET_CATALOG: readonly WalletCatalogEntry[] = [
     accent: '#FFFFFF',
   },
   {
-    id: 'unisat',
-    name: 'UniSat Wallet',
-    family: 'bitcoin',
-    badge: 'Bitcoin',
-    installUrl: 'https://unisat.io/download',
-    accent: '#F7931A',
-  },
-  {
-    id: 'okx-btc',
-    name: 'OKX Wallet (Bitcoin)',
-    family: 'bitcoin',
-    badge: 'Bitcoin',
-    installUrl: 'https://www.okx.com/web3',
-    accent: '#FFFFFF',
-  },
-  {
-    id: 'xverse',
-    name: 'Xverse',
-    family: 'bitcoin',
-    badge: 'Bitcoin',
-    installUrl: 'https://www.xverse.app/download',
-    accent: '#EE7A30',
-  },
-  {
-    id: 'leather',
-    name: 'Leather',
-    family: 'bitcoin',
-    badge: 'Bitcoin',
-    installUrl: 'https://leather.io/install-extension',
-    accent: '#D4B886',
-  },
-  {
-    id: 'tonkeeper',
-    name: 'Tonkeeper',
-    family: 'ton',
-    badge: 'TON',
-    installUrl: 'https://tonkeeper.com/',
-    accent: '#0098EA',
-  },
-  {
-    id: 'openmask',
-    name: 'OpenMask',
-    family: 'ton',
-    badge: 'TON',
-    installUrl: 'https://www.openmask.app/',
-    accent: '#32A8FF',
-  },
-  {
-    id: 'mytonwallet',
-    name: 'MyTonWallet',
-    family: 'ton',
-    badge: 'TON',
-    installUrl: 'https://mytonwallet.io/',
-    accent: '#2B8CE6',
-  },
-  {
-    id: 'sui-wallet',
-    name: 'Sui Wallet',
-    family: 'sui',
-    badge: 'Sui',
-    installUrl: 'https://suiwallet.com/',
-    accent: '#4DA2FF',
-  },
-  {
-    id: 'suiet',
-    name: 'Suiet',
-    family: 'sui',
-    badge: 'Sui',
-    installUrl: 'https://suiet.app/',
-    accent: '#59B4FF',
-  },
-  {
-    id: 'petra',
-    name: 'Petra Wallet',
-    family: 'aptos',
-    badge: 'Aptos',
-    installUrl: 'https://petra.app/',
-    accent: '#FF5E62',
-  },
-  {
-    id: 'martian',
-    name: 'Martian',
-    family: 'aptos',
-    badge: 'Aptos',
-    installUrl: 'https://martianwallet.xyz/',
-    accent: '#2DD4BF',
-  },
-  {
     id: 'tronlink',
     name: 'TronLink',
     family: 'tron',
     badge: 'TRON',
     installUrl: 'https://www.tronlink.org/',
     accent: '#FF060A',
-  },
-  {
-    id: 'keplr',
-    name: 'Keplr',
-    family: 'cosmos',
-    badge: 'Cosmos',
-    installUrl: 'https://www.keplr.app/download',
-    accent: '#8B93FF',
-  },
-  {
-    id: 'leap',
-    name: 'Leap Cosmos',
-    family: 'cosmos',
-    badge: 'Cosmos',
-    installUrl: 'https://www.leapwallet.io/download',
-    accent: '#32D74B',
-  },
-  {
-    id: 'argentx',
-    name: 'Argent X',
-    family: 'starknet',
-    badge: 'Starknet',
-    installUrl: 'https://www.argent.xyz/argent-x/',
-    accent: '#FF875B',
-  },
-  {
-    id: 'braavos',
-    name: 'Braavos',
-    family: 'starknet',
-    badge: 'Starknet',
-    installUrl: 'https://braavos.app/',
-    accent: '#F59E0B',
-  },
-  {
-    id: 'polkadot-js',
-    name: 'Polkadot.js',
-    family: 'polkadot',
-    badge: 'Polkadot',
-    installUrl: 'https://polkadot.js.org/extension/',
-    accent: '#E6007A',
-  },
-  {
-    id: 'talisman',
-    name: 'Talisman',
-    family: 'polkadot',
-    badge: 'Polkadot',
-    installUrl: 'https://www.talisman.xyz/',
-    accent: '#D5FF5C',
   },
 ] as const

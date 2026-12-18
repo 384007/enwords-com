@@ -5,12 +5,14 @@ import { isCommentsEnabled } from '@/lib/features'
 import { getAuthenticatedWallet } from '@/lib/server/auth-session'
 import {
   addWordComment,
+  checkAndRecordCommentPostLimits,
   deleteWordComment,
   isCommunityStorageAvailable,
   listWordComments,
   StorageUnavailableError,
   toggleCommentLike,
 } from '@/lib/server/storage'
+import { bytesToHex } from '@/lib/web3/verify'
 
 export const dynamic = 'force-dynamic'
 
@@ -85,6 +87,15 @@ function containsUnapprovedExternalLink(text: string): boolean {
   return false
 }
 
+async function resolveIpBucketKey(request: Request): Promise<string> {
+  const cfIp = request.headers.get('cf-connecting-ip')?.trim()
+  const realIp = request.headers.get('x-real-ip')?.trim()
+  const forwarded = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
+  const rawIp = cfIp || realIp || forwarded || 'local'
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(rawIp)))
+  return bytesToHex(digest).slice(0, 24)
+}
+
 export async function POST(request: Request) {
   if (!isCommentsEnabled()) {
     return NextResponse.json({ error: 'Comments are currently disabled' }, { status: 503 })
@@ -120,6 +131,33 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Comment must be 1 to 500 characters' }, { status: 400 })
   }
 
+  const ipBucketKey = await resolveIpBucketKey(request)
+  try {
+    const guard = await checkAndRecordCommentPostLimits({
+      word,
+      authorKey: session.profileKey,
+      body: cleanBody,
+      ipBucketKey,
+    })
+    if (!guard.ok) {
+      return NextResponse.json(
+        { error: guard.error, code: guard.code },
+        {
+          status: guard.status,
+          headers: {
+            'Cache-Control': 'no-store',
+            ...(guard.retryAfterSeconds ? { 'Retry-After': String(guard.retryAfterSeconds) } : {}),
+          },
+        },
+      )
+    }
+  } catch (err) {
+    if (err instanceof StorageUnavailableError) {
+      return NextResponse.json({ error: 'Comment storage is not configured' }, { status: 503 })
+    }
+    throw err
+  }
+
   const hasExternalLink = containsUnapprovedExternalLink(cleanBody)
 
   let comment
@@ -146,6 +184,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         pendingModeration: true,
+        commentId: comment.id,
         message: 'External links require moderation before publishing.',
       },
       { status: 202, headers: { 'Cache-Control': 'no-store' } },
