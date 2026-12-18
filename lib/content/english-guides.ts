@@ -1621,6 +1621,8 @@ export const PHONICS_FOR_KIDS_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/phonics-for-kindergarten', label: 'Phonics for kindergarten: a parent guide' },
+    { path: '/letter-sounds-for-kids', label: 'Letter sounds for kids: how to teach them' },
     { path: '/phonics-games-for-kids', label: 'Phonics games for kids: how to play at home' },
     { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
     { path: '/phonics-song-for-kids', label: 'Phonics song for kids: singing letter sounds' },
@@ -2911,6 +2913,8 @@ export const PHONICS_SONG_EN: GuideContent = {
   ],
   relatedHeading: 'Keep reading',
   related: [
+    { path: '/abc-song-for-kids', label: 'ABC song for kids: how to use it' },
+    { path: '/letter-sounds-for-kids', label: 'Letter sounds for kids: how to teach them' },
     { path: '/phonics-for-kids', label: 'What is phonics? When to start and how to practise' },
     { path: '/letters', label: 'Letters A–Z: sounds and example words' },
     { path: '/kids-english-songs', label: 'Kids English songs: choosing and using them by age' },
@@ -3728,4 +3732,309 @@ export const PICTURE_BOOKS_EN: GuideContent = {
   ],
   updatedAt: '2026-12-17',
   updatedLabel: 'Last updated: December 17, 2026',
+}
+
+export const ABC_SONG_EN: GuideContent = {
+  meta: {
+    title: 'ABC Song for Kids: How to Use the Alphabet Song (Ages 2–6)',
+    description:
+      'How to use the ABC song (alphabet song) with kids ages 2 to 6: letter names vs letter sounds, what to do by age, and free letter pages and word games to pair with singing.',
+  },
+  breadcrumbName: 'ABC song for kids',
+  eyebrow: 'ABC song · alphabet song',
+  h1: 'ABC Song for Kids: How to Use the Alphabet Song (Ages 2–6)',
+  summary:
+    'Short answer: start the ABC song around age 2, singing letter names (A, B, C…) with clapping and pointing. Around age 4, start separating letter names from letter sounds. Five to ten minutes of singing plus pointing at a few letters beats half an hour of background looping.',
+  sections: [
+    {
+      heading: 'The ABC song teaches letter names, not letter sounds',
+      paragraphs: [
+        'The A, B, C in the alphabet song are the letters’ names. Reading uses their sounds instead (B says /b/). Knowing the song means your child knows the letter order and names — a good start — but each letter’s sound still needs to be learned separately before blending words.',
+        'A workable order: sing the alphabet song for names and order, then learn each letter’s sound, then blend sounds into short words. Our letter pages show the name, sound, and an example word for every letter.',
+      ],
+    },
+    {
+      heading: 'By age: 2–3, 4–5, and 5–6',
+      bullets: [
+        'Ages 2–3 sing and move: clap along and point at letter pictures; singing A–G is plenty, no need to recognize all 26.',
+        'Ages 4–5 sing then spot: after singing, point to a few letters and ask for their names, uppercase and lowercase, starting with the letters in your child’s name.',
+        'Ages 5–6 names plus sounds: after the song, say each letter’s sound (B says /b/) to get ready for phonics.',
+      ],
+    },
+    {
+      heading: 'Four ways to sing it well',
+      bullets: [
+        'Point while singing: finger on each letter as it is sung, so sound and shape connect.',
+        'Sing in groups: split the alphabet into four groups (A–G, H–N, O–T, U–Z); LMNOP often blurs together, so slow it down and separate each letter.',
+        'Letter hunt: after singing, find today’s letters on books, signs, and toys, and say each name out loud.',
+        'Add a word: pair each letter with an example word (A is for apple) and replay it with our word videos.',
+      ],
+    },
+    {
+      heading: 'Alphabet song vs phonics song: what is the difference?',
+      paragraphs: [
+        'The alphabet song sings letter names and fixes the 26 letters and their order. A phonics song sings letter sounds (A says /æ/) and links each letter to the sound used in reading. Both are worth hearing: alphabet song first, phonics song from around age 4.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Looping without interaction: background repetition teaches the tune, not the letters; point and hunt instead.',
+        'Using letter names to blend: names cannot spell words; sounds must be learned separately.',
+        'Expecting all 26 at once: start with name letters and common letters, then fill in the rest.',
+        'Uppercase only: books mostly use lowercase, so match cases from age 4.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'At what age should kids start the ABC song?',
+      answer:
+        'Around age 2 for singing and clapping, around 4 for recognizing letter shapes, and 5 to 6 for separating names from sounds. Willingness to sing along matters more than exact age.',
+    },
+    {
+      question: 'My child sings the song but does not recognize letters. What now?',
+      answer:
+        'That is normal: the song teaches order. Point at letters after singing and play letter hunts to connect sound and shape; recognition usually follows within a few weeks.',
+    },
+    {
+      question: 'LMNOP always comes out as one blur. How do we fix it?',
+      answer:
+        'Sing the alphabet in four slow groups and point at L, M, N, O, P one by one, then speed up gradually. A few grouped rounds usually separate them.',
+    },
+    {
+      question: 'How long should we sing the alphabet song each day?',
+      answer:
+        'Five to ten minutes: two or three rounds plus pointing at a few letters. Short and daily beats long looping; follow with letter pages or a word game.',
+    },
+    {
+      question: 'Letter names or letter sounds first?',
+      answer:
+        'Letter names and order first through the song, then letter sounds from around age 4. Both are needed, but keep them distinct: names label letters, sounds read words.',
+    },
+    {
+      question: 'What can we use instead of an alphabet song video?',
+      answer:
+        'Our 26 letter pages give each letter’s name, sound, and example word, and pair well with kids’ English songs and word videos. A parent singing slowly while the child points also works fine.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/letters', label: 'The 26 letters: names, sounds, and example words' },
+    { path: '/letter-sounds-for-kids', label: 'Letter sounds for kids: how to teach them' },
+    { path: '/phonics-song-for-kids', label: 'Phonics song for kids: how to listen' },
+    { path: '/kids-english-songs', label: 'Kids English songs: how to choose and listen' },
+    { path: '/phonics-for-kindergarten', label: 'Phonics for kindergarten: a parent guide' },
+    { path: '/abc-tracing-for-kids', label: 'ABC tracing for kids' },
+    { path: '/words', label: 'Essential English words for kids' },
+    { path: '/game', label: 'English word games for kids' },
+    { path: '/age-guide', label: 'English by age: a guide for ages 2–6' },
+    { path: '/parents', label: 'Parent guide: questions and routines' },
+  ],
+  updatedLabel: 'Last updated: December 18, 2026',
+}
+
+export const LETTER_SOUNDS_EN: GuideContent = {
+  meta: {
+    title: 'Letter Sounds for Kids: Teaching Phonics Sounds (Ages 3–6)',
+    description:
+      'How to teach letter sounds (phonics sounds) to kids ages 3 to 6: names vs sounds, which letters to teach first, a 10-minute daily routine, and free letter pages and games.',
+  },
+  breadcrumbName: 'Letter sounds for kids',
+  eyebrow: 'letter sounds · phonics sounds',
+  h1: 'Letter Sounds for Kids: Teaching Phonics Sounds (Ages 3–6)',
+  summary:
+    'Short answer: letter sounds click best from around age 4. Start with high-frequency letters such as s, a, t, p, i, n, one sound at a time: hear it, point to the letter, pair it with a word. Ten minutes a day, and after a few sounds your child can start blending CVC words.',
+  sections: [
+    {
+      heading: 'Letter names vs letter sounds: separate them first',
+      paragraphs: [
+        'Every letter has a name (B is called “bee”) and a sound (B says /b/ in words). Reading uses sounds, not names: blending cat with names gives “see-ay-tee”, which is wrong; blending with sounds gives /k/ /æ/ /t/.',
+        'So the first step of phonics is learning the 26 letter sounds one by one. Our letter pages list each letter’s name, sound, and example word for side-by-side practice.',
+      ],
+    },
+    {
+      heading: 'Which letter sounds come first?',
+      bullets: [
+        'First set: s, a, t, p, i, n — enough to blend sat, pin, and tap, so success comes early.',
+        'Second set: m, d, g, o, c, k, e, expanding the words your child can read.',
+        'Third set: u, r, h, b, f, l, j, v, w, x, y, z, q, filled in gradually.',
+        'Vowels a, e, i, o, u start with their short sounds (a as /æ/); long sounds and letter teams come later.',
+      ],
+    },
+    {
+      heading: 'Ten minutes a day: hear, point, pair',
+      bullets: [
+        'Hear and point: say /s/ and let your child point to s among letter cards — ears before eyes.',
+        'See and say: point at a letter and let your child say its sound; model it once if needed, without criticism.',
+        'Pair a word: s with sun, a with apple, using our word videos so sound, picture, and word stick together.',
+        'Review as you go: each new sound, revisit two from previous days so nothing fades.',
+      ],
+    },
+    {
+      heading: 'When can blending start?',
+      paragraphs: [
+        'After six to eight letter sounds, start blending CVC words such as s-a-t → sat. Say each sound, then run them together; slow is fine. Blending and new sounds can run in parallel: learn a new sound, then blend words with the sounds already known, so learning feels immediately useful.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Blending with letter names: the most common and most damaging; separate names from sounds before blending.',
+        'Adding a tail to sounds: /b/ as “buh” or /t/ as “tuh” adds syllables when blending; model short, clean sounds.',
+        'Too many at once: five new sounds a day blur together; one at a time with rolling review sticks better.',
+        'Sounds without blending: memorized sounds that never blend do not become reading; blend as soon as a few are known.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'At what age should kids learn letter sounds?',
+      answer:
+        'Around age 4 is the smoothest start; at 3, phonics songs and letter pages build familiarity, and at 5 to 6 learning is faster. If your child can listen and repeat willingly, you can begin.',
+    },
+    {
+      question: 'How long do the 26 letter sounds take?',
+      answer:
+        'One new sound a day with rolling review covers the alphabet in about six to eight weeks. Do not wait for all 26: blending can start after six to eight sounds.',
+    },
+    {
+      question: 'My child mixes up letter names and sounds. What helps?',
+      answer:
+        'Say it explicitly each time: “This is the letter’s name; this is its sound in words,” and blend with sounds only. Mixing is common and usually clears within a few weeks.',
+    },
+    {
+      question: 'Why do vowel letters have several sounds?',
+      answer:
+        'Vowels sound different in different words. Start with the common short sounds (a /æ/, e /e/, i /ɪ/, o /ɒ/, u /ʌ/); long sounds and letter teams come after short words are easy.',
+    },
+    {
+      question: 'My own pronunciation is not perfect. Can I still teach sounds?',
+      answer:
+        'Yes. Use our letter pages and word videos as the pronunciation model while you run the routine and ask the questions. Your job is pacing and encouragement.',
+    },
+    {
+      question: 'What comes after letter sounds?',
+      answer:
+        'Blending CVC words, then letter teams such as sh, ch, and ee, plus sight words. Our CVC words, phonics games, and sight words pages pick up from there.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/letters', label: 'The 26 letters: names, sounds, and example words' },
+    { path: '/abc-song-for-kids', label: 'ABC song for kids: how to use it' },
+    { path: '/phonics-for-kids', label: 'Phonics for kids: a parent guide' },
+    { path: '/phonics-for-kindergarten', label: 'Phonics for kindergarten: a parent guide' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: how to blend' },
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids' },
+    { path: '/phonics-song-for-kids', label: 'Phonics song for kids: how to listen' },
+    { path: '/words', label: 'Essential English words for kids' },
+    { path: '/age-guide', label: 'English by age: a guide for ages 2–6' },
+    { path: '/parents', label: 'Parent guide: questions and routines' },
+  ],
+  updatedLabel: 'Last updated: December 18, 2026',
+}
+
+export const PHONICS_KINDERGARTEN_EN: GuideContent = {
+  meta: {
+    title: 'Phonics for Kindergarten: What to Learn at Ages 5–6',
+    description:
+      'Phonics for kindergarten explained for parents: goals for ages 5 to 6, the order from letter sounds to CVC blending, a 15-minute daily routine, and free games and books.',
+  },
+  breadcrumbName: 'Phonics for kindergarten',
+  eyebrow: 'phonics for kindergarten · ages 5–6',
+  h1: 'Phonics for Kindergarten: What to Learn at Ages 5–6',
+  summary:
+    'Short answer: kindergarten phonics (ages 5–6) aims for all 26 letter sounds, blending CVC words, common letter teams, and a first set of sight words. Fifteen minutes a day — letter sounds, blending, then a decodable book — builds the base for primary-school reading.',
+  sections: [
+    {
+      heading: 'What should kindergarten phonics cover?',
+      bullets: [
+        'Letter sounds: hear a sound and point to the letter; see a letter and say its sound; vowels start with short sounds.',
+        'Blending short words: sound out CVC words such as cat, pin, and dog and understand them.',
+        'Letter teams: recognize common teams such as sh, ch, th, ee, and oo.',
+        'Sight words: read high-frequency words such as the, is, and, I, and you without blending.',
+        'Decodable books: read one-sentence-per-page books and retell what happened.',
+      ],
+    },
+    {
+      heading: 'The order: sounds, blending, teams, books',
+      paragraphs: [
+        'Spend the first weeks on letter sounds, starting with high-frequency letters (s, a, t, p, i, n), and begin blending as soon as a few sounds are known rather than waiting for all 26. Once short words blend smoothly, add letter teams and sight words, then use decodable books to put blending to work. Skipping steps backfires: shaky sounds stall blending, and blending without books stays mechanical.',
+      ],
+    },
+    {
+      heading: 'A 15-minute daily routine',
+      bullets: [
+        '5 minutes of sound review: hear-and-point and see-and-say, rolling through sounds already learned.',
+        '5 minutes of blending: five to eight short words, sounded out then read whole, matched to a picture or action.',
+        '5 minutes of a decodable book or phonics game: use blending inside sentences, not just word lists.',
+        'One story-only day a week: picture books and our English stories keep reading enjoyable; phonics is not the whole diet.',
+      ],
+    },
+    {
+      heading: 'Working with the kindergarten’s program',
+      paragraphs: [
+        'Ask which program the kindergarten uses and which letters have been covered, then review in the same order at home instead of running a second sequence that confuses your child. Home is for short, frequent practice and decodable books; the new sound learned at school lands best when it is replayed at home the same evening with an example word and a game.',
+      ],
+    },
+    {
+      heading: 'Common mistakes',
+      bullets: [
+        'Sounds without blending: reciting sounds never becomes reading until words are blended.',
+        'Memorizing whole words instead: sight memorization collapses as vocabulary grows; blending is the transferable skill.',
+        'Decodable books that are too hard: too many new teams and words make blending miserable; choose books using only sounds already taught.',
+        'Phonics only, no stories: phonics is the tool, stories are the point; keep time for both.',
+      ],
+    },
+  ],
+  faqHeading: 'Frequently asked questions',
+  faq: [
+    {
+      question: 'Is kindergarten too early for phonics?',
+      answer:
+        'No. Ages 5 to 6 are a good window: listening discrimination and memory are ready. Letter sounds can start around age 4, with formal blending in kindergarten.',
+    },
+    {
+      question: 'How much phonics counts as on track in kindergarten?',
+      answer:
+        'Saying the 26 letter sounds, blending CVC words, reading a first set of sight words, and finishing one-sentence decodable books meets the kindergarten goal.',
+    },
+    {
+      question: 'My child blends very slowly. Is that normal?',
+      answer:
+        'Yes. Sounding out then running sounds together is slow at first and speeds up over a few weeks. Avoid rushing or reading the word for them; finishing it themselves matters more than speed.',
+    },
+    {
+      question: 'We have no phonics materials at home. What can we use?',
+      answer:
+        'Our letter pages teach sounds, CVC word pages practice blending, phonics games consolidate, and English stories provide sentences. Free resources are enough for the kindergarten stage.',
+    },
+    {
+      question: 'Should sight words be learned alongside phonics?',
+      answer:
+        'Yes, in parallel. Phonics handles words that follow the rules; sight words cover high-frequency exceptions such as the and is. Together they let children read full sentences.',
+    },
+    {
+      question: 'What if phonics is not finished before primary school?',
+      answer:
+        'No need to worry. Primary school teaches phonics systematically; a kindergarten base of letter sounds and short-word blending is enough. Keep the daily short practice and story habit rather than cramming.',
+    },
+  ],
+  relatedHeading: 'Keep reading',
+  related: [
+    { path: '/phonics-for-kids', label: 'Phonics for kids: a parent guide' },
+    { path: '/letter-sounds-for-kids', label: 'Letter sounds for kids: how to teach them' },
+    { path: '/abc-song-for-kids', label: 'ABC song for kids: how to use it' },
+    { path: '/cvc-words-for-kids', label: 'CVC words for kids: how to blend' },
+    { path: '/sight-words-for-kids', label: 'Sight words for kids: how to learn them' },
+    { path: '/phonics-books-for-kids', label: 'Phonics books for kids: choosing decodable books' },
+    { path: '/phonics-games-for-kids', label: 'Phonics games for kids' },
+    { path: '/english-for-age-5-6', label: 'English for ages 5–6' },
+    { path: '/letters', label: 'The 26 letters: names, sounds, and example words' },
+    { path: '/parents', label: 'Parent guide: questions and routines' },
+  ],
+  updatedLabel: 'Last updated: December 18, 2026',
 }
