@@ -146,6 +146,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'rink', ipa: '/ˈrɪŋk/', zh: '溜冰场', example: 'We skate in circles at the ice rink.', theme: null },
     { word: 'rip', ipa: '/ˈrɪp/', zh: '撕', example: 'I rip the paper into tiny pieces.', theme: null },
     { word: 'roast', ipa: '/ˈroʊst/', zh: '烤', example: 'Dad likes to roast chicken on Sundays.', theme: null },
+    { word: 'roc', ipa: '/rɑk/', zh: '大鹏', example: 'The roc spreads its giant wings.', theme: 'animals' },
     { word: 'rocket', ipa: '/ˈrɑkət/', zh: '火箭', example: 'The rocket blasts off into the sky.', theme: 'transport' },
     { word: 'rod', ipa: '/ˈrɑd/', zh: '钓竿', example: 'Dad holds a long rod to fish.', theme: 'everyday-objects' },
     { word: 'roo', ipa: '/ru/', zh: '袋鼠', example: 'The little roo nibbles snacks from his palm.', theme: 'animals' },
