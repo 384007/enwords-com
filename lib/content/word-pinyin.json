@@ -89,6 +89,11 @@
   "pinyin": "wài xīng rén",
   "plain": "waixingren"
  },
+ "almond": {
+  "initial": "X",
+  "pinyin": "xìng rén",
+  "plain": "xingren"
+ },
  "aloe": {
   "initial": "L",
   "pinyin": "lú huì",
@@ -914,6 +919,11 @@
   "pinyin": "bēi zi",
   "plain": "beizi"
  },
+ "cur": {
+  "initial": "E",
+  "pinyin": "è gǒu",
+  "plain": "egou"
+ },
  "cut": {
   "initial": "Q",
   "pinyin": "qiē",
@@ -1658,6 +1668,11 @@
   "initial": "W",
   "pinyin": "wén ruì",
   "plain": "wenrui"
+ },
+ "goa": {
+  "initial": "L",
+  "pinyin": "líng yáng",
+  "plain": "lingyang"
  },
  "goalkeeper": {
   "initial": "S",
@@ -2439,6 +2454,11 @@
   "pinyin": "zì mǔ",
   "plain": "zimu"
  },
+ "ley": {
+  "initial": "C",
+  "pinyin": "cǎo dì",
+  "plain": "caodi"
+ },
  "lid": {
   "initial": "G",
   "pinyin": "gài zi",
@@ -2973,6 +2993,11 @@
   "initial": "Y",
   "pinyin": "yuán qiú",
   "plain": "yuanqiu"
+ },
+ "orc": {
+  "initial": "H",
+  "pinyin": "hǔ jīng",
+  "plain": "hujing"
  },
  "orca": {
   "initial": "H",
@@ -3663,6 +3688,11 @@
   "initial": "H",
   "pinyin": "hóngbǎoshí",
   "plain": "hongbaoshi"
+ },
+ "rue": {
+  "initial": "Y",
+  "pinyin": "yún xiāng",
+  "plain": "yunxiang"
  },
  "ruler": {
   "initial": "C",
@@ -4553,6 +4583,11 @@
   "initial": "X",
   "pinyin": "xiǎo niú ròu",
   "plain": "xiaoniurou"
+ },
+ "vee": {
+  "initial": "V",
+  "pinyin": "V zì xíng wù",
+  "plain": "Vzixingwu"
  },
  "veg": {
   "initial": "S",

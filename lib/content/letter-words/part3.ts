@@ -40,6 +40,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'ooze', ipa: '/ˈuz/', zh: '渗出', example: 'The jam starts to ooze from the bun.', theme: null },
     { word: 'orange', ipa: '/ˈɔr.ɪndʒ/', zh: '橙色', example: 'The orange cone is bright.', theme: 'colors' },
     { word: 'orb', ipa: '/ɔrb/', zh: '圆球', example: 'The orb glows on the table.', theme: null },
+    { word: 'orc', ipa: '/ɔrk/', zh: '虎鲸', example: 'The orc leaps from the sea.', theme: 'animals' },
     { word: 'orca', ipa: '/ˈɔrkə/', zh: '虎鲸', example: 'The big orca swims fast in the sea.', theme: 'animals' },
     { word: 'orchard', ipa: '/ˈɔrtʃərd/', zh: '果园', example: 'Peaches grow in the orchard.', theme: 'nature' },
     { word: 'ore', ipa: '/ɔr/', zh: '矿石', example: 'The ore shines in the sun.', theme: 'nature' },
@@ -154,6 +155,7 @@ export const LETTER_WORDS_PART3: Record<string, LetterWordRow[]> = {
     { word: 'row', ipa: '/roʊ/', zh: '划船', example: 'We row on the lake.', theme: 'transport' },
     { word: 'rub', ipa: '/rʌb/', zh: '摩擦', example: 'Sui rubs the brass pot with both hands.', theme: null },
     { word: 'ruby', ipa: '/ˈru.bi/', zh: '红宝石', example: 'The ruby sparkles red.', theme: null },
+    { word: 'rue', ipa: '/ru/', zh: '芸香', example: 'Sui holds the rue.', theme: 'nature' },
     { word: 'run', ipa: '/ˈrʌn/', zh: '跑', example: 'I run fast to catch the red ball.', theme: null },
   ],
   S: [

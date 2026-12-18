@@ -21,6 +21,7 @@ export const LETTER_WORDS_PART1: Record<string, LetterWordRow[]> = {
     { word: 'alder', ipa: '/ˈɔldɚ/', zh: '桤木', example: 'An alder grows tall beside the quiet stream.', theme: 'nature' },
     { word: 'ale', ipa: '/eɪl/', zh: '麦芽酒', example: 'The ale foams in the mug.', theme: 'food' },
     { word: 'alien', ipa: '/ˈeɪliən/', zh: '外星人', example: 'The little alien takes a warm cookie.', theme: null },
+    { word: 'almond', ipa: '/ˈɑmənd/', zh: '杏仁', example: 'The almond cracks open.', theme: 'food' },
     { word: 'aloe', ipa: '/ˈæloʊ/', zh: '芦荟', example: 'Aloe helps my skin feel cool and soft.', theme: 'nature' },
     { word: 'alp', ipa: '/ælp/', zh: '高山', example: 'The alp stands above the meadow.', theme: 'nature' },
     { word: 'alpaca', ipa: '/æˈlpækə/', zh: '羊驼', example: 'The alpaca has soft wool and a sweet smile.', theme: 'animals' },
@@ -143,6 +144,7 @@ export const LETTER_WORDS_PART1: Record<string, LetterWordRow[]> = {
     { word: 'cub', ipa: '/ˈkʌb/', zh: '幼崽', example: 'A lion cub plays with its mom.', theme: 'animals' },
     { word: 'cue', ipa: '/kju/', zh: '线索', example: 'The crumbs are a cue.', theme: null },
     { word: 'cup', ipa: '/ˈkʌp/', zh: '杯子', example: 'I drink warm milk from my blue cup.', theme: 'everyday-objects' },
+    { word: 'cur', ipa: '/kɜr/', zh: '恶狗', example: 'The cur wags its tail.', theme: 'animals' },
     { word: 'cut', ipa: '/kʌt/', zh: '切', example: 'Grandma can cut the melon.', theme: 'food' },
   ],
   D: [

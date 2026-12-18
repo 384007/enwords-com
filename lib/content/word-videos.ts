@@ -5,9 +5,9 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 800. Meanings parsed from captions: 540.
+// Generated entries: 807. Meanings parsed from captions: 547.
 // YouTube thumbnails verified (HEAD 200): 195; failed/omitted: 0.
-// B2 videos linked: 800; B2 posters linked: 800.
+// B2 videos linked: 807; B2 posters linked: 807.
 
 export type WordVideoEntry = {
   word: string
@@ -282,6 +282,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/alien.mp4",
     "b2File720": "videos/alien.mp4",
     "b2Poster": "posters/alien.jpg"
+  },
+  {
+    "word": "almond",
+    "letter": "A",
+    "meaning": "杏仁",
+    "story": "an almond, a hard nut with a soft kernel inside. Under an almond tree, on a flat stone, lies one hard almond. The boy picks it up and bites — hard as a little stone, his teeth ache. He does not throw it away. He lifts the flat stone and smashes it down. The shell cracks, splits in two. The boy looks down: where is the kernel? On the stone there are only two empty halves. Suddenly something moves inside the shell, and a pale kernel pops out, laughing. The boy lifts it high above his head. What is hard tastes sweetest when it cracks open.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/almond.mp4",
+    "b2File720": "videos/almond.mp4",
+    "b2Poster": "posters/almond.jpg"
   },
   {
     "word": "aloe",
@@ -1920,6 +1934,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/cup.mp4",
     "b2File720": "videos/cup.mp4",
     "b2Poster": "posters/cup.jpg"
+  },
+  {
+    "word": "cur",
+    "letter": "C",
+    "meaning": "恶狗",
+    "story": "a cur, a scruffy dog. A name can be an unfair verdict: mixed tan fur, one ear up and one flopped down, marigold seeds in his coat—and grown-ups dismiss him with a grumble: cur. Yet it is this very scruffy underdog who wriggles from beneath the porch steps carrying Dad's missing leather glove, laying it pristine at his feet with a tail wagging like a flag of truce. Two-year-old Sui in his blue shark cap already crouches with a biscuit from his overalls pocket as a grateful lick tilts his cap sideways. Dignity is earned by deed, never pedigree—and one bright toddler verdict sets the record straight: Good cur.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/cur.mp4",
+    "b2File720": "videos/cur.mp4",
+    "b2Poster": "posters/cur.jpg"
   },
   {
     "word": "cut",
@@ -3642,6 +3670,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/gnat.mp4",
     "b2File720": "videos/gnat.mp4",
     "b2Poster": "posters/gnat.jpg"
+  },
+  {
+    "word": "goa",
+    "letter": "G",
+    "meaning": "羚羊",
+    "story": "a goa, a slender antelope. Dawn on the highland meadow knows no fences: golden grass rolls from the picnic blanket to the snow-capped peaks, a bead of dew lit like a lantern on every blade. Into this openness springs the slender goa antelope—first a distant silhouette, then four tucked legs sailing clean over the stone cairn, landing so softly the grass barely bends. It lowers its muzzle before Sui, curved horns framing the rising sun like a golden crown, while the toddler in his blue shark cap holds his breath and lifts a sprig of green grass high. Some encounters need no language at all: one leap, one bowed head, and the meadow's letter to a child is signed—Goa.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/goa.mp4",
+    "b2File720": "videos/goa.mp4",
+    "b2Poster": "posters/goa.jpg"
   },
   {
     "word": "goalkeeper",
@@ -5436,6 +5478,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2Poster": "posters/letter.jpg"
   },
   {
+    "word": "ley",
+    "letter": "L",
+    "meaning": "草地",
+    "story": "a ley, a grassy meadow. Stretch an open green meadow full of clover and buttercups under afternoon sun, and even the breeze can't resist showing off. The moment Mom and Dad shake out the wide striped linen cloth, a gust puffs it into a runaway parachute; while Dad scrambles after the flying hem, two-year-old Sui in his blue shark cap calmly parks his wicker basket on one corner just as a fluffy black-nosed sheep plops happily onto the other. Down settles the blanket in a soft halo of golden petals—nothing in the world gentler than a sunlit Ley shared together.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/ley.mp4",
+    "b2File720": "videos/ley.mp4",
+    "b2Poster": "posters/ley.jpg"
+  },
+  {
     "word": "lid",
     "letter": "L",
     "meaning": null,
@@ -6596,6 +6652,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/orb.mp4",
     "b2File720": "videos/orb.mp4",
     "b2Poster": "posters/orb.jpg"
+  },
+  {
+    "word": "orc",
+    "letter": "O",
+    "meaning": "虎鲸",
+    "story": "an orc, a baby orca. The baby orca leaps out of the clear cove, spray shattering into diamonds, Dad calls its name, and Sui trots along the platform calling back at the top of his voice. One slap of the tail sends a wave that lands a buoy ring right over Dad's head, Mom surfs the floating platform, Grandma holds her hat and laughs with squinted eyes, and Sui rides his foam whale in circles. At last the orca nudges Sui's float gently back to shore and waves a flipper, as if to say come again, and Sui waves back, quite sure this orc is his new friend.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/orc.mp4",
+    "b2File720": "videos/orc.mp4",
+    "b2Poster": "posters/orc.jpg"
   },
   {
     "word": "orca",
@@ -8108,6 +8178,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/ruby.mp4",
     "b2File720": "videos/ruby.mp4",
     "b2Poster": "posters/ruby.jpg"
+  },
+  {
+    "word": "rue",
+    "letter": "R",
+    "meaning": "芸香",
+    "story": "rue, a fragrant herb. In the herb garden, Sui holds a sprig of rue with both hands, breathing in its strong, clean scent. A little gecko scurries across the stone step beside him, and Mom, Dad and Grandma laugh from the bench by the garden gate. Rue is a small green herb, but its smell fills the whole sunny garden.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/rue.mp4",
+    "b2File720": "videos/rue.mp4",
+    "b2Poster": "posters/rue.jpg"
   },
   {
     "word": "run",
@@ -9970,6 +10054,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "b2File": "videos/veal.mp4",
     "b2File720": "videos/veal.mp4",
     "b2Poster": "posters/veal.jpg"
+  },
+  {
+    "word": "vee",
+    "letter": "V",
+    "meaning": "V字形物",
+    "story": "a vee, a V-shaped block. Across the sunlit hillside deck run two sloped maple tracks, each brimming with momentum yet separated by an unfinished gap at the center. While Dad studies how to bring the twin paths together, two-year-old Sui in his blue shark cap lifts a satin-smooth golden V-block and seats it squarely into the vertex—uniting two rolling wooden spheres into a single click that sends a crisp V-flight of pastel paper gliders soaring behind a pied magpie into the valley sky. Every sturdy design begins with simple honesty: two separate lines agreeing to meet in one clear Vee.",
+    "youtubeId": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "tiktokUrl": null,
+    "thumbnailUrl": null,
+    "b2File": "videos/vee.mp4",
+    "b2File720": "videos/vee.mp4",
+    "b2Poster": "posters/vee.jpg"
   },
   {
     "word": "veg",

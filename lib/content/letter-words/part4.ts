@@ -84,6 +84,7 @@ export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
     { word: 'vat', ipa: '/væt/', zh: '大桶', example: 'Chocolate spins in the vat.', theme: 'everyday-objects' },
     { word: 'vault', ipa: '/ˈvɔlt/', zh: '保险库', example: 'The gold sits safe in the vault.', theme: null },
     { word: 'veal', ipa: '/ˈvil/', zh: '小牛肉', example: 'We eat veal with rice for lunch.', theme: 'food' },
+    { word: 'vee', ipa: '/vi/', zh: 'V字形物', example: 'The vee joins the two tracks.', theme: null },
     { word: 'veg', ipa: '/vɛdʒ/', zh: '蔬菜', example: 'Eat your veg to grow big and strong.', theme: 'food' },
     { word: 'velcro', ipa: '/ˈvɛlkroʊ/', zh: '魔术贴', example: 'My shoes close with soft velcro straps.', theme: 'everyday-objects' },
     { word: 'veld', ipa: '/vɛlt/', zh: '南非草原', example: 'Lions roam the wide veld at dawn.', theme: 'nature' },

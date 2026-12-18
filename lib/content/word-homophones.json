@@ -107,6 +107,12 @@
   "zhHomo": "诶利恩",
   "zhMnemonic": "诶利恩（wài xīng rén），The little alien takes a warm cookie."
  },
+ "almond": {
+  "enHomo": "shing-ren",
+  "enMnemonic": "Shing-ren — say it to remember 杏仁 (xìng rén), an almond, a hard nut with a soft kernel inside!",
+  "zhHomo": "阿蒙德",
+  "zhMnemonic": "阿蒙德（xìng rén），The almond cracks open."
+ },
  "aloe": {
   "enHomo": "loo-hway",
   "enMnemonic": "Loo-hway leaves are thick and green — hello, aloe plant!",
@@ -1097,6 +1103,12 @@
   "zhHomo": "卡普",
   "zhMnemonic": "卡普卡普，杯子装牛奶。"
  },
+ "cur": {
+  "enHomo": "uh-goh",
+  "enMnemonic": "Uh-goh — say it to remember 恶狗 (è gǒu), a cur, a scruffy dog!",
+  "zhHomo": "克尔",
+  "zhMnemonic": "克尔（è gǒu），The cur wags its tail."
+ },
  "cut": {
   "enHomo": "chyeh",
   "enMnemonic": "Chyeh — say it to remember 切 (qiē), to cut, to slice with a blade!",
@@ -1990,6 +2002,12 @@
   "enMnemonic": "Wun-rway! A tiny wun-rway gnat buzzes by.",
   "zhHomo": "纳特",
   "zhMnemonic": "纳特纳特，小蚊蚋飞来飞去。"
+ },
+ "goa": {
+  "enHomo": "ling-yahng",
+  "enMnemonic": "Ling-yahng — say it to remember 羚羊 (líng yáng), a goa, a slender antelope!",
+  "zhHomo": "够啊",
+  "zhMnemonic": "够啊（líng yáng），The goa leaps over the stones."
  },
  "goalkeeper": {
   "enHomo": "show-men-ywen",
@@ -2927,6 +2945,12 @@
   "zhHomo": "来特",
   "zhMnemonic": "来特来特，字母ABC。"
  },
+ "ley": {
+  "enHomo": "tsow-dee",
+  "enMnemonic": "Tsow-dee — say it to remember 草地 (cǎo dì), a ley, a grassy meadow!",
+  "zhHomo": "雷",
+  "zhMnemonic": "雷（cǎo dì），We picnic on the ley."
+ },
  "lid": {
   "enHomo": "gye-dzuh",
   "enMnemonic": "Gye-dzuh! Put the lid on tight — 盖子!",
@@ -3568,6 +3592,12 @@
   "enMnemonic": "Ywen-chyoh — say it to remember 圆球 (yuán qiú), an orb, a round ball or sphere!",
   "zhHomo": "奥伯",
   "zhMnemonic": "奥伯（yuán qiú），The orb glows on the table."
+ },
+ "orc": {
+  "enHomo": "hoo-jing",
+  "enMnemonic": "Hoo-jing — say it to remember 虎鲸 (hǔ jīng), an orc, a baby orca!",
+  "zhHomo": "奥克",
+  "zhMnemonic": "奥克（hǔ jīng），The orc leaps from the sea."
  },
  "orca": {
   "enHomo": "hoo-jing",
@@ -4396,6 +4426,12 @@
   "enMnemonic": "Hong-bow-shuh — say it to remember 红宝石 (hóngbǎoshí), a ruby, a red gemstone!",
   "zhHomo": "鲁比",
   "zhMnemonic": "鲁比（hóngbǎoshí），The ruby sparkles red."
+ },
+ "rue": {
+  "enHomo": "yoon-shyahng",
+  "enMnemonic": "Yoon-shyahng — say it to remember 芸香 (yún xiāng), rue, a fragrant herb!",
+  "zhHomo": "鲁",
+  "zhMnemonic": "鲁（yún xiāng），Sui holds the rue."
  },
  "ruler": {
   "enHomo": "chir-dzuh",
@@ -5464,6 +5500,12 @@
   "enMnemonic": "Shee-ow-nee-oh-row! Tender shee-ow-nee-oh-row for dinner — veal!",
   "zhHomo": "威欧",
   "zhMnemonic": "威欧威欧，小牛肉嫩嫩。"
+ },
+ "vee": {
+  "enHomo": "V-dzuh-shing-woo",
+  "enMnemonic": "V-dzuh-shing-woo — say it to remember V字形物 (V zì xíng wù), a vee, a V-shaped block!",
+  "zhHomo": "威",
+  "zhMnemonic": "威（V zì xíng wù），The vee joins the two tracks."
  },
  "veg": {
   "enHomo": "shoo-tsai",

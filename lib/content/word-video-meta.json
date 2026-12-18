@@ -143,6 +143,14 @@
     "posterHeight": 1280,
     "uploadDate": "2026-12-17T00:00:00+08:00"
   },
+  "almond": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 1080,
+    "posterHeight": 1920,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
+  },
   "aloe": {
     "durationSec": 10,
     "width": 720,
@@ -1099,6 +1107,14 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "cur": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
   },
   "cut": {
     "durationSec": 10,
@@ -2104,6 +2120,14 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "goa": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
   },
   "goalkeeper": {
     "durationSec": 10,
@@ -3157,6 +3181,14 @@
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
   },
+  "ley": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
+  },
   "lid": {
     "durationSec": 10,
     "width": 720,
@@ -3834,6 +3866,14 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-17T00:00:00+08:00"
+  },
+  "orc": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
   },
   "orca": {
     "durationSec": 10,
@@ -4726,6 +4766,14 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-14T00:00:00+08:00"
+  },
+  "rue": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
   },
   "run": {
     "durationSec": 10,
@@ -5825,6 +5873,14 @@
     "posterWidth": 1080,
     "posterHeight": 1920,
     "uploadDate": "2026-12-11T00:00:00+08:00"
+  },
+  "vee": {
+    "durationSec": 10,
+    "width": 720,
+    "height": 1280,
+    "posterWidth": 720,
+    "posterHeight": 1280,
+    "uploadDate": "2026-12-18T00:00:00+08:00"
   },
   "veg": {
     "durationSec": 10,
