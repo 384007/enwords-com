@@ -39,6 +39,7 @@ export const LETTER_WORDS_PART4: Record<string, LetterWordRow[]> = {
     { word: 'tom', ipa: '/tɑm/', zh: '雄猫', example: 'The blue-gray tom wears a yellow cozy crown.', theme: 'animals' },
     { word: 'ton', ipa: '/tʌn/', zh: '吨', example: 'The pumpkin weighs a ton!', theme: 'food' },
     { word: 'top', ipa: '/ˈtɑp/', zh: '陀螺', example: 'Spin the top and watch it go.', theme: 'everyday-objects' },
+    { word: 'topaz', ipa: '/ˈtoʊpæz/', zh: '黄玉', example: 'The topaz keeps the sunlight.', theme: 'nature' },
     { word: 'tor', ipa: '/tɔr/', zh: '石山', example: 'The tor stands above the moor.', theme: 'nature' },
     { word: 'tornado', ipa: '/tɔˈrneɪdoʊ/', zh: '龙卷风', example: 'A tornado spins fast across the field.', theme: 'nature' },
     { word: 'tot', ipa: '/tɑt/', zh: '小小孩', example: 'The little tot holds the duckling basket.', theme: null },

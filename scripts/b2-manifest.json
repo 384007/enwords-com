@@ -47,6 +47,14 @@
    "file": "posters/africa.jpg",
    "sha1": "32016d4772b2a9e3a547872f7f45d3b0ffd1cf21"
   },
+  "agate": {
+   "bytes": 85060,
+   "file": "posters/agate.jpg",
+   "height": 1920,
+   "sha1": "ffda22a7b789a423ec4ba5cb8cb546da7115c4b7",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "age": {
    "bytes": 81297,
    "file": "posters/age.jpg",
@@ -132,6 +140,14 @@
    "file": "posters/alpaca.jpg",
    "sha1": "428cef834ef0d1304a6342a8e68f815296119e79"
   },
+  "amethyst": {
+   "bytes": 99356,
+   "file": "posters/amethyst.jpg",
+   "height": 1920,
+   "sha1": "81e53b23ce3d2990520c33c7b9cd1133ac79594e",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "amp": {
    "bytes": 64109,
    "file": "posters/amp.jpg",
@@ -164,6 +180,14 @@
    "bytes": 92816,
    "file": "posters/apron.jpg",
    "sha1": "39d1a7b70eecedb1b9eb52c49ea65f5a18802ef4"
+  },
+  "aquamarine": {
+   "bytes": 133662,
+   "file": "posters/aquamarine.jpg",
+   "height": 1920,
+   "sha1": "1ff4e3ecf7a159382c5b9e5f548e31a92bbcebed",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "aquarium": {
    "bytes": 105452,
@@ -224,6 +248,14 @@
    "source": "drive20261219-flow5",
    "width": 1530
   },
+  "aura-v2": {
+   "bytes": 127587,
+   "file": "posters/aura-v2.jpg",
+   "height": 1920,
+   "sha1": "2b3c7883b50111ee8153dc0b0f4cf6e50365a924",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "ave": {
    "bytes": 89789,
    "file": "posters/ave.jpg",
@@ -263,6 +295,14 @@
    "file": "posters/baby.jpg",
    "sha1": "92e870239af1b97195360b50265ea36a80137792"
   },
+  "back": {
+   "bytes": 59435,
+   "file": "posters/back.jpg",
+   "height": 1280,
+   "sha1": "cde86e79d806aa8951bc09974e7a9f3607385cf4",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bad": {
    "bytes": 70376,
    "file": "posters/bad.jpg",
@@ -281,6 +321,14 @@
    "file": "posters/bag.jpg",
    "sha1": "f198ed0f8fa9b2c6961526c607fb695646083fd1"
   },
+  "bail": {
+   "bytes": 116710,
+   "file": "posters/bail.jpg",
+   "height": 1920,
+   "sha1": "ac8750e820f9e8f6b5c817a1a699794f008c09cc",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bait": {
    "bytes": 107961,
    "file": "posters/bait.jpg",
@@ -291,10 +339,26 @@
    "file": "posters/bake.jpg",
    "sha1": "2426b1122f7f960f9f164beafff5d728500f0d03"
   },
+  "bald": {
+   "bytes": 66928,
+   "file": "posters/bald.jpg",
+   "height": 1280,
+   "sha1": "066c980f1d4e858708a83c11140a0854fde9e77f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "ball": {
    "bytes": 111242,
    "file": "posters/ball.jpg",
    "sha1": "8e52d460aae24bfd9d12213cd523e7cb5840f662"
+  },
+  "balm": {
+   "bytes": 55846,
+   "file": "posters/balm.jpg",
+   "height": 1280,
+   "sha1": "59a2675b04312ce1e296f5149efe23e896b45758",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "ban": {
    "bytes": 97201,
@@ -312,6 +376,14 @@
    "source": "local-drive-1080-20261217-find213",
    "width": 720
   },
+  "band": {
+   "bytes": 115426,
+   "file": "posters/band.jpg",
+   "height": 1920,
+   "sha1": "1a485af2edcbb72c8ac0a660915e5458795cc1bf",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "banjo": {
    "bytes": 109479,
    "file": "posters/banjo.jpg",
@@ -326,6 +398,62 @@
    "bytes": 105750,
    "file": "posters/bar.jpg",
    "sha1": "8b14f8f9723b8fe93e58da0e9e84870639782492"
+  },
+  "barb": {
+   "bytes": 63339,
+   "file": "posters/barb.jpg",
+   "height": 1280,
+   "sha1": "4dc968fcb2533d70d27b910abc5a4d28af0d9a9b",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bard": {
+   "bytes": 69758,
+   "file": "posters/bard.jpg",
+   "height": 1280,
+   "sha1": "bdc397b542aa217fbfd87e9d5c49555ccd41fabf",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bare": {
+   "bytes": 71056,
+   "file": "posters/bare.jpg",
+   "height": 1280,
+   "sha1": "25561a8e4216353a2e4197b11ae32062c0fdeec0",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bark": {
+   "bytes": 80335,
+   "file": "posters/bark.jpg",
+   "height": 1280,
+   "sha1": "5bdfdeebc2c7e0d0d7c7282c62cce236acd80473",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "barn": {
+   "bytes": 65465,
+   "file": "posters/barn.jpg",
+   "height": 1280,
+   "sha1": "25bcb4bddf76d3d4dee5f9a57d6e110a20d926cd",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "base": {
+   "bytes": 139765,
+   "file": "posters/base.jpg",
+   "height": 1920,
+   "sha1": "a6e9aff538dc1b01df01c5e9684dc51e36b7e4ca",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "bash": {
+   "bytes": 66935,
+   "file": "posters/bash.jpg",
+   "height": 1280,
+   "sha1": "f3d9b100ffbafb8806b05cf787a5e258cbc7b3b8",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "basket": {
    "bytes": 152111,
@@ -348,15 +476,79 @@
    "source": "drive20261217-night",
    "width": 1080
   },
+  "beam": {
+   "bytes": 198985,
+   "file": "posters/beam.jpg",
+   "height": 1280,
+   "sha1": "ca53be2c812b472be216240fe2b8a0a6298ae08d",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bean": {
+   "bytes": 149905,
+   "file": "posters/bean.jpg",
+   "height": 1280,
+   "sha1": "884f61e3018aca93b44038b6e7dee489f5e72ead",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beat": {
+   "bytes": 143076,
+   "file": "posters/beat.jpg",
+   "height": 1280,
+   "sha1": "44bddab446a9c015b22ac3747853a7e3a06ef181",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beck": {
+   "bytes": 187693,
+   "file": "posters/beck.jpg",
+   "height": 1280,
+   "sha1": "a7f307ea7bd5eecf4304f5262b42db320c10772a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bed": {
    "bytes": 97692,
    "file": "posters/bed.jpg",
    "sha1": "39b624f6cad265446c71b85d27bdf24495c618a5"
   },
+  "beef": {
+   "bytes": 161392,
+   "file": "posters/beef.jpg",
+   "height": 1280,
+   "sha1": "3676d344389ddb6f448c320c1e27284e05cf5889",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beep": {
+   "bytes": 186834,
+   "file": "posters/beep.jpg",
+   "height": 1280,
+   "sha1": "4ab50ac8f6d351eadd55d6b476c182ff49d92b06",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beer": {
+   "bytes": 161124,
+   "file": "posters/beer.jpg",
+   "height": 1280,
+   "sha1": "45c47aae0e53137419cf92831c1a82114fc451fc",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "beet": {
    "bytes": 73393,
    "file": "posters/beet.jpg",
    "sha1": "1af1e7a50985809a5430960157378033a7b00f43"
+  },
+  "bell": {
+   "bytes": 149446,
+   "file": "posters/bell.jpg",
+   "height": 1280,
+   "sha1": "59a06e8b9639bf7dd016d0d72cde0fb221a411e4",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "belt": {
    "bytes": 86098,
@@ -371,6 +563,54 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bend": {
+   "bytes": 2195252,
+   "file": "posters/bend.jpg",
+   "height": 2720,
+   "sha1": "cb04742b8521d71ff8a1a7284c6a203c42a35cc0",
+   "source": "drive20261219-night",
+   "width": 1530
+  },
+  "bent": {
+   "bytes": 159539,
+   "file": "posters/bent.jpg",
+   "height": 1280,
+   "sha1": "5ef10a4a0b42784162f1425b969937628a4ab3a2",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "berg": {
+   "bytes": 169645,
+   "file": "posters/berg.jpg",
+   "height": 1280,
+   "sha1": "42734b8362b139fb72dac3266d469c955696d075",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "best": {
+   "bytes": 377422,
+   "file": "posters/best.jpg",
+   "height": 1920,
+   "sha1": "e76fa517f69e45ff6927640cefefed167d554b56",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "beta": {
+   "bytes": 301634,
+   "file": "posters/beta.jpg",
+   "height": 1920,
+   "sha1": "128207ed2ed1087abe41338e0cc1944085152c95",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "bias": {
+   "bytes": 377781,
+   "file": "posters/bias.jpg",
+   "height": 1920,
+   "sha1": "996f1557bee3021a89b50478f2ad3250072d95c6",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bib": {
    "bytes": 59982,
    "file": "posters/bib.jpg",
@@ -379,12 +619,36 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bibs": {
+   "bytes": 434807,
+   "file": "posters/bibs.jpg",
+   "height": 1920,
+   "sha1": "c91b7864d615849751acea83c0f6e61afea7d9fe",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bid": {
    "bytes": 102881,
    "file": "posters/bid.jpg",
    "height": 1920,
    "sha1": "a1d34a93cfbca641987a06d30ecb91cae1859258",
    "source": "drive20261217-night",
+   "width": 1080
+  },
+  "bide": {
+   "bytes": 2220121,
+   "file": "posters/bide.jpg",
+   "height": 2720,
+   "sha1": "f469ebc6bef21077ba4b565659497c7740a86eca",
+   "source": "drive20261219-night",
+   "width": 1530
+  },
+  "bill": {
+   "bytes": 333949,
+   "file": "posters/bill.jpg",
+   "height": 1920,
+   "sha1": "38ebf78090fe6bc789705201ceaff774ed6a7613",
+   "source": "drive20261219-night",
    "width": 1080
   },
   "billionaire": {
@@ -405,6 +669,22 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "bind": {
+   "bytes": 309865,
+   "file": "posters/bind.jpg",
+   "height": 1920,
+   "sha1": "f5cf55e179e600c8ca26806ee3d8bcd511e6ee71",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "bird": {
+   "bytes": 181568,
+   "file": "posters/bird.jpg",
+   "height": 1280,
+   "sha1": "4ead5b9763d50779e7ba2468de2fe5b0ae8d7381",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bison": {
    "bytes": 281423,
    "file": "posters/bison.jpg",
@@ -418,15 +698,63 @@
    "source": "drive20261217-night",
    "width": 1080
   },
+  "bite": {
+   "bytes": 154384,
+   "file": "posters/bite.jpg",
+   "height": 1280,
+   "sha1": "53ecb69aa167532ee85778ee4ae0b1e61333a88b",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "black": {
    "bytes": 90488,
    "file": "posters/black.jpg",
    "sha1": "087e09bbc8722ca69268c358e7772296a47e696a"
   },
+  "blew": {
+   "bytes": 115936,
+   "file": "posters/blew.jpg",
+   "height": 1280,
+   "sha1": "3c488020e49b6c9a924a374b027321298f910956",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blob": {
+   "bytes": 149517,
+   "file": "posters/blob.jpg",
+   "height": 1280,
+   "sha1": "598e970a00ccf23df33deefdf0f9114dee795f21",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blot": {
+   "bytes": 136356,
+   "file": "posters/blot.jpg",
+   "height": 1280,
+   "sha1": "dd3d66b7e1342cea3235becd3bf6b7a2d0c52bb8",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blow": {
+   "bytes": 135149,
+   "file": "posters/blow.jpg",
+   "height": 1280,
+   "sha1": "32261ddea088ef18ddd3c6de3bbf252fb0dac616",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "blue": {
    "bytes": 106835,
    "file": "posters/blue.jpg",
    "sha1": "3ce76b2b35e8c1ab3ed0e1b450865af5ad9cfc87"
+  },
+  "blur": {
+   "bytes": 185487,
+   "file": "posters/blur.jpg",
+   "height": 1280,
+   "sha1": "bfb5451c70fa0b8d2e62156e2ffcaa44aa189f8b",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "blush": {
    "bytes": 242698,
@@ -441,12 +769,36 @@
    "source": "drive20261217-night",
    "width": 1080
   },
+  "boar": {
+   "bytes": 59105,
+   "file": "posters/boar.jpg",
+   "height": 640,
+   "sha1": "9f12d6e185c5fbf4a22de094836b008d3a5f1361",
+   "source": "drive20261219-night",
+   "width": 360
+  },
+  "boat": {
+   "bytes": 149156,
+   "file": "posters/boat.jpg",
+   "height": 1280,
+   "sha1": "fc0fca317ad932d74eb49e26e545d43f5aacf31e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bob": {
    "bytes": 65759,
    "file": "posters/bob.jpg",
    "height": 1280,
    "sha1": "2d215fb28b2af4e15d460d148ee5e86cbca9896d",
    "source": "drive-720-20261217-1605",
+   "width": 720
+  },
+  "body": {
+   "bytes": 169973,
+   "file": "posters/body.jpg",
+   "height": 1280,
+   "sha1": "16491b7c7a555195ef8e0404d2b13c8201f3cb07",
+   "source": "drive20261219-night",
    "width": 720
   },
   "bog": {
@@ -462,6 +814,38 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "boil": {
+   "bytes": 152229,
+   "file": "posters/boil.jpg",
+   "height": 1280,
+   "sha1": "ada27832508c01c4b86ebdebc2199f5b7d85a286",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bold": {
+   "bytes": 158195,
+   "file": "posters/bold.jpg",
+   "height": 1280,
+   "sha1": "19c14906bd2b9229425452ef5325d1367ac4ef37",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bolt": {
+   "bytes": 142888,
+   "file": "posters/bolt.jpg",
+   "height": 1280,
+   "sha1": "86a300a50dfe4cbb2fd6610ec7113399304c3a0a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bond": {
+   "bytes": 372292,
+   "file": "posters/bond.jpg",
+   "height": 1920,
+   "sha1": "3fa4264b49cf002079ed393d8494d16ffa0b9738",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bone": {
    "bytes": 127840,
    "file": "posters/bone.jpg",
@@ -472,10 +856,34 @@
    "file": "posters/bongo.jpg",
    "sha1": "0014880eb6ef101af55e2ca96091a61442f23725"
   },
+  "bonk": {
+   "bytes": 349140,
+   "file": "posters/bonk.jpg",
+   "height": 1920,
+   "sha1": "93debd4447cd4ba8e46dbc47861b877bd27347d5",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "book": {
    "bytes": 86335,
    "file": "posters/book.jpg",
    "sha1": "e33f4ed201eff58d2be5b8575eba1a176b01237a"
+  },
+  "boom": {
+   "bytes": 432601,
+   "file": "posters/boom.jpg",
+   "height": 1920,
+   "sha1": "633e9843d58ed7631c4759ccef1aa01a859c84f5",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "boon": {
+   "bytes": 422985,
+   "file": "posters/boon.jpg",
+   "height": 1920,
+   "sha1": "a893ecd0047320b834657de6ceb04263817b4982",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "boot": {
    "bytes": 98084,
@@ -495,6 +903,14 @@
    "source": "drive20261219-v2",
    "width": 1080
   },
+  "born": {
+   "bytes": 379303,
+   "file": "posters/born.jpg",
+   "height": 1920,
+   "sha1": "f654f3472cc9458ad95d96646b6a1ffc3ffc6e90",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bow": {
    "bytes": 100012,
    "file": "posters/bow.jpg",
@@ -507,6 +923,14 @@
    "sha1": "3014c260748b9983b1d3d21523ec73660444b02a",
    "source": "drive20261219-v2",
    "width": 720
+  },
+  "bowl": {
+   "bytes": 311831,
+   "file": "posters/bowl.jpg",
+   "height": 1920,
+   "sha1": "15f7842994b5ed027ea03d41f1e79efe965b329c",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "box": {
    "bytes": 207293,
@@ -564,6 +988,30 @@
    "file": "posters/bulb.jpg",
    "sha1": "39e6c1efed6e7b1c42f5e2b0d77ecc0464318492"
   },
+  "bulk": {
+   "bytes": 405293,
+   "file": "posters/bulk.jpg",
+   "height": 1920,
+   "sha1": "7f1418e4fccaa6cdbfed70bb5d763f60d2a33bbf",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "bull": {
+   "bytes": 443039,
+   "file": "posters/bull.jpg",
+   "height": 1920,
+   "sha1": "bba7a338ba80f176b1ef5013bc7dd489577d9340",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "bump": {
+   "bytes": 286224,
+   "file": "posters/bump.jpg",
+   "height": 1920,
+   "sha1": "a87718929c95f546a0a8237fd4d826161ef99108",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "bun": {
    "bytes": 97475,
    "file": "posters/bun.jpg",
@@ -581,6 +1029,14 @@
    "bytes": 71274,
    "file": "posters/bunk.jpg",
    "sha1": "ca8092cee7aeedd48dcf1c25d018b5e1292f2a7a"
+  },
+  "buoy": {
+   "bytes": 170310,
+   "file": "posters/buoy.jpg",
+   "height": 1280,
+   "sha1": "00ad6a7e0057cf966950e4ce5c832a411b9b3020",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "bus": {
    "bytes": 123493,
@@ -759,7 +1215,15 @@
    "file": "posters/circle.jpg",
    "height": 1920,
    "sha1": "8bb673c796bd70ab6d0fd84b6ca57d414b3abbb5",
-   "source": "drive-720-20261217-find213",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
+  "citrine": {
+   "bytes": 115777,
+   "file": "posters/citrine.jpg",
+   "height": 1920,
+   "sha1": "bb8c79f47aa322b1aecebcb000318c103006d4bb",
+   "source": "drive20261219-night",
    "width": 1080
   },
   "clam": {
@@ -1525,6 +1989,14 @@
    "file": "posters/gap.jpg",
    "sha1": "fd2ec2cdef3d3c7a3ee9ee804339236758f195cd"
   },
+  "garnet": {
+   "bytes": 101957,
+   "file": "posters/garnet.jpg",
+   "height": 1920,
+   "sha1": "0e2d679ac471459dd39895983c4819a18c8b01b0",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "gas": {
    "bytes": 114123,
    "file": "posters/gas.jpg",
@@ -2077,6 +2549,14 @@
    "file": "posters/jasmine.jpg",
    "sha1": "269396aa2ef3066f232d162100a5532a64e90825"
   },
+  "jasper": {
+   "bytes": 122915,
+   "file": "posters/jasper.jpg",
+   "height": 1920,
+   "sha1": "122b258ceae1494c6dca56b78103c273a3d67ed0",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "jaw": {
    "bytes": 201975,
    "file": "posters/jaw.jpg",
@@ -2295,6 +2775,22 @@
    "height": 1280,
    "sha1": "1208d5435ae599e188842e1f710d345b977a3933",
    "source": "drive20261218-night",
+   "width": 720
+  },
+  "laser-v2": {
+   "bytes": 137236,
+   "file": "posters/laser-v2.jpg",
+   "height": 1280,
+   "sha1": "8b0d817f1b1d20726c064ce8c74bd34e3412712e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "laser-v3": {
+   "bytes": 183949,
+   "file": "posters/laser-v3.jpg",
+   "height": 1280,
+   "sha1": "6a2c201089ff2563df767c1a6b067a14fda4be55",
+   "source": "drive20261219-night",
    "width": 720
   },
   "launch": {
@@ -2523,6 +3019,14 @@
    "file": "posters/mako.jpg",
    "sha1": "ea10fa0ae319a1a70ee93fbd6c47cc8ac4854b83"
   },
+  "malachite": {
+   "bytes": 162101,
+   "file": "posters/malachite.jpg",
+   "height": 1920,
+   "sha1": "cc99679b3eb412a181a938bea4f7cdeade36888d",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "manor": {
    "bytes": 104012,
    "file": "posters/manor.jpg",
@@ -2614,6 +3118,14 @@
    "file": "posters/moonlight.jpg",
    "sha1": "acbf1389ae85adf47d383a79f5d49329dc631be7"
   },
+  "moonstone": {
+   "bytes": 136565,
+   "file": "posters/moonstone.jpg",
+   "height": 1920,
+   "sha1": "77ff5c5c719e90968d223a7a1a81b5e1f905f320",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "moose": {
    "bytes": 221264,
    "file": "posters/moose.jpg",
@@ -2692,6 +3204,14 @@
    "bytes": 86838,
    "file": "posters/nail.jpg",
    "sha1": "00942e697a6b0a4b364e04988dd6d3b603e38790"
+  },
+  "nan": {
+   "bytes": 59168,
+   "file": "posters/nan.jpg",
+   "height": 1280,
+   "sha1": "2e81dc165840929a50b95f2392043c5181fdfe25",
+   "source": "drive20261219-night",
+   "width": 720
   },
   "nap": {
    "bytes": 307653,
@@ -2886,6 +3406,14 @@
    "file": "posters/ooze.jpg",
    "sha1": "4de148a56ec2cc2299b35c7c08a080d85f0d6279"
   },
+  "opal": {
+   "bytes": 107345,
+   "file": "posters/opal.jpg",
+   "height": 1920,
+   "sha1": "37bbd400b62c6a2056fe6e845eb63f89ca6f8d11",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "orange": {
    "bytes": 99535,
    "file": "posters/orange.jpg",
@@ -2905,6 +3433,22 @@
    "height": 1280,
    "sha1": "e0c7470e29e5674406a746d5084d824293e2daa8",
    "source": "drive20261218-night",
+   "width": 720
+  },
+  "orc-v2": {
+   "bytes": 110898,
+   "file": "posters/orc-v2.jpg",
+   "height": 1280,
+   "sha1": "b4edd69087c2e19cc5a8bf2bdf6b5618bc04a934",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "orc-v3": {
+   "bytes": 59692,
+   "file": "posters/orc-v3.jpg",
+   "height": 1280,
+   "sha1": "6e229e22d9f57e669b3554e552f4ce073a26f3cd",
+   "source": "drive20261219-night",
    "width": 720
   },
   "orca": {
@@ -3036,6 +3580,14 @@
    "sha1": "4c15b3512813d6a55305f17f9ce8212973028c50",
    "source": "drive-720-20261217-1605",
    "width": 720
+  },
+  "peridot": {
+   "bytes": 136072,
+   "file": "posters/peridot.jpg",
+   "height": 1920,
+   "sha1": "ff116b8e9e1e4283f4a5287821a707cfe36dd46d",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "pet": {
    "bytes": 98480,
@@ -3796,7 +4348,7 @@
    "file": "posters/square.jpg",
    "height": 1920,
    "sha1": "1c902a33b2939b92e1d2b454637584c0a23b96ab",
-   "source": "drive-720-20261217-find213",
+   "source": "drive20261219-night",
    "width": 1080
   },
   "stage": {
@@ -3956,6 +4508,14 @@
    "source": "drive20261217-night",
    "width": 720
   },
+  "tat-v2": {
+   "bytes": 340002,
+   "file": "posters/tat-v2.jpg",
+   "height": 1280,
+   "sha1": "0165df784e69222bfb9475ab7eaf9d9cb4961a60",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "tax": {
    "bytes": 56570,
    "file": "posters/tax.jpg",
@@ -4109,6 +4669,14 @@
    "bytes": 139585,
    "file": "posters/top.jpg",
    "sha1": "c41fc11c7d57258134cd2dc54654ae19c88866a1"
+  },
+  "topaz": {
+   "bytes": 134298,
+   "file": "posters/topaz.jpg",
+   "height": 1920,
+   "sha1": "5857a8a58beb1c7df13dac704d7bd9600cb04756",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "tor": {
    "bytes": 93155,
@@ -4863,12 +5431,12 @@
  },
  "preferredQuality": "720p",
  "totals": {
-  "posterBytes": 130991294,
-  "videoBytes": 5288280053,
-  "words1080Only": 2,
-  "wordsWith720": 848,
-  "wordsWithPoster": 850,
-  "wordsWithVideo": 850,
+  "posterBytes": 147997363,
+  "videoBytes": 5796459446,
+  "words1080Only": 15,
+  "wordsWith720": 906,
+  "wordsWithPoster": 921,
+  "wordsWithVideo": 921,
   "wordsWithoutVideo": 0
  },
  "videos": {
@@ -4935,6 +5503,14 @@
    "sha1": "c8fb86d8af1a064e05cd398d23fe3c153da13b69",
    "source": "drive-720-20261217",
    "width": 720
+  },
+  "agate": {
+   "bytes": 7011637,
+   "file": "videos/agate.mp4",
+   "height": 1920,
+   "sha1": "1fcea04b9e922cb0b251b67fef3fa02f7eff1a75",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "age": {
    "bytes": 8952767,
@@ -5048,6 +5624,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "amethyst": {
+   "bytes": 9765151,
+   "file": "videos/amethyst.mp4",
+   "height": 1920,
+   "sha1": "2250bcbaa3f3d46dd6bbf7ecdf7e6db3eae1dac2",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "amp": {
    "bytes": 5288816,
    "file": "videos/amp.mp4",
@@ -5095,6 +5679,14 @@
    "sha1": "5df123c1218d7798ee24c693a1babeb3038f2672",
    "source": "drive-720-20261217",
    "width": 720
+  },
+  "aquamarine": {
+   "bytes": 12996900,
+   "file": "videos/aquamarine.mp4",
+   "height": 1920,
+   "sha1": "27011aba46c087986b3e6574a46c2c4f22e9327d",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "aquarium": {
    "bytes": 6668659,
@@ -5176,6 +5768,14 @@
    "source": "drive20261219-flow5",
    "width": 720
   },
+  "aura-v2": {
+   "bytes": 9511090,
+   "file": "videos/aura-v2.mp4",
+   "height": 1920,
+   "sha1": "9926762b83a9cc950b96d9a99a42c70f8d405140",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "ave": {
    "bytes": 9206927,
    "file": "videos/ave.mp4",
@@ -5224,6 +5824,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "back": {
+   "bytes": 7962430,
+   "file": "videos/back.mp4",
+   "height": 1280,
+   "sha1": "ff1a6a605b526912684c301cfa3b470afabe3c2f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bad": {
    "bytes": 6872915,
    "file": "videos/bad.mp4",
@@ -5248,6 +5856,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bail": {
+   "bytes": 6194920,
+   "file": "videos/bail.mp4",
+   "height": 1280,
+   "sha1": "8fc0823e44e16e579d43886d0bda9f0173a45613",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bait": {
    "bytes": 6503755,
    "file": "videos/bait.mp4",
@@ -5264,12 +5880,28 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bald": {
+   "bytes": 5179224,
+   "file": "videos/bald.mp4",
+   "height": 1280,
+   "sha1": "cf5b564370a56459422da524d524fbf603c7f28f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "ball": {
    "bytes": 6006634,
    "file": "videos/ball.mp4",
    "height": 1280,
    "sha1": "cc7c80774ec547a774681d4c89adedb6368e5183",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "balm": {
+   "bytes": 7274274,
+   "file": "videos/balm.mp4",
+   "height": 1280,
+   "sha1": "42bf396ec80727069460f9f130dc0845a794d645",
+   "source": "drive20261219-night",
    "width": 720
   },
   "ban": {
@@ -5286,6 +5918,14 @@
    "height": 1280,
    "sha1": "f368c45af80575f672d3f20c969ef71eac03a754",
    "source": "drive-720-20261218",
+   "width": 720
+  },
+  "band": {
+   "bytes": 7221145,
+   "file": "videos/band.mp4",
+   "height": 1280,
+   "sha1": "a295738f57c0380159268594c9811f8e798ce4e2",
+   "source": "drive20261219-night",
    "width": 720
   },
   "banjo": {
@@ -5312,6 +5952,62 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "barb": {
+   "bytes": 7479747,
+   "file": "videos/barb.mp4",
+   "height": 1280,
+   "sha1": "275af454b86ca4c9811afb03e605cc80eff7b526",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bard": {
+   "bytes": 6388645,
+   "file": "videos/bard.mp4",
+   "height": 1280,
+   "sha1": "d615dd91d6dcf8168a3a4adae3a60ef3f03fd06c",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bare": {
+   "bytes": 8571951,
+   "file": "videos/bare.mp4",
+   "height": 1280,
+   "sha1": "b3bc45b7b03281130107660d8a2c879b5ac91888",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bark": {
+   "bytes": 8562540,
+   "file": "videos/bark.mp4",
+   "height": 1280,
+   "sha1": "9284d1ceaea7ecc5768c1a42076187049c784682",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "barn": {
+   "bytes": 8437568,
+   "file": "videos/barn.mp4",
+   "height": 1280,
+   "sha1": "fd031d62a6f9667941288c3a9bd429686ae0ede6",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "base": {
+   "bytes": 7529001,
+   "file": "videos/base.mp4",
+   "height": 1280,
+   "sha1": "0234db16f676603fea076d2f2aa8c245deec20d3",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bash": {
+   "bytes": 8520524,
+   "file": "videos/bash.mp4",
+   "height": 1280,
+   "sha1": "7543e69678d87c49831f253468adaf783450184d",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "basket": {
    "bytes": 3838851,
    "file": "videos/basket.mp4",
@@ -5336,6 +6032,38 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "beam": {
+   "bytes": 7609854,
+   "file": "videos/beam.mp4",
+   "height": 1280,
+   "sha1": "8c304954342e1b7fff0c2f60fb8719982d367ce7",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bean": {
+   "bytes": 7263069,
+   "file": "videos/bean.mp4",
+   "height": 1280,
+   "sha1": "e951f10beaf2f776cbcff1cfa02c17fbeebd829f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beat": {
+   "bytes": 7131488,
+   "file": "videos/beat.mp4",
+   "height": 1280,
+   "sha1": "0cf38ad3c8065079386727ccea99bc97149402bd",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beck": {
+   "bytes": 9849530,
+   "file": "videos/beck.mp4",
+   "height": 1280,
+   "sha1": "fb16103ba7f207703007fb543c6174a8085d1afa",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bed": {
    "bytes": 2509344,
    "file": "videos/bed.mp4",
@@ -5344,12 +6072,44 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "beef": {
+   "bytes": 6991540,
+   "file": "videos/beef.mp4",
+   "height": 1280,
+   "sha1": "2cff011e76723e2a1ecd6a5ac0eb8b07586606cc",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beep": {
+   "bytes": 8614376,
+   "file": "videos/beep.mp4",
+   "height": 1280,
+   "sha1": "fde12bb4e8c27a618b4ae0f311c09a33fcab3fa5",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beer": {
+   "bytes": 6853354,
+   "file": "videos/beer.mp4",
+   "height": 1280,
+   "sha1": "bd740c1c8d4a78276a86558b0c3e886b0e327db2",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "beet": {
    "bytes": 6962528,
    "file": "videos/beet.mp4",
    "height": 1280,
    "sha1": "2a71d0a40d6b16a57c53ea22082d8ec97357a07f",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "bell": {
+   "bytes": 6868312,
+   "file": "videos/bell.mp4",
+   "height": 1280,
+   "sha1": "f3332c56e7d3e5b4a4d463b3c15fb470cab5c59a",
+   "source": "drive20261219-night",
    "width": 720
   },
   "belt": {
@@ -5368,6 +6128,54 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bend": {
+   "bytes": 7528811,
+   "file": "videos/bend.mp4",
+   "height": 1280,
+   "sha1": "d9e2866d0b8124c630dc6cdf97b66806bf33f70f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bent": {
+   "bytes": 7350134,
+   "file": "videos/bent.mp4",
+   "height": 1280,
+   "sha1": "51ce79fcc32844e779197ab3924759f6aefa7818",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "berg": {
+   "bytes": 7028611,
+   "file": "videos/berg.mp4",
+   "height": 1280,
+   "sha1": "06e6b578cc6b7dde40e425edcf6bdb41d070a35f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "best": {
+   "bytes": 6345433,
+   "file": "videos/best.mp4",
+   "height": 1280,
+   "sha1": "1896bfee47b36c13e285e70767d15500129215fa",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beta": {
+   "bytes": 5086899,
+   "file": "videos/beta.mp4",
+   "height": 1280,
+   "sha1": "4a6392ba2fb83e62984f207f5d7a80cc34b6a659",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bias": {
+   "bytes": 7045323,
+   "file": "videos/bias.mp4",
+   "height": 1280,
+   "sha1": "b00643c49fbdd9f0248fbc64aa9d604a874a15e0",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bib": {
    "bytes": 5443424,
    "file": "videos/bib.mp4",
@@ -5376,12 +6184,36 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bibs": {
+   "bytes": 5771263,
+   "file": "videos/bibs.mp4",
+   "height": 1280,
+   "sha1": "0f615b1c8cfdc969991c235b08943f5e4d3f380c",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bid": {
    "bytes": 7053355,
    "file": "videos/bid.mp4",
    "height": 1280,
    "sha1": "344bf0e502a5db0af57a7ea3f56594dc3e17e06c",
    "source": "drive-720-20261218",
+   "width": 720
+  },
+  "bide": {
+   "bytes": 4765506,
+   "file": "videos/bide.mp4",
+   "height": 1280,
+   "sha1": "abe357c2214fa338361f36407f33e136c11ae2ba",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bill": {
+   "bytes": 5071750,
+   "file": "videos/bill.mp4",
+   "height": 1280,
+   "sha1": "d59cbb7c30c7c73f190bf467a8ba9fd2c06dd7ad",
+   "source": "drive20261219-night",
    "width": 720
   },
   "billionaire": {
@@ -5408,6 +6240,22 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "bind": {
+   "bytes": 4709914,
+   "file": "videos/bind.mp4",
+   "height": 1280,
+   "sha1": "0f9d0feb70fec6daf6827a77c91357838fdaea80",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bird": {
+   "bytes": 6586368,
+   "file": "videos/bird.mp4",
+   "height": 1280,
+   "sha1": "84f1c107cff2edd6857f09792752536be7ea1649",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bison": {
    "bytes": 3823930,
    "file": "videos/bison.mp4",
@@ -5424,6 +6272,14 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "bite": {
+   "bytes": 7466238,
+   "file": "videos/bite.mp4",
+   "height": 1280,
+   "sha1": "307095de741f5e6f3bec26c3b2f5b1ac4338ce7e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "black": {
    "bytes": 6513111,
    "file": "videos/black.mp4",
@@ -5432,12 +6288,52 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "blew": {
+   "bytes": 6837110,
+   "file": "videos/blew.mp4",
+   "height": 1280,
+   "sha1": "760e7bed8e5f1898089990c7439731ad1bd1518a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blob": {
+   "bytes": 5856079,
+   "file": "videos/blob.mp4",
+   "height": 1280,
+   "sha1": "60ae7ab6900ea8a033cc18bf705b4c6dd56266e2",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blot": {
+   "bytes": 5094446,
+   "file": "videos/blot.mp4",
+   "height": 1280,
+   "sha1": "1fc60baa2e84d8845eb459f1df858b6ea54fc514",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blow": {
+   "bytes": 6819537,
+   "file": "videos/blow.mp4",
+   "height": 1280,
+   "sha1": "41e01617eddfd1bcdabba8de0243270348598bb3",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "blue": {
    "bytes": 7160066,
    "file": "videos/blue.mp4",
    "height": 1280,
    "sha1": "bfe1e80f5038a9bba832d4d81924538556ed55e6",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "blur": {
+   "bytes": 7592497,
+   "file": "videos/blur.mp4",
+   "height": 1280,
+   "sha1": "f03622bc50cdbd055a9805c3e9fd3c3ec9bdf02b",
+   "source": "drive20261219-night",
    "width": 720
   },
   "blush": {
@@ -5456,12 +6352,36 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "boar": {
+   "bytes": 3148960,
+   "file": "videos/boar.mp4",
+   "height": 640,
+   "sha1": "42f06c4f674464bc53534547f2477f2a0cbdb0e7",
+   "source": "drive20261219-night",
+   "width": 360
+  },
+  "boat": {
+   "bytes": 7558414,
+   "file": "videos/boat.mp4",
+   "height": 1280,
+   "sha1": "53e52917eb789e023cdd856d6a6c6b0f559d54db",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bob": {
    "bytes": 7795807,
    "file": "videos/bob.mp4",
    "height": 1280,
    "sha1": "ee3d8dd5ffb8c56335baefceff862c3f081742ff",
    "source": "drive-720-20261217-1605",
+   "width": 720
+  },
+  "body": {
+   "bytes": 6825513,
+   "file": "videos/body.mp4",
+   "height": 1280,
+   "sha1": "3480ecef8819559209e2fc0252481a9a35f2dc75",
+   "source": "drive20261219-night",
    "width": 720
   },
   "bog": {
@@ -5480,6 +6400,38 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "boil": {
+   "bytes": 6336879,
+   "file": "videos/boil.mp4",
+   "height": 1280,
+   "sha1": "173322f54eca5e05a5aab8a0e50bcd10c93e7f2f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bold": {
+   "bytes": 7214806,
+   "file": "videos/bold.mp4",
+   "height": 1280,
+   "sha1": "21a70937f3f7b57beb88b741386ffea4a2378192",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bolt": {
+   "bytes": 7252024,
+   "file": "videos/bolt.mp4",
+   "height": 1280,
+   "sha1": "6f536c9133fb3266bf2f2a3030342e1c4210d782",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bond": {
+   "bytes": 6383211,
+   "file": "videos/bond.mp4",
+   "height": 1280,
+   "sha1": "532396e4c5f549b82941b0f603b9574a726bd71e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bone": {
    "bytes": 7932769,
    "file": "videos/bone.mp4",
@@ -5496,12 +6448,36 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bonk": {
+   "bytes": 4240794,
+   "file": "videos/bonk.mp4",
+   "height": 1280,
+   "sha1": "b4561cef34c7ca928c32838acf612f00b43eedf8",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "book": {
    "bytes": 6393880,
    "file": "videos/book.mp4",
    "height": 1280,
    "sha1": "b336a84e1149b17fa52466dbd3cf4cd324cb3c08",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "boom": {
+   "bytes": 5929517,
+   "file": "videos/boom.mp4",
+   "height": 1280,
+   "sha1": "50069e14478e00bc0448b9bcf981c44718ce25c0",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "boon": {
+   "bytes": 4987060,
+   "file": "videos/boon.mp4",
+   "height": 1280,
+   "sha1": "6841fcfcf303fe5adfc94137973aa4f3e35eecc1",
+   "source": "drive20261219-night",
    "width": 720
   },
   "boot": {
@@ -5528,6 +6504,14 @@
    "source": "drive20261219-v2",
    "width": 1080
   },
+  "born": {
+   "bytes": 3138907,
+   "file": "videos/born.mp4",
+   "height": 1280,
+   "sha1": "d3ab4e446de6170583606e9c157f75d152c70a62",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bow": {
    "bytes": 7258129,
    "file": "videos/bow.mp4",
@@ -5542,6 +6526,14 @@
    "height": 1280,
    "sha1": "c0f883e51727edabdc7a2c77f85f4fb2c839060f",
    "source": "drive20261219-v2",
+   "width": 720
+  },
+  "bowl": {
+   "bytes": 3424539,
+   "file": "videos/bowl.mp4",
+   "height": 1280,
+   "sha1": "68fbb52299e913ebcd63f7349eeacbc19956f19d",
+   "source": "drive20261219-night",
    "width": 720
   },
   "box": {
@@ -5624,6 +6616,30 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bulk": {
+   "bytes": 3637556,
+   "file": "videos/bulk.mp4",
+   "height": 1280,
+   "sha1": "17fe9af1d53382933c8717d8513bf4233ef761dc",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bull": {
+   "bytes": 4602418,
+   "file": "videos/bull.mp4",
+   "height": 1280,
+   "sha1": "93b253ca85e2110494b69750d70c4df14f0f458a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bump": {
+   "bytes": 4481566,
+   "file": "videos/bump.mp4",
+   "height": 1280,
+   "sha1": "a9d54458c6a3e8487de9c03332996f1b38d69ae1",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bun": {
    "bytes": 5949563,
    "file": "videos/bun.mp4",
@@ -5646,6 +6662,14 @@
    "height": 1280,
    "sha1": "e2780cf7d8fab8d9632189f301b30326394f766b",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "buoy": {
+   "bytes": 8055616,
+   "file": "videos/buoy.mp4",
+   "height": 1280,
+   "sha1": "a74beb9311f08e5428b450d98aa668bd4df1844f",
+   "source": "drive20261219-night",
    "width": 720
   },
   "bus": {
@@ -5887,6 +6911,14 @@
    "sha1": "47683bf6263e877119b1f195fc3b61a909e1cd76",
    "source": "drive-720-20261217-find213",
    "width": 720
+  },
+  "citrine": {
+   "bytes": 11830653,
+   "file": "videos/citrine.mp4",
+   "height": 1920,
+   "sha1": "8d49fc326a46c0f1bef2e59224561d2590a4c0e4",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "clam": {
    "bytes": 6435638,
@@ -6984,6 +8016,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "garnet": {
+   "bytes": 10096156,
+   "file": "videos/garnet.mp4",
+   "height": 1920,
+   "sha1": "2842bea479311f7fb63d783ddb7015961f19223d",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "gas": {
    "bytes": 8243803,
    "file": "videos/gas.mp4",
@@ -7776,6 +8816,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "jasper": {
+   "bytes": 10620435,
+   "file": "videos/jasper.mp4",
+   "height": 1920,
+   "sha1": "78343b147c5f7245814c0ad776a125fc3a7f2aaa",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "jaw": {
    "bytes": 6682070,
    "file": "videos/jaw.mp4",
@@ -8104,6 +9152,22 @@
    "source": "drive20261218-night",
    "width": 720
   },
+  "laser-v2": {
+   "bytes": 2692423,
+   "file": "videos/laser-v2.mp4",
+   "height": 1280,
+   "sha1": "3b4078daef070e4d17e0632035ed5740d825d20b",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "laser-v3": {
+   "bytes": 2701197,
+   "file": "videos/laser-v3.mp4",
+   "height": 1280,
+   "sha1": "5e5bbdc1b9a6e0421a16cbf7d4384919f0f1aae8",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "launch": {
    "bytes": 6079013,
    "file": "videos/launch.mp4",
@@ -8384,6 +9448,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "malachite": {
+   "bytes": 12931599,
+   "file": "videos/malachite.mp4",
+   "height": 1920,
+   "sha1": "bba613ec68c16acbcbe32dcb9f6c6256d97f0e79",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "manor": {
    "bytes": 6787068,
    "file": "videos/manor.mp4",
@@ -8496,6 +9568,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "moonstone": {
+   "bytes": 11765929,
+   "file": "videos/moonstone.mp4",
+   "height": 1920,
+   "sha1": "a1007fe1a541b9ae158139a6a562e8706354dc59",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "moose": {
    "bytes": 9547821,
    "file": "videos/moose.mp4",
@@ -8606,6 +9686,14 @@
    "height": 1280,
    "sha1": "54d400f87a0725da003b0e8d523511271d3f92b2",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "nan": {
+   "bytes": 6450377,
+   "file": "videos/nan.mp4",
+   "height": 1280,
+   "sha1": "9b3455823738f5b191c56df50dee02bda6b3b72a",
+   "source": "drive20261219-night",
    "width": 720
   },
   "nap": {
@@ -8864,6 +9952,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "opal": {
+   "bytes": 9025961,
+   "file": "videos/opal.mp4",
+   "height": 1920,
+   "sha1": "0ae051eeaa3d892973edb862f58ef6784d3bd128",
+   "source": "drive20261219-night",
+   "width": 1080
+  },
   "orange": {
    "bytes": 5470593,
    "file": "videos/orange.mp4",
@@ -8886,6 +9982,22 @@
    "height": 1280,
    "sha1": "af5debb56a1ef9dcab6db42ffd7a996600af3311",
    "source": "drive20261218-night",
+   "width": 720
+  },
+  "orc-v2": {
+   "bytes": 4208514,
+   "file": "videos/orc-v2.mp4",
+   "height": 1280,
+   "sha1": "347ee8de1d2587dcba28d4f440a06b16e6660b16",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "orc-v3": {
+   "bytes": 8090807,
+   "file": "videos/orc-v3.mp4",
+   "height": 1280,
+   "sha1": "95dc8d372838131946722314135563b26445ebfc",
+   "source": "drive20261219-night",
    "width": 720
   },
   "orca": {
@@ -9071,6 +10183,14 @@
    "sha1": "a06a9eea38fd687caf2f4d5dae39fbcb1309efe3",
    "source": "drive-720-20261217-1605",
    "width": 720
+  },
+  "peridot": {
+   "bytes": 13497654,
+   "file": "videos/peridot.mp4",
+   "height": 1920,
+   "sha1": "e53879b3222f50f026e3164cc45c601ccad85371",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "pet": {
    "bytes": 5692497,
@@ -10360,6 +11480,14 @@
    "source": "drive20261217-night",
    "width": 720
   },
+  "tat-v2": {
+   "bytes": 7277057,
+   "file": "videos/tat-v2.mp4",
+   "height": 1280,
+   "sha1": "ad4736bac4338acfdd17d8b62f800d9fb30381be",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "tax": {
    "bytes": 5674099,
    "file": "videos/tax.mp4",
@@ -10567,6 +11695,14 @@
    "sha1": "1fd8cf1a5c1bcbe161612d36df4fa88b54dcca63",
    "source": "drive-720-20261217",
    "width": 720
+  },
+  "topaz": {
+   "bytes": 13028662,
+   "file": "videos/topaz.mp4",
+   "height": 1920,
+   "sha1": "cb3d7a27b00da711c65e38c1fa3095f43c0ae4d2",
+   "source": "drive20261219-night",
+   "width": 1080
   },
   "tor": {
    "bytes": 7003078,
@@ -12026,6 +13162,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "back": {
+   "bytes": 7962430,
+   "file": "videos/back.mp4",
+   "height": 1280,
+   "sha1": "ff1a6a605b526912684c301cfa3b470afabe3c2f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bad": {
    "bytes": 6872915,
    "file": "videos/bad.mp4",
@@ -12050,6 +13194,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bail": {
+   "bytes": 6194920,
+   "file": "videos/bail.mp4",
+   "height": 1280,
+   "sha1": "8fc0823e44e16e579d43886d0bda9f0173a45613",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bait": {
    "bytes": 6503755,
    "file": "videos/bait.mp4",
@@ -12066,12 +13218,28 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bald": {
+   "bytes": 5179224,
+   "file": "videos/bald.mp4",
+   "height": 1280,
+   "sha1": "cf5b564370a56459422da524d524fbf603c7f28f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "ball": {
    "bytes": 6006634,
    "file": "videos/ball.mp4",
    "height": 1280,
    "sha1": "cc7c80774ec547a774681d4c89adedb6368e5183",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "balm": {
+   "bytes": 7274274,
+   "file": "videos/balm.mp4",
+   "height": 1280,
+   "sha1": "42bf396ec80727069460f9f130dc0845a794d645",
+   "source": "drive20261219-night",
    "width": 720
   },
   "ban": {
@@ -12088,6 +13256,14 @@
    "height": 1280,
    "sha1": "f368c45af80575f672d3f20c969ef71eac03a754",
    "source": "drive-720-20261218",
+   "width": 720
+  },
+  "band": {
+   "bytes": 7221145,
+   "file": "videos/band.mp4",
+   "height": 1280,
+   "sha1": "a295738f57c0380159268594c9811f8e798ce4e2",
+   "source": "drive20261219-night",
    "width": 720
   },
   "banjo": {
@@ -12114,6 +13290,62 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "barb": {
+   "bytes": 7479747,
+   "file": "videos/barb.mp4",
+   "height": 1280,
+   "sha1": "275af454b86ca4c9811afb03e605cc80eff7b526",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bard": {
+   "bytes": 6388645,
+   "file": "videos/bard.mp4",
+   "height": 1280,
+   "sha1": "d615dd91d6dcf8168a3a4adae3a60ef3f03fd06c",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bare": {
+   "bytes": 8571951,
+   "file": "videos/bare.mp4",
+   "height": 1280,
+   "sha1": "b3bc45b7b03281130107660d8a2c879b5ac91888",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bark": {
+   "bytes": 8562540,
+   "file": "videos/bark.mp4",
+   "height": 1280,
+   "sha1": "9284d1ceaea7ecc5768c1a42076187049c784682",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "barn": {
+   "bytes": 8437568,
+   "file": "videos/barn.mp4",
+   "height": 1280,
+   "sha1": "fd031d62a6f9667941288c3a9bd429686ae0ede6",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "base": {
+   "bytes": 7529001,
+   "file": "videos/base.mp4",
+   "height": 1280,
+   "sha1": "0234db16f676603fea076d2f2aa8c245deec20d3",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bash": {
+   "bytes": 8520524,
+   "file": "videos/bash.mp4",
+   "height": 1280,
+   "sha1": "7543e69678d87c49831f253468adaf783450184d",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "basket": {
    "bytes": 3838851,
    "file": "videos/basket.mp4",
@@ -12138,6 +13370,38 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "beam": {
+   "bytes": 7609854,
+   "file": "videos/beam.mp4",
+   "height": 1280,
+   "sha1": "8c304954342e1b7fff0c2f60fb8719982d367ce7",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bean": {
+   "bytes": 7263069,
+   "file": "videos/bean.mp4",
+   "height": 1280,
+   "sha1": "e951f10beaf2f776cbcff1cfa02c17fbeebd829f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beat": {
+   "bytes": 7131488,
+   "file": "videos/beat.mp4",
+   "height": 1280,
+   "sha1": "0cf38ad3c8065079386727ccea99bc97149402bd",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beck": {
+   "bytes": 9849530,
+   "file": "videos/beck.mp4",
+   "height": 1280,
+   "sha1": "fb16103ba7f207703007fb543c6174a8085d1afa",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bed": {
    "bytes": 2509344,
    "file": "videos/bed.mp4",
@@ -12146,12 +13410,44 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "beef": {
+   "bytes": 6991540,
+   "file": "videos/beef.mp4",
+   "height": 1280,
+   "sha1": "2cff011e76723e2a1ecd6a5ac0eb8b07586606cc",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beep": {
+   "bytes": 8614376,
+   "file": "videos/beep.mp4",
+   "height": 1280,
+   "sha1": "fde12bb4e8c27a618b4ae0f311c09a33fcab3fa5",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beer": {
+   "bytes": 6853354,
+   "file": "videos/beer.mp4",
+   "height": 1280,
+   "sha1": "bd740c1c8d4a78276a86558b0c3e886b0e327db2",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "beet": {
    "bytes": 6962528,
    "file": "videos/beet.mp4",
    "height": 1280,
    "sha1": "2a71d0a40d6b16a57c53ea22082d8ec97357a07f",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "bell": {
+   "bytes": 6868312,
+   "file": "videos/bell.mp4",
+   "height": 1280,
+   "sha1": "f3332c56e7d3e5b4a4d463b3c15fb470cab5c59a",
+   "source": "drive20261219-night",
    "width": 720
   },
   "belt": {
@@ -12170,6 +13466,54 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bend": {
+   "bytes": 7528811,
+   "file": "videos/bend.mp4",
+   "height": 1280,
+   "sha1": "d9e2866d0b8124c630dc6cdf97b66806bf33f70f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bent": {
+   "bytes": 7350134,
+   "file": "videos/bent.mp4",
+   "height": 1280,
+   "sha1": "51ce79fcc32844e779197ab3924759f6aefa7818",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "berg": {
+   "bytes": 7028611,
+   "file": "videos/berg.mp4",
+   "height": 1280,
+   "sha1": "06e6b578cc6b7dde40e425edcf6bdb41d070a35f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "best": {
+   "bytes": 6345433,
+   "file": "videos/best.mp4",
+   "height": 1280,
+   "sha1": "1896bfee47b36c13e285e70767d15500129215fa",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "beta": {
+   "bytes": 5086899,
+   "file": "videos/beta.mp4",
+   "height": 1280,
+   "sha1": "4a6392ba2fb83e62984f207f5d7a80cc34b6a659",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bias": {
+   "bytes": 7045323,
+   "file": "videos/bias.mp4",
+   "height": 1280,
+   "sha1": "b00643c49fbdd9f0248fbc64aa9d604a874a15e0",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bib": {
    "bytes": 5443424,
    "file": "videos/bib.mp4",
@@ -12178,12 +13522,36 @@
    "source": "drive-720-20261217-1605",
    "width": 720
   },
+  "bibs": {
+   "bytes": 5771263,
+   "file": "videos/bibs.mp4",
+   "height": 1280,
+   "sha1": "0f615b1c8cfdc969991c235b08943f5e4d3f380c",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bid": {
    "bytes": 7053355,
    "file": "videos/bid.mp4",
    "height": 1280,
    "sha1": "344bf0e502a5db0af57a7ea3f56594dc3e17e06c",
    "source": "drive-720-20261218",
+   "width": 720
+  },
+  "bide": {
+   "bytes": 4765506,
+   "file": "videos/bide.mp4",
+   "height": 1280,
+   "sha1": "abe357c2214fa338361f36407f33e136c11ae2ba",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bill": {
+   "bytes": 5071750,
+   "file": "videos/bill.mp4",
+   "height": 1280,
+   "sha1": "d59cbb7c30c7c73f190bf467a8ba9fd2c06dd7ad",
+   "source": "drive20261219-night",
    "width": 720
   },
   "billionaire": {
@@ -12210,6 +13578,22 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "bind": {
+   "bytes": 4709914,
+   "file": "videos/bind.mp4",
+   "height": 1280,
+   "sha1": "0f9d0feb70fec6daf6827a77c91357838fdaea80",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bird": {
+   "bytes": 6586368,
+   "file": "videos/bird.mp4",
+   "height": 1280,
+   "sha1": "84f1c107cff2edd6857f09792752536be7ea1649",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bison": {
    "bytes": 3823930,
    "file": "videos/bison.mp4",
@@ -12226,6 +13610,14 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "bite": {
+   "bytes": 7466238,
+   "file": "videos/bite.mp4",
+   "height": 1280,
+   "sha1": "307095de741f5e6f3bec26c3b2f5b1ac4338ce7e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "black": {
    "bytes": 6513111,
    "file": "videos/black.mp4",
@@ -12234,12 +13626,52 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "blew": {
+   "bytes": 6837110,
+   "file": "videos/blew.mp4",
+   "height": 1280,
+   "sha1": "760e7bed8e5f1898089990c7439731ad1bd1518a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blob": {
+   "bytes": 5856079,
+   "file": "videos/blob.mp4",
+   "height": 1280,
+   "sha1": "60ae7ab6900ea8a033cc18bf705b4c6dd56266e2",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blot": {
+   "bytes": 5094446,
+   "file": "videos/blot.mp4",
+   "height": 1280,
+   "sha1": "1fc60baa2e84d8845eb459f1df858b6ea54fc514",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "blow": {
+   "bytes": 6819537,
+   "file": "videos/blow.mp4",
+   "height": 1280,
+   "sha1": "41e01617eddfd1bcdabba8de0243270348598bb3",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "blue": {
    "bytes": 7160066,
    "file": "videos/blue.mp4",
    "height": 1280,
    "sha1": "bfe1e80f5038a9bba832d4d81924538556ed55e6",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "blur": {
+   "bytes": 7592497,
+   "file": "videos/blur.mp4",
+   "height": 1280,
+   "sha1": "f03622bc50cdbd055a9805c3e9fd3c3ec9bdf02b",
+   "source": "drive20261219-night",
    "width": 720
   },
   "blush": {
@@ -12258,12 +13690,28 @@
    "source": "drive-720-20261218",
    "width": 720
   },
+  "boat": {
+   "bytes": 7558414,
+   "file": "videos/boat.mp4",
+   "height": 1280,
+   "sha1": "53e52917eb789e023cdd856d6a6c6b0f559d54db",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bob": {
    "bytes": 7795807,
    "file": "videos/bob.mp4",
    "height": 1280,
    "sha1": "ee3d8dd5ffb8c56335baefceff862c3f081742ff",
    "source": "drive-720-20261217-1605",
+   "width": 720
+  },
+  "body": {
+   "bytes": 6825513,
+   "file": "videos/body.mp4",
+   "height": 1280,
+   "sha1": "3480ecef8819559209e2fc0252481a9a35f2dc75",
+   "source": "drive20261219-night",
    "width": 720
   },
   "bog": {
@@ -12282,6 +13730,38 @@
    "source": "drive20261219-v2",
    "width": 720
   },
+  "boil": {
+   "bytes": 6336879,
+   "file": "videos/boil.mp4",
+   "height": 1280,
+   "sha1": "173322f54eca5e05a5aab8a0e50bcd10c93e7f2f",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bold": {
+   "bytes": 7214806,
+   "file": "videos/bold.mp4",
+   "height": 1280,
+   "sha1": "21a70937f3f7b57beb88b741386ffea4a2378192",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bolt": {
+   "bytes": 7252024,
+   "file": "videos/bolt.mp4",
+   "height": 1280,
+   "sha1": "6f536c9133fb3266bf2f2a3030342e1c4210d782",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bond": {
+   "bytes": 6383211,
+   "file": "videos/bond.mp4",
+   "height": 1280,
+   "sha1": "532396e4c5f549b82941b0f603b9574a726bd71e",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bone": {
    "bytes": 7932769,
    "file": "videos/bone.mp4",
@@ -12298,12 +13778,36 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bonk": {
+   "bytes": 4240794,
+   "file": "videos/bonk.mp4",
+   "height": 1280,
+   "sha1": "b4561cef34c7ca928c32838acf612f00b43eedf8",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "book": {
    "bytes": 6393880,
    "file": "videos/book.mp4",
    "height": 1280,
    "sha1": "b336a84e1149b17fa52466dbd3cf4cd324cb3c08",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "boom": {
+   "bytes": 5929517,
+   "file": "videos/boom.mp4",
+   "height": 1280,
+   "sha1": "50069e14478e00bc0448b9bcf981c44718ce25c0",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "boon": {
+   "bytes": 4987060,
+   "file": "videos/boon.mp4",
+   "height": 1280,
+   "sha1": "6841fcfcf303fe5adfc94137973aa4f3e35eecc1",
+   "source": "drive20261219-night",
    "width": 720
   },
   "boot": {
@@ -12322,6 +13826,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "born": {
+   "bytes": 3138907,
+   "file": "videos/born.mp4",
+   "height": 1280,
+   "sha1": "d3ab4e446de6170583606e9c157f75d152c70a62",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bow": {
    "bytes": 7258129,
    "file": "videos/bow.mp4",
@@ -12336,6 +13848,14 @@
    "height": 1280,
    "sha1": "c0f883e51727edabdc7a2c77f85f4fb2c839060f",
    "source": "drive20261219-v2",
+   "width": 720
+  },
+  "bowl": {
+   "bytes": 3424539,
+   "file": "videos/bowl.mp4",
+   "height": 1280,
+   "sha1": "68fbb52299e913ebcd63f7349eeacbc19956f19d",
+   "source": "drive20261219-night",
    "width": 720
   },
   "box": {
@@ -12410,6 +13930,30 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "bulk": {
+   "bytes": 3637556,
+   "file": "videos/bulk.mp4",
+   "height": 1280,
+   "sha1": "17fe9af1d53382933c8717d8513bf4233ef761dc",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bull": {
+   "bytes": 4602418,
+   "file": "videos/bull.mp4",
+   "height": 1280,
+   "sha1": "93b253ca85e2110494b69750d70c4df14f0f458a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "bump": {
+   "bytes": 4481566,
+   "file": "videos/bump.mp4",
+   "height": 1280,
+   "sha1": "a9d54458c6a3e8487de9c03332996f1b38d69ae1",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "bun": {
    "bytes": 5949563,
    "file": "videos/bun.mp4",
@@ -12432,6 +13976,14 @@
    "height": 1280,
    "sha1": "e2780cf7d8fab8d9632189f301b30326394f766b",
    "source": "drive-720-20261217",
+   "width": 720
+  },
+  "buoy": {
+   "bytes": 8055616,
+   "file": "videos/buoy.mp4",
+   "height": 1280,
+   "sha1": "a74beb9311f08e5428b450d98aa668bd4df1844f",
+   "source": "drive20261219-night",
    "width": 720
   },
   "bus": {
@@ -14890,6 +16442,22 @@
    "source": "drive20261218-night",
    "width": 720
   },
+  "laser-v2": {
+   "bytes": 2692423,
+   "file": "videos/laser-v2.mp4",
+   "height": 1280,
+   "sha1": "3b4078daef070e4d17e0632035ed5740d825d20b",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "laser-v3": {
+   "bytes": 2701197,
+   "file": "videos/laser-v3.mp4",
+   "height": 1280,
+   "sha1": "5e5bbdc1b9a6e0421a16cbf7d4384919f0f1aae8",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "launch": {
    "bytes": 6079013,
    "file": "videos/launch.mp4",
@@ -15394,6 +16962,14 @@
    "source": "drive-720-20261217",
    "width": 720
   },
+  "nan": {
+   "bytes": 6450377,
+   "file": "videos/nan.mp4",
+   "height": 1280,
+   "sha1": "9b3455823738f5b191c56df50dee02bda6b3b72a",
+   "source": "drive20261219-night",
+   "width": 720
+  },
   "nap": {
    "bytes": 3748022,
    "file": "videos/nap.mp4",
@@ -15672,6 +17248,22 @@
    "height": 1280,
    "sha1": "af5debb56a1ef9dcab6db42ffd7a996600af3311",
    "source": "drive20261218-night",
+   "width": 720
+  },
+  "orc-v2": {
+   "bytes": 4208514,
+   "file": "videos/orc-v2.mp4",
+   "height": 1280,
+   "sha1": "347ee8de1d2587dcba28d4f440a06b16e6660b16",
+   "source": "drive20261219-night",
+   "width": 720
+  },
+  "orc-v3": {
+   "bytes": 8090807,
+   "file": "videos/orc-v3.mp4",
+   "height": 1280,
+   "sha1": "95dc8d372838131946722314135563b26445ebfc",
+   "source": "drive20261219-night",
    "width": 720
   },
   "orca": {
@@ -17144,6 +18736,14 @@
    "height": 1280,
    "sha1": "5e6d7969f597f34fe061ee1863bc48fb74418e6c",
    "source": "drive20261217-night",
+   "width": 720
+  },
+  "tat-v2": {
+   "bytes": 7277057,
+   "file": "videos/tat-v2.mp4",
+   "height": 1280,
+   "sha1": "ad4736bac4338acfdd17d8b62f800d9fb30381be",
+   "source": "drive20261219-night",
    "width": 720
   },
   "tax": {
