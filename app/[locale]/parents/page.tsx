@@ -3,6 +3,16 @@ import Link from 'next/link'
 import { JsonLd } from '@/components/json-ld'
 import { PageIntro } from '@/components/page-intro'
 import {
+  CHINESE_ANIMALS_FOR_KIDS_EN,
+  CHINESE_FLASHCARDS_FOR_KIDS_EN,
+  CHINESE_NUMBERS_FOR_KIDS_EN,
+  CHINESE_SONGS_FOR_KIDS_EN,
+  CHINESE_WORDS_FOR_KIDS_EN,
+  KIDS_LEARN_CHINESE_EN,
+  MANDARIN_FOR_KIDS_EN,
+  PINYIN_FOR_KIDS_EN,
+} from '@/lib/content/chinese-guides-en'
+import {
   AGE_6_PLUS_EN,
   ENWORDS_COMPARISON_EN,
   GRADED_READERS_EN,
@@ -227,6 +237,12 @@ function buildGroups(locale: Locale): HubGroup[] {
       guideEntry('/letter-sounds-for-kids', LETTER_SOUNDS_EN),
       guideEntry('/phonics-for-kindergarten', PHONICS_KINDERGARTEN_EN),
       guideEntry('/free-resources', FREE_RESOURCES_EN),
+      {
+        path: '/printable-flashcards',
+        title: 'Free printable A–Z English flashcards',
+        description:
+          'Free printable A–Z English flashcards for kids aged 2–6: 26 cards with a letter, word, IPA and picture — print or save as PDF, no sign-up.',
+      },
       guideEntry('/parent-child-english-phrases', PARENT_PHRASES_EN),
       guideEntry('/english-learning-tools-comparison', TOOLS_COMPARISON_EN),
       guideEntry('/graded-readers-comparison', GRADED_READERS_EN),
@@ -244,6 +260,17 @@ function buildGroups(locale: Locale): HubGroup[] {
       description: q.en.meta.description,
     }))
 
+    const learnChinese: HubLinkItem[] = [
+      guideEntry('/kids-learn-chinese', KIDS_LEARN_CHINESE_EN),
+      guideEntry('/chinese-words-for-kids', CHINESE_WORDS_FOR_KIDS_EN),
+      guideEntry('/pinyin-for-kids', PINYIN_FOR_KIDS_EN),
+      guideEntry('/chinese-flashcards-for-kids', CHINESE_FLASHCARDS_FOR_KIDS_EN),
+      guideEntry('/mandarin-for-kids', MANDARIN_FOR_KIDS_EN),
+      guideEntry('/chinese-songs-for-kids', CHINESE_SONGS_FOR_KIDS_EN),
+      guideEntry('/chinese-numbers-for-kids', CHINESE_NUMBERS_FOR_KIDS_EN),
+      guideEntry('/chinese-animals-for-kids', CHINESE_ANIMALS_FOR_KIDS_EN),
+    ]
+
     const watchTogether: HubLinkItem[] = [
       { path: '/letters', title: dict.meta.letters.title, description: dict.meta.letters.description },
       { path: '/stories', title: dict.meta.stories.title, description: dict.meta.stories.description },
@@ -254,6 +281,7 @@ function buildGroups(locale: Locale): HubGroup[] {
       { id: 'start-here', heading: groups.startHere, items: startHere },
       { id: 'by-age', heading: groups.byAge, items: byAge },
       { id: 'topics-and-tools', heading: groups.topicsAndTools, items: topicsAndTools },
+      { id: 'learn-chinese', heading: 'Learn Chinese for kids', items: learnChinese },
       { id: 'parent-questions', heading: groups.questions, items: questions },
       { id: 'watch-together', heading: groups.watchTogether, items: watchTogether },
     ]
@@ -308,6 +336,16 @@ function buildGroups(locale: Locale): HubGroup[] {
     guideEntry('/letter-sounds-for-kids', locGuide(LETTER_SOUNDS_GUIDE)),
     guideEntry('/phonics-for-kindergarten', locGuide(PHONICS_KINDERGARTEN_GUIDE)),
     guideEntry('/free-resources', locGuide(FREE_RESOURCES)),
+    {
+      path: '/printable-flashcards',
+      title: locale === 'zh-hant' ? toTraditional('免费可打印 A–Z 英文闪卡') : '免费可打印 A–Z 英文闪卡',
+      description:
+        locale === 'zh-hant'
+          ? toTraditional(
+              '免费可打印的 A–Z 英文闪卡，适合 2–6 岁小孩学英语：26 张卡，每张一个字母、一个单词、音标、中文意思和配图，免注册、无广告。',
+            )
+          : '免费可打印的 A–Z 英文闪卡，适合 2–6 岁小孩学英语：26 张卡，每张一个字母、一个单词、音标、中文意思和配图，免注册、无广告。',
+    },
     guideEntry('/parent-child-english-phrases', locGuide(PARENT_PHRASES_GUIDE)),
     guideEntry('/english-learning-tools-comparison', locGuide(TOOLS_COMPARISON_GUIDE)),
     guideEntry('/graded-readers-comparison', locGuide(GRADED_READERS_GUIDE)),

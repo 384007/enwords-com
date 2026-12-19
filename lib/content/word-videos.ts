@@ -5,9 +5,26 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 825. Meanings parsed from captions: 563.
+// Generated entries: 813 (12 alternate -vN versions folded into canonical entries). Meanings parsed from captions: 563.
 // YouTube thumbnails verified (HEAD 200): 195; failed/omitted: 0.
 // B2 videos linked: 825; B2 posters linked: 825.
+
+export type WordVideoVersion = {
+  version: string
+  slug: string
+  youtubeId: string | null
+  youtubeUrl: string | null
+  instagramUrl: string | null
+  tiktokUrl: string | null
+  thumbnailUrl: string | null
+  b2File: string | null
+  b2File720?: string | null
+  b2Poster: string | null
+  /** Present only when this version differs from the canonical entry. */
+  meaning?: string | null
+  /** Present only when this version differs from the canonical entry. */
+  story?: string
+}
 
 export type WordVideoEntry = {
   word: string
@@ -28,6 +45,8 @@ export type WordVideoEntry = {
   b2File720?: string | null
   /** B2 poster file key (sui2 cover), e.g. "posters/apple.jpg", or null. */
   b2Poster: string | null
+  /** Additional video versions (e.g. -v2) kept for comparison without duplicate public slugs. */
+  alternateVersions?: WordVideoVersion[]
 }
 
 export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
@@ -519,21 +538,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/5qKul2gmNOU/hqdefault.jpg",
     "b2File": "videos/ash.mp4",
     "b2File720": "videos/ash.mp4",
-    "b2Poster": "posters/ash.jpg"
-  },
-  {
-    "word": "ash-v2",
-    "letter": "A",
-    "meaning": "灰烬",
-    "story": "the soft grey powder left after a fire. The campfire has gone out, like a guest who has taken his leave, leaving only a ring of cold ash and a ring of stones. The small boy crouches beside the ring and cups his hand over the ash. The ash is cold — but the ash keeps a secret: one tiny spark has been hiding inside it all along, waiting for someone to blow one soft breath. He blows, gently. The spark wakes, and glows, and the flame comes back, and the sparks rise into the dusk. The boy laughs. The fire has gone, the ash remains — and the smallest thing left inside it turns out to be the fire's beginning.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/ash-v2.mp4",
-    "b2File720": "videos/ash-v2.mp4",
-    "b2Poster": "posters/ash-v2.jpg"
+    "b2Poster": "posters/ash.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "ash-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/ash-v2.mp4",
+        "b2File720": "videos/ash-v2.mp4",
+        "b2Poster": "posters/ash-v2.jpg"
+      }
+    ]
   },
   {
     "word": "aunt",
@@ -939,21 +958,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/JqMIUO3yXiY/hqdefault.jpg",
     "b2File": "videos/bin.mp4",
     "b2File720": "videos/bin.mp4",
-    "b2Poster": "posters/bin.jpg"
-  },
-  {
-    "word": "bin-v2",
-    "letter": "B",
-    "meaning": null,
-    "story": "Bin means a trash can — 垃圾桶 (lājītǒng — sounds like 'lah-jee-tong'). The room is a mess. Paper balls roll across the floor, and the toy blocks lie tipped over in the corner. The little boy stands in the doorway and looks at it all. He does not cry. He does not walk away. He bends down, picks up a paper ball, and drops it into the bin. The bin opens its big mouth and eats it in one gulp. He picks up another, and another. Then, suddenly, the bin hiccups — a paper ball pops out and lands right on his little cap. He blinks, then bursts out laughing, and feeds the paper ball back in. Soon the floor is clean, the toys stand in a neat row, and he points at the full bin, chest out, smiling like a little general who has won his battle. The room is clean. The bin is full. The boy has won.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bin-v2.mp4",
-    "b2File720": "videos/bin-v2.mp4",
-    "b2Poster": "posters/bin-v2.jpg"
+    "b2Poster": "posters/bin.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bin-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bin-v2.mp4",
+        "b2File720": "videos/bin-v2.mp4",
+        "b2Poster": "posters/bin-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bison",
@@ -1065,21 +1084,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/hC6rt_l217U/hqdefault.jpg",
     "b2File": "videos/bog.mp4",
     "b2File720": "videos/bog.mp4",
-    "b2Poster": "posters/bog.jpg"
-  },
-  {
-    "word": "bog-v2",
-    "letter": "B",
-    "meaning": "波格",
-    "story": "a marshy hollow, a peat bog, rhyming with \"frog\". At golden hour the bog lies quiet among the reeds, like an old place keeping its secrets in the mud. The reeds stand tall like provincials waiting for news; the water is dark and still, with only a few sleepy bubbles clinging to the bottom like children not yet awake. The small boy kneels at the muddy edge and presses his ear to the quiet. Nothing. So he taps the mud once with one finger and calls the bog softly by name. The water stirs — one big bubble rises, wobbles, and pops with a musical blub, flashing gold in the sun. Then another, and another, and the whole bog begins to bubble its song. The boy laughs and lifts both hands like a little conductor, leading the chorus of bubbles. And the quietest places in the world often keep the loudest songs — waiting for someone willing to kneel low and listen.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bog-v2.mp4",
-    "b2File720": "videos/bog-v2.mp4",
-    "b2Poster": "posters/bog-v2.jpg"
+    "b2Poster": "posters/bog.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bog-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bog-v2.mp4",
+        "b2File720": "videos/bog-v2.mp4",
+        "b2Poster": "posters/bog-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bone",
@@ -1149,20 +1168,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/3hn158KYhtU/hqdefault.jpg",
     "b2File": "videos/bop.mp4",
     "b2File720": "videos/bop.mp4",
-    "b2Poster": "posters/bop.jpg"
-  },
-  {
-    "word": "bop-v2",
-    "letter": "B",
-    "meaning": null,
-    "story": "Bop (bɒp) — a light tap, a gentle pat that makes something bounce back. The garden is alive. The lawn breathes, and the big tree whispers. In the middle of the lawn stands a big red bag. It is round, and it smiles, like a small sun that fell from the sky, like a ripe fruit. The boy walks over and reaches out his hand, and he pats it gently: bop. The bag wakes, topples over, and rolls onto the grass, a round red thing, like a rolling sun. The boy does not grab it. He does not hold it down. He only pats it gently once more, as if speaking to a friend: bop, bop. The bag hears him, springs up, and touches his nose, softly, like the garden saying hello: pip. It came back, bringing the light of the whole garden with it. The boy laughs: ha! What a funny bag! The lightest touch can wake the whole world.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bop-v2.mp4",
-    "b2Poster": "posters/bop-v2.jpg"
+    "b2Poster": "posters/bop.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bop-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bop-v2.mp4",
+        "b2Poster": "posters/bop-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bow",
@@ -1176,21 +1195,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/bow.mp4",
     "b2File720": "videos/bow.mp4",
-    "b2Poster": "posters/bow.jpg"
-  },
-  {
-    "word": "bow-v2",
-    "letter": "B",
-    "meaning": "弓",
-    "story": "a bow for shooting arrows. In the evening light in the backyard, Dad adjusted the target stand while a blue bird sat on the fence and the wind chime turned gently. Sui struck a hero's pose and raised his bright toy bow, a foam suction-cup arrow on the string. He pulled the string too far and let go. The arrow zigzagged through the air, bounced off the sun umbrella, the beach ball, and the wooden fence, then stuck with a pop right on Dad's nose. Dad crossed his eyes and laughed, Mom doubled over, and Grandma clapped hard. Sui lifted the bow over his head like a little champion and shouted, Bow! The arrow had missed the target and found a softer place.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bow-v2.mp4",
-    "b2File720": "videos/bow-v2.mp4",
-    "b2Poster": "posters/bow-v2.jpg"
+    "b2Poster": "posters/bow.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bow-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bow-v2.mp4",
+        "b2File720": "videos/bow-v2.mp4",
+        "b2Poster": "posters/bow-v2.jpg"
+      }
+    ]
   },
   {
     "word": "box",
@@ -1274,21 +1293,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/bud.mp4",
     "b2File720": "videos/bud.mp4",
-    "b2Poster": "posters/bud.jpg"
-  },
-  {
-    "word": "bud-v2",
-    "letter": "B",
-    "meaning": "花苞",
-    "story": "a flower bud, not yet open. In the glass greenhouse in the morning, things happened like this, or at least Sui later insisted they did: a hummingbird first stole the dew drop from the tip of the peony, Dad pulled a rope to drag the sun into a copper mirror, Mom turned her white umbrella to send the light to the middle, and Grandma stood still by the basin holding a copper tray, until the golden beam fell right on the closed bud. Nobody hurried it. Sui stood on tiptoe on a small stool, tapped the copper bell gently with a wooden hammer, and shouted, Bud! Half the petals loosened and gold dust puffed out, as if the bud had been waiting for someone to call its name.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bud-v2.mp4",
-    "b2File720": "videos/bud-v2.mp4",
-    "b2Poster": "posters/bud-v2.jpg"
+    "b2Poster": "posters/bud.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bud-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bud-v2.mp4",
+        "b2File720": "videos/bud-v2.mp4",
+        "b2Poster": "posters/bud-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bug",
@@ -1302,20 +1321,20 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/bug.mp4",
     "b2File720": "videos/bug.mp4",
-    "b2Poster": "posters/bug.jpg"
-  },
-  {
-    "word": "bug-v2",
-    "letter": "B",
-    "meaning": "虫子",
-    "story": "a small bug, an insect. A blue-green bug stepped onto a brass rod, and the greenhouse roof opened. Mist sprayed from every side. Dad held a big leaf over his head to hide from the rain, Mom ran after the bug, and Grandma spun around in the rainbow mist. The bug circled once and landed right in the middle of two-year-old Sui's glasses. He crossed his eyes to look at it and laughed and laughed.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bug-v2.mp4",
-    "b2Poster": "posters/bug-v2.jpg"
+    "b2Poster": "posters/bug.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bug-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bug-v2.mp4",
+        "b2Poster": "posters/bug-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bulb",
@@ -1343,21 +1362,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/bun.mp4",
     "b2File720": "videos/bun.mp4",
-    "b2Poster": "posters/bun.jpg"
-  },
-  {
-    "word": "bun-v2",
-    "letter": "B",
-    "meaning": "小圆面包",
-    "story": "a small round bun, a bread roll. Steam rose in the yard and flour floated in the sunlight like a tiny snow. Dad patted the dough, the rolling pin bounced onto a copper bell, Mom spun her bamboo spatula, and Grandma stacked the steamer to the fifth layer, saying the top floor was steaming now. Suddenly the lid flew up and a beach-ball-sized white bun bounced out. Mom and Dad opened a linen cloth to catch it. It bounced twice on the cloth and landed in front of Sui. He poked two fingers into its soft cheeks, watched it slowly spring back, and shouted, Bun! Holding the warm bun close, he held winter itself.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/bun-v2.mp4",
-    "b2File720": "videos/bun-v2.mp4",
-    "b2Poster": "posters/bun-v2.jpg"
+    "b2Poster": "posters/bun.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "bun-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/bun-v2.mp4",
+        "b2File720": "videos/bun-v2.mp4",
+        "b2Poster": "posters/bun-v2.jpg"
+      }
+    ]
   },
   {
     "word": "bunk",
@@ -1413,21 +1432,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/cab.mp4",
     "b2File720": "videos/cab.mp4",
-    "b2Poster": "posters/cab.jpg"
-  },
-  {
-    "word": "cab-v2",
-    "letter": "C",
-    "meaning": "出租车",
-    "story": "a cab, a taxi car. A hat box rolled down the stone road. A poodle chased it carrying an umbrella, Dad slipped on fallen leaves, Mom tried to catch the box with a silk scarf, and Grandma swung the iron gate open. Then two-year-old Sui drifted in driving his little yellow cab. The hat box landed safely in the roof basket, and the dog jumped onto the back seat. Sui honked the copper horn like a real driver.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/cab-v2.mp4",
-    "b2File720": "videos/cab-v2.mp4",
-    "b2Poster": "posters/cab-v2.jpg"
+    "b2Poster": "posters/cab.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "cab-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/cab-v2.mp4",
+        "b2File720": "videos/cab-v2.mp4",
+        "b2Poster": "posters/cab-v2.jpg"
+      }
+    ]
   },
   {
     "word": "cake",
@@ -1455,21 +1474,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": null,
     "b2File": "videos/cam.mp4",
     "b2File720": "videos/cam.mp4",
-    "b2Poster": "posters/cam.jpg"
-  },
-  {
-    "word": "cam-v2",
-    "letter": "C",
-    "meaning": "凸轮",
-    "story": "a cam, a turning part that pushes. In Grandpa's wooden toy, a cam turned round and round, lifting a tiny hammer each time its bump came by. Tap, tap, tap went the hammer on the bell. Sui turned the handle faster, and the cam danced, ringing the bell like a happy clock.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/cam-v2.mp4",
-    "b2File720": "videos/cam-v2.mp4",
-    "b2Poster": "posters/cam-v2.jpg"
+    "b2Poster": "posters/cam.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "cam-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/cam-v2.mp4",
+        "b2File720": "videos/cam-v2.mp4",
+        "b2Poster": "posters/cam-v2.jpg"
+      }
+    ]
   },
   {
     "word": "camera",
@@ -1497,21 +1516,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/VtxjM5eHNPM/hqdefault.jpg",
     "b2File": "videos/can.mp4",
     "b2File720": "videos/can.mp4",
-    "b2Poster": "posters/can.jpg"
-  },
-  {
-    "word": "can-v2",
-    "letter": "C",
-    "meaning": "铁罐",
-    "story": "a small metal tin with beans inside, shaken to make music. The morning sun comes into the kitchen and lands on the table. On the table sits a little tin, its lid shut tight, saying nothing. The boy walks over and puts his ear to it, listening. Inside, all is quiet. He lifts the tin with both small hands and gives it a gentle shake. The tin answers with a soft rattle. The beans inside wake up and dance, one by one hopping out of the tin and spinning in the sunlight. The boy laughs and holds the tin up high, like a little maraca, shaking and dancing. The kitchen is the same kitchen — only now it has a song.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/can-v2.mp4",
-    "b2File720": "videos/can-v2.mp4",
-    "b2Poster": "posters/can-v2.jpg"
+    "b2Poster": "posters/can.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "can-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/can-v2.mp4",
+        "b2File720": "videos/can-v2.mp4",
+        "b2Poster": "posters/can-v2.jpg"
+      }
+    ]
   },
   {
     "word": "cane",
@@ -1833,21 +1852,21 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "thumbnailUrl": "https://i.ytimg.com/vi/naOPx0Ts0kg/hqdefault.jpg",
     "b2File": "videos/cod.mp4",
     "b2File720": "videos/cod.mp4",
-    "b2Poster": "posters/cod.jpg"
-  },
-  {
-    "word": "cod-v2",
-    "letter": "C",
-    "meaning": "扣德",
-    "story": "a cold-water fish; in Chinese, 鳕鱼 (xuěyú — sounds like 'shweh-YOO'). Deep in the forest runs a cold, clear stream, so clear you can see every smooth stone, with green ferns along the bank. Under one flat stone hides a little cod. The small boy kneels at the bank and asks softly: Cod, are you there? He does not reach in or shout — he puts a finger to his lips and waits, quietly. He waits, and waits — and splash! The little cod leaps right out of the water, throwing up a ring of bright spray that lands on the boy's toes — cool, ticklish — and the boy giggles. The cold stream turns warm all at once. Even the shyest fish can jump the highest in the sun.",
-    "youtubeId": null,
-    "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
-    "thumbnailUrl": null,
-    "b2File": "videos/cod-v2.mp4",
-    "b2File720": "videos/cod-v2.mp4",
-    "b2Poster": "posters/cod-v2.jpg"
+    "b2Poster": "posters/cod.jpg",
+    "alternateVersions": [
+      {
+        "version": "v2",
+        "slug": "cod-v2",
+        "youtubeId": null,
+        "youtubeUrl": null,
+        "instagramUrl": null,
+        "tiktokUrl": null,
+        "thumbnailUrl": null,
+        "b2File": "videos/cod-v2.mp4",
+        "b2File720": "videos/cod-v2.mp4",
+        "b2Poster": "posters/cod-v2.jpg"
+      }
+    ]
   },
   {
     "word": "cog",

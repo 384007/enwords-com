@@ -86,7 +86,7 @@ export function siteGraph(locale: Locale, description: string) {
         '@id': WEBSITE_ID,
         name: SITE.name,
         alternateName: [...SITE_ALTERNATE_NAMES],
-        url: pageUrl(locale, ''),
+        url: pageUrl('en', ''),
         description,
         inLanguage: LOCALE_META[locale].htmlLang,
         isAccessibleForFree: true,

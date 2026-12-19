@@ -114,7 +114,7 @@ export default async function LetterPage({ params }: LetterPageProps) {
               href={localePath(locale)}
               className="rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
             >
-              EnWords
+              {locale === 'en' ? 'EnWords' : nav.home}
             </Link>
           </li>
           <li aria-hidden="true">/</li>

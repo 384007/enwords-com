@@ -249,7 +249,7 @@ export default async function WordsPage({ params }: WordsPageProps) {
                     const links = videoLinksForWord(entry.word)
                     const videoEntry = findWordVideo(entry.word)
                     const platforms = [
-                      ...(videoEntry?.b2File ? ['EnWords'] : []),
+                      ...(videoEntry?.b2File ? [dict.pages.letterWords.videoWatch] : []),
                       ...links.map((link) => link.label),
                     ]
                     const wordPage = hasWordPage(entry.word)

@@ -240,7 +240,7 @@ export default async function WordPage({ params }: WordPageProps) {
           href={localePath(locale)}
           className="shrink-0 rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-ring"
         >
-          EnWords
+          {locale === 'en' ? 'EnWords' : nav.home}
         </Link>
         <Link
           href={localePath(locale, '/words')}

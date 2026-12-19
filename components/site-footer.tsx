@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { earlyEnglishPath, localePath, type Locale } from '@/lib/i18n/config'
+import { localePath, type Locale } from '@/lib/i18n/config'
 import type { Dictionary } from '@/lib/i18n/dictionaries/zh'
 import { SOCIAL_LINKS } from '@/lib/site'
 
@@ -37,58 +37,7 @@ export function SiteFooter({ locale, dict }: SiteFooterProps) {
     { href: localePath(locale, '/videos'), label: footer.learnVideos },
     { href: localePath(locale, '/stories'), label: footer.learnStories },
     { href: localePath(locale, '/parents'), label: footer.learnParents },
-    { href: earlyEnglishPath(locale), label: footer.learnPreschool },
-    { href: localePath(locale, '/kids-learn-english'), label: footer.learnKidsEnglish },
-    { href: localePath(locale, '/children-english-learning'), label: footer.learnChildrenLearning },
-    { href: localePath(locale, '/children-english-enlightenment'), label: footer.learnChildrenEnlightenment },
-    { href: localePath(locale, '/children-english-textbooks'), label: footer.learnTextbooks },
-    { href: localePath(locale, '/children-english-cartoons'), label: footer.learnCartoons },
-    { href: localePath(locale, '/kids-english-learning-methods'), label: footer.learnMethods },
-    { href: localePath(locale, '/age-guide'), label: footer.learnAgeGuide },
-    { href: localePath(locale, '/printable-flashcards'), label: footer.learnFlashcards },
     { href: localePath(locale, '/free-resources'), label: footer.learnFreeResources },
-    { href: localePath(locale, '/kids-english-songs'), label: footer.learnSongs },
-    { href: localePath(locale, '/phonics-for-kids'), label: footer.learnPhonics },
-    { href: localePath(locale, '/sight-words-for-kids'), label: footer.learnSightWords },
-    { href: localePath(locale, '/english-listening-for-kids'), label: footer.learnListening },
-    { href: localePath(locale, '/cvc-words-for-kids'), label: footer.learnCvcWords },
-    { href: localePath(locale, '/english-games-for-kids'), label: footer.learnEnglishGames },
-    { href: localePath(locale, '/christmas-songs-for-kids'), label: footer.learnChristmasSongs },
-    { href: localePath(locale, '/phonics-song-for-kids'), label: footer.learnPhonicsSong },
-    { href: localePath(locale, '/english-stories-for-kids'), label: footer.learnEnglishStories },
-    { href: localePath(locale, '/phonics-games-for-kids'), label: footer.learnPhonicsGames },
-    { href: localePath(locale, '/abc-tracing-for-kids'), label: footer.learnAbcTracing },
-    { href: localePath(locale, '/phonics-books-for-kids'), label: footer.learnPhonicsBooks },
-    { href: localePath(locale, '/spelling-games-for-kids'), label: footer.learnSpellingGames },
-    { href: localePath(locale, '/phonics-videos-for-kids'), label: footer.learnPhonicsVideos },
-    { href: localePath(locale, '/english-picture-books-for-kids'), label: footer.learnPictureBooks },
-    { href: localePath(locale, '/abc-song-for-kids'), label: footer.learnAbcSong },
-    { href: localePath(locale, '/letter-sounds-for-kids'), label: footer.learnLetterSounds },
-    { href: localePath(locale, '/phonics-for-kindergarten'), label: footer.learnPhonicsKindergarten },
-    { href: localePath(locale, '/english-for-age-3-4'), label: footer.learnAge34 },
-    { href: localePath(locale, '/english-for-age-4-5'), label: footer.learnAge45 },
-    { href: localePath(locale, '/english-for-age-5-6'), label: footer.learnAge56 },
-    { href: localePath(locale, '/faq'), label: footer.learnFaq },
-    { href: localePath(locale, '/first-300-english-words'), label: footer.learnFirst300 },
-    { href: localePath(locale, '/english-learning-tools-comparison'), label: footer.learnToolsComparison },
-    { href: localePath(locale, '/graded-readers-comparison'), label: footer.learnGradedReaders },
-    { href: localePath(locale, '/parent-child-english-phrases'), label: footer.learnParentPhrases },
-    { href: localePath(locale, '/english-for-age-6-plus'), label: footer.learnAge6Plus },
-    { href: localePath(locale, '/enwords-vs-other-platforms'), label: footer.learnEnwordsComparison },
-    // Learn-Chinese & English-words hub pages exist in English only.
-    ...(locale === 'en'
-      ? [
-          { href: localePath(locale, '/english-words-for-kids'), label: 'English words for kids' },
-          { href: localePath(locale, '/kids-learn-chinese'), label: 'Kids learn Chinese' },
-          { href: localePath(locale, '/chinese-words-for-kids'), label: 'Chinese words for kids' },
-          { href: localePath(locale, '/pinyin-for-kids'), label: 'Pinyin for kids' },
-          { href: localePath(locale, '/chinese-flashcards-for-kids'), label: 'Chinese flashcards for kids' },
-          { href: localePath(locale, '/mandarin-for-kids'), label: 'Mandarin for kids' },
-          { href: localePath(locale, '/chinese-songs-for-kids'), label: 'Chinese songs for kids' },
-          { href: localePath(locale, '/chinese-numbers-for-kids'), label: 'Chinese numbers for kids' },
-          { href: localePath(locale, '/chinese-animals-for-kids'), label: 'Chinese animals for kids' },
-        ]
-      : []),
   ]
 
   const siteLinks = [
