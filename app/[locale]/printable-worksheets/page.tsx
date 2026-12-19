@@ -48,7 +48,7 @@ const COPY = {
       {
         question: '这套英文描红练习真的免费吗？要注册吗？',
         answer:
-          '免费，免注册、免登录、无广告。直接用浏览器打印这一页，或在打印窗口另存为 PDF 即可，不需要留下邮箱。',
+          '免费，无广告、学习免注册（成人钱包登录可选、非必需）。直接用浏览器打印这一页，或在打印窗口另存为 PDF 即可，不需要留下邮箱。',
       },
       {
         question: '描红适合几岁的孩子？2–3 岁可以吗？',
@@ -104,7 +104,7 @@ const COPY = {
       {
         question: 'Are these tracing worksheets really free? Do I need to sign up?',
         answer:
-          'Yes, they are free, with no sign-up, no login and no ads. Just print this page from your browser or save it as a PDF in the print dialog — no email address needed.',
+          'Yes, they are free, with no ads and no sign-up needed to learn (optional adult wallet sign-in for comments/profile, never required). Just print this page from your browser or save it as a PDF in the print dialog — no email address needed.',
       },
       {
         question: 'What age are the worksheets for? Can a 2- or 3-year-old use them?',

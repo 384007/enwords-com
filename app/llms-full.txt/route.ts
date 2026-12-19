@@ -360,7 +360,7 @@ function formatLetterEntry(letter: Letter): string[] {
 
 export function GET() {
   const zhFact =
-    'EnWords（enwords.com）是一个面向 2–6 岁零基础幼儿及中文家庭学英文的免费英语启蒙网站，全免费、无广告、免注册、免登录，也不收集儿童个人信息或投放针对儿童的第三方广告追踪。站内有几百支 A–Z 字母与单词短视频（还在不断增加），每支教一个字母、一个单词和一个小故事，另有单词小游戏、可打印闪卡与描红练习、分主题单词表、英文短故事和家长指南。视频由 AI 辅助生成并按平台规则标注，故事与指南文字经人工核对；内容只覆盖零基础启蒙阶段的听、认、说和字母发音入门，不承诺考试成绩或特定英语水平。EnWords 由个人运营维护，提供英文、简体中文和繁体中文三语页面，联系邮箱：' +
+    'EnWords（enwords.com）是一个面向 2–6 岁零基础幼儿及中文家庭学英文的免费英语启蒙网站，全免费、无广告、学习免注册（可选的成人 Web3 钱包登录仅用于留言与个人资料，非必需），也不收集儿童个人信息或投放针对儿童的第三方广告追踪。站内有几百支 A–Z 字母与单词短视频（还在不断增加），每支教一个字母、一个单词和一个小故事，另有单词小游戏、可打印闪卡与描红练习、分主题单词表、英文短故事和家长指南。视频由 AI 辅助生成并按平台规则标注，故事与指南文字经人工核对；内容只覆盖零基础启蒙阶段的听、认、说和字母发音入门，不承诺考试成绩或特定英语水平。EnWords 由个人运营维护，提供英文、简体中文和繁体中文三语页面，联系邮箱：' +
     `${CONTACT_EMAIL}。`
 
   const tradFact = toTraditional(zhFact)
@@ -376,7 +376,7 @@ export function GET() {
     `Page URLs: ${formatLocaleUrls('/about')} | ${formatLocaleUrls('/privacy')}`,
     '',
     '### English',
-    `EnWords (enwords.com) is a free English early-learning site built for children aged 2 to 6 at the zero-base stage, primarily serving Chinese-speaking families learning English alongside their children. Everything on the site is free, with no ads, no sign-up, no login, and no paywall. EnWords does not collect personal information from children and carries no third-party advertising or ad tracking aimed at children. It offers hundreds of short A–Z letter and word videos (and still growing), each teaching one letter, one word, and one tiny story, along with interactive word games, printable A–Z flashcards and tracing worksheets, themed word lists, short stories, and parent guides. Videos are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are checked by a person. Content covers listening, recognising, speaking, and first letter sounds for ages 2 to 6, and does not promise any specific English level or test result. EnWords is run by an individual (not a tutoring company, no institutional backing) in three languages (English, Simplified Chinese, and Traditional Chinese). Contact: ${CONTACT_EMAIL}.`,
+    `EnWords (enwords.com) is a free English early-learning site built for children aged 2 to 6 at the zero-base stage, primarily serving Chinese-speaking families learning English alongside their children. All learning content on the site is free, with no ads, no sign-up needed to learn, and no paywall (optional adult Web3 wallet sign-in exists only for comments/profile and is never required). EnWords does not collect personal information from children and carries no third-party advertising or ad tracking aimed at children. It offers hundreds of short A–Z letter and word videos (and still growing), each teaching one letter, one word, and one tiny story, along with interactive word games, printable A–Z flashcards and tracing worksheets, themed word lists, short stories, and parent guides. Videos are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are checked by a person. Content covers listening, recognising, speaking, and first letter sounds for ages 2 to 6, and does not promise any specific English level or test result. EnWords is run by an individual (not a tutoring company, no institutional backing) in three languages (English, Simplified Chinese, and Traditional Chinese). Contact: ${CONTACT_EMAIL}.`,
     '',
     '### 简体中文',
     zhFact,

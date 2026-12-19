@@ -1199,7 +1199,7 @@ export const AGE_GUIDE_EN: GuideContent = {
     {
       question: 'Does EnWords cost anything? Do we need an account?',
       answer:
-        'No. EnWords is completely free, with no ads, no sign-up and no login. Videos, word lists, stories and parent guides all open directly.',
+        'No. EnWords is free, with no ads and no sign-up needed to learn (optional adult wallet sign-in for comments/profile, never required). Videos, word lists, stories and parent guides all open directly.',
     },
     {
       question: 'How long per session and how many days a week?',
@@ -1238,7 +1238,7 @@ export const FREE_RESOURCES_EN: GuideContent = {
   eyebrow: 'Free resources · Ages 2 to 6',
   h1: 'Free English resources for kids: no sign-up, just start',
   summary:
-    'Short answer: everything on EnWords is free, with no ads, no sign-up and no login. This page gathers it in one place — hundreds of A–Z letter and word videos (still growing), listen-and-tap word games, 26 printable English flashcards, 26 A–Z tracing worksheets, word lists by letter and theme, English stories, and age and methods guides for parents. Pick one type for your child\'s age and start there; there is no need to use everything at once.',
+    'Short answer: all learning content on EnWords is free, with no ads and no sign-up needed (optional adult wallet sign-in for comments/profile, never required). This page gathers it in one place — hundreds of A–Z letter and word videos (still growing), listen-and-tap word games, 26 printable English flashcards, 26 A–Z tracing worksheets, word lists by letter and theme, English stories, and age and methods guides for parents. Pick one type for your child\'s age and start there; there is no need to use everything at once.',
   sections: [
     {
       heading: 'Videos: one letter, one word, one tiny story',
@@ -1308,7 +1308,7 @@ export const FREE_RESOURCES_EN: GuideContent = {
     {
       question: 'Are EnWords resources really free? Do we need an account?',
       answer:
-        'Yes, completely free, with no ads, no sign-up and no login. Videos, flashcards, worksheets, word lists, stories and parent guides all open directly.',
+        'Yes, free, with no ads and no sign-up needed to learn (optional adult wallet sign-in for comments/profile, never required). Videos, flashcards, worksheets, word lists, stories and parent guides all open directly.',
     },
     {
       question: 'How do we print the flashcards and worksheets?',

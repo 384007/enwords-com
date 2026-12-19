@@ -420,7 +420,7 @@ export const en: Dictionary = {
         {
           heading: 'What we do not do',
           paragraphs: [
-            'Everything on EnWords is free, with no ads, no sign-up and no login. Every video, word list, game, printable resource, story and guide opens directly — no account, no payment and no paywall.',
+            'All learning content on EnWords is free, with no ads and no sign-up needed to learn. Every video, word list, game, printable resource, story and guide opens directly — no account, no payment and no paywall. Optional adult wallet sign-in exists only for comments and profile settings, and is never required.',
             'Consistent with our disclosure policy and privacy policy, the site contains no affiliate links, paid promotions or sponsored content. EnWords does not collect personal information from children, carries no third-party ad tracking aimed at children, and loads no third-party analytics scripts.',
             'Videos and interactive word game pages are made with AI assistance and labelled as AI-generated where platforms provide that label; stories and guides are checked by a person. Content stays at the zero-base early stage — listening, recognising, speaking and first letter sounds — and does not promise any specific English level or test result.',
           ],
@@ -452,9 +452,9 @@ export const en: Dictionary = {
     privacy: {
       eyebrow: 'Privacy',
       title: 'Privacy policy',
-      updated: 'Last updated: December 12, 2026',
+      updated: 'Last updated: December 19, 2026',
       points: [
-        "Children's privacy: EnWords is made for children aged 2 to 6 and their parents, but it does not collect personal information from children. There is no sign-up and no login, and nowhere on the site asks a child for a name, birthday, photo, location or any other personal detail.",
+        "Children's privacy: EnWords is made for children aged 2 to 6 and their parents, but it does not collect personal information from children. Learning requires no sign-up or account, and nowhere on the site asks a child for a name, birthday, photo, location or any other personal detail. Optional Web3 wallet sign-in is for adults only (comments and profile settings) and does not change that commitment.",
         'The site carries no third-party advertising and no advertising tracking aimed at children. We do not show ads and do not build advertising profiles from a child\'s browsing.',
         'We do not ask for names, phone numbers or email addresses, we do not sell personal data, and we do not share information that identifies you with third parties.',
         'Pages on this site load no third-party analytics scripts. Our hosting provider may keep standard server access logs (such as visit time and page address) for security and troubleshooting; these are not used to identify children or parents.',

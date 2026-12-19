@@ -566,7 +566,7 @@ export const ENWORDS_COMPARISON_EN: GuideContent = {
       ],
       bullets: [
         'No live human interaction: there are no teachers for real-time conversation or pronunciation feedback, and no AI speech scoring.',
-        'No formal assessments or tracking: because EnWords requires no login and stores no personal study logs, there are no level tests or automated review reports.',
+        'No formal assessments or tracking: because learning requires no sign-up and EnWords stores no personal child study logs, there are no level tests or automated review reports.',
         'Smaller video library than major platforms: EnWords carries far fewer videos than dedicated animation networks, so it works best as a focused daily toolkit rather than an endless video feed.',
         'Practical pairing: use EnWords for parent plans, core words and quick games, enjoy Super Simple Songs for extra listening and movement, and bring in Starfall or paper graded readers as your child moves into phonics.',
       ],

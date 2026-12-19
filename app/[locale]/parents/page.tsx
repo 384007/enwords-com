@@ -140,7 +140,32 @@ const PARENTS_HUB_FAQ_ZH = [
   {
     question: '家长指南里的资源需要注册或付费吗？',
     answer:
-      '不需要。本站全免费、无广告、免注册免登录，指南、视频、单词小游戏、故事和可打印资源都可以直接打开使用。',
+      '不需要。本站全免费、无广告、学习免注册，指南、视频、单词小游戏、故事和可打印资源都可以直接打开使用；可选的成人钱包登录仅用于留言与个人资料，非必需。',
+  },
+]
+
+/** Hub-navigation FAQ for /en/parents: deliberately distinct from /faq's
+ *  general questions — these answer how to use this navigation page itself. */
+const PARENTS_HUB_FAQ_EN = [
+  {
+    question: 'Where should I start on the parent guides page?',
+    answer:
+      'Begin with the "Start here" group for the core roadmap, then move into the age group that fits your child. If you already have a specific hurdle, jump straight to the "Parent questions" group instead of reading from top to bottom.',
+  },
+  {
+    question: 'Should we browse by age or by question first?',
+    answer:
+      'If your child is starting from zero, browse by age first so the difficulty matches well. If you are already learning and stuck on one issue, go straight to the matching question guide. The two groups complement each other at different depths.',
+  },
+  {
+    question: 'How do bedtime stories and word videos work together?',
+    answer:
+      'Watch the word video first to introduce the day\'s new words, then read a story featuring those words at bedtime so your child hears them again inside a sentence. Story pages link back to their matching word pages for quick review.',
+  },
+  {
+    question: 'Do the resources linked here require sign-up or payment?',
+    answer:
+      'No. Everything for learning on EnWords is free, with no ads and no sign-up needed — guides, videos, word games, stories and printables all open directly. Optional adult wallet sign-in exists only for comments and profile settings, and is never required.',
   },
 ]
 
@@ -351,6 +376,13 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
   const schemaDescription = isEnglish ? dict.meta.parents.description : zhGuide!.meta.description
   const crumbName = isEnglish ? dict.nav.parents : zhGuide!.breadcrumbName
   const itemListId = `${pageUrl(locale, PAGE_PATH)}#itemlist`
+  const faqItems = isEnglish
+    ? PARENTS_HUB_FAQ_EN
+    : PARENTS_HUB_FAQ_ZH.map((item) =>
+        locale === 'zh-hant'
+          ? { question: toTraditional(item.question), answer: toTraditional(item.answer) }
+          : item,
+      )
 
   return (
     <div className="mx-auto max-w-4xl px-5 py-16 sm:px-8 sm:py-20">
@@ -365,7 +397,7 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
             { name: crumbName, path: localePath(locale, PAGE_PATH) },
           ],
           webPageType: 'CollectionPage',
-          faq: isEnglish ? undefined : PARENTS_HUB_FAQ_ZH.map((item) => locale === 'zh-hant' ? { question: toTraditional(item.question), answer: toTraditional(item.answer) } : item),
+          faq: faqItems,
           mainEntityId: itemListId,
           learningResourceType: 'Collection',
           extraNodes: [
@@ -392,21 +424,19 @@ export default async function ParentsPage({ params }: ParentsPageProps) {
         description={dict.pages.parents.description}
       />
 
-      {!isEnglish && (
-        <section aria-labelledby="parents-faq" className="mt-14">
-          <h2 id="parents-faq" className="text-2xl font-bold text-balance">
-            {locale === 'zh-hant' ? toTraditional('常见问题') : '常见问题'}
-          </h2>
-          <div className="mt-6 space-y-4">
-            {PARENTS_HUB_FAQ_ZH.map((raw) => { const item = locale === 'zh-hant' ? { question: toTraditional(raw.question), answer: toTraditional(raw.answer) } : raw; return (
-              <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
-                <h3 className="text-lg font-bold text-balance">{item.question}</h3>
-                <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
-              </div>
-            ) })}
-          </div>
-        </section>
-      )}
+      <section aria-labelledby="parents-faq" className="mt-14">
+        <h2 id="parents-faq" className="text-2xl font-bold text-balance">
+          {isEnglish ? 'Frequently asked questions' : locale === 'zh-hant' ? toTraditional('常见问题') : '常见问题'}
+        </h2>
+        <div className="mt-6 space-y-4">
+          {faqItems.map((item) => (
+            <div key={item.question} className="rounded-3xl border border-border bg-card p-6">
+              <h3 className="text-lg font-bold text-balance">{item.question}</h3>
+              <p className="mt-3 leading-7 text-muted-foreground text-pretty">{item.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <div className="mt-14 space-y-14">
         {groups.map((group) => (

@@ -39,7 +39,7 @@ const COPY = {
       'These game pages are AI-assisted content, labelled as AI-generated where platforms provide that label, and checked by a person. No ads, no sign-up, no tracking; progress stays on your device.',
     faqHeading: 'Questions parents ask about the word games',
     faq: [
-      ['Are the English word games really free?', 'Yes. Every word game on EnWords is free, with no ads, no sign-up and no login. Open a word page in the browser and play; nothing to install.'],
+      ['Are the English word games really free?', 'Yes. Every word game on EnWords is free, with no ads and no sign-up needed to learn (optional adult wallet sign-in for comments/profile, never required). Open a word page in the browser and play; nothing to install.'],
       ['What age are the listen-and-tap games for?', 'They are built for ages 2 to 6. Ages 2 to 3 listen and tap big picture cards with a parent; ages 3 to 5 match words to pictures on their own; ages 5 to 6 can use the phonics split and example sentence on each word page.'],
       ['How long should my child play each day?', 'Five to ten minutes is enough for most 2 to 6 year olds. Short daily sessions at a fixed time beat one long session; stop while it is still fun and replay the same words over a few days.'],
       ['Does the game collect my child\'s data?', 'No. There is no sign-up, no ads and no tracking, and game progress stays on your device. EnWords does not collect children\'s personal information.'],
@@ -77,7 +77,7 @@ const COPY = {
       '这些游戏页为 AI 辅助生成内容，发布时按平台规则标注 AI 生成内容，并经人工核对。没有广告、不用注册、没有追踪；进度只存在你的设备上。',
     faqHeading: '家长常问：单词小游戏',
     faq: [
-      ['儿童英语单词小游戏真的免费吗？', '全免费、没有广告、不用注册免登录。在浏览器打开任意单词游戏页就能玩，不用下载安装。'],
+      ['儿童英语单词小游戏真的免费吗？', '全免费、没有广告、学习免注册（成人钱包登录可选、非必需）。在浏览器打开任意单词游戏页就能玩，不用下载安装。'],
       ['听音点选游戏适合几岁孩子？', '适合 2–6 岁。2–3 岁由家长陪着听音点大图卡；3–5 岁自己把单词和图片配对；5–6 岁可以看每页的自然拼读拆分和双语例句。'],
       ['每天玩多久合适？', '2–6 岁每天 5 到 10 分钟就够。固定时间、短时多次，比一次玩很久效果好；趁孩子还觉得好玩时停下，同一批词连玩几天再换。'],
       ['游戏会收集孩子的信息吗？', '不会。不用注册、没有广告、没有追踪，游戏进度只存在你的设备上，EnWords 不收集儿童个人信息。'],
