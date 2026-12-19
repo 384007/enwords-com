@@ -446,35 +446,31 @@ export default async function WordPage({ params }: WordPageProps) {
         locale={locale}
       />
 
-      <section aria-labelledby="word-story-title" className="mt-12">
-        <h2 id="word-story-title" className="text-xl font-bold">
-          {pages.word.storyHeading}
-        </h2>
-        {storyParas.length > 0 ? (
-          <>
-            <p className="mt-2 text-sm text-muted-foreground">
-              {locale === 'en'
-                ? 'Spoken story transcript for the short video above — read along out loud with your child.'
-                : t('以下为上方单词短视频配音文字稿，家长可陪孩子一边看视频一边指认跟读。')}
-            </p>
-            <div className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground">
-              {storyParas.map((para) => (
-                <p key={para.slice(0, 32)}>{para}</p>
-              ))}
-              {storyZhParas.length > 0 ? (
-                <>
-                  <hr className="border-border" />
-                  {storyZhParas.map((para, i) => (
-                    <p key={`zh-${i}`}>{para}</p>
-                  ))}
-                </>
-              ) : null}
-            </div>
-          </>
-        ) : (
-          <p className="mt-4 leading-7 text-muted-foreground">{pages.word.noStory}</p>
-        )}
-      </section>
+      {storyParas.length > 0 || storyZhParas.length > 0 ? (
+        <section aria-labelledby="word-story-title" className="mt-12">
+          <h2 id="word-story-title" className="text-xl font-bold">
+            {pages.word.storyHeading}
+          </h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            {locale === 'en'
+              ? 'Spoken story transcript for the short video above — read along out loud with your child.'
+              : t('以下为上方单词短视频配音文字稿，家长可陪孩子一边看视频一边指认跟读。')}
+          </p>
+          <div className="mt-4 space-y-5 rounded-3xl border border-border bg-card p-7 text-xl leading-9 text-foreground">
+            {storyParas.map((para) => (
+              <p key={para.slice(0, 32)}>{para}</p>
+            ))}
+            {storyZhParas.length > 0 ? (
+              <>
+                {storyParas.length > 0 ? <hr className="border-border" /> : null}
+                {storyZhParas.map((para, i) => (
+                  <p key={`zh-${i}`}>{para}</p>
+                ))}
+              </>
+            ) : null}
+          </div>
+        </section>
+      ) : null}
 
       {relatedStories.length > 0 ? (
         <section aria-labelledby="word-stories-title" className="mt-12">

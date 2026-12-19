@@ -5,8 +5,8 @@
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: 0 (see WORDS_WITHOUT_VIDEO).
-// Generated entries: 813 (12 alternate -vN versions folded into canonical entries). Meanings parsed from captions: 563.
-// YouTube thumbnails verified (HEAD 200): 195; failed/omitted: 0.
+// Generated entries: 813 (12 alternate -vN versions folded into canonical entries). Meanings parsed from captions: 435; curated fallbacks: 388 (rejected/narrative/homophone: 337).
+// YouTube thumbnails verified (HEAD 200): 201; failed/omitted: 0.
 // B2 videos linked: 825; B2 posters linked: 825.
 
 export type WordVideoVersion = {
@@ -53,7 +53,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "abode",
     "letter": "A",
-    "meaning": "阿波德",
+    "meaning": "住所",
     "story": "a small house, a dwelling, a home; here, a little house at the end of a garden path whose dark windows light up one by one in the evening. In the evening, the sun hangs low over the fence and the sky is still light. A little house stands at the end of the garden, and the stone path stops at its door. Its windows are dark, not one lamp lit, like a person asleep. The small boy stands on the stone path, on tiptoe, looking at those dark windows. He does not walk away — he cups his hands and calls it, softly: abode, abode, glow! Click — one window lights, and warm yellow light falls on the stone path, like someone lighting a candle inside. A warm voice beside him says: abode, light up! — and the rest of the windows light one after another, and the two big front windows wink at him, like two eyes just opened. The lights dance, and the boy dances in the light with them. A little house with its lights on is a home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -123,7 +123,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "addax",
     "letter": "A",
-    "meaning": null,
+    "meaning": "弯角羚羊",
     "story": "Addax (ˈædæks — sounds like 'AD-aks') — 弯角羚 (wān jiǎo líng — sounds like 'wahn jow leeng'), a white antelope with long twisted horns.\nThe grassland is hot.\nThe grass is golden.\nA white addax stands far away.\nIts horns are long.\nThey twist, up and up.\nThe little boy walks over.\nHe walks slowly.\nHe does not chase.\nHe kneels down.\nHe holds a handful of grass.\nHe offers the grass.\nThe addax lowers its head.\nThe horns come down.\nThey frame the little boy.\nLike a door.\nLike a hat.\nThe little boy laughs.\nThe addax nuzzles him gently.\nThey stand together.\nThe sun shines on them.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -207,7 +207,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "air",
     "letter": "A",
-    "meaning": null,
+    "meaning": "空气",
     "story": "空气 (kōngqì — sounds like 'kong-CHEE') is the air all around us. You can't see it, but the pinwheel can feel it. The pinwheel stands still, the balloon lies flat on the grass, the leaves rest on the ground. Then the boy blows — the leaves fly up, the balloon floats away, the pinwheel spins round and round. Air is invisible, but you can see everything it moves. Remember kōngqì, remember the wind that makes the pinwheel spin.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -221,7 +221,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ait",
     "letter": "A",
-    "meaning": null,
+    "meaning": "小岛",
     "story": "小岛 (xiǎo dǎo — sounds like 'shyow dow') is a small island. At low tide, the blue lagoon pulls back and a ribbon of wet sand appears, a road across the water to a tiny island in the middle. On the island stands one little white lighthouse, a starfish on the sand, a seagull on a rock. The island is waiting for a friend. The boy stands on the shore, far away, looking at it. He steps onto the sandbar and walks it, arms out for balance, following the lighthouse beam. A wave splashes over the sandbar and wets his white sneakers — he laughs, arms up, and keeps going. He hops onto the island's sand. The lighthouse blinks hello. He sits down beside it, the starfish beside him, and waves. The island waited a long time. What came was not a boat, but a friend who walked across the water. #Ait #LearnEnglish #ABC #KidsEnglish #Toddlers",
     "youtubeId": "OrzgDkAGuFQ",
     "youtubeUrl": "https://youtube.com/shorts/OrzgDkAGuFQ",
@@ -235,7 +235,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "alarm",
     "letter": "A",
-    "meaning": null,
+    "meaning": "闹钟",
     "story": "Alarm (əˈlɑːrm) — an alarm clock, the little clock that rings to wake you up. In the morning the light comes through the window and falls on the bed. The little boy is still asleep, under a soft blanket. On the bedside table, a small red alarm clock, two little bells on top. It waited all night. Now it rings: ding, ding. The boy opens his eyes and frowns. He reaches out one finger, presses the button: quiet, do not ring. The clock is quiet. The boy closes his eyes. But it rings again: beep, beep. This time louder. The boy laughs. He sits up, holds the little clock in both hands. The light falls on his face. Morning is here. The little clock is a toy, and it is also a real clock. And morning is like that too: the light comes, and when you open your eyes, it is already in your hands.",
     "youtubeId": "w2T54ifaoEw",
     "youtubeUrl": "https://youtube.com/shorts/w2T54ifaoEw",
@@ -249,7 +249,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "album",
     "letter": "A",
-    "meaning": "阿尔本",
+    "meaning": "相册",
     "story": "a photo album, a book of photos; here, a photo album that opens by itself on a sunny garden bench. The sun drops into the garden and the bench lights up. The album lies closed on the wood, like a stone warmed by the sun. The small boy reaches out and touches it — whoosh, the pages flip open by themselves, and the photos wake up one by one, the colors of summer standing up off the paper: blue sea, green grass, golden sun, all waving at him. One photo jumps right out of the page and waves — hey, it's you! The boy laughs out loud, lifts the album high, lifts it toward the sun, and the photos dance on the pages. An album folds summer up and hides it inside paper; open it, and summer comes back. Colors speak, pages dream — to remember one word is to carry a summer in your pocket.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -263,7 +263,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "alder",
     "letter": "A",
-    "meaning": "奥尔德",
+    "meaning": "桤木",
     "story": "alder, an alder tree; here, one alder tree in a sunny garden, dropping one little brown cone. Good morning, garden. The garden is quiet. The boy stands under the alder tree, one hand out, listening. Something is about to fall — he hears it. Plop! A little brown cone drops right into his palm. The boy looks down and laughs. But the cone will not sit still — it bounces right out of his hand, back up into the air! The boy reaches out with both hands, laughing, and catches it again. He holds the little cone high above his head, and the leaves rustle overhead, as if clapping for him. It turns out one small cone falling from a tree can be a whole small adventure — if you listen close and keep your hand out, waiting.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -319,7 +319,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "aloe",
     "letter": "A",
-    "meaning": "阿洛",
+    "meaning": "芦荟",
     "story": "a plant with thick leaves full of cool gel; in Chinese, 芦荟 (lúhuì — sounds like 'loo-HWAY'). On a hot golden afternoon, the sun beats down and the little boy's cheeks turn pink as he fans his face with his hand. In a big terracotta pot by the clay wall, one tall aloe stands with its thick leaves closed, as if it were saving something cool inside. The boy does not run inside for shade — he walks to the aloe, bends one thick leaf, and rubs the cool gel on his cheek. The leaf splits open and a clear bead of gel slides out and lands soft on his cheek — cool, soft — and the aloe speaks, gently: soft and cool. The sun still shines, but it no longer burns; the harsh light turns soft and gold. The boy laughs in the sun, a dab of cool gel glistening on his cheek. The smallest leaf in the pot cooled the whole sun for one little boy.",
     "youtubeId": "ZQX6h3UezOE",
     "youtubeUrl": "https://youtube.com/shorts/ZQX6h3UezOE",
@@ -347,7 +347,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "alpaca",
     "letter": "A",
-    "meaning": null,
+    "meaning": "羊驼",
     "story": "Alpaca (ā'ěr pà kǎ — sounds like 'al-PAH-kah') — 羊驼 (yáng tuó — sounds like 'yahng twaw'), a soft woolly animal that hums. On a hillside. A red ball of yarn. Gone. Only a small trail of rolling marks left in the grass. Like a sentence left unfinished. A white alpaca. Sitting beside it. Fluffy as a cloud. It hums, low and soft. Inside the wool. Something stirs. Red. A loose thread. Peeking out. The ball was never lost. It was only hiding in the wool. Waiting to be found. The boy lifts the ball. And laughs. The truth was never far away. It was right here. A tuft of soft wool. A low little song.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -375,7 +375,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ape",
     "letter": "A",
-    "meaning": null,
+    "meaning": "猿",
     "story": "Ape means ape — 猿 (yuán — sounds like 'yoo-AHN'). At nine-thirty in the morning, soft golden light slants across a pale timber terrace edged with curling banana leaves, where a small woven basket holds two smooth yellow bananas. A wide, flat cedar stump stands at the center, its rings warmed by the sun. On the left, a two-year-old boy in a blue shark-mouth cap and denim overalls stops and looks up, his eyes lighting up—because on the right side of the stump sits a shaggy, rust-orange orangutan. The orangutan lifts one broad fuzzy palm and taps the stump once, soft and steady. The boy copies him at once, pressing his own small palm onto the wood. Then the orangutan pats its round belly twice, and the boy pats his own belly too. Then two open palms drift slowly toward each other in the morning air—and meet in one gentle high-five. Nobody asks him to memorize. Nobody rushes him to repeat. One tap, two pats, and a high-five, and the word Ape has settled into his small hands, into the sunlight, and into the small joy of this one morning.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -389,7 +389,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "apex",
     "letter": "A",
-    "meaning": null,
+    "meaning": "顶点",
     "story": "Apex (/ˈeɪpɛks/, sounding like \"AY-peks\") means 顶峰 (dǐngfēng) — the very top, the highest point of a mountain. Its closest Chinese sound-alike is 埃佩克斯 (āi pèi kè sī). On a sunny mountain, a little triangular red flag snaps open at the very top, far above a little boy. He climbs the rocky path himself, step by step, hands on the stones. A small white cloud drifts across the peak and hides the flag, then the wind blows the cloud away and the flag waves again. He reaches the top, touches the flagpole, and throws both arms up. The highest peak is kept for the one who walks up, one step at a time.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -403,7 +403,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "apple",
     "letter": "A",
-    "meaning": null,
+    "meaning": "苹果",
     "story": "A is for Apple! Say it with me: Apple! A-P-P-L-E!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -417,7 +417,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "apricot",
     "letter": "A",
-    "meaning": null,
+    "meaning": "杏",
     "story": "Apricot (xìng zi — sounds like 'shing-dzuh') — the apricot, a small orange fruit that hangs high and drops sweet. The sun lights the branch; the apricot hangs there, one point of gold, swaying. The tree is tall; the boy stands on tiptoe, reaching, reaching, his fingertips still a finger short. The apricot laughs, lets go of the branch, plop, into his open hands. One bite. First sour: brow knotted, eyes squeezed shut, his whole face scrunched. Then sweet: brow open, eyes open, laughter bursting out of the scrunched face. Juice runs down his chin, bright and golden, like one drop of the sun melted onto him. He lifts the apricot toward the sun. The same apricot, only closer to the sun now. What he could not reach, he did not have to force; he waited, and it fell to him. Sour first, then sweet: that is what a fruit teaches a child.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -431,7 +431,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "apron",
     "letter": "A",
-    "meaning": null,
+    "meaning": "围裙",
     "story": "Apron (AY-prun — sounds like 'ape-run') — a cloth worn over clothes to keep them clean while cooking, a 围裙 (wéiqún — sounds like 'way-CHWIN'). The morning sun fills the kitchen. A little boy stands at a wooden table, holding a wooden spoon over a red soup pot, steam curling up. The soup is hot and bubbling. He stirs, slow and careful. Then the soup bubbles faster — one golden drop leaps up, high in the air. The boy's eyes go wide. The drop falls — and the apron catches it. His shirt stays clean. The apron never says a word; it simply catches whatever falls.",
     "youtubeId": "2UBxPPn-0rA",
     "youtubeUrl": "https://youtube.com/shorts/2UBxPPn-0rA",
@@ -459,7 +459,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "arbor",
     "letter": "A",
-    "meaning": null,
+    "meaning": "棚架",
     "story": "Arbor (AR-bor — sounds like 'AR-ber') — a garden arbor is 花架 (huājià — sounds like 'hwah-jyah'). There is a wooden arbor in the garden. Green vines climb all over it. The buds on the vines are all shut — not one flower open. The boy stands before the arbor and reaches out one small hand to touch a bud. The bud trembles, but it does not open. Too slow. The boy does not wait. He pushes the vines apart with both hands and walks through himself. The moment he steps through, the flowers behind him burst open, all at once. Pink, gold, violet, one after another, all open. The boy turns around and sees the rainbow arbor, and laughs. Walk through, and it blooms.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -487,7 +487,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "arena",
     "letter": "A",
-    "meaning": null,
+    "meaning": "竞技场",
     "story": "The arena is dark. A ring of small lights sits in the sand, all off, like a row of sleeping eyes. A two-year-old boy stands at the edge of the ring, pointing at them, eyes wide. He does not wait for anyone to switch the lights on. He runs in, he jumps — one light wakes. He jumps again, another. The lights wake one by one, chasing his feet around the ring, like the sun following him step by step across the sand. He laughs out loud, and the arena speaks too, low, from the ring itself. He jumps higher, both arms up, and the whole ring is lit. The light was living in the ring all along, waiting for two small feet to wake it, jump by jump. Arena, 竞技场 (jìngjìchǎng — sounds like 'jing-jee-CHAHNG'), is where the lights wake up when a little boy jumps.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -515,7 +515,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "art",
     "letter": "A",
-    "meaning": null,
+    "meaning": "艺术",
     "story": "Art means art — 美术 (měishù — sounds like 'may-shoo'). Morning sun settles across a quiet lawn where one large white sheet of paper lies flat on the green grass. Beside it sit only three small pots of paint — red, yellow, and blue. Kneeling in the grass, a two-year-old boy holds a little wooden paintbrush and presses a first dab of red onto the blank page. The red drifts forward, meets the yellow, and brightens into orange. His eyes widen. The little brush swishes gently across the paper, stirring the orange; then blue drops in beside it and spreads silently into green. He swirls the orange, the green, and the blue together in the warm morning light until the colors — 颜色 (yánsè — sounds like 'yahn-suh') — open into a single flower, 花 (huā — sounds like 'hwah'): orange petals, a green stem, a blue heart at the center. That flower had never lived inside any of the three pots. The paper began empty, and only when the colors met on the grass did the flower bloom — quiet, sunlit 美术 (měishù — sounds like 'may-shoo'). Kneeling beside the page, the boy points at it and laughs.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -557,7 +557,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "aunt",
     "letter": "A",
-    "meaning": null,
+    "meaning": "阿姨",
     "story": "Morning sunlight slants into the living room, warming the wooden floor. A short red scarf drapes over the armchair, two knitting needles clicking by themselves, click-clack, click-clack. A two-year-old boy stands beside the chair, pointing at the scarf, eyes wide. The scarf grows longer and longer, longer than the chair, longer than he is tall — it slides off the chair and puddles across the floor like a red river, tickling his toes. He hops over it, laughing, and wraps the long scarf around his own neck. Warm and long, like a hug from 阿姨 (āyí — sounds like 'ah-YEE') in the next room. Saying \"Aunt\" feels like putting on a scarf somebody knitted just for you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -683,7 +683,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "badger",
     "letter": "B",
-    "meaning": null,
+    "meaning": "獾",
     "story": "Badger (sounds like 'BAD-jer'; Chinese homophone 巴杰 bā jié) — 獾 (huān — sounds like 'hwahn'), a digger who lives underground. An afternoon garden. The flower beds are quiet. A small hole in the grass. Loose earth piled beside it. The boy kneels down. A little shovel in his hand. He looks into the hole. The bottom is dark. He digs, scoop after scoop. The soil flies up. He asks: Badger, help me! Something stirs in the hole. A striped head pops out. Ta-da! Down here! The helper has lived in the hole all along. There is a world underground too. Someone has been digging there all this time. The boy and the badger dig together. The soil flies high. He holds his shovel up. The badger waves a paw. Soil flies up and lands in the sun.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -711,7 +711,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bait",
     "letter": "B",
-    "meaning": null,
+    "meaning": "鱼饵",
     "story": "Bait (bèi tè — sounds like 'bate', as in 'bated breath') — a tiny piece of food on a hook, a 鱼饵 (yú'ěr — sounds like 'yoo-ARE'). Every morning a little boy sits on a wooden dock over a sunny pond, his legs dangling above the water, holding a fishing line. On the hook hangs a tiny golden morsel of bread — the bait. Far away swims a little silver fish, shy. The bait calls, soft: come, fish. The boy says nothing, one finger to his lips. The bait calls again, brighter: look, fish. The little silver fish swims closer. Then — the bait moves! The little fish nibbles, ripple rings spread, the line tugs once. The boy laughs, and the laugh lands on the water like a little stone. The little silver fish does not leave; it stays beside the bait, nibbling gently, once, then again. The pond is the same pond, the dock is the same dock — only now, beside the bait, there is a little silver fish. The bait called, and the fish came.",
     "youtubeId": "pQw-H1l4BuA",
     "youtubeUrl": "https://youtube.com/shorts/pQw-H1l4BuA",
@@ -767,7 +767,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "banjo",
     "letter": "B",
-    "meaning": "班卓",
+    "meaning": "班卓琴",
     "story": "a banjo, a round-bellied, long-necked stringed instrument you play by plucking with your fingers. The morning garden still holds the dew, and a tree stump stands on the grass, and on the stump sits a banjo, its round belly, its thin neck, its five strings shining in the sun like five golden threads. The small boy walks up, stretches out one finger, and plucks — twang! One string trembles, and the sound falls into the garden air like a golden drop of water. And the banjo opens its mouth too, and sings its own name: banjo, banjo, twang! The boy plucks it louder — oh! The banjo hops right off the stump and turns a little somersault in the air. The boy laughs, stretches out both hands, catches it, and holds it high toward the sun, and keeps plucking, keeps laughing, the strings still trembling, the sound still walking around the garden. Every leaf in the garden is listening, and the sun is listening too. One string sounds, and the whole garden lights up.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -823,7 +823,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bat",
     "letter": "B",
-    "meaning": null,
+    "meaning": "蝙蝠",
     "story": "Bat means bat — 蝙蝠 (biānfú — sounds like 'byen-FOO') Soft blue twilight settles over a quiet garden as a warm amber porch light glows beside a small stone path winding through the grass. Standing steady in his plain white sneakers and forward-facing blue shark-mouth cap, a two-year-old boy lifts his pointing hand toward a gentle little visitor gliding low through the golden glow. With rounded, velvety wings and kind eyes, the friendly little bat pauses in midair and waves a single wing right back. Plucked strings and a muted celesta shimmer softly beneath their playful evening moment as the bat flaps slowly above the stone path and the boy raises and lowers his arms in delight. Moments later, the little bat glides smoothly upward into the clear upper-right evening sky, leaving behind the cheerful ring of \"B for Bat!\" and the quiet warmth of a wing waving goodnight. ---",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -851,7 +851,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bed",
     "letter": "B",
-    "meaning": null,
+    "meaning": "床",
     "story": "Bed means a bed — 床 (chuáng — sounds like \"chwahng\"). Morning sun pours through the bedroom window onto a little wooden bed dressed in a soft green blanket and a white pillow. A two-year-old boy climbs aboard in his white sneakers, and the mattress answers with a playful *boing* — sending ripples across the green blanket under his feet. He bounces higher and higher into the bright morning air until one leap carries him a touch too high, hands flying up, brown eyes going wide at the sudden height. Steadying his palms against the green blanket, he chooses a smaller, softer bounce; the bed gentles beneath him, catching him soft as a feather right beside the white pillow, where he sits giggling and waving good morning. ---",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -879,7 +879,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "belt",
     "letter": "B",
-    "meaning": null,
+    "meaning": "腰带",
     "story": "Belt (bɛlt — sounds like 'belt') — a strap that holds up your pants, a 腰带 (yāodài — sounds like 'yow-dye'). In the morning, sunlight comes into the bedroom. The boy's pants slip down. He tugs them up. Down they go again. In the drawer there is a red belt. The boy pulls the belt out. The belt is so long, so long, it trails onto the floor. The boy loops it around his waist. Click. Buckled. His pants stay up. The boy stands up, chest out. The red belt holds his whole day. All day long, nothing slips down. One little click, and the whole day stays up, steady and sure.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -949,7 +949,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bin",
     "letter": "B",
-    "meaning": null,
+    "meaning": "垃圾桶",
     "story": "Bin means a trash can — 垃圾桶 (lājītǒng — sounds like 'lah-jee-tong'). The room is a mess. Paper balls roll across the floor, and the toy blocks lie tipped over in the corner. The little boy stands in the doorway and looks at it all. He does not cry. He does not walk away. He bends down, picks up a paper ball, and drops it into the bin. The bin opens its big mouth and eats it in one gulp. He picks up another, and another. Then, suddenly, the bin hiccups — a paper ball pops out and lands right on his little cap. He blinks, then bursts out laughing, and feeds the paper ball back in. Soon the floor is clean, the toys stand in a neat row, and he points at the full bin, chest out, smiling like a little general who has won his battle. The room is clean. The bin is full. The boy has won.",
     "youtubeId": "JqMIUO3yXiY",
     "youtubeUrl": "https://youtube.com/shorts/JqMIUO3yXiY",
@@ -970,14 +970,15 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
         "thumbnailUrl": null,
         "b2File": "videos/bin-v2.mp4",
         "b2File720": "videos/bin-v2.mp4",
-        "b2Poster": "posters/bin-v2.jpg"
+        "b2Poster": "posters/bin-v2.jpg",
+        "meaning": null
       }
     ]
   },
   {
     "word": "bison",
     "letter": "B",
-    "meaning": null,
+    "meaning": "野牛",
     "story": "Bison (BYE-sun — sounds like 'bye-sun') — a big wild ox of the prairie, a 野牛 (yěniú — sounds like 'yeh-NYOH'). The sun beats down on the prairie, and the grass is hot underfoot. There is only one tree, and in its shade rests a big bison — huge, dark, curved horns, looking scary. The little boy does not run. He asks, softly, if he may rest in the shade. The bison nods its great head, shifts aside, and makes room. The boy sits down in the cool shade. It is cool, and good. The bison closes its eyes and snorts softly. The sun still beats down, but under the tree, the big one and the little one rest together.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1005,7 +1006,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "black",
     "letter": "B",
-    "meaning": null,
+    "meaning": "黑色",
     "story": "Black — IPA: /blæk/ | Pure ASCII Pinyin Approximation: bu lai ke (blend the initial b and l tightly into a single crisp beat without adding a vowel between them, snap open the short /æ/ vowel, and cut off cleanly on the final -k stop). In a sunlit studio, two-year-old sui treats his own pitch-black shadow like an unruly intruder, escalating from a solemn mop-brush slap to a swirling matador sweep of jet-black velvet before slamming straight into a vat of glossy ink—summoning a towering tidal crown of pure black that crashes around him into an instant superhero cape and ink ocean, leaving his cap restored forward and his grin deadpan triumphant.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1019,7 +1020,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "blue",
     "letter": "B",
-    "meaning": null,
+    "meaning": "蓝色",
     "story": "Blue (/bluː/ | pinyin: bu lu | sounds like \"blew\", rhyming with \"shoe\" and \"zoo\") means the color blue—and today two-year-old sui has decided the entire sunlit courtyard must match his blue shark cap. Armed with a paint roller taller than he is, sui paints one solemn stripe, slings one wild arc, and plunger-slams a full glass tub of royal-blue paint straight into the sky. When the glossy wave crashes back down—drenching the canvas, the stacked boxes, and the brim of his cap—sui hides behind both hands in dead silence, peeks out at his freshly blue-drenched kingdom, and plants his dripping roller like a scepter with a single shiny blue dot perched on his nose.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1038,7 +1039,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719982609320906005",
     "thumbnailUrl": null,
     "b2File": "videos/blush.mp4",
     "b2File720": "videos/blush.mp4",
@@ -1075,7 +1076,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bog",
     "letter": "B",
-    "meaning": "波格",
+    "meaning": "沼泽",
     "story": "a marshy hollow, a peat bog, rhyming with \"frog\". At golden hour the bog lies quiet among the reeds, like an old place keeping its secrets in the mud. The reeds stand tall like provincials waiting for news; the water is dark and still, with only a few sleepy bubbles clinging to the bottom like children not yet awake. The small boy kneels at the muddy edge and presses his ear to the quiet. Nothing. So he taps the mud once with one finger and calls the bog softly by name. The water stirs — one big bubble rises, wobbles, and pops with a musical blub, flashing gold in the sun. Then another, and another, and the whole bog begins to bubble its song. The boy laughs and lifts both hands like a little conductor, leading the chorus of bubbles. And the quietest places in the world often keep the loudest songs — waiting for someone willing to kneel low and listen.",
     "youtubeId": "hC6rt_l217U",
     "youtubeUrl": "https://youtube.com/shorts/hC6rt_l217U",
@@ -1096,14 +1097,15 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
         "thumbnailUrl": null,
         "b2File": "videos/bog-v2.mp4",
         "b2File720": "videos/bog-v2.mp4",
-        "b2Poster": "posters/bog-v2.jpg"
+        "b2Poster": "posters/bog-v2.jpg",
+        "meaning": "波格"
       }
     ]
   },
   {
     "word": "bone",
     "letter": "B",
-    "meaning": "波恩",
+    "meaning": "骨头",
     "story": "a bone, a big white bone, hidden under a pile of golden leaves. Behind the house, in the garden, the dry season has piled the leaves high, like a small golden hill. A two-year-old boy crouches at the edge of the pile and puts out one finger. He sees it — under the leaves, a small white thing, moving. The leaves rustle. He does not walk away. He puts both little hands into the leaves and digs. The leaves fly up and fall on his cap, on his shoulders. Under the leaves, a small voice says: dig me. The boy digs faster. And then the bone jumps out — a BIG bone, almost as tall as he is. He takes it with both hands and lifts it high over his head. The golden leaves fly around him, like a rain made of gold. What the earth hides, the hands must find. The hands have found it, and the bone is his.",
     "youtubeId": "3_EENMngIqM",
     "youtubeUrl": "https://youtube.com/shorts/3_EENMngIqM",
@@ -1117,7 +1119,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bongo",
     "letter": "B",
-    "meaning": "邦戈",
+    "meaning": "邦戈鼓",
     "story": "bongo, a little hand drum; here, a little bongo drum sitting on the grass in a sunny garden. Listen — what is that sound in the garden? A little bongo drum, sitting on the grass, waiting for a pair of small hands. The boy comes over, holds out both hands, and gives it one soft pat. Bong! The drum answers. One more pat. Bong, bong! The drum laughs. And on the third pat, a little red ball pops right up off the drumhead — up it flies, and the boy catches it with both hands up, and pats again. Soft — bong. Strong — BONG! The drum's voice follows his hands: soft like a whisper, strong like a little sun. He lifts the drum high with both hands, patting it there, laughing so hard he can hardly stop. A very small drum, woken by one small pat. And your hands are small too — but when your hands pat, the whole garden hears.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1145,7 +1147,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "boot",
     "letter": "B",
-    "meaning": null,
+    "meaning": "靴子",
     "story": "Boot (buːt — sounds like 'BOOT') — 雨靴 (yǔxuē — sounds like 'yoo-shweh'), the red boot that splashes in the rain. It rains. The garden is wet. One big puddle. Lying on the grass. Like a little mirror. One little red boot. Standing by the puddle. The little boy walks over. He lifts one foot. High, high. He wants to stomp it down. The boot says: stomp. He stomps down. Plop. The splash jumps up. Higher than he is. One drop of water. Lands on the tip of his nose. Cool. He laughs. Stomp once more. The splash jumps again. The little boy stands in the puddle. Two red boots. Both in the water. He lifts both hands high. The rain still falls. The sun comes out. One little boot. Holds one great big splash.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1159,7 +1161,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bop",
     "letter": "B",
-    "meaning": null,
+    "meaning": "轻打",
     "story": "Bop (bɒp) — a light tap, a gentle pat that makes something bounce back. The garden is alive. The lawn breathes, and the big tree whispers. In the middle of the lawn stands a big red bag. It is round, and it smiles, like a small sun that fell from the sky, like a ripe fruit. The boy walks over and reaches out his hand, and he pats it gently: bop. The bag wakes, topples over, and rolls onto the grass, a round red thing, like a rolling sun. The boy does not grab it. He does not hold it down. He only pats it gently once more, as if speaking to a friend: bop, bop. The bag hears him, springs up, and touches his nose, softly, like the garden saying hello: pip. It came back, bringing the light of the whole garden with it. The boy laughs: ha! What a funny bag! The lightest touch can wake the whole world.",
     "youtubeId": "3hn158KYhtU",
     "youtubeUrl": "https://youtube.com/shorts/3hn158KYhtU",
@@ -1179,7 +1181,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
         "tiktokUrl": null,
         "thumbnailUrl": null,
         "b2File": "videos/bop-v2.mp4",
-        "b2Poster": "posters/bop-v2.jpg"
+        "b2Poster": "posters/bop-v2.jpg",
+        "meaning": null
       }
     ]
   },
@@ -1214,7 +1217,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "box",
     "letter": "B",
-    "meaning": null,
+    "meaning": "盒子",
     "story": "Box (/bɒks/, sounds like \"bocks\") means 盒子 (hézi) — a big cardboard box — with the Chinese homophone 伯克斯 (bó kè sī). Out in a sunlit front yard beside a low white fence, a big closed cardboard box sits waiting on the soft green grass. Instead of shaking it or knocking it over, the little boy kneels down, asks what is inside, and gently lifts one cardboard flap like opening a little door. As he peeks in, a steady warm light glows from inside and the box softly invites him in — \"Come in! This is home!\" — lighting up as his very own little house.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1228,7 +1231,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "brave",
     "letter": "B",
-    "meaning": "勇敢",
+    "meaning": "勇敢的",
     "story": "brave, not afraid. An autumn square, yellow leaves on the cobblestones, a pastry kiosk under the colonnade. A big boy in a green jacket storms over; the girls gasp. Out steps two-year-old sui, looks up at him, raises one little finger, and says his piece. The big boy freezes, blushes, turns and walks away. The girls' eyes sparkle as they clap and cheer; sui smiles his small closed-lip smile. Brave isn't about size—it's about the finger.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1256,7 +1259,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "brown",
     "letter": "B",
-    "meaning": null,
+    "meaning": "棕色",
     "story": "Brown (/braʊn/, pinyin guide: *bu rao en*, rhymes with *crown*, *town*, and *down*) means the rich, warm color of chocolate, oak wood, and toasted cocoa. Determined to turn an unfinished wooden bear brown, sui treats a giant cocoa-paint barrel like a serious grown-up's mission: one steady stamp, one bigger pump, and one full-body slam that sends a slow-motion volcano of glossy chocolate paint and cinnamon-brown dust soaring across the sunlit studio. After a deadpan peekaboo freeze behind his own hands, sui spots his gleaming chocolate-brown bear, snaps his shark cap back brim-forward, and celebrates a total triumph.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1339,7 +1342,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bulb",
     "letter": "B",
-    "meaning": null,
+    "meaning": "灯泡",
     "story": "Bulb (bʌlb — sounds like 'BULB') — 灯泡 (dēngpào — sounds like 'dung-POW'), a round glass light that pops on with a click.\nA bulb hangs over the porch door.\nRound.\nGlass.\nDark.\nThe boy stands on tiptoe.\nHe reaches for the cord.\nToo high.\nHe jumps.\nHe yanks it hard.\nClick.\nThe light pops on.\nWarm light falls down.\nHe pulls again.\nOff.\nAgain.\nOn.\nThen the bulb blinks twice all by itself.\nLike it is playing peekaboo back.\nThe boy laughs.\nThe light stays on.\nA little light in the dark.\nIt blinked twice.\nSo it dares to keep shining.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1381,7 +1384,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bunk",
     "letter": "B",
-    "meaning": null,
+    "meaning": "双层床",
     "story": "Morning sun climbs into the bedroom and rests on a tall bunk bed. The bed is so high and the ladder so small, but the two-year-old boy is not afraid at all. He puts both little hands on the ladder and climbs, one step, then another, all the way up. Standing on the high top bunk, he bounces! The bed shakes and rattles, and the white pillow pops off and floats up like a cloud, drifting softly down. The boy throws his arms wide and catches it, standing on the top bunk laughing bright as the sun. He climbed up, he bounced, and he stands tall — a small bed holding a big dream. 双层床 (shuāngcéng chuáng — sounds like 'shwahng-tsung chwahng') is the climb itself: one small ladder, one high bed, and a boy who rises to meet it.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1395,7 +1398,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "bus",
     "letter": "B",
-    "meaning": null,
+    "meaning": "公交车",
     "story": "巴士 (bāshì — sounds like 'bah-SHEE') is the bus that takes us places. The boy waits on the striped bench at the bus stop. A little yellow bus rolls up, the door opens with a ring, and he climbs aboard. He reaches up and rings the bell — but the bus takes the wrong turn, right into a garden of pink and white flowers. No worry: the bus turns around, and there is the park, with the red slide waiting. Listen for the ring — that is the Bus coming.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1409,7 +1412,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "buy",
     "letter": "B",
-    "meaning": "拜",
+    "meaning": "买",
     "story": "to get something by paying for it. Morning sun falls on the street corner, where a little flower cart stands with a striped awning. On the cart sits one big sunflower, its petals closed, asleep. Beside it, one little tin waits for a coin. The small boy stands by the cart and holds one shiny gold coin up high — he wants to buy a smile. The coin rings softly: buy with me. He drops the coin into the tin. The moment it lands, the sunflower wakes, opens, and smiles. The boy laughs. He lifts the sunflower to his chest, and in the sunny street the flower smiles back at him. One coin bought a smile — and the smile was the flower itself. Remember it: the coin goes in, the flower smiles. Buy sounds like \"bye\".",
     "youtubeId": "TR3hgQyMLwA",
     "youtubeUrl": "https://youtube.com/shorts/TR3hgQyMLwA",
@@ -1535,7 +1538,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cane",
     "letter": "C",
-    "meaning": null,
+    "meaning": "拐杖",
     "story": "In the garden stands a cane, only as tall as a boy's knees. It stands in the soil, its leaves drooping, waiting for the sun. A two-year-old boy kneels beside it with a little blue watering can. He pours water, pats the soil, and shouts: Grow! Nothing happens. The sun is still high above, and the cane cannot reach it.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1549,7 +1552,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cap",
     "letter": "C",
-    "meaning": null,
+    "meaning": "帽子",
     "story": "Cap (kæp) — a cap, a small soft hat with a brim. In the garden there is a wooden bench. On the bench sits a little green cap, green as a new leaf. The boy comes over and asks softly: a green cap? The cap says: fill me up! The boy crouches down and picks up the fallen petals, one by one, dropping them into the cap. The petals are pink, pale yellow, snow white. He picks one, then another: cap, cap, petals! Cap! More, more! The cap is full, and the boy lifts it up. The petals are so light they fly up like confetti, drifting in the sunlight. The cap says: float, float! The boy laughs, arms open: ha! Pretty petals! A little green cap, full of petals, gives the petals back to the sky. The boy catches one and holds it in his palm. It is very light, light as a song.",
     "youtubeId": "hBJ0kth2ClM",
     "youtubeUrl": "https://youtube.com/shorts/hBJ0kth2ClM",
@@ -1563,7 +1566,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cape",
     "letter": "C",
-    "meaning": null,
+    "meaning": "斗篷",
     "story": "Cape (KAYP — sounds like 'kape') — a cape is 披风 (pīfēng — sounds like 'pee-fung'). There is a clothesline in the backyard. A red cape hangs from it. The cape does not move. The boy stands under the line and looks up. He asks: Cape, can you fly? A gust of wind comes. The cape lifts off the line and flies up into the blue sky. Up, up, up! The boy calls: Cape, come back! The cape hears him. It turns around and floats gently down onto the boy's shoulders. The boy stands in the sunshine like a little hero. The wind took the cape away, and the wind brought the cape back. Things that fly come home too.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1591,7 +1594,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "car",
     "letter": "C",
-    "meaning": null,
+    "meaning": "汽车",
     "story": "Car means a small car — 小汽车 (xiǎoqìchē — sounds like \"shyow-chee-chuh\"). On a sunlit garden driveway, a little red ride-on car sits completely still at the top of a gentle slope. A two-year-old boy steps behind it, gives it a steady push with both hands, and the wheels start to turn. With two happy honks, the red car remembers how to roll—he hops right in, grabs the steering wheel, and the whole sunny garden spins past. Memory hook: one little push wakes the red wheels up and sends it rolling—three simple letters, C-a-r, Car! Say it out loud three times: Car, Car, Car!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1633,7 +1636,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cave",
     "letter": "C",
-    "meaning": null,
+    "meaning": "山洞",
     "story": "Cave (kayv — rhymes with 'wave') — a hollow place in the side of a hill, a 山洞 (shāndòng — sounds like 'shahn-DONG'). On a sunny hillside there is a round dark mouth in the rock. A little boy walks up to it, cups his hands around his mouth, and calls in, soft. His voice goes into the dark and does not come back. He waits. Then, low and warm, the cave hums — a little song, growing. The boy's eyes go wide. He laughs and sings along. The hillside glows. The boy stands at the mouth of the cave with his arms open, holding the whole song. He sang one line first — and the cave gave him back the whole song.",
     "youtubeId": "OlyAWWhpFgg",
     "youtubeUrl": "https://www.youtube.com/shorts/OlyAWWhpFgg",
@@ -1647,7 +1650,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "caw",
     "letter": "C",
-    "meaning": null,
+    "meaning": "呱呱叫",
     "story": "乌鸦叫 (wūyā jiào — sounds like 'woo-yah jow') is the loud call a crow makes. On a sunny morning, a black crow sits on a low birch branch and calls out — Caw! Caw! The boy looks up, cups his hand to his ear, and calls right back. Then the garden goes quiet: the crow falls silent, and the boy listens, finger to his lips. He calls again — and this time the answer comes from the small wooden shed, his own call bounced off its wall and returned to him. He turns, points at the shed, and laughs, arms wide. The call he sent out came back to him — and the echo sang back. #Caw #LearnEnglish #ABC #KidsEnglish #Toddlers",
     "youtubeId": "tZFSyI3bCLI",
     "youtubeUrl": "https://youtube.com/shorts/tZFSyI3bCLI",
@@ -1717,7 +1720,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "chef",
     "letter": "C",
-    "meaning": null,
+    "meaning": "厨师",
     "story": "Chef (shef — sounds like 'shef') — a cook who tastes first, a 厨师 (chúshī — sounds like 'choo-SHUR'). The sun falls on the backyard, and there is the small grill, and on the grill a red pot, and in the pot soup, and the soup steams. The little boy stands by the grill with a wooden spoon. The red pot says, taste me. The boy lifts one spoonful and tastes a little. The soup is yummy. He laughs and stirs the soup again. A little chef tastes first, and then he serves the soup.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1759,7 +1762,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "chimp",
     "letter": "C",
-    "meaning": "钦普",
+    "meaning": "黑猩猩",
     "story": "a small black chimpanzee, an ape that climbs trees and swings from branches; here, a little chimp swinging from the low branch of a little tree. The sun falls on the garden, the grass is green, flowers stand at the edge. One little tree, only one low branch. A little black chimp sits high on the branch, swaying gently, so far from the ground. The small boy stands on the grass, looks up, shading his eyes, watching it. He does not walk away — he cups his hands and calls it, softly: chimp, chimp, swing! The little chimp hears him. It leans down from the branch, one hand holding the branch, and answers, teasing: swing with you! The boy reaches up, on tiptoe, and calls it down. And just then, the branch bends down all at once — the little chimp rides it down and lands right beside the boy on the grass, golden leaves flying up. The boy is startled, then he giggles — and then the two of them sit together on the branch, swinging, swinging high, legs kicking, laughter falling all over the garden. Sometimes you do not have to climb up. The tree bends down by itself.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1787,7 +1790,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "clam",
     "letter": "C",
-    "meaning": null,
+    "meaning": "蛤蜊",
     "story": "Clam (klæm — sounds like 'KLAM') — 蛤蜊 (há lí — sounds like 'hah LEE'), a hard-shelled sea animal that hides a pearl inside.\nThe waves come in.\nThe waves go out.\nA clam hides in the sand.\nIts mouth is shut tight.\nThe little boy kneels down.\nDig, dig!\nSand flies.\nWater splashes.\nThe clam stays shut.\nKnock, knock!\nThe clam knocks back!\nTap, tap.\nStill shut.\nThen ask it nicely.\nPop!\nThe shell opens!\nA pearl, bright and round!\nThe clam says, take it!\nThe boy holds the pearl high, high, high.\nOn the beach, everyone — no, just one little boy, and one clam that knocks.\nThe chorus begins: pearl, pearl, bright and round!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1815,7 +1818,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "clown",
     "letter": "C",
-    "meaning": "克劳恩",
+    "meaning": "小丑",
     "story": "a clown; here, a little toy clown on a spring inside a jack-in-the-box; 小丑 (xiǎo chǒu — sounds like 'shy-ow choe'). The grass in the garden still holds the morning dew, and a colorful little clown box sits on the grass, its lid shut tight, hiding whatever is inside — nobody can see. The small boy crouches down and turns the little crank — click, click, click, the crank going round and round, like singing the box a very soft, very light song. Pop! The lid flies open and a little clown in a bright suit and a pointy hat, with a red nose, springs out of the box, arms held high, the spring bouncing under him. The boy jumps back half a step, then he cannot help laughing — the clown did not scare him, the clown was only jumping, jumping higher than the box, bouncing back and jumping once more. The boy reaches out and lifts the clown high, high up into the sun, and the clown waves at the sun. The box is small, but when the lid opens, a bright world jumps out of it — he lifts it up, and he lifts up a whole morning.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1829,7 +1832,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cob",
     "letter": "C",
-    "meaning": "科布",
+    "meaning": "玉米棒",
     "story": "a corn cob, a golden ear of corn. Warm sun falls on a sunny garden, on a long wooden picnic table, on a red-checkered cloth. On the table sits one golden corn cob, still and quiet, like a little gentleman in a golden coat, not moving at all. The small boy crouches beside the table and holds the cob in his hands, thinking: if only it could laugh, how good that would be! He holds it up to the sun and asks it to laugh — and the cob really laughs. Not a big laugh, a giggle, kernel by kernel: every giggle pops one golden kernel, floating up in the air like a small golden laugh. The boy asks it to laugh a little more, then holds the cob high above his head. In the sunny garden, golden laughter flies everywhere. The smallest laugh pops the brightest gold. Remember it: the cob does not pop because it is pushed — it pops because it laughs. Cob sounds like \"job\" with a k.",
     "youtubeId": "9vYqV1rIqno",
     "youtubeUrl": "https://youtube.com/shorts/9vYqV1rIqno",
@@ -1843,7 +1846,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cod",
     "letter": "C",
-    "meaning": "扣德",
+    "meaning": "鳕鱼",
     "story": "a cold-water fish; in Chinese, 鳕鱼 (xuěyú — sounds like 'shweh-YOO'). Deep in the forest runs a cold, clear stream, so clear you can see every smooth stone, with green ferns along the bank. Under one flat stone hides a little cod. The small boy kneels at the bank and asks softly: Cod, are you there? He does not reach in or shout — he puts a finger to his lips and waits, quietly. He waits, and waits — and splash! The little cod leaps right out of the water, throwing up a ring of bright spray that lands on the boy's toes — cool, ticklish — and the boy giggles. The cold stream turns warm all at once. Even the shyest fish can jump the highest in the sun.",
     "youtubeId": "naOPx0Ts0kg",
     "youtubeUrl": "https://youtube.com/shorts/naOPx0Ts0kg",
@@ -1864,7 +1867,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
         "thumbnailUrl": null,
         "b2File": "videos/cod-v2.mp4",
         "b2File720": "videos/cod-v2.mp4",
-        "b2Poster": "posters/cod-v2.jpg"
+        "b2Poster": "posters/cod-v2.jpg",
+        "meaning": "扣德"
       }
     ]
   },
@@ -1913,7 +1917,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "comet",
     "letter": "C",
-    "meaning": "科米特",
+    "meaning": "彗星",
     "story": "comet, a comet with a glowing tail streaking across the evening sky. Dusk has come. The light in the garden dims inch by inch, and the purple edge of the sky still holds a little orange. The boy stands beside the flower bed, head raised, waiting for something. Suddenly, a brightness streaks across the top of the sky — not a star, for stars do not move; this is a comet, dragging a long glowing tail, as if someone had gently drawn a length of shining silk across the heavens. The boy points at it and cries out. The tail grows brighter and brighter, until the whole garden wakes: the petals shine, the fence shines, even the grass tips are dusted with gold. It is too bright to look at, and the boy ducks into the flowers, only his little blue cap still showing. After a while the cap moves, and his eyes peek out from behind the leaves — he is smiling. The comet is still up there, shining. He lifts both hands together and points at the sky. It turns out the brightest thing in the heavens cannot be stared at without pause; hide a moment, look again, and you see it more clearly.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -1983,7 +1987,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cork",
     "letter": "C",
-    "meaning": null,
+    "meaning": "软木塞",
     "story": "Cork (kɔːrk — sounds like 'kork') — 软木塞 (ruǎn mù sāi — sounds like 'rwahn moo sigh'), the little cork that pops out of the green bottle. Morning. The sun shines in the kitchen. A green bottle stands on the table. A cork sits tight in its neck. Very tight. The little boy pulls it with both hands. It will not move. He does not yank it. He twists it slowly. One turn. One more turn. And then — Pop! The cork flies up. It spins in the air. The little boy opens both hands. He catches it. The bottle is open. Twist it slowly. And the cork comes out.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2025,7 +2029,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cow",
     "letter": "C",
-    "meaning": null,
+    "meaning": "奶牛",
     "story": "Cow means dairy cow (nǎi niú). Cow — Chinese homophone: 靠 (kào), pronounced \"kao.\" On a golden morning in the farmyard, a 2-year-old boy lightly taps an empty wooden milk pail beside him. The pail rings clear as a bell, drawing a tall, gentle cow by the red barn to turn its head and answer \"moo.\" Sound bridges the gap in size, bringing boy and cow together in one warm morning frame before the narrator closes cleanly with \"C for Cow!\"",
     "youtubeId": "5MuEuSuE5bQ",
     "youtubeUrl": "https://youtube.com/shorts/5MuEuSuE5bQ",
@@ -2109,7 +2113,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cub",
     "letter": "C",
-    "meaning": null,
+    "meaning": "幼崽",
     "story": "Cub (kʌb) — a baby animal, a young wolf. At the edge of the forest there is a green meadow. Wildflowers grow in the grass. The trees are tall. The bush is thick. A little boy walks into the meadow. He stops. He hears a sound. Very small. Very far away. Awoo, awoo. Cub in the woods? He wants to know. He walks toward the bush. There is no sound in the bush. Nothing at all. He does not chase. He sits down. He sits in the grass. He calls softly: cub, cub! Come! Cub! Play with me! He waits. The wind moves through the grass. The birds call. The bush moves. A small grey tail starts to wag. Wag, wag. A little grey wolf comes out. It is very small. Its ears are small. Its tail is still wagging. The boy laughs. He opens his arms: ha! Play! The cub is shy. It hides because it is afraid. Patience is better than chasing. Sit down, call softly, and a friend will come out on its own.",
     "youtubeId": "dbY9zv12h3c",
     "youtubeUrl": "https://youtube.com/shorts/dbY9zv12h3c",
@@ -2137,11 +2141,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "cup",
     "letter": "C",
-    "meaning": null,
+    "meaning": "杯子",
     "story": "杯子 (bēizi — sounds like 'bay-DZUH') is the cup we drink from. Up in a little treehouse, a red cup waits on a round wooden table. Clink, clink — the cup says hello. The boy climbs the ladder, sits down, and pours milk from the white jug. Whoa — the cup tips over, and milk splashes everywhere. He laughs, pours again, and lifts the cup high. Cheers! Lift your cup and say cheers — that is Cup.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/suitsui72/reel/DhGm2lWP3BJ/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/cup.mp4",
@@ -2179,7 +2183,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dad",
     "letter": "D",
-    "meaning": null,
+    "meaning": "爸爸",
     "story": "D is for Dad. 爸爸 (bàba — sounds like 'bah-bah') 爹 (diē — sounds like 'dyeh') In a sunlit corner of the family garage, warm afternoon light falls across Dad's worn wooden workbench. Wearing Dad's oversized thick work gloves, a curious 2-year-old boy opens the big red metal toolbox, pulls out a bright yellow tape measure, and curves it into a full, bold letter D. Moments later, he picks up a small hammer and taps a cheerful rhythm along the edge of the bench. With Dad's favorite ceramic mug sitting in the corner and his big work boots resting underneath, Dad never steps into the frame—yet his warmth, craft, and steady presence fill the entire space. Through natural rhythm and hands-on discovery, young learners hear and remember \"Dad\" as a word built on love, patience, and care.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2253,7 +2257,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "a deal, an agreement to swap or buy. Outside the glass wall, a silver rocket stands by its seaside tower. Sui, blazer over his shoulders and sunglasses on, pushes a silver case onto the marble table and flips it open—full of gold bars. The man in the suit throws up his hands; sui stands calm, hands in pockets, raises one little finger, says his piece, and grins. The man presses the glowing button, the rocket ignites and roars skyward through rolling clouds, and sui just stands there, hands in pockets. Deal closed.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DhHP8rhP00K/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/deal.mp4",
@@ -2263,7 +2267,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "decal",
     "letter": "D",
-    "meaning": null,
+    "meaning": "贴纸",
     "story": "Decal (dɪˈkæl — sounds like 'dee-KAL') — 贴纸 (tiēzhǐ — sounds like 'tyeh-jrr'), a little star that stays where you press it. The sun comes in. The window brightens. One small star. Golden. The little boy lifts it up. He presses it on. It slides down. He does not slap it. He holds it with two small hands. He waits. The star says: press me. He holds it still. The sun shines through the star. On the floor. Falls a little star of light. Golden. He reaches out one finger. He touches it. The light is warm. The star smiles. Shine again. The little boy stands in the light. He lifts both hands. What you press on. Sometimes turns to light.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2277,7 +2281,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "deer",
     "letter": "D",
-    "meaning": "迪尔",
+    "meaning": "鹿",
     "story": "a gentle animal with branching antlers. The meadow was still dark, and the boy stood small in it, wanting nothing but the dawn — the dawn as a thing that would arrive, and arrive soon, and he had waited for it a long time. There was only a little gold light, far away, on the antlers of a deer. He looked at the deer, and at the light on its antlers, and asked it softly where the dawn was. The deer lowered its head and said, low and gentle, that the light was coming. And then the boy saw it — the light was not in the sky, for the sky had no light yet; the light was on the antlers, gold and warm, carried on the head of a gentle animal, brought carefully before him. He reached out toward the glow, and the glow grew brighter, spilling gold onto his face, onto the whole meadow. The deer lowered its head and shared the light, and the boy called the sun to come up; the sun rose, gold flooding the grass, and he and the deer stood side by side and watched the dawn together — the light resting on his face, gold and warm, and the deer still beside him, quite still, as if the dawn itself had only just arrived. Remember it: the deer's antlers carry the light like a small lamp. Deer sounds like \"dear\".",
     "youtubeId": "qeMtm1Ab_Uo",
     "youtubeUrl": "https://youtube.com/shorts/qeMtm1Ab_Uo",
@@ -2319,7 +2323,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dent",
     "letter": "D",
-    "meaning": null,
+    "meaning": "凹痕",
     "story": "Dent (dɛnt — sounds like 'DENT') — 小凹坑 (xiǎo āo kēng — sounds like 'shyow ow kuhng'), a small dent in the car door.\nThe little car went out.\nIt came home.\nOne small dent on its door.\nThe sun shines on it.\nIt gleams.\nThe little boy kneels down.\nHe does not push.\nOne finger.\nHe touches the small dent, gently.\nThe headlights flash.\nThe car beeps.\nThe little car races away.\nThe boy runs after it.\nDown the whole driveway.\nThe dent is not fixed.\nThe dent tells a story.\nThe car came home.\nCarrying its story home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2347,7 +2351,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "diary",
     "letter": "D",
-    "meaning": "戴尔瑞",
+    "meaning": "日记",
     "story": "a diary, a little book where you write down what happened today; here, a diary with a little lock on a sunny room windowsill. Morning. The sun comes through the window, and on the windowsill sits a diary with a little lock. The lock is brass, small, shining. The small boy stands at the sill, puts out one finger, and taps the lock. Click. It opens. Before he can turn a page, the pages turn themselves, flutter, flutter, one page, then another. Words grow on them, one by one, like grass pushing out of the earth. The boy points at the words and laughs out loud. He lifts the diary high, high into the sun, the pages still fluttering, the words still growing. Some words will not come out of your mouth — write them down, and they grow on their own.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2361,7 +2365,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dice",
     "letter": "D",
-    "meaning": null,
+    "meaning": "骰子",
     "story": "Dice (dyce — rhymes with 'rice' and 'nice') — a little wooden cube with dots, a 骰子 (tóuzi — sounds like 'toe-ZUH'). The sun comes through the window and falls on the playroom rug. The rug is soft, the dice is hard, and the little boy's hand is smaller than the dice. He holds it in both hands, shakes it, listens to it rattle, and tosses it gently. The dice tumbles across the rug and slows, and stops. Six dots light up, one by one, gold, like six little stars that landed on the wood. The boy points at the six dots and laughs. He did not chase the dice, and he did not grab it. He waited, and let it stop on its own, and tell him a six. The smallest cube can hold the biggest surprise.",
     "youtubeId": "fKao6j0tTtI",
     "youtubeUrl": "https://www.youtube.com/shorts/fKao6j0tTtI",
@@ -2375,7 +2379,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dig",
     "letter": "D",
-    "meaning": null,
+    "meaning": "挖",
     "story": "Dig means 挖 (wā, sounds like the English word \"wah\"). In a sunny garden corner, a two-year-old boy in a blue shark-mouth cap kneels on the grass beside a low wooden sandbox and raises his little yellow spade to dig a hole in clean golden sand. He scoops deep with the yellow spade as golden grains fly through the morning sun, and the loose sand slides smoothly back down the sides twice to fill the hole again. Setting the yellow spade beside the wooden rim, he pats the golden sand flat and firm with his small hands and little blue bucket until the round hole holds its shape. He climbs right into the hole he dug and laughs in the morning sun, with the little blue bucket beside him and the golden sand staying still around his knees. Digging harder only fills the hole faster — a gentle pat is what makes it stay.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2389,7 +2393,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dill",
     "letter": "D",
-    "meaning": "迪尔",
+    "meaning": "莳萝",
     "story": "a feathery green herb; here, a little dill plant in a little pot on a sunny windowsill. On the windowsill there is a tiny garden: one terracotta pot, and one little dill. The dill stands in its pot, still, like a green feather standing in the sun. The small boy stands on tiptoe and leans in close to look at it. He does not walk away — he cups his hands and calls it, softly: dill, dill, bend! The dill hears him. Its leaves bend toward him, rustling softly, unfurling like a green feather in the sun. The boy laughs and hugs the pot with both arms. The dill waves green over his head, like a green feather that will not fall. The smallest green thing on the windowsill answered him.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2403,7 +2407,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dime",
     "letter": "D",
-    "meaning": null,
+    "meaning": "一角",
     "story": "Dime (daɪm — sounds like 'dime') — a small silver coin, a 一角硬币 (yī jiǎo yìng bì — sounds like 'ee-jyow ying-bee'). In the park, there is a round wishing pool. The water is clear. The water sparkles. The boy kneels at the edge with one shiny dime in his hand. The dime says, toss me. The boy tosses it. Plop! The dime sinks. It is gone. The boy leans over the edge and looks. The water is still. Quiet. Then the pool lights up. Golden light spreads in rings. The dime floats back up, brighter than before. The boy laughs. His wish came back, shining.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2417,7 +2421,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dino",
     "letter": "D",
-    "meaning": "迪诺",
+    "meaning": "恐龙",
     "story": "a dinosaur, the big green friend in the garden with the loudest roar of all. Listen, and I will tell you a tale for the road. In the corner of the garden, on the soft grass, lies a big green dinosaur, fast asleep with its eyes closed. The little boy tiptoes over and calls it, soft and low: Dino, open your eyes. The dinosaur wakes, opens its mouth wide — and all that comes out is one tiny squeak: eep! A sound no bigger than a leaf falling on the grass. The boy does not laugh at it. He stands up tall, takes a deep breath, opens his mouth wide, and roars first himself. The dinosaur watches him, stands up tall, opens its mouth wide — and this time the roar really comes! Golden leaves fly up all around them, and the sunlight dances. The smallest squeak can grow into the biggest roar.",
     "youtubeId": "yayXGInsQms",
     "youtubeUrl": "https://youtube.com/shorts/yayXGInsQms",
@@ -2431,8 +2435,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dip",
     "letter": "D",
-    "meaning": "to dip, to put something briefly into liquid. In the morning the sun comes through the window and falls on the wooden kitchen table, warm and bright. On the table there is a glass of milk, white as morning snow, and a plate of cookies, golden and round, with a faint warm smell. The little boy picks up a cookie and bites",
-    "story": "it is hard, he cannot bite it. He does not cry, and he does not throw it away. He lifts the cookie over the milk glass and gently puts it in. The milk bubbles, bloop, bloop, like a soft sigh. The cookie slowly goes soft in the milk, its edges melting away, like snow falling into warm water. The boy lifts it out and takes a big bite, and he laughs: mmm, so soft! The hard cookie, dipped in milk, is soft. Sometimes that is how things are — forcing does no good; soak it, wait, and it softens on its own.",
+    "meaning": "蘸",
+    "story": "Dip (dɪp) — to dip, to put something briefly into liquid. In the morning the sun comes through the window and falls on the wooden kitchen table, warm and bright. On the table there is a glass of milk, white as morning snow, and a plate of cookies, golden and round, with a faint warm smell. The little boy picks up a cookie and bites — it is hard, he cannot bite it. He does not cry, and he does not throw it away. He lifts the cookie over the milk glass and gently puts it in. The milk bubbles, bloop, bloop, like a soft sigh. The cookie slowly goes soft in the milk, its edges melting away, like snow falling into warm water. The boy lifts it out and takes a big bite, and he laughs: mmm, so soft! The hard cookie, dipped in milk, is soft. Sometimes that is how things are — forcing does no good; soak it, wait, and it softens on its own.",
     "youtubeId": "eGCjYvHvPYY",
     "youtubeUrl": "https://youtube.com/shorts/eGCjYvHvPYY",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/DgdnG4_P-CV/",
@@ -2487,7 +2491,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dolphin",
     "letter": "D",
-    "meaning": "多尔芬",
+    "meaning": "海豚",
     "story": "dolphin, a small grey-blue sea animal that loves to play; here, a little grey-blue dolphin leaping out of the blue sea at a sunny seaside. The seaside, the sun just right. The sea is blue like a freshly washed sky. The boy stands on the sand and hears it — splash! A little grey-blue dolphin jumps out of the water, then falls back in, leaving only a ring of white spray. The boy points at the sea and laughs. The dolphin jumps once more, and this time a small red ball spins on the tip of its nose, round and round it spins. The dolphin tosses its head, the ball flies over — and the boy catches it with both hands! The sea tastes of salt, the sun feels warm, the little red ball still turning in his hands. The dolphin leaps out of the water once more, and the boy waves and laughs out loud. It turns out a playful friend lives in the sea too — it never says a word, it only jumps once, and that is how it tells you it has come.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2506,7 +2510,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719971755925753094",
     "thumbnailUrl": null,
     "b2File": "videos/donkey.mp4",
     "b2File720": "videos/donkey.mp4",
@@ -2515,7 +2519,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "donut",
     "letter": "D",
-    "meaning": null,
+    "meaning": "甜甜圈",
     "story": "Donut (DOH-nuht — sounds like 'DOH-nuht') — a round cake with a hole in the middle, a 甜甜圈 (tiántiánquān — sounds like 'tyen-tyen-chwen'). The sun shines on the park. On the bench sits a little boy. On the bench lies a pink box, and on the lid, sprinkles — one, two, three, bright and small. Inside the box lies a donut, pink and round, with a hole right in the middle. The little boy lifts the donut high and puts his eye to the hole. Through the hole flies a little bird, flap, flap. The little boy laughs and holds the donut high. Inside the hole sits the whole park — the trees, the sky, the bench.",
     "youtubeId": "S2YZqgY1p-w",
     "youtubeUrl": "https://youtube.com/shorts/S2YZqgY1p-w",
@@ -2529,7 +2533,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "drill",
     "letter": "D",
-    "meaning": null,
+    "meaning": "电钻",
     "story": "Morning sunlight slants through the big window and falls on the small workbench in the play corner. A silver screw stands bright on the wooden board, waiting. A small hand grips a yellow toy drill, aims it, and presses — whirr, whirr, whirr! The bit spins, but the screw only spins in place, refusing to go in. The board wobbles, and wood chips fly up like a small golden rain. The little boy does not let go: one hand holds the board steady, the other presses hard. The drill bites, the screw sinks — and suddenly the board spins round on the bench like a top, whirring in circles. The boy laughs out loud, his eyes crinkling into two crescents. He lifts the board high, the screw set firm inside it. A screw driven in gives time its shape: what his small hand pressed down was not only a screw, it was the first time he truly made something with his own hands. Drill, 电钻 (diànzuàn — sounds like \"dyen-DZWAHN\"), is the tool that turns pressing into making.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2576,7 +2580,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719983329944145173",
     "thumbnailUrl": null,
     "b2File": "videos/drizzle.mp4",
     "b2File720": "videos/drizzle.mp4",
@@ -2613,7 +2617,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "duck",
     "letter": "D",
-    "meaning": null,
+    "meaning": "鸭子",
     "story": "鸭子 (yāzi — sounds like 'yah-DZUH') is the duck that waddles on land and swims in the pond. On the grass by the pond, a little yellow duck waddles past, its flat orange beak opening and closing. The boy follows behind, waddling just like the duck. Splash — the duck dives under the water and vanishes, leaving only ripples. The boy leans over the pond to look for it, and the duck suddenly pops up right beside him, splashing sparkling droplets, and they both laugh. A duck waddles on land and swims fast in the water — remember its flat orange beak, and that is Duck.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2655,7 +2659,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "dye",
     "letter": "D",
-    "meaning": "戴",
+    "meaning": "染",
     "story": "to dye cloth, rhyming with 'sky'. In the morning sun the dye yard wakes: the water in the wooden vat is deep blue, like a small piece of night, and a white cloth hangs limp on the line, waiting. The small boy crouches down and dips the cloth in — and lifts it out, still white; the color will not take. He does not scrub or squeeze; he only stirs slowly, and waits. Then the blue moves by itself, climbing the cloth like sunrise climbing a windowsill. The cloth turns blue! The boy hangs it on the line, and the wind lifts it like a little sky over his own small yard. The sun comes up, the whole yard turns gold and blue — and that blue was his for waiting.",
     "youtubeId": "QE8FFMcjB_s",
     "youtubeUrl": "https://www.youtube.com/shorts/QE8FFMcjB_s",
@@ -2683,7 +2687,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eat",
     "letter": "E",
-    "meaning": "伊特",
+    "meaning": "吃",
     "story": "to take food into the mouth; rhymes with \"sweet\". Morning sun slides across the garden lawn, through the leaves, onto the grass, onto a flat grey stone. On the stone sits a bowl of golden porridge, and beside it one little spoon. The small boy sits on the grass, hungry, reaching for the spoon — but the sunbeam sits just out of reach. He lifts the little spoon up into the beam. The spoon tastes the sun first: its bowl fills with golden light and glows like a little sun. The boy eats the sunshine from the spoon — it tastes sweet — and asks the spoon for more, then holds the glowing spoon high. The plainest spoon tasted the brightest morning. Remember it: the spoon tasted the sun before the boy did. Eat rhymes with \"sweet\" — and the sun tasted sweet.",
     "youtubeId": "uTsJnOkiE80",
     "youtubeUrl": "https://youtube.com/shorts/uTsJnOkiE80",
@@ -2739,7 +2743,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eddy",
     "letter": "E",
-    "meaning": "埃迪",
+    "meaning": "漩涡",
     "story": "a small swirl in the water, a little whirlpool that turns and turns.\n\nMorning sun falls through the kitchen window onto the white sink. The tap runs, the water rushes in, and bubbles rise one by one, hiding the little yellow duck. The small boy leans over the sink, on tiptoe, looking in — where is the duck? The water begins to turn, a small 漩涡 (xuànwō — sounds like 'shwen-waw') opening in the middle, carrying the little yellow duck round and round. The boy reaches out, then pulls his hand back; he does not grab the duck, he lets the water carry it. The swirl spins faster, and the duck is gone — only a round hole left in the water. The boy gasps. And then the water calms, the swirl lets go, and the duck pops up right in the middle of the 漩涡 (xuànwō — sounds like 'shwen-waw'), sitting there smiling. The boy laughs too. The water only took it away to bring it back.\n\nRemember it: the water spins, and the duck goes round. Eddy sounds like \"ready\" — drop the r, and the swirl is ready to give the duck back.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2767,7 +2771,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eel",
     "letter": "E",
-    "meaning": null,
+    "meaning": "鳗鱼",
     "story": "| 节拍 | 时间 | 说话人 | 原文台词 | | L1 | 0–1s | Eel | \"Wiggle, wiggle — catch the eel if you can!\" | | L2 | 1–2s | Narrator | \"An eel! It slipped right through his hands!\" | | L3 | 2–3s | Boy | \"Come back, little eel — I want to play!\" | | L4 | 3–4s | Narrator | \"Again it goes — the eel wiggles away!\" | | L5 | 4–6s | Eel | \"I came back — you stopped chasing!\" | | L6 | 6–8s | Narrator | \"It found his toes — and now he's giggling!\" | | L7 | 8–10s | Narrator | \"E for Eel!\" |",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2781,7 +2785,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eft",
     "letter": "E",
-    "meaning": "艾夫特",
+    "meaning": "蝾螈",
     "story": "a young newt, a tiny amphibian that lives both on land and in water, rhyming with 'left'. At the edge of the pond in the early morning, the sun still hangs low on the tips of the reeds, and the water shines like a golden mirror. On a dry leaf sits a tiny eft — it has only just grown up, its legs are still short, and the pond is only a few steps away, but the tall grass blocks its eyes and it cannot find the way home. The small boy crouches down and points the way with a gentle finger. Just then, on a stone by the water, a little frog puffs out its throat and croaks a song, like a guide leading the way. The eft follows it, step by step, across the dry leaf and into the water — splash! Gold rings spread across the pond. One short journey is done — and the place where the water shines soft is its paradise.",
     "youtubeId": "XR5Mlmvu_wM",
     "youtubeUrl": "https://www.youtube.com/shorts/XR5Mlmvu_wM",
@@ -2809,7 +2813,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "egret",
     "letter": "E",
-    "meaning": null,
+    "meaning": "白鹭",
     "story": "Egret (EE-gret — sounds like 'E' + 'gret') — a tall white bird that stands in the pond, a 白鹭 (báilù — sounds like 'bye-LOO'). Shh! A white egret stands at the edge of the pond, so still that the water holds its picture. The boy stands still too — he does not want to scare it away. The egret dips its beak. Plip! Ripples spread, and the reflection paints a picture. The boy laughs: the pond can paint! The egret stands in the water, the boy stands at the pond's edge, and the picture is done. When you are quiet, the world paints a picture for you.",
     "youtubeId": "bG_xJ1sjFAw",
     "youtubeUrl": "https://youtube.com/shorts/bG_xJ1sjFAw",
@@ -2823,7 +2827,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eland",
     "letter": "E",
-    "meaning": "伊兰",
+    "meaning": "大羚羊",
     "story": "a big African antelope with long spiral horns, the largest and gentlest animal on the plain. The sun turns the whole plain gold, and the wind moves through the tall grass in waves, like a sea. Far away stands one big eland, head down grazing, its long horns curled into spirals, the sun hot on them. The small boy stands at the edge of the grass, a small person on tiptoe, listening — he hears the eland eating, soft, nibble, nibble. He does not shout. He walks slowly over, holding out a handful of golden grass. The eland lifts its great head all at once, its horns taller than the whole boy, and he starts — but he does not run. The eland does not run either. Slowly, slowly, it lowers its great head down to him, until its nose touches his nose, warm breath on his face. The boy laughs and throws his arms up — the biggest animal on the plain and the smallest boy, standing in the same golden grass, the same height in the sun. The biggest animal can also be the gentlest.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2837,7 +2841,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "elbow",
     "letter": "E",
-    "meaning": "爱尔伯",
+    "meaning": "胳膊肘",
     "story": "the bend in the middle of your arm; 肘部 (zhǒubù). Once there was a small boy, and in his yard there was a low wooden fence, and on top of the fence sat one big red ball. The boy stretched his arm straight up, reach and reach — too short. The red ball wobbled on the fence top, as if it were laughing. He jumped once more. Still too short. He said to his own arm: bend a little. And his elbow heard him, and bent — just a little — into a small hook. The red ball tipped off the fence, rolled down his arm, and dropped into his hands. The boy lifted the ball high on his bent elbow, like a trophy. And he laughed. The bend in the middle of his arm was a hook, and a cradle, and a little stand for a trophy. Remember it: when a straight arm cannot reach, bend the elbow. Elbow sounds like \"ELL-boh\" — bend it and you will remember it.",
     "youtubeId": "bYjRCNCSwjE",
     "youtubeUrl": "https://youtube.com/shorts/bYjRCNCSwjE",
@@ -2865,7 +2869,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "elk",
     "letter": "E",
-    "meaning": null,
+    "meaning": "麋鹿",
     "story": "E is for Elk. In Chinese: 麋鹿 (mílù — sounds like \"mee-loo\"), 鹿角 (lùjiǎo — sounds like \"loo-jyow\", antlers), 红苹果 (hóng píngguǒ — sounds like \"hong ping-gwo\", red apple), and 小红鸟 (xiǎo hóng niǎo — sounds like \"shyow hong nyow\", little red bird). Slanted morning light drifts across a quiet forest clearing, catching slow golden dust motes in the air. Beneath a leafy branch, one tall, friendly elk stands still, his wide branching antlers reaching straight up and blocking a single shiny red apple overhead. Far below, a two-year-old boy in a forward-facing blue shark-mouth cap tilts his chin all the way back and whispers, \"That elk is so tall.\" A bowed cello and soft celesta chime hum through the clearing as the elk tilts his heavy head with gentle surprise—\"Who, this elk?\"—and the boy shifts onto his plain white sneakers to ask politely, \"Apple please, kind elk?\" Right then, the shiny red apple nudges loose and tumbles off the high twig. The little red bird perched atop the elk's crown swoops off in one swift crimson curve, catching the falling fruit mid-air as a bright harp glissando and wooden marimba dance through the leaves. Laughing with a low, warm rumble, the big elk lowers his broad shoulders and bows his antlers step by step along a descending French horn phrase, turning his towering crown into a steady staircase straight down to toddler height. The red bird glides along the antlers to place the apple right into the boy's open hands; as he takes a happy crunch, the antlers rise smoothly back into the morning sun, and a brighter celesta finishes with one clear bell chime on \"E for Elk!\" A two-year-old tracks every beat with his whole body—the upward stretch of his neck, the sharp gasp as the red bird dives, the gentle dip of the antlers meeting his reach—so all five spoken beats of \"Elk\" lodge right inside the rise and bow of that morning clearing. When morning light tilts across the trees, a crown of tall antlers bends into a wooden stair, and a two-year-old hand holds the highest red fruit in the forest.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2879,7 +2883,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "elm",
     "letter": "E",
-    "meaning": null,
+    "meaning": "榆树",
     "story": "Elm means the elm tree — 榆树 (yúshù — sounds like 'yoo-shoo'). In the morning park stands a tall elm tree, so tall the boy cannot see its top. The boy stands beneath it and looks up, for a long, long time. The elm looks back at him, and grows, slowly, slowly, upward, its branches swaying gently in the morning light. A breeze passes, and a green leaf spins down and lands, just so, on the boy's blue cap. The boy laughs and holds out both hands. The elm bends a low branch down and lays a leaf in his palm. When he looks up again, the crown of the tree is touching the blue sky. The boy is still standing there, holding the leaf, unwilling to let it go.",
     "youtubeId": "LJ3WzEkHjog",
     "youtubeUrl": "https://youtube.com/shorts/LJ3WzEkHjog",
@@ -2893,7 +2897,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "elver",
     "letter": "E",
-    "meaning": "艾尔沃",
+    "meaning": "幼鳗",
     "story": "elver, a baby eel; here, a little silver elver in a sunny garden pond. In the morning the garden is quiet. A small pond, its stone rim still cool from the night, pink petals floating on the water, a little wooden pail beside it. The boy kneels at the edge and reaches for the little silver elver. It twists through his fingers and is gone. He tries again. It leaps out of the water, higher than he expected, droplets falling through the sun. He does not grab again. He cups both hands together, gently, like a small bowl, and waits. After a while the little elver swims back on its own, into his hands. He laughs and lifts it high. Water runs down his wrists, catching the light. The little silver elver gives one small wiggle in his palms — and stays.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2935,7 +2939,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "enoki",
     "letter": "E",
-    "meaning": null,
+    "meaning": "金针菇",
     "story": "Enoki (eh-NOH-kee — sounds like 'eh-NOH-kee') — tall, thin white mushrooms that pop up one by one, a 金针菇 (jīnzhēngū — sounds like 'jeen-jen-GOO'). In the sunny vegetable garden the soil is still damp. One tiny white enoki peeks out of the soil and calls. The little boy kneels down to say hello, lifts his blue watering can, and pours the water slowly. Pop — the first enoki stands up. Then another, and another, one by one, until a whole bunch stands tall, white and thin, like a row of little umbrellas. The boy laughs: the garden has grown a whole cluster of enoki.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2963,7 +2967,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "erase",
     "letter": "E",
-    "meaning": null,
+    "meaning": "擦掉",
     "story": "Erase (ɪˈreɪs — sounds like 'ih-RAYS') — to wipe away, 擦掉 (cā diào — sounds like 'tsah-deeow'). In the garden stands a blackboard. On the blackboard, a big grey cloud is drawn. What is hiding behind the cloud? The boy takes a white cloth. One wipe. The cloud is still there. Another wipe. Oh! The cloud smears into a big grey blur. The boy does not put the cloth down. One more wipe. Poof! The cloud is gone. The sun is out! The sun was behind the cloud all along.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2977,7 +2981,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "etch",
     "letter": "E",
-    "meaning": null,
+    "meaning": "刻",
     "story": "Etch (ɛtʃ — sounds like 'ETCH') — 刻 (kè — sounds like 'kuh'), to carve a line into a surface.\nOn the beach, a line.\nSo small a crab can walk it.\nThe boy crouches down.\nHe takes a wooden stick.\nHe etches.\nThe crab comes.\nPinch, pinch, goes the claw.\nThe line gets stepped on.\nThe boy does not shoo it away.\nHe etches deeper.\nToo deep for a crab to wipe out.\nThe crab walks along the line.\nWalks, walks.\nA straight line.\nWalked into a wiggly little road.\nThe line ran away!\nThe boy laughs.\nBoth hands go up.\nHe etches a big one.\nA giant E.\nBig enough for the whole sea to read.\nThe little crab sits beside it.\nLike a tiny full stop.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -2991,7 +2995,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "eye",
     "letter": "E",
-    "meaning": null,
+    "meaning": "眼睛",
     "story": "眼睛 (yǎnjing — sounds like 'yen-JING') is the eye that blinks and looks for what hides. In the garden, a big round green bush is full of red flowers, and a little red bird hides among the leaves. The boy parts the leaves, blinks, and looks left, then right — a flash of red feathers, the bird peeks out, then ducks away. The boy crouches to look under the bush, and it is gone; he looks up, and the bird is right beside his face, chirping, and they both laugh. Eyes blink and look, left and right — and they can find a bird hiding among the flowers. That is Eye.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3033,7 +3037,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fang",
     "letter": "F",
-    "meaning": "方",
+    "meaning": "獠牙",
     "story": "a long, sharp, pointed tooth, rhyming with 'sang'. At the golden hour, the cherry grove glows, and the blossom falls like pink snow, petal by petal, soft as a sigh. In the grove stands a great smooth stone, warmed by the sun. Behind the stone hides a little green snake — it has only two tiny white teeth, sharp as spear-points, bright as two small stars. It thinks sharp things must be frightening, so it hides and will not come out. The boy of the blue shark cap kneels down and sees the two small white teeth. He does not run, and he does not poke. He sits down and smiles first — his biggest smile, wide as the sun — and calls the little teeth to smile too. The sun strikes the tiny fangs, and they light up at once, like spear-points catching the first sun, like two small stars shining on the stone. The sharp thing was never frightening at all — it is the brightest thing in the grove. The little green snake slides out from behind the stone and smiles back, fangs and all. Boy and snake sit side by side on the stone, smiling together, the gold light falling on them both. And so the sharpest thing in the grove learned to smile.",
     "youtubeId": "JCy6TMMkvT0",
     "youtubeUrl": "https://youtube.com/shorts/JCy6TMMkvT0",
@@ -3145,7 +3149,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ferry",
     "letter": "F",
-    "meaning": null,
+    "meaning": "渡船",
     "story": "Morning on the riverside, the sun just climbing over the water, the blue river bright enough to dazzle. Moored on the far bank sits a little ferry, white with blue trim, a small red flag on top, its rope running all the way across to this bank. A two-year-old boy stands on the near bank, pointing at the boat, eyes wide. The boat is too far away — so he does not wait. With both small hands he grabs the rope and pulls it hand over hand, leaning back, cheeks puffed out. The ferry moves. It slides across the blue water, bumps the little jetty with a splash, and the water lands right on his white sneakers. He laughs out loud, one hand still on the rope, the other waving at a little fish jumping in the water. He climbs aboard and stands at the front, one hand on the rail, the other held high, and the ferry carries him slowly toward the far bank. He pulled the rope himself. He called the boat himself. The river is wide, but not wider than two small hands willing to pull. 渡船 (dùchuán — sounds like 'doo-chwahn') is the little boat that crosses the water — and this one only crosses because a little boy pulled it.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3229,7 +3233,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fir",
     "letter": "F",
-    "meaning": "菲尔",
+    "meaning": "冷杉",
     "story": "a fir tree, an evergreen conifer. Snow falls softly on a forest clearing at dusk. In the middle stands one small fir tree, green and bare — the snow falls past it and melts on the ground. The small boy crouches beside the fir and scoops up snow with his own hands, patting it onto the branches, one handful at a time. The snow stays. Branch by branch, the little fir turns white, like a coat being put on. The boy asks the snow to fall more, then stands beside the fir. In the low sun the dressed fir sparkles, like a small snowy mountain in the clearing. The coldest snow turned out to be the warmest coat. Remember it: snow does not chill a fir — it dresses it. Fir sounds like \"fur\".",
     "youtubeId": "F_E1VP4Y6Bk",
     "youtubeUrl": "https://youtube.com/shorts/F_E1VP4Y6Bk",
@@ -3299,7 +3303,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fix",
     "letter": "F",
-    "meaning": null,
+    "meaning": "修理",
     "story": "Fix — pronounced FIKSS, fēi kè sī in pinyin — means to mend something broken so it works again. In the sunny garden under the big tree stands a little wooden rocking horse, and it will not rock — one small wooden peg has slipped out of its rocker and lies in the grass. The boy does not throw the horse away, and he does not call for help. He kneels down, picks up the peg, and pushes it back in with his own thumb. One soft click — and the horse rocks by itself, once, twice, as if it just woke up. The boy laughs, climbs on, and rides, rocking away. The horse cannot speak, but rocking again, it seems to say: thank you for mending me. Remember it this way: think of \"fay-kiss\" — a light little kiss pressed onto something broken, and it is well again. F for Fix — a mended thing moves on its own.",
     "youtubeId": "65pZRl9wf9k",
     "youtubeUrl": "https://youtube.com/shorts/65pZRl9wf9k",
@@ -3313,7 +3317,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fizz",
     "letter": "F",
-    "meaning": "菲兹",
+    "meaning": "嘶嘶声",
     "story": "the hissing sound of bubbles rising in a fizzy drink. On a sunny doorstep in the low afternoon sun, a tall glass bottle of sparkling lemonade stands still and quiet, golden bubbles rising slowly inside it. The small boy sits beside it, chin on his knees, looking at the bottle. He wants a sip. He twists the cap — and the bottle wakes with a hiss, golden bubbles rushing up like a band of tiny knights. He takes a small sip, and a few bubbles climb onto his nose — ticklish — and he giggles. The bubbles keep rising, pop-pop, all the way up toward the sun. The boy holds the bottle high above his head, laughing, and the bubbles dance in the sunlight. One bottle of lemonade, one dance, one whole afternoon of joy, all hidden in those little bubbles running up.",
     "youtubeId": "3YQPeVpkgUk",
     "youtubeUrl": "https://youtube.com/shorts/3YQPeVpkgUk",
@@ -3327,7 +3331,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fjord",
     "letter": "F",
-    "meaning": null,
+    "meaning": "峡湾",
     "story": "Fjord (ˈfjɔːrd — sounds like 'fee-YORD') — 峡湾 (xiá wān — sounds like 'shah wahn'), a deep narrow valley between tall cliffs, filled with water.\nThe mountains are high.\nThe water is still.\nA little boy stands on a flat rock at the water's edge.\nHe is very small.\nThe mountains are very big.\nHe cups both hands around his mouth.\nHe shouts once.\nThe mountains do not laugh at his smallness.\nThey give his word back to him.\nHe shouts again.\nThey answer again.\nOne small person.\nTwo great mountains.\nYou speak, I answer.\nLike the politest conversation in the world.\nA voice travels far when someone is willing to answer.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3355,8 +3359,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "flan",
     "letter": "F",
-    "meaning": "a smooth, golden baked custard with sweet caramel on top, a 布丁. On the kitchen table sits a golden flan on a white plate, caramel dripping slowly down its sides like a little golden river. A little boy reaches out with both hands to lift it. He lifts it very, very slowly, afraid it might slip. Sunlight comes through the window and falls on the flan",
-    "story": "and suddenly it glows, shining gold like a little sun. The boy laughs and holds the flan high. A golden flan, sweet caramel, and two steady little hands.",
+    "meaning": "焦糖布丁",
+    "story": "Flan (flahn) — a smooth, golden baked custard with sweet caramel on top, a 布丁 (bùdīng — sounds like 'boo-DING'). On the kitchen table sits a golden flan on a white plate, caramel dripping slowly down its sides like a little golden river. A little boy reaches out with both hands to lift it. He lifts it very, very slowly, afraid it might slip. Sunlight comes through the window and falls on the flan — and suddenly it glows, shining gold like a little sun. The boy laughs and holds the flan high. A golden flan, sweet caramel, and two steady little hands.",
     "youtubeId": "S6w5W-GS90A",
     "youtubeUrl": "https://youtube.com/shorts/S6w5W-GS90A",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dgg59MQv3Mp/",
@@ -3369,8 +3373,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "flask",
     "letter": "F",
-    "meaning": "a glass bottle with a narrow neck where fizzy water bubbles up, a 烧瓶. On the garden table sits a glass flask of blue fizzy water, quiet and still. A little boy leans in and asks: are there bubbles inside? He reaches out with both hands and shakes the flask gently. And the bubbles come",
-    "story": "one after another, up and up, too many of them, spilling over the narrow neck. The boy throws up his hands and laughs. The bubbles keep rising, like a crowd of little balloons chasing the sun. At last he holds the flask high toward the sun. Shake it gently, and the bubbles come; shake it just a little softer, and they come just right — this small flask teaches him one small thing: give the world a gentle shake, and it will answer you, sometimes with more than you asked for.",
+    "meaning": "水壶",
+    "story": "Flask (flask) — a glass bottle with a narrow neck where fizzy water bubbles up, a 烧瓶 (shāopíng — sounds like 'shao-PING'). On the garden table sits a glass flask of blue fizzy water, quiet and still. A little boy leans in and asks: are there bubbles inside? He reaches out with both hands and shakes the flask gently. And the bubbles come — one after another, up and up, too many of them, spilling over the narrow neck. The boy throws up his hands and laughs. The bubbles keep rising, like a crowd of little balloons chasing the sun. At last he holds the flask high toward the sun. Shake it gently, and the bubbles come; shake it just a little softer, and they come just right — this small flask teaches him one small thing: give the world a gentle shake, and it will answer you, sometimes with more than you asked for.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -3383,7 +3387,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "flex",
     "letter": "F",
-    "meaning": null,
+    "meaning": "弯曲",
     "story": "Morning sun falls on the soft grass in the garden. A small tree lets down one little green branch, green and springy, like a small bow waiting to be drawn. A two-year-old boy stands under the tree, reaches up with one hand, and cannot quite touch it. He presses both small hands against it, puffs his cheeks, and pushes — the branch bends down, down low, so low he has to duck under it. And just as he ducks through, the branch springs back up, lifting his two hands high into the sky with it. He laughs and stamps his feet. The branch bends low again, gently, like it is saying hello: hello, small boy. He throws both arms high and laughs his biggest laugh. Saying \"Flex\" feels like pushing that little branch — bend it down, watch it spring back, bend it down again. 弯曲 (wānqū — sounds like 'wahn-CHOO') is what a branch does when you push it, and what it does again when you let go.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3397,7 +3401,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "floss",
     "letter": "F",
-    "meaning": "弗洛斯",
+    "meaning": "牙线",
     "story": "floss, a soft white string for cleaning between teeth; here, a white dental floss on a sunny kitchen table, beside a bowl of popcorn, and one little popcorn kernel stuck between the boy's teeth. Morning, in the kitchen. The sun comes through the window and falls on the wooden table. A bowl of popcorn. A white floss. The boy leans over the table, one hand on his cheek — a little popcorn kernel is stuck between his teeth, and it will not come out. He does not pick at it with his fingers. He takes the white floss and slides it gently between his teeth, and pulls. Again. On the third pull — pop. The kernel springs out and sails up into the air. The boy reaches up and catches it in his palm. He holds the little kernel high, and laughs. The kernel lies in his palm still, small, golden. He looks at it as if it has just come back from very far away.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3425,7 +3429,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fly",
     "letter": "F",
-    "meaning": null,
+    "meaning": "苍蝇",
     "story": "F is for Fly. 苍蝇 (cāngyíng — sounds like \"tsahng-ying\", fly) 西瓜 (xīguā — sounds like \"she-gwah\", watermelon) 野餐毯 (yěcān tǎn — sounds like \"yeh-tsahn tahn\", picnic blanket) 小白盘 (xiǎobáipán — sounds like \"shyao-bye-pahn\", small white plate) 绿草地 (lǜ cǎodì — sounds like \"lyoo tsow-dee\", green grass) Morning light settles over a white picnic blanket laid flat on sunlit green grass, where a single slice of red watermelon rests on a small white plate and a tiny fly circles slowly through the sweet air just above it, its translucent wings catching the light. At first he reaches out eagerly with both hands, grabbing at the bright space in front of him, yet the tiny fly slips neatly past his fingertips without pausing for even a moment; in that instant of missing, he stops chasing, pulls back his hurried energy, and simply holds out one small open hand, palm up, waiting quietly in the sunlight. He breaks into a soft giggle and lifts his open palm upward, holding the tiny passenger high while the red watermelon on the blanket stays in view below, the whole little sequence — circling the watermelon, slipping past his fingers, waiting on an open palm, and looping through the air — settling into a two-year-old's lasting memory.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3453,7 +3457,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fog",
     "letter": "F",
-    "meaning": null,
+    "meaning": "雾",
     "story": "本片台词表（原文 7 句） 节拍 | 时间 | 说话者 | 英文台词（Verbatim） L1 | 0–1s | Fog | Come find me in the fog — your garden is hiding! L2 | 1–2s | Boy | Where's my garden? It's all fog! L3 | 2–3s | Narrator | One small step — the fog lifts a little! L4 | 3–4s | Boy | A yellow flower! The fog let it peek! L5 | 4–6s | Narrator | He follows the whisper — one more step! L6 | 6–8s | Fog | Almost there — just a little more! L7 | 8–10s | Narrator | F for Fog!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3467,7 +3471,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "foil",
     "letter": "F",
-    "meaning": "佛油",
+    "meaning": "锡纸",
     "story": "a thin sheet of metal paper that wraps food and shines like a mirror. Morning sun falls into the kitchen and lands on the wooden table. On the table lies one sheet of foil, crumpled and dull, with no light in it at all, like a sleeping piece of paper. The small boy stands at the table and looks down at it. He does not walk away — he lifts it with both hands and holds it up to the sunlight by the window. The moment the foil touches the sun, it turns bright, bright as a mirror. The boy leans in, and in the mirror there is a face — his own face, in a blue shark cap, eyes wide open. The face winks at him. He laughs and lifts the foil high above his head, and the face in the mirror laughs too. A sheet that wraps food was hiding a mirror all along; and the mirror was hiding him.",
     "youtubeId": "vsef4C3N438",
     "youtubeUrl": "https://youtube.com/shorts/vsef4C3N438",
@@ -3495,7 +3499,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fork",
     "letter": "F",
-    "meaning": null,
+    "meaning": "叉子",
     "story": "Fork (fawrk — sounds like 'fork') — a tool with points that picks up food, a 叉子 (chāzi — sounds like 'chah-DZUH'). On the picnic table sits a white plate, and on the plate sit some little green peas. The peas are round, and round things roll. The boy wants one, but his fingers cannot hold it, and the pea rolls away. The fork reaches out its pointed teeth and catches one. The boy pops the pea into his mouth, chews, and smiles. A fork that reaches far enough can catch a pea.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3509,8 +3513,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fort",
     "letter": "F",
-    "meaning": "a fort, a little den made of pillows and blankets. On a rainy afternoon the boy runs to a pillow fort in the living room. Outside the window, rain taps gently on the glass. And then",
-    "story": "the blanket roof sags, and a pillow slips down. He does not run away. He does not cry. He reaches up with both hands, pulls the blanket tight, and tucks the pillow back. The rain stays out. The rain stays out. The fort holds. The fort holds. He sits inside the fort, hugging his knees, laughing. Inside it is warm and dry, like a little home of his own.",
+    "meaning": "堡垒",
+    "story": "Fort (fɔːrt) — a fort, a little den made of pillows and blankets. On a rainy afternoon the boy runs to a pillow fort in the living room. Outside the window, rain taps gently on the glass. And then — the blanket roof sags, and a pillow slips down. He does not run away. He does not cry. He reaches up with both hands, pulls the blanket tight, and tucks the pillow back. The rain stays out. The rain stays out. The fort holds. The fort holds. He sits inside the fort, hugging his knees, laughing. Inside it is warm and dry, like a little home of his own.",
     "youtubeId": "h_1zBW7Dvwk",
     "youtubeUrl": "https://youtube.com/shorts/h_1zBW7Dvwk",
     "instagramUrl": null,
@@ -3537,7 +3541,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "four",
     "letter": "F",
-    "meaning": null,
+    "meaning": "四",
     "story": "Four (US IPA: /fɔːr/, UK IPA: /fɔː/; ASCII pinyin: fo er; sounds exactly like for, or floor without the *l*) means the number four—and for sui, it is a solemn test of supreme two-year-old authority. Refusing a second trip, this tiny commander hugs two towering striped popcorn buckets, balances a third atop his blue shark cap, and clamps the fourth between his knees for one catastrophic leap into sunlit popcorn snow. After a deadpan hush and one ceremonial puff of air, the fourth bucket clacks upright on its own, restoring all four buckets in parade formation while sui straightens his shark cap and claims total victory: \"4 for Four!\"",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3551,7 +3555,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fox",
     "letter": "F",
-    "meaning": null,
+    "meaning": "狐狸",
     "story": "狐狸 (húlí — sounds like 'hoo-LEE') is the orange fox who hides in the red leaves and jumps out with a laugh. In a sunny autumn forest, red maple leaves cover the ground, and a little orange fox hides under them. The boy peeks from behind a tree trunk, hears the leaves rustle, closes his eyes and listens — then the fox pops out of the leaves with a \"Boo!\", and they both laugh. The fox wags its big bushy tail, and the boy sits on the hollow log with the fox beside him, its tail curled around a red maple leaf. A fox can hide and jump, with a big bushy tail and laughing eyes. That is Fox.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3565,7 +3569,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fudge",
     "letter": "F",
-    "meaning": null,
+    "meaning": "软糖",
     "story": "Fudge (fʌdʒ — sounds like 'fuj') — 软糖 (ruǎn táng — sounds like 'rwan tahng'), the little square of fudge that melts in the sun. Noon. The sun hangs high. The lawn is laid with gold. The little boy holds a square of fudge in his hand. Square. Sweet. The sun shines on it. The fudge softens. It softens and bends. A drop of sweetness slides down. Bright. The little boy puts out his tongue. One gentle lick. Sweet! He laughs. He laughs with his eyes curved like moons. The fudge has melted. But the sweetness stays. One square of fudge. One noon. Hands full of sweet.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3579,8 +3583,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fun",
     "letter": "F",
-    "meaning": "good fun, the joy of playing. In the garden there is a little wooden track, winding through the flower beds, over a small hill and back again. The little train is yellow, its chimney red. It waits at the start of the track like a small actor waiting for the stage. The boy crouches beside it and asks: fun today? The train says: toot, toot! It starts to roll. The boy runs beside it, cheering: fun, fun, go! The train climbs the little hill",
-    "story": "clickety-clack, clickety-clack. It climbs slowly, but it does not stop. Over the top it goes fast all at once, like the wind, racing home around the garden. The boy laughs, both hands up: ha! So fast! The little train is a toy, and it is also a real train. And fun is like that too: you think it is only playing, but it is the most serious thing there is.",
+    "meaning": "乐趣",
+    "story": "Fun (fʌn) — good fun, the joy of playing. In the garden there is a little wooden track, winding through the flower beds, over a small hill and back again. The little train is yellow, its chimney red. It waits at the start of the track like a small actor waiting for the stage. The boy crouches beside it and asks: fun today? The train says: toot, toot! It starts to roll. The boy runs beside it, cheering: fun, fun, go! The train climbs the little hill — clickety-clack, clickety-clack. It climbs slowly, but it does not stop. Over the top it goes fast all at once, like the wind, racing home around the garden. The boy laughs, both hands up: ha! So fast! The little train is a toy, and it is also a real train. And fun is like that too: you think it is only playing, but it is the most serious thing there is.",
     "youtubeId": "USnyHC5zNPE",
     "youtubeUrl": "https://youtube.com/shorts/USnyHC5zNPE",
     "instagramUrl": "https://www.instagram.com/p/DgeCfJVP2Zv/",
@@ -3607,7 +3611,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "fuzz",
     "letter": "F",
-    "meaning": null,
+    "meaning": "绒毛",
     "story": "Fuzz (fʌz — sounds like 'FUZ') — 绒毛 (róngmáo — sounds like 'rohng-mow'), the soft fur on a peach.\nThe sun is warm.\nThe garden is quiet.\nOn a flat stone.\nSits a peach.\nAll fuzzy.\nGolden, golden.\nLike a little sweater it wears.\nA little yellow chick walks over.\nIt pokes it once.\nIt pokes it again.\nThe peach wobbles.\nIt does not run.\nThe little boy walks over.\nHe does not grab.\nHe does not snatch.\nHe holds out one small finger.\nHe tickles it, gently.\nThe peach moves.\nIt moves by itself.\nIt wiggles once.\nLike it is laughing.\nIt rolls into the little boy's hands.\nThe little chick cheeps once.\nAgain.\nThe little boy holds the peach up high.\nThe fuzz shines in the sun.\nSoft things.\nSometimes they come to you on their own.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3649,8 +3653,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gap",
     "letter": "G",
-    "meaning": "a gap, an opening, a space between two things. In the morning the garden is still grey. A big soft cloud has covered the sun. The grass is green, the flowers are white",
-    "story": "but the light has not come down. A small boy stands on the grass and looks up, pointing at the place where the sun should be. He asks the cloud, softly: please, open a little gap. The cloud does not answer. But the wind hears him. The wind blows, gently, and a little round gap opens in the cloud. Light like gold pours down through the gap and falls onto the boy. He stands in the light, laughing, his arms up. The cloud is still in the sky. The light has come down. One small gap — and a whole morning of light.",
+    "meaning": "缺口",
+    "story": "Gap (ɡæp) — a gap, an opening, a space between two things. In the morning the garden is still grey. A big soft cloud has covered the sun. The grass is green, the flowers are white — but the light has not come down. A small boy stands on the grass and looks up, pointing at the place where the sun should be. He asks the cloud, softly: please, open a little gap. The cloud does not answer. But the wind hears him. The wind blows, gently, and a little round gap opens in the cloud. Light like gold pours down through the gap and falls onto the boy. He stands in the light, laughing, his arms up. The cloud is still in the sky. The light has come down. One small gap — and a whole morning of light.",
     "youtubeId": "G5OEP5EdgLk",
     "youtubeUrl": "https://www.youtube.com/shorts/G5OEP5EdgLk",
     "instagramUrl": "https://www.instagram.com/p/DgeQkExP0oH/",
@@ -3677,13 +3681,13 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gator",
     "letter": "G",
-    "meaning": null,
+    "meaning": "短吻鳄",
     "story": "Gator (GAY-ter — sounds like 'gator') — a little alligator, a 小鳄鱼 (xiǎo èyú — sounds like 'shyow uh-YOO'). The sun falls on the pond edge, and there are the reeds — tall, green, whispering. Behind them hides a little gator, only his snout showing. The little boy parts the reeds and peeks in. The gator giggles and pops up. The boy splashes forward into the shallow water, and the gator tickles his toes. The boy jumps, then giggles. They play peekaboo together, the reeds parting, both laughing. The boy stands proud beside his gator friend.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "CopNYGzeKhs",
+    "youtubeUrl": "https://youtube.com/shorts/CopNYGzeKhs",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/CopNYGzeKhs/hqdefault.jpg",
     "b2File": "videos/gator.mp4",
     "b2File720": "videos/gator.mp4",
     "b2Poster": "posters/gator.jpg"
@@ -3747,7 +3751,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gem",
     "letter": "G",
-    "meaning": null,
+    "meaning": "宝石",
     "story": "Gem means 宝石 (bǎoshí — sounds like 'bow-shur'). In a sunlit morning garden, a tiny sparkle winks from the bottom of a round stone birdbath. A two-year-old boy rises on tiptoe to peek over the rim beside a little red-breasted robin. When his hand breaks the clear water, spreading ripples scatter the glint and hide it beneath the surface. Resting his hands quietly at the stone rim, he waits as the rings slow and fade. The water clears, the gem winks back, and when he lifts it with both hands into the morning sun, rainbow light spills across the entire garden. What finds the shine is not a grabbing hand, but a still one — wait for the water to clear, and the light comes back on its own.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3775,7 +3779,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gift",
     "letter": "G",
-    "meaning": null,
+    "meaning": "礼物",
     "story": "G is for Gift. 礼物 (lǐwù — sounds like \"lee-woo\", gift) 丝带 (sīdài — sounds like \"sz-duh\", ribbon) 小火车 (xiǎohuǒchē — sounds like \"shyao-hwoh-chuh\", little train) 客厅 (kètīng — sounds like \"kuh-ting\", living room) 圆地毯 (yuán dìtǎn — sounds like \"ywan dee-tahn\", round rug) Morning light pours through a tall window onto a round rug in the middle of the living room, where a big red gift box waits with a wide golden ribbon tied in a fat bow, the sun lying warm across its lid like a blanket. He kneels beside the box and tugs the ribbon with both hands — once, and the lid does not move; twice, and the bow holds fast — until his small face scrunches up, his strength spent, the box still shut tight. Then he stops, softens his voice, and asks the box to please open — and the lid pops open all by itself, a tiny red train chugging out with a happy whistle and a puff of white cloud; he lifts it into his palm and hugs it to his chest, the box empty now, his arms full.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3831,7 +3835,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "glade",
     "letter": "G",
-    "meaning": null,
+    "meaning": "林间空地",
     "story": "Morning sunlight falls through the gaps in the leaves and spreads across the grass in bright patches, like someone lighting small lamps all through the forest. A two-year-old boy steps into the clearing and points at the dancing light spots, eyes wide. He runs after the brightest one, reaching out to catch it — but the light slips away; he reaches again, and it slips away again. When the leaves move, the light moves with them, and it cannot be caught. He stops and looks up. A single green leaf floats down through the sunbeam and lands in his open hand. He holds the leaf high toward the sun, and the whole glade lights up around him, the light spots dancing on his shirt and on his face, his other arm open wide, laughing out loud. The light was never something to catch — it was something to wait for, to fall into open hands. The clearing, 林间空地 (línjiān kòngdì — sounds like 'leen-JYEN kong-DEE'), is the place where the morning light comes down to play.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3845,7 +3849,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "globe",
     "letter": "G",
-    "meaning": "格罗布",
+    "meaning": "地球仪",
     "story": "a globe, a round model of the Earth that spins; here, a globe on a stand on a small table in a sunny room. The morning sun comes into the room, and a little table stands by the window, and on it a globe, round, blue oceans, green lands, a golden rim, bright as a small star just polished clean. The small boy stands at the table, reaches out one hand, and gives it a spin — whoosh! The globe turns, blue and green melting together into a flowing light. He puts out one finger to stop it, one light tap — it does not stop. The globe spins faster and faster, faster and faster, and the stand trembles on the table, the globe wobbling, as if it might fall off. The boy points at it, eyes wide, and then he laughs — he stops trying to stop it, he lifts the globe off its stand with both hands, holds it high toward the sun, and spins around once with it in the sun. The blue oceans still turn, the green lands still turn, the whole world turns in his hands. The world will not stop and wait for you — so spin with it.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3859,7 +3863,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "glue",
     "letter": "G",
-    "meaning": "咕噜",
+    "meaning": "胶水",
     "story": "sticky stuff that holds paper together. Morning sun falls across a wooden table by the kitchen window. Paper pieces and crayons lie scattered, a small glue bottle stands by, and the boy holds the paper sun he drew and cut out — but it has torn in two, and the two halves keep slipping apart. The boy does not throw the sun away. He picks up the glue bottle himself and squeezes glue along the tear, then presses the two halves together with his small hands. The glue holds. And the thin line of glue along the seam catches the morning sun and glows gold, brighter than the rest of the paper. The boy holds the mended sun up to the window, and it shines like a real little sun. The place where it broke is now the brightest place. Remember it: a torn paper sun is not a ruined sun — glue it, and the seam shines gold. Glue sounds like \"blue\".",
     "youtubeId": "3skE5COr9nY",
     "youtubeUrl": "https://youtube.com/shorts/3skE5COr9nY",
@@ -3873,7 +3877,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gnat",
     "letter": "G",
-    "meaning": null,
+    "meaning": "蚊蚋",
     "story": "Gnat (næt — sounds like 'NAT', the G is silent) — 小蚊蚋 (xiǎo wén ruì — sounds like 'shyao when ray'), a tiny flying insect that buzzes.\nThe sun is warm in the garden.\nThe flowers open, one by one.\nA tiny gnat flies in.\nIt is very small.\nIts voice is very loud.\nBzz, bzz, bzz.\nIt zips past the little boy's nose.\nThe boy wants to catch it.\nIt is too fast.\nHe reaches, it flies away.\nHe reaches again, it flies away again.\nHe stops chasing.\nHe stands still.\nThe gnat grows tired of buzzing.\nIt lands on a big flower.\nIts wings fold.\nQuiet.\nThe boy leans close.\nHe hears the quiet.\nThe smallest thing can make the loudest sound.\nAnd the loudest sound can rest.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3915,7 +3919,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "goat",
     "letter": "G",
-    "meaning": null,
+    "meaning": "山羊",
     "story": "山羊 (shānyáng — sounds like 'shahn-YAHNG') is the little white goat who climbs the sunny hill and finds the zigzag way up. On a green hillside in the morning, a little white goat with tiny horns stands halfway up, and a boy looks up from the bottom of the hill. \"Maa!\" bleats the goat, hopping down to invite him to climb. Step by step they climb the rocky path — then the goat's hoof slips on a loose stone, and down they slide! The goat thinks, then leads the boy along the zigzag trail, left step, right step, all the way to the top. On the hilltop the grass is sweetest: the goat munches the green grass while the boy opens his arms to the valley. A goat can climb, slip down, and find another way up, stepping side to side on a zigzag path to the sweetest grass on top. That is Goat.",
     "youtubeId": "lK41RzvabfQ",
     "youtubeUrl": "https://youtube.com/shorts/lK41RzvabfQ",
@@ -3971,7 +3975,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gong",
     "letter": "G",
-    "meaning": "宫",
+    "meaning": "锣",
     "story": "a big round brass disc that rings deep when struck; here, a little brass gong hanging in a sunny garden that answers louder than expected. The garden is very quiet. A big brass gong hangs on a wooden frame, not moving at all. The small boy stands before it, looking up. He is a little afraid. The gong is so big — its sound must be big too. Still, he picks up the mallet. Two hands, together. He strikes — BONG! The sound is much louder than he thought. He jumps back a step, startled. But the sound does not chase him. It only rolls out across the garden, soft and far. The little birds on the branch all flutter away. He laughs. A big sound is not so frightening after all. He strikes once more. This time, he does not step back. He stands there, arms open, listening to the ring walk slowly away. A quiet thing can make a very big sound. And being afraid does not mean running away.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -3999,7 +4003,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "goose",
     "letter": "G",
-    "meaning": null,
+    "meaning": "鹅",
     "story": "Goose (ɡuːs — sounds like 'goose') — a big white bird with a long neck, a 鹅 (é — sounds like 'uh'). At the edge of the pond, on the grass, a big white goose is asleep. White. Quiet. The boy kneels down and asks, very softly. The goose lifts its head. The goose opens its beak. Honk! Such a big sound. The boy jumps back, surprised. The goose honks again. The boy laughs. The birds fly up. The flowers open. The sun comes out. The boy stands up and waves. The goose stands beside him. Now the morning is awake.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4013,7 +4017,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gorge",
     "letter": "G",
-    "meaning": "高志",
+    "meaning": "峡谷",
     "story": "gorge, a deep narrow valley between cliffs; here, a deep gorge below a sunny cliff edge. On the cliff edge, the sun warms the grass till it smells like summer. A deep gorge lies below, dark and quiet, like a big voice not yet awake. The boy stands at the edge, both hands cupped around his mouth — he wants to know, if he drops his voice down there, will it come back? He shouts once. The gorge says nothing. So quiet the wind stops to listen. He does not walk away, and he does not give up. He leans forward a little and shouts again, louder, straight down into the deep. And then — his voice comes back, rolling up out of the dark in rings, louder than it went down, like another little boy down there shouting back at him. The boy laughs, shouts again, and the gorge answers again. He throws both arms wide, standing at the edge, laughing so hard he can hardly stop. It turns out the deepest places are listening too — you shout once, and they shout back, even louder.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4027,7 +4031,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gourd",
     "letter": "G",
-    "meaning": null,
+    "meaning": "葫芦",
     "story": "Gourd (gord — sounds like 'cord') — a long green fruit that grows on a vine, a 葫芦 (húlu — sounds like 'hoo-LOO'). The sun shines on the vegetable garden, on the wooden trellis, on one long green gourd hanging high from the vine. The little boy stands below the trellis and looks up at the gourd. He reaches up with both hands and tugs the vine gently. The gourd sways but does not come down. He tugs again; the vine sways, and still the gourd stays. Then the vine lets go — the gourd swings loose, down into the boy's waiting hands. He catches it, laughs, and holds it up high like a green crescent moon. The gourd came down from the vine, and the little boy holds it up to the sky.",
     "youtubeId": "pKNzBE2iMmk",
     "youtubeUrl": "https://youtube.com/shorts/pKNzBE2iMmk",
@@ -4041,7 +4045,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gown",
     "letter": "G",
-    "meaning": "高恩",
+    "meaning": "长裙",
     "story": "a long formal dress; here, the golden gown on the dress form in the garden. The morning sun is warm, and a long golden gown stands on a wooden dress form, its skirt lifted by the wind, a golden ribbon fluttering beside it. The small boy stands by the form, looking up, on tiptoe, reaching for the gown. But the wind twirls the gown away — he reaches, and it spins to the other side; he reaches again, and it spins away once more. So the boy stops chasing. He stands still and opens his arms wide, and waits. The wind lifts the gown off the form and floats it gently, gently down into his open arms. The boy holds the golden gown and twirls with it in the sun — the gown has finally found someone who will dance with it.",
     "youtubeId": "ytirgn_CCos",
     "youtubeUrl": "https://www.youtube.com/shorts/ytirgn_CCos",
@@ -4097,7 +4101,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gravy",
     "letter": "G",
-    "meaning": null,
+    "meaning": "肉汁",
     "story": "Gravy (ˈɡreɪvi — sounds like 'GRAY-vee') — 肉汁 (ròuzhī — sounds like 'roh-jer'), the golden juice that comes with a roast. In the morning, the sun comes into the kitchen. On the table sits a little white boat. It is not a real boat. It is a pitcher for gravy. Inside it, the gravy is golden. It rocks, gently, in the pitcher. Like a little boat on the water. The little boy walks over. He asks it, softly: shall we sail? He holds it with both hands. He tips it, just a little. The pitcher rocks. The gravy turns in a circle. He tips it once more. It tips too far! The gravy rushes to the rim. He catches it with both hands. Slowly, slowly. He pours. The golden gravy flows out. Like a little golden river. Onto the plate. Shining. The little boy holds the little white boat up high. The gravy shines in the sun. A pitcher for gravy. Can also be a little boat.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4111,7 +4115,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "gray",
     "letter": "G",
-    "meaning": null,
+    "meaning": "灰色",
     "story": "Meet Gray (/ɡreɪ/, Mandarin pinyin sound-alike: *ge lei*, English sound-alike: rhymes with *day*, *play*, and *tray*—blend \"guh-RAY\" fast into one crisp beat). With the solemn gravity of a chief weather architect, two-year-old sui pumps a chubby slate-gray accordion elephant three escalating times until an impossible-physics tidal wave of silver-gray storm clouds and velvety dove-gray chalk crashes directly over his own denim overalls. After one deadpan second of hiding behind his own gray-dusted hands—convinced nobody can see him—sui pops out beaming beneath a towering fluffy gray cloud halo and declares absolute victory: *\"G for Gray!\"*",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4125,7 +4129,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "green",
     "letter": "G",
-    "meaning": null,
+    "meaning": "绿色",
     "story": "Green (/ɡriːn/, pure ASCII pinyin: ge rui en, sound-alike: \"g-reen\", rhyming with \"bean\" and \"clean\") is the color of hedges, frogs, and sui's deadpan master plan for total invisibility. Convinced that slapping emerald paint onto his overalls and shark cap will make him vanish beside the garden hedge, the 2-year-old winds up a giant soaked leaf sponge for a third mega-stroke—only for the bouncy lime-green inflatable frog to trampoline the whole glittering green wave straight back over his head. After one frozen blink and a solemn hands-over-eyes disappearing act, sui pops out, crowns the frog with the sponge, straightens his shark cap brim-forward, and raises one victorious fist beneath a dripping emerald brim.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4251,7 +4255,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "harp",
     "letter": "H",
-    "meaning": "哈普",
+    "meaning": "竖琴",
     "story": "a stringed musical instrument played by plucking. Sunlight falls on the grass, on the dandelion fluff, on one small golden harp standing in the grass. Its strings are still, and no hands touch them. The small boy crouches beside it and reaches out to pluck — then stops. He cannot reach all the strings, and he does not want to grab it. He only calls it, softly: Harp, harp, play! Play, harp! And the strings move, plucking themselves. The wind comes, and the harp lifts gently off the grass, floating higher and higher, its music growing brighter. The boy stands on the grass, his head tilted up, his arms held high, listening. The harp has no hands, yet it plays; the wind cannot be seen, yet it sings. In the sunlight the harp floats in the blue sky, the boy stands on the grass, and the music hangs between them like a golden thread. Remember it: the wind plays the harp — no hands needed. Harp sounds like \"carp\".",
     "youtubeId": "8_o1GzCrjIg",
     "youtubeUrl": "https://youtube.com/shorts/8_o1GzCrjIg",
@@ -4279,7 +4283,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hawk",
     "letter": "H",
-    "meaning": "霍克",
+    "meaning": "鹰",
     "story": "a bird of prey that flies high and fast, its wings wider than the sky when it spreads them. One sunny morning, the small boy stands on a green hill, looking up, squinting into the blue. The sky is so blue, so big, and one little hawk hangs high up there, only a speck, like a moving star. He does not walk away — he lifts both hands and calls it down: hawk, hawk, down! The hawk hears him. It spreads its wings, draws one great circle in the sky, and then dives — swoosh — right over his head, its shadow brushing the grass like a big leaf. The boy laughs, spinning, arms open — and the hawk circles around him, round and round, closer and closer. At last the boy stands on the hilltop, arms open like wings, and the hawk soars high above him, wings spread wide. There are two pairs of wings in the sky — one belongs to the hawk, and one belongs to him.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4307,7 +4311,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hazel",
     "letter": "H",
-    "meaning": null,
+    "meaning": "榛子",
     "story": "One little hazel nut. A tiny rattle. A soft tap—and a pale kernel appears. Follow sui into the sunshine and find a little rainbow.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4321,7 +4325,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "heap",
     "letter": "H",
-    "meaning": null,
+    "meaning": "一堆",
     "story": "Heap (hiːp — sounds like 'HEEP') — 一堆 (yī duī — sounds like 'ee-DWAY'), a big pile of golden leaves. In the garden stands a little mountain. Golden. Made of leaves. A little mountain of leaves. Something hides inside it. Red. Round. The little boy stands before the mountain. He looks. He points at the mountain and asks. Where is the ball? The mountain says nothing. A leaf stirs. The ball peeks out. Then ducks back in. Like it is playing hide-and-seek. The little boy does not leave. He digs with both hands. He digs deep. The leaves fly up. The ball pops out. All by itself. The little boy chases it. He catches it. He holds it up high. Leaves fall on his shoulders. Like golden rain. A hidden thing. Chase it a little. And it is found.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4335,7 +4339,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "heel",
     "letter": "H",
-    "meaning": "黑尔",
+    "meaning": "脚后跟",
     "story": "the back part of the foot, the heel. In a sunny attic, the floorboards are warm, and a little boy stands by the stair door and hears a soft knock: tap, tap. Who is tapping? He lifts his foot and taps back with his own heel: tap, tap. The floorboards give the sound back to him — his heel has tapped a little tune. Under the lid of the toy chest, a tiny grey mouse peeks out and sings the tune back. The boy laughs and starts to dance, the mouse sings on the chest, and the whole attic sways along with the little tune. To remember Heel, lift your heel and tap the floor twice, tap, tap — what your heel taps out is Heel.",
     "youtubeId": "B26aS5jUD20",
     "youtubeUrl": "https://www.youtube.com/shorts/B26aS5jUD20",
@@ -4349,7 +4353,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "helm",
     "letter": "H",
-    "meaning": null,
+    "meaning": "舵",
     "story": "Helm (hɛlm — sounds like 'HELM') — 舵轮 (duò lún — sounds like 'dwoh LWUN'), the wheel that steers the ship.\nThe sun shines on the small pier.\nA little wooden boat waits at the pier.\nOn the deck stands a big wooden helm.\nThe little boy climbs aboard.\nHe reaches out with both hands.\nHe holds the helm.\nPush.\nThe helm does not move.\nPush again.\nHis feet stomp on the deck.\nThe old boat sways.\nThe helm still does not move.\nHe plants his feet.\nHe takes a big breath.\nHe spins it with all his might.\nThe helm turns.\nThe bow swings round.\nThe whole boat answers him.\nWater splashes at the bow.\nHe stands tall at the helm.\nBoth little hands reach high.\nOne choice.\nOne direction.\nIn his small hands rests the whole course of the ship.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4363,7 +4367,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hen",
     "letter": "H",
-    "meaning": null,
+    "meaning": "母鸡",
     "story": "母鸡 (mǔjī — sounds like 'moo-JEE') is the little brown hen who hides in the red henhouse and sings when the sun comes up. Early in the morning, the sun peeks over the fence and the farmyard is quiet — the little brown hen is hiding inside her red henhouse. The boy tiptoes closer and whispers: shh! A hen is hiding! The hen peeks out of the doorway and clucks. \"Come out, hen! The sun is up!\" calls the boy. The hen hops out, flaps her wings, and sings from the top of the golden hay bale — cluck, cluck! And then, in the hay, a warm brown egg! A hen can hide, peek out, sing her morning song, and leave a warm brown egg in the hay. That is Hen.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4377,7 +4381,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "herd",
     "letter": "H",
-    "meaning": null,
+    "meaning": "兽群",
     "story": "Herd (hurd — sounds exactly like 'heard') — a group of animals that walk together, a 畜群 (xùqún — sounds like 'shoo-chwin'). The sheep walk in a line, one after another, slow and steady, along the wooden fence. The little boy stands at the back of the line and watches them walk away. He calls out. The last sheep stops and turns its head. There is room. He steps in and walks with them. Now he is one of the herd. The sheep walk slowly. He walks slowly too. The sheep did not run away. They waited. That is how a herd works.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4391,7 +4395,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "heron",
     "letter": "H",
-    "meaning": null,
+    "meaning": "苍鹭",
     "story": "Heron (HAIR-un — sounds like 'hair' + 'un') — a tall grey bird that fishes in the pond, a 苍鹭 (cānglù — sounds like 'tsahng-LOO'). A tall grey heron stands at the edge of the pond, so still that the fish forget it is there. The boy crouches down too — still, quiet, waiting. A little silver fish swims close. Snip! The heron catches it in its beak! The boy laughs: wait a little, and the fish comes. The heron stands in the water, the boy stands at the pond's edge, and the fish shines in the heron's beak. Wait a little, and good things come.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4419,7 +4423,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hike",
     "letter": "H",
-    "meaning": null,
+    "meaning": "远足",
     "story": "Hike (hike — sounds like 'bike') — a long walk in nature, usually up a hill, a 徒步 (túbù — sounds like 'too-BOO'). The sun warms the forest trail. A little boy stands at the bottom of the trail, looking up at a big hill, and at the top of the hill, a view is waiting for him. Beside the trail stands a wooden sign, its arrow pointing up, as if it knows the way. The boy takes his first step and walks up, one little step at a time. Halfway up he gets tired and sits on a rock — the sign seems to say, rest here. But the boy laughs, stands up, and climbs on. At the top, the view opens all at once — the valley, the trees, the sun, all in front of him. The trail brought him up, and the view was waiting all along.",
     "youtubeId": "G4f_N34Cv4k",
     "youtubeUrl": "https://youtube.com/shorts/G4f_N34Cv4k",
@@ -4475,7 +4479,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hoof",
     "letter": "H",
-    "meaning": "胡夫",
+    "meaning": "蹄子",
     "story": "hoof, a horse's foot; here, a brown horse hoof clopping across a little wooden bridge in a sunny farmyard. Good morning, farmyard. The little wooden bridge lies quiet over the stream, the sun on its planks, no sound at all. A brown horse hoof steps onto the first plank — clop. The boy stands at this end of the bridge, listening hard. He does not run across, and he does not shout. He simply lifts one foot and gives a little stomp — stomp. The hoof stops, then answers with a soft clop. The bridge sways a little, and the boy throws his arms wide and laughs. Hoof, stomp, hoof, stomp — keeping the beat, they cross the little bridge together. It turns out the smallest foot can answer the biggest hoof — you only have to stomp once, and it will walk across with you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4489,7 +4493,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hop",
     "letter": "H",
-    "meaning": null,
+    "meaning": "跳",
     "story": "Down a pale stone garden path marked with five bright chalk squares, a little grey rabbit waits by the final square. It crouches low and springs up in one neat hop; the two-year-old boy copies the move with such enthusiasm that he sails clean past the last square and lands right in the green grass beyond.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4508,7 +4512,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
-    "tiktokUrl": null,
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7719983876969467156",
     "thumbnailUrl": null,
     "b2File": "videos/hub.mp4",
     "b2File720": "videos/hub.mp4",
@@ -4545,7 +4549,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hug",
     "letter": "H",
-    "meaning": null,
+    "meaning": "拥抱",
     "story": "H is for Hug. 拥抱 (yōngbào — sounds like \"yong-bao\", hug) 熊猫 (xióngmāo — sounds like \"shong-mao\", panda) 木椅 (mùyǐ — sounds like \"moo-yee\", wooden chair) 地毯 (dìtǎn — sounds like \"dee-tahn\", rug) 阳光 (yángguāng — sounds like \"yahng-gwahng\", sunlight) In a bright sunlit living room corner, warm afternoon light pours through a large window across a soft cream rug, where a big, soft, round black-and-white panda sits high on a low wooden chair with its arms open wide. Standing on the rug below is a two-year-old boy wearing a forward-facing blue shark-mouth cap, a colorful patterned shirt, knee-length blue denim overalls, and plain white sneakers. He stretches his short little arms upward toward the panda, but his fingertips still stop well short of it. Then he pauses, steadies himself, lifts his face, and opens both arms wide, gently inviting the big panda to come down to him. Answering his open arms, the giant panda leans forward, wobbles gently at the edge of the wooden chair, and then tumbles softly down from the chair, landing right in the boy's open arms. The boy hugs the giant panda tightly, and the panda's soft arms wrap naturally around him as the two of them sway gently together in the warm light, both beaming; opening and closing, the distance between them melts away, and the warmth of this hug settles quietly into a two-year-old's lasting memory.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4587,7 +4591,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hump",
     "letter": "H",
-    "meaning": null,
+    "meaning": "驼峰",
     "story": "Hump (HUMP — rhymes with 'bump') — a hump is 驼峰 (tuófēng — sounds like 'twa-fung'). In a sunny desert oasis there is a palm tree, a little puddle, and a camel. The camel has a big hump on its back. The boy stands beside the puddle. He is thirsty. He wants a drink, but the puddle is almost dry — just a thin shine of water left at the bottom. The boy looks up at the camel. Where is the water? The camel leans over and tips its hump — splash! Clear water bursts out of the hump! So much water! The boy laughs. Tip more, tip more! The camel tips again — splash, down, down! The water pours into the puddle, and the little puddle fills up, sparkling. The boy kneels down, cups the cool water in both hands, and drinks and drinks. He laughs, he throws both hands up, and he cheers: H for Hump!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4601,7 +4605,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "hut",
     "letter": "H",
-    "meaning": null,
+    "meaning": "小屋",
     "story": "Hut (hʌt) — a small hut, a little wooden house in the garden. In the morning garden the light is still soft. A little wooden hut stands among the flowers, its door shut tight. The small boy walks up and knocks, gently, on the wood. From inside comes a very quiet voice: knock, knock. The boy says: hut, hut, open up! He pushes with both his small hands. The door does not move. But even as he pushes, the door opens by itself. Warm light flows out of the doorway and falls across the little path. The boy laughs. He sits in the doorway, waving one hand. The door was never locked at all. It was only waiting for someone to give it a push.",
     "youtubeId": "z8PLLRwLZdo",
     "youtubeUrl": "https://youtube.com/shorts/z8PLLRwLZdo",
@@ -4629,7 +4633,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "iceberg",
     "letter": "I",
-    "meaning": null,
+    "meaning": "冰山",
     "story": "Iceberg (ˈaɪsbɜːrɡ — sounds like 'ICE-burg') — 冰山 (bīngshān — sounds like 'bing-shahn'), a mountain of ice floating in the sea.\nAbove the water, only a small white tip.\nBelow the water, a whole mountain hides.\nThe little boy sits in his flat ice floe.\nHe shivers with cold.\nHe points at the water and asks.\nThe iceberg answers from below.\nLook below.\nHe leans over the edge.\nHe looks down.\nA base as big as a mountain.\nHiding in the blue water.\nSuddenly, the water bursts up.\nThe base rises.\nThe small tip was a mountain all along.\nThat is how fate works.\nYou think you have seen it all.\nYou have seen only a tenth.\nThe truly big things.\nHide below the surface.\nWaiting for you to look down.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4657,7 +4661,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "icing",
     "letter": "I",
-    "meaning": null,
+    "meaning": "糖霜",
     "story": "Morning sunlight falls into the kitchen, onto the wooden table, onto the small cake on its white plate. The cake is plain, round, bare — like a blank page, like a field before the first snow. A two-year-old boy stands at the table, both small hands wrapped around a white piping bag, and squeezes — squeeze, squeeze — and look, a ribbon of white icing climbs out of the bag and curls into a small ring on top of the cake, then another ring, like a little white snake dancing, like a small white tower growing taller. The icing curls higher and higher, higher than the cake itself, standing in the sunlight, soft and white, like a corner of a cloud come down to rest. The boy laughs and reaches out one finger to touch the very tip of the tower — so soft, so sweet. Then he slides both hands under the plate and lifts the cake high above his head, laughing with his eyes squeezed shut. The most ordinary thing, once you have put your own hand to it, becomes your own small miracle. To say \"Icing\" (糖霜, tángshuāng — sounds like 'tahng-shwahng') is to raise a small white tower on top of your cake.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4671,7 +4675,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "igloo",
     "letter": "I",
-    "meaning": null,
+    "meaning": "冰屋",
     "story": "In Chinese, an igloo is 冰屋 (bīngwū)—say it like 'bing-WOO'! \"Bīng\" means ice, and \"wū\" means little house. Under a deep blue twilight sky, soft snowflakes drift over a wide stretch of cold snow as a little boy walks all alone toward one tiny speck of orange light. Up close, it is a round snow igloo—it looks so icy and white! Then a cheerful little penguin, a creature of the cold itself, peeks out of the glowing arched doorway and invites him in. The moment he steps across the threshold, chilly blue turns into cozy golden orange: a steaming mug of hot cocoa warming his little hands, a softly glowing lamp, and a smiling new friend right beside him. A house built out of winter that keeps winter outside—I for Igloo!",
     "youtubeId": "XNE5agkNfvM",
     "youtubeUrl": "https://youtube.com/shorts/XNE5agkNfvM",
@@ -4685,7 +4689,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "iguana",
     "letter": "I",
-    "meaning": null,
+    "meaning": "鬣蜥",
     "story": "Iguana (ee-GWAH-nah — sounds like 'ee-gwah-NAH') — a big lizard that changes color in the sun, a 鬣蜥 (lièxī — sounds like 'lee-eh-SHEE'). In the sunny garden there is a low branch, and the branch is full of green leaves, big and green. Hidden in the green leaves sits a green iguana — so green you cannot find it at all, green tail, green back, all green! The little boy stands on tiptoe and calls to the branch, soft and low: come out! The sun comes over the branch, and the iguana changes — it turns bright orange! The leaves stay green, and there sits the orange iguana on the branch, like a little sun, bright as can be. The boy claps his hands and laughs: found you! You are my orange friend!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4699,7 +4703,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ilex",
     "letter": "I",
-    "meaning": null,
+    "meaning": "冬青",
     "story": "Ilex (EYE-leks — sounds like \"eye\" + \"lex\") — a holly bush with shiny green leaves and bright red berries, a 冬青 (dōngqīng — sounds like \"dong-cheeng\"). In a sunny winter garden, a green holly bush wears its red berries like little lanterns. A little boy stands on tiptoe and reaches out one finger — gently, gently — to touch the reddest berry. The leaves are prickly, so he pulls his finger back a little, then reaches again, even more gently. The berry wobbles, wobbles, and — pop! — it falls. The boy opens his hand, and the berry drops right into his palm, red and round and cool from the winter air. He holds it up to the sun and smiles. The holly bush stands there still, green and red, as if nothing happened, and as if everything happened.",
     "youtubeId": "3lqR_VGcbLc",
     "youtubeUrl": "https://youtube.com/shorts/3lqR_VGcbLc",
@@ -4727,7 +4731,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "imago",
     "letter": "I",
-    "meaning": null,
+    "meaning": "成虫",
     "story": "Imago (ɪˈmɑːɡoʊ — sounds like 'ih-MAH-goh') — 成虫 (chéngchóng — sounds like 'chung-chohng'), the grown-up insect, fresh from its little green case, with new wings. The sun is warm. The garden is quiet. On a big green leaf. Sits a little green case. The case moves. It moves by itself. The little boy walks over. He does not pull. He does not tear. He holds out one small finger. He touches the leaf, gently. The case cracks open. A flash of gold. Two big wings. Bigger than the case. Golden, golden. Shining in the sun. The little insect flies up. Up into a sunbeam. The little boy waves his hand. Goodbye. Inside a little case. There were big wings waiting.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4755,7 +4759,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "indri",
     "letter": "I",
-    "meaning": null,
+    "meaning": "大狐猴",
     "story": "Indri is a large lemur from Madagascar. It sings high in a tall tree. sui listens, tries a high note, and dances below.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4797,8 +4801,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "inn",
     "letter": "I",
-    "meaning": "a small inn, a little house where a tired traveler can rest. On a sunny afternoon a garden path winds to a little wooden inn at its end. A small boy walks down the path, his steps heavy, his eyes almost closed. On the sunny porch stands a low wooden bed",
-    "story": "and on the bed, a flat white pillow. A flat pillow is no rest at all. The boy steps up onto the porch and asks the pillow, please, to be soft for him. The pillow hears him. It takes a soft breath, and slowly, slowly, it puffs up — round and soft and plump. The boy lies down, smiling, waving one hand. The road goes on a long way yet — but first, a soft place to rest a while.",
+    "meaning": "小旅馆",
+    "story": "Inn (ɪn) — a small inn, a little house where a tired traveler can rest. On a sunny afternoon a garden path winds to a little wooden inn at its end. A small boy walks down the path, his steps heavy, his eyes almost closed. On the sunny porch stands a low wooden bed — and on the bed, a flat white pillow. A flat pillow is no rest at all. The boy steps up onto the porch and asks the pillow, please, to be soft for him. The pillow hears him. It takes a soft breath, and slowly, slowly, it puffs up — round and soft and plump. The boy lies down, smiling, waving one hand. The road goes on a long way yet — but first, a soft place to rest a while.",
     "youtubeId": "NTCs0kuSMiM",
     "youtubeUrl": "https://youtube.com/shorts/NTCs0kuSMiM",
     "instagramUrl": "https://www.instagram.com/p/DgfbDeMvNlZ/",
@@ -4825,8 +4829,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "iota",
     "letter": "I",
-    "meaning": "艾欧塔, a tiny bit, the smallest speck you can see. On a big green leaf hides an iota",
-    "story": "so small that one blink and it is gone. The boy crouches down and leans in close — the leaf is still there, the iota is not. He does not walk away, and he does not shout. He only calls, softly: come back. The leaf stirs, and a little gold light shines out. It turns out the iota never left; it only came back in a different shape — from a speck hiding on a leaf to a light floating above it. The smaller a thing is, the harder it is to find; the harder it is to find, the more it is worth finding. The finder must have patience, and the hider must keep its word — it said it would come back, and it did, bringing a whole body of light with it. An iota is an iota not because it is small, but because it is just enough for one person to look for, and just enough for one heart to wait for.",
+    "meaning": "一点点",
+    "story": "Iota (aɪˈoʊtə) — 艾欧塔 (ài ōu tǎ — sounds like 'eye-OH-tah'), a tiny bit, the smallest speck you can see. On a big green leaf hides an iota — so small that one blink and it is gone. The boy crouches down and leans in close — the leaf is still there, the iota is not. He does not walk away, and he does not shout. He only calls, softly: come back. The leaf stirs, and a little gold light shines out. It turns out the iota never left; it only came back in a different shape — from a speck hiding on a leaf to a light floating above it. The smaller a thing is, the harder it is to find; the harder it is to find, the more it is worth finding. The finder must have patience, and the hider must keep its word — it said it would come back, and it did, bringing a whole body of light with it. An iota is an iota not because it is small, but because it is just enough for one person to look for, and just enough for one heart to wait for.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -4839,7 +4843,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "iris",
     "letter": "I",
-    "meaning": null,
+    "meaning": "鸢尾花",
     "story": "I is for Iris. 鸢尾花 (yuānwěihuā — sounds like \"yoo-ahn way hwah\", iris) 微风 (wēifēng — sounds like \"way-fung\", soft breeze) 鞠躬 (jūgōng — sounds like \"joo-gung\", bow) 花园 (huāyuán — sounds like \"hwah-yoo-ahn\", garden) 晨光 (chénguāng — sounds like \"chun-gwahng\", morning light) Morning light spills across a sunny garden bed bordered by a low stone edge, where one tall purple iris stands alone in the soft green grass beneath a clear blue sky, its petals catching the warm light as it sways gently from side to side; standing small beside the bed, the two-year-old boy looks up at the tall bloom, eager to dance with it. He reaches out one small hand in invitation, yet the iris is rooted in the soil and can only sway a little on its tall stem, far too gently for a dance; instead of pulling the stem down, he stops reaching, spreads his arms out like petals, and sways softly along with it, and in that quiet moment a soft breeze drifts through the garden and lifts the purple iris into a big, wide sway, its petals fluttering open until the little sway grows into a real dance. Giggling in the sunlit air, the boy sways and dances side to side with the tall purple iris as one; as the dance settles, the tall bloom bows low toward him and the boy bows warmly back, turning the solitary sway of the opening garden into a shared bow held in the bright morning breeze.",
     "youtubeId": "1ucKGlojvxs",
     "youtubeUrl": "https://youtube.com/shorts/1ucKGlojvxs",
@@ -4881,7 +4885,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "itch",
     "letter": "I",
-    "meaning": "一吃",
+    "meaning": "发痒",
     "story": "to feel a tickling irritation on the skin. On a sunny afternoon, warm light falls on the meadow, and one big tree stands at the edge of the grass, its shadow swaying gently. A small white feather drifts down from the sky and lands on the small boy's back, tickling him softly. The boy twists around and reaches — but the itch sits right in the middle of his back, where his little hands cannot reach. He backs up to the big tree and rubs his back against the bark, but the feather clings to his floral shirt and tickles on. Then the feather lifts off by itself and floats in front of his face. The boy cups both hands together, catches it — and blows it off his palm into the golden sky. He throws his arms wide and laughs. The smallest tickle tickled the whole day. Remember it: an itch you cannot reach is no match for a tree and a laugh. Itch sounds like \"each\" with a short, quick i.",
     "youtubeId": "dBgYYXX3eLM",
     "youtubeUrl": "https://youtube.com/shorts/dBgYYXX3eLM",
@@ -4895,7 +4899,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ivory",
     "letter": "I",
-    "meaning": "爱沃瑞",
+    "meaning": "象牙",
     "story": "ivory; here, a little ivory-white toy trumpet in a sunny garden. The garden is quiet, the sun just up, the grass still a little damp. The small boy holds a little trumpet in his hands, white as a piece of ivory left in the sun. He puts it to his lips, puffs his cheeks, and blows hard — ta-da! The trumpet sings. But as it sings, a string of bubbles floats out of its bell, one after another, round and bright, drifting slowly up into the sky. The boy reaches up, and a bubble pops softly on his fingertip. He laughs, and lifts the trumpet high, and plays one high note. The bubbles keep drifting up, the sun shining through them like tiny glass beads learning to fly. One morning, one trumpet, one string of bubbles — and when the boy lifts the trumpet, it is as if he is lifting something he has only just learned.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4909,7 +4913,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ivy",
     "letter": "I",
-    "meaning": null,
+    "meaning": "常春藤",
     "story": "Ivy means 常春藤 (chángchūnténg, pronounced chahng-choon-tuhng). In the quiet morning light beside a warm red-brick garden wall, a two-year-old boy kneels on the grass holding a small, floppy green ivy vine that keeps slipping down the bricks. Instead of rushing it, he gives it a wooden trellis — a green ladder — and ties one soft pink ribbon around its first tendril. Rung by rung, the vine curls tight and climbs past his head. When a sudden breeze shakes the trellis, the boy holds his breath and reaches out a gentle hand — and the little vine holds on. By the time one bright new leaf opens at the top of the sunlit red-brick wall, the whole garden glows gold. Slow and steady outlasts hurried and grabby: patience is how small things reach the top.",
     "youtubeId": "Pg4R3yQAGoc",
     "youtubeUrl": "https://youtube.com/shorts/Pg4R3yQAGoc",
@@ -4923,7 +4927,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jab",
     "letter": "J",
-    "meaning": "扎布",
+    "meaning": "戳",
     "story": "a quick light poke, rhyming with 'grab'. In the quiet afternoon garden, a little turtle naps on a big green leaf, the sun warming the leaf, the wind in no hurry. The small boy crouches down, holds out one little finger, and gives it one soft poke — jab! The turtle opens one sleepy eye, like a little old man woken before he is ready. Then it giggles — one tiny giggle — and ducks back into its shell, shy as a child who laughed out loud in church. The boy taps the shell: again! The turtle pops out, giggling, and the whole garden giggles with them. The smallest poke in the world woke the biggest giggle in the garden.",
     "youtubeId": "7IT5piy_G1M",
     "youtubeUrl": "https://youtube.com/shorts/7IT5piy_G1M",
@@ -4937,7 +4941,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jade",
     "letter": "J",
-    "meaning": null,
+    "meaning": "玉",
     "story": "A little wooden box holds a glowing green jade stone.\n\nWatch sui discover it, steady its tiny wobble, and lift it high into the sunlight.\n\nLearn the word Jade!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4951,7 +4955,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jaguar",
     "letter": "J",
-    "meaning": "杰瓜",
+    "meaning": "美洲豹",
     "story": "a big spotted cat of the rainforest, its coat marked with rosettes like dark roses; here, one jaguar prowls in the green shade at the forest's edge. At the edge of the rainforest, the green shade is deep. Sunlight falls through the gaps in the leaves, shaft by shaft, like golden ropes. Inside the green shade hides a jaguar. You cannot see its body, only two bright eyes. The small boy stands at the forest's edge, crouches low, and calls it softly: jaguar, jaguar, come! The eyes blink, and come a little closer. He takes one step nearer and says: jaguar, let's prowl! The green shade moves. The jaguar steps out all at once, big and spotted, and gives a soft growl: grrr! It does not run, it does not hide. It stands beside the small boy, its tail curling, its paws falling softly on the leaves, without a sound. The two of them walk forward together, through the green shade. Speak a true name, and a jaguar walks out of the green shade.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -4979,8 +4983,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jar",
     "letter": "J",
-    "meaning": "sounds like jia er. Jar /dʒɑːr/",
-    "story": "say jia er. Jar /dʒɑːr/ — jia er, a clear glass jar. Jar /dʒɑːr/ — jia er, catching the morning sun. Jar /dʒɑːr/ — jia er, throwing a rainbow on the wall. On a bright morning porch, an empty clear glass jar rests on the white wooden railing. Held gently toward the sun, the plain glass catches the light and casts a small rainbow spot onto the white wall. As the rainbow spot shimmers and glides across the paint, a little boy reaches out and dances right along with it.",
+    "meaning": "罐子",
+    "story": "Jar /dʒɑːr/ — sounds like jia er. Jar /dʒɑːr/ — say jia er. Jar /dʒɑːr/ — jia er, a clear glass jar. Jar /dʒɑːr/ — jia er, catching the morning sun. Jar /dʒɑːr/ — jia er, throwing a rainbow on the wall. On a bright morning porch, an empty clear glass jar rests on the white wooden railing. Held gently toward the sun, the plain glass catches the light and casts a small rainbow spot onto the white wall. As the rainbow spot shimmers and glides across the paint, a little boy reaches out and dances right along with it.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": "https://www.instagram.com/reels/DhD0EWvvzwp/",
@@ -5007,7 +5011,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jaw",
     "letter": "J",
-    "meaning": null,
+    "meaning": "下巴",
     "story": "Jaw (dʒɔː — sounds like 'JAW') — 下巴 (xià ba — sounds like 'shah bah'), the big mouth that opens when you laugh.\nThe sun is warm.\nThe lawn is green.\nA big green toy crocodile lies on the grass.\nIts mouth is shut tight.\nIt will not open.\nThe little boy walks over.\nHe does not pull.\nHe does not tug.\nHe holds out one small finger.\nHe tickles the chin, gently.\nThe chin wiggles.\nThe mouth moves.\nAnd then —\nThe big mouth opens wide.\nThe laugh runs out.\nIt runs out like sunlight.\nThe big mouth opens and closes.\nOpens and closes.\nThe little boy laughs too.\nHe laughs out loud.\nNo force was needed.\nOne gentle touch was enough.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5063,7 +5067,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jet",
     "letter": "J",
-    "meaning": null,
+    "meaning": "喷气机",
     "story": "**Memory & Word-Association Notes:** - **Picture the Chinese word 喷气式飞机 (pēnqìshì fēijī / puhn-chee-shih fay-jee):** Break it into five vivid building blocks — **喷 (pēn / puhn)** = puff or spray out, **气 (qì / chee)** = air or gas, **式 (shì / shih)** = style or powered type, **飞 (fēi / fay)** = fly, **机 (jī / jee)** = machine. Put together, it literally paints a **\"jet-air-puff flying machine\"** — matching the little red-and-white jet puffing its engine on the wet grass runway and soaring up into the golden sky. - **Connect J and Jet:** The curved hook at the bottom of **J** traces a plane lifting its nose off the runway and curving upward through the clouds. Say **Jet** (*jet*, rhyming with *pet* and *net*) in one crisp, punchy beat — just like the quick burst of a jet engine taking off!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5077,7 +5081,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jewel",
     "letter": "J",
-    "meaning": null,
+    "meaning": "宝石",
     "story": "Jewel (joo-el — sounds like 'jewel') — a small red stone that shines, a 宝石 (bǎoshí — sounds like 'bao-SHEE'). The sun comes through the window and falls on the wooden chest. The lid is shut, heavy and still. The little boy puts his hand on the lid and pushes, gently. The lid opens. Golden light pours out of the chest, and there it is — a red jewel, bright and shining. He picks it up and lifts it high in his hand. It catches the light in his palm, red and bright. The lid opens, and the light comes out. The chest is empty now, but his hand is full.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5091,7 +5095,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jib",
     "letter": "J",
-    "meaning": null,
+    "meaning": "前帆",
     "story": "Jib (jí bù — sounds like 'jee-buh') — 三角帆 (sānjiǎofān — sounds like 'sahn-jyow-fahn'), the small triangular sail at the front of a boat. There is no wind in the little harbor. The sun lies on the water. A little white boat rests beside the wooden dock. The jib hangs limp. It does not move. The little boy stands on the dock. He wants the boat to go. He calls out, softly. The sail trembles. He gives the boat a gentle push. Then he lets go. The wind comes. It does not knock. It walks straight into the sail. The sail fills all at once. The boat rocks. Then it steadies. It slides away. The water murmurs at its side. The little boy laughs. He waves his small hand. The wind takes no orders. When it comes, the boat goes.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5105,7 +5109,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jigsaw",
     "letter": "J",
-    "meaning": null,
+    "meaning": "拼图",
     "story": "On the rug lies a box of puzzles. A red fire truck — body, wheels, ladder — all finished. One hole left. One hole, one piece. A two-year-old boy kneels beside the rug, holding the last piece high in one hand, pointing at the hole with the other. He presses it down. It will not go in. It sticks up out of the hole like a brick that will not come home. He frowns. No one helps him. He turns the piece over. Two hands, one turn. Click. The piece drops into the hole. The fire truck's headlights come on. The whole picture lights up at once. The little boy laughs and lifts the whole puzzle up, holding it to his chest. The puzzle, 拼图 (pīntú — sounds like 'pin-TOO'), says nothing — it only gives him its light. One picture waited so long, waiting for the last piece.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5147,8 +5151,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "jog",
     "letter": "J",
-    "meaning": "to run slowly and steadily, a little run you can keep going. On a sunny morning a warm stone path loops around the garden lawn. The boy sprints off fast, arms pumping",
-    "story": "and runs out of breath, bent over, hands on his knees, puffing, red-cheeked. His shadow waits still beside him. He stands up, slows down, and jogs — one step, one step, little and steady. His shadow jogs right along with him, keeping perfect time. He jogs all the way around the loop and back to the start, arms up laughing, his shadow right beside him. Slow and steady still finishes the whole loop.",
+    "meaning": "慢跑",
+    "story": "Jog (dʒɒɡ) — to run slowly and steadily, a little run you can keep going. On a sunny morning a warm stone path loops around the garden lawn. The boy sprints off fast, arms pumping — and runs out of breath, bent over, hands on his knees, puffing, red-cheeked. His shadow waits still beside him. He stands up, slows down, and jogs — one step, one step, little and steady. His shadow jogs right along with him, keeping perfect time. He jogs all the way around the loop and back to the start, arms up laughing, his shadow right beside him. Slow and steady still finishes the whole loop.",
     "youtubeId": "qhGukYg19N4",
     "youtubeUrl": "https://youtube.com/shorts/qhGukYg19N4",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dgff0UgPi5K/",
@@ -5175,8 +5179,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "joy",
     "letter": "J",
-    "meaning": null,
-    "story": "- Source: Gemini conversation https://gemini.google.com/app/79ce6e1e60ed99aa (\"Joy Prompt + Copy\", b384002, temporary chat OFF, saved) — same conversation as joy-prompt-v6-strong.md. - Verification (my own read-only check): model Neon + Thinking High confirmed at the after-reply point AND at a later reopen. CN first sentence \"Joy 的意思是快乐。\" + homophone \"卓伊\" (zhuo yi, plain ASCII). Titles counted by me: Douyin 26 (≤30), Xiaohongshu 19 (≤20), Shipinhao short 15 (≤16), Baijiahao 41 (≤50). Kuaishou 4 tags, 多多视频 5 Chinese-only tags. - IMPORTANT: this file is saved from a FULL LIVE-PAGE transcription of the conversation's second reply. The generating task's first transcription of this reply was WRONG in bulk (different homophone, different titles) and was discarded — do NOT use it. - Note: the live reply has NO separate \"Closing Line\" section — the closing lines are the last paragraph of the CN copy and the last paragraph of the EN copy.",
+    "meaning": "快乐",
+    "story": "",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -5189,7 +5193,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "judge",
     "letter": "J",
-    "meaning": null,
+    "meaning": "法官",
     "story": "Judge (dʒʌdʒ — sounds like 'juj') — a person who decides what is fair, a 法官 (fǎguān — sounds like 'fah-gwahn').\nOne cookie.\nTwo mouths.\nThe little judge thinks.\nCrack.\nHalf for you.\nHalf for me.\nFair tastes best.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5203,7 +5207,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "judo",
     "letter": "J",
-    "meaning": "揪逗",
+    "meaning": "柔道",
     "story": "the gentle way; a Japanese martial art where you bow first. On a sunny park lawn in the golden morning, a white tatami mat lies on the grass under a cherry tree, and a big soft brown bear in a white judo gi sits on the mat, waiting. The small boy stands at the mat's edge with one thought in his head: push the bear over, and prove he is strong. He runs at the bear and pushes with both hands — and the bear does not move. The bear does not push back. It only bows, slowly and deeply. The boy stops, tilts his head, and copies a small bow. The bear bows again, lower. Petals fall, and warm light blooms from the mat. The boy laughs, bows again, and the bear gently tips him onto the soft mat, and they tumble together, laughing. At last the boy stands up and bows, properly, all the way down. Petals fall, and the two of them laugh together on the mat.",
     "youtubeId": "Db9pNNjK3lg",
     "youtubeUrl": "https://youtube.com/shorts/Db9pNNjK3lg",
@@ -5231,7 +5235,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "juggle",
     "letter": "J",
-    "meaning": "扎格尔",
+    "meaning": "杂耍",
     "story": "to juggle, to toss balls in the air and catch them, one after another; here, three colorful balls in a sunny garden. The sun is just up and the garden still holds the dew, the tips of the grass shining with drops of water, like a floor scattered with small lamps. The small boy stands on the grass, holding three balls in his hands — red, yellow, blue, like three small suns. He tosses the first ball up gently, and it flies up and falls back into his hand, warm. He tosses them higher and higher, the three balls taking turns flying into the sky and falling back into his hands, like three obedient little birds. Suddenly one blue ball flies too high — it drops, plop, onto the grass, and rolls twice. The boy does not cry. He bends down, picks the blue ball back up, smiles, and tosses it up again — the ball flies, and the boy laughs, and he lifts all three balls high above his head, high, high, like holding three small suns. If a sun falls, it does not matter — reach out a hand, and it rises again.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5245,13 +5249,13 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "juice",
     "letter": "J",
-    "meaning": null,
+    "meaning": "果汁",
     "story": "Today we learn a Chinese word: 果汁 (guǒzhī — sounds like 'gwoh-jur') — that means juice! At a little juice stand by the flower market, the boy stacks oranges high, high — crash! The tower tumbles! He squeezes an orange with both hands, juice splashing into the cup, and takes a big sip through the straw, eyes closed, smiling. And the u in Juice? Long and sweet, just like a sip through a straw.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "8mJXJdh8BJU",
+    "youtubeUrl": "https://youtube.com/shorts/8mJXJdh8BJU",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/8mJXJdh8BJU/hqdefault.jpg",
     "b2File": "videos/juice.mp4",
     "b2File720": "videos/juice.mp4",
     "b2Poster": "posters/juice.jpg"
@@ -5259,7 +5263,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "junco",
     "letter": "J",
-    "meaning": null,
+    "meaning": "灯芯草雀",
     "story": "Junco (JUNK-oh — sounds like 'junk-oh') — a small grey bird that hops home, a 灯芯草雀 (dēng xīn cǎo què — sounds like 'dung-sheen-tsow-chweh'). The sun falls on the lawn, and there is the little grey bird at the lawn's edge — small, grey, white below. The boy kneels on the grass with a handful of breadcrumbs. He scatters them one by one, a little trail leading home to the low bush. The junco chips, chip, chip. It hops, hop, hop, along the crumbs. The wind comes, and the crumbs fly away, and the trail is gone. The boy holds out his hand, and in his hand there is one last crumb. The junco hops onto his hand, takes the crumb, and hops home to its nest. The boy stands beside the bush, watching the junco home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5273,7 +5277,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kale",
     "letter": "K",
-    "meaning": null,
+    "meaning": "羽衣甘蓝",
     "story": "One tall curly kale plant, one big sunny crunch, and a tiny green fleck on sui's chin. Watch sui chase a fluttery leaf across the garden bed and lift fresh green kale high toward a morning rainbow. Say it with sui: K for Kale!",
     "youtubeId": "rduL5miqnec",
     "youtubeUrl": "https://youtube.com/shorts/rduL5miqnec",
@@ -5287,7 +5291,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kart",
     "letter": "K",
-    "meaning": "卡特",
+    "meaning": "卡丁车",
     "story": "kart, a little go-kart; here, a little yellow go-kart on a flat sunny garden lawn. Good morning, garden. The lawn is quiet, as if nothing is about to happen. A little yellow go-kart sits on the grass, perfectly still, like a sleeper waiting for a signal. The boy sits in it, hands on the little steering wheel, waiting. He turns the little key — nothing. He does not climb out, and he does not shout. He simply puts both feet on the grass and gives a little push. Then another. The kart creeps forward a little. One more push — and the engine coughs, and wakes. The little kart jumps forward, faster than he expected. He holds the wheel tight as the kart zooms round the garden in a big circle, round and round again. Grass clippings and petals fly up, catching the sun. The boy laughs, steering with one hand, the other arm held high. It turns out the quietest kart holds the fastest circle — you only have to give it the smallest push, and it comes back round to you on its own.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5301,7 +5305,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kazoo",
     "letter": "K",
-    "meaning": "卡祖",
+    "meaning": "卡祖笛",
     "story": "kazoo, a little humming horn you play by humming into it; here, a little red kazoo on a sunny porch. Morning, on the porch. The sun comes slanting through the rail and lies on the wooden boards. The boy sits with a little red kazoo in his hand. The kazoo is very small — small enough to hide in one hand. The boy puts it to his lips and blows hard — \"SQUEAK!\" — sharp and loud, like a duck whose tail has been stepped on. The boy jumps. He does not throw the kazoo away. He only holds it steady and hums into it, gently, gently. This time the kazoo does not squeak. It thinks for a moment, and hums back — a little tune, light and sweet, better than he hoped. The boy laughs. He holds the little red kazoo high above his head, and the tune floats off the porch and out into the garden. It turns out the smallest instrument asks only one small thing: blow softly, and it will sing for you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5343,7 +5347,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kick",
     "letter": "K",
-    "meaning": null,
+    "meaning": "踢",
     "story": "Kick (KEEK — sounds like 'keek') — to kick is 踢 (tī — sounds like 'tee'). There is a red ball on the lawn. The boy stands beside it. He lifts his foot. He is thinking: hard, or soft? He kicks — hard! The ball flies past the goal, past the post, all the way to the end of the lawn. The boy brings the ball back and kicks again — soft! The ball rolls, and rolls, and stops just short of the goal. The boy thinks, and kicks once more. This time it is not hard and not soft. It is just right. The ball rolls into the goal. The boy throws both hands up and laughs out loud.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5357,7 +5361,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kid",
     "letter": "K",
-    "meaning": null,
+    "meaning": "孩子",
     "story": "Morning light sits low on the front garden grass. On the wooden step by the gate waits a pair of oversized brown leather shoes. A two-year-old boy in white socks steps into them to see if small feet can carry something so large. The heavy leather flops, his arms stretch wide for balance, and he trips softly onto the grass. There are no tears, no glance upward for rescue — only two small hands quietly pulling the big brown shoes off, laying them on their sides, and slipping his own plain white sneakers back on. As the sun warms the garden, he springs up and runs fast, laughing across the grass while the big shoes stay behind on the step.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5371,7 +5375,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "king",
     "letter": "K",
-    "meaning": null,
+    "meaning": "国王",
     "story": "Easy way to remember **King**: picture the gleaming golden crown slipping right over the cartoon king's eyes, two little hands catching it before it rolls away, and a tiny crown that fits just right in the morning sun. Hear **King** 5 times in 10 seconds so the word and sound stick naturally!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5385,8 +5389,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kit",
     "letter": "K",
-    "meaning": "a drum kit, a set of drums that go together. On a sunny morning the boy runs to a little yellow drum kit in the garden and plays it fast, fast",
-    "story": "and the kit tips over, one stick flying. He does not bang harder. He sets the kit back up and plays slow. Boom, boom. Two little brown birds on the fence sing along. Slow down, and the beat comes back. He lifts both sticks up high, laughing, and the whole garden keeps the beat.",
+    "meaning": "套装",
+    "story": "Kit (kɪt) — a drum kit, a set of drums that go together. On a sunny morning the boy runs to a little yellow drum kit in the garden and plays it fast, fast — and the kit tips over, one stick flying. He does not bang harder. He sets the kit back up and plays slow. Boom, boom. Two little brown birds on the fence sing along. Slow down, and the beat comes back. He lifts both sticks up high, laughing, and the whole garden keeps the beat.",
     "youtubeId": "Fv0jTQacl18",
     "youtubeUrl": "https://youtube.com/shorts/Fv0jTQacl18",
     "instagramUrl": "https://www.instagram.com/reel/DgfjTtdPRlZ/",
@@ -5399,7 +5403,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kite",
     "letter": "K",
-    "meaning": null,
+    "meaning": "风筝",
     "story": "Today we learn a Chinese word: 风筝 (fēngzheng — sounds like 'fung-jung') — that means kite! On a windy hilltop at sunset, the kite shoots up into the sky, the string pulled tight, nearly pulling the boy along with it! He runs, he reels the line in, and there it flies, steady and high, tail fluttering. And the i in Kite? Tall and sharp, just like a kite shooting up into the sky.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5413,7 +5417,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "kiwi",
     "letter": "K",
-    "meaning": null,
+    "meaning": "猕猴桃",
     "story": "Kiwi (KEE-wee — sounds like 'kee-wee') — a small brown fruit with bright green flesh, a 猕猴桃 (míhóutáo — sounds like 'mee-ho-tow'). The sun shines on the kitchen table. On the fruit plate there is an apple, a banana, and one brown kiwi. Brown skin, soft and fuzzy. The green is hiding inside. The little boy presses it with both hands. Pop! The kiwi opens. Inside is bright green flesh, with a ring of tiny black seeds. Green and bright, like a little green sun. He takes a bite. Sweet and a little sour. Brown skin hides a green heart.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5441,7 +5445,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "koi",
     "letter": "K",
-    "meaning": null,
+    "meaning": "锦鲤",
     "story": "In a sunlit garden pond, a bright orange-and-white koi glides deep beneath the clear green water. Kneeling quietly at the smooth grey stone edge, a little boy folds his hands and waits. Suddenly, the koi leaps clean out of the water, arcing high against the blue sky with sparkling droplets flying, before landing in a ring of ripples and circling right beside the boy as he laughs. In the clear morning sky above them, a yellow letter K and the red word Koi appear. Koi — /kɔɪ/ — sounds like \"ke yi\". Say it slowly: Koi (/kɔɪ/) — \"ke yi\". Listen and repeat: Koi (/kɔɪ/) — \"ke yi\". K is for Koi — /kɔɪ/ — \"ke yi\". Big orange-and-white Koi — /kɔɪ/ — \"ke yi\".",
     "youtubeId": "LEPTIyfDYRk",
     "youtubeUrl": "https://www.youtube.com/shorts/LEPTIyfDYRk",
@@ -5511,7 +5515,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lake",
     "letter": "L",
-    "meaning": null,
+    "meaning": "湖",
     "story": "Lake (LAYK — sounds like 'lake') — a still lake that holds the sky, a 湖 (hú — sounds like 'hoo'). The lake is very still, and the sky is lying in it — and the clouds too. The boy kneels at the water's edge, looking at the sky in the lake. He reaches out to touch the sky in the water. His finger touches the surface, and the lake wrinkles — the sky breaks into pieces. The boy holds still and lifts one finger: shh. Slowly the water calms, and the sky comes back, whole again, lying in the lake. The boy stands at the water's edge, looking at the sky in the lake — and at himself in the lake too. The sky never ran away — it was lying in the lake all along, waiting for the water to be still.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5525,7 +5529,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lap",
     "letter": "L",
-    "meaning": null,
+    "meaning": "大腿",
     "story": "Morning sunlight warms the sunny rug as the sleepy grey kitten looks for the lap /læp/ ('莱普', lai pu) to rest on. Sitting on the sunny rug, the boy gently pats the lap /læp/ ('莱普', lai pu) while the sleepy grey kitten watches from afar. Stepping softly across the sunny rug, the sleepy grey kitten climbs right onto the lap /læp/ ('莱普', lai pu) all by itself. Curled up small and warm on the lap /læp/ ('莱普', lai pu), the sleepy grey kitten purrs softly above the sunny rug. Peacefully asleep on the lap /læp/ ('莱普', lai pu), the sleepy grey kitten rests in the quiet light of the sunny rug.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5539,7 +5543,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "larch",
     "letter": "L",
-    "meaning": null,
+    "meaning": "落叶松",
     "story": "In a sunlit autumn garden, sui meets a tall larch dropping its golden needles. From a gentle blow and a tiny nose-tickle sneeze to spinning in a golden shower beneath a small rainbow, sui learns Larch — L for Larch!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5553,7 +5557,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lark",
     "letter": "L",
-    "meaning": null,
+    "meaning": "云雀",
     "story": "Lark (lahrk — sounds like 'lark') — a small brown bird that sings high in the sky, a 云雀 (yúnquè — sounds like 'yoon-chweh'). The sun shines on the meadow, warm and soft. The little boy sits in the grass and listens. A small lark stands on a grass stem, brown feathers, a round little body. It opens its small beak and sings, soft at first: la, la. The boy smiles. He whispers: sing again. The lark sings again, higher and higher, its song flying up into the blue sky. The boy lies back in the grass, listening to the song, watching the sky. The song is still up there, floating.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5609,7 +5613,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lazy",
     "letter": "L",
-    "meaning": null,
+    "meaning": "懒惰",
     "story": "Lazy (ˈleɪzi — sounds like 'LAY-zee') — 懒洋洋的 (lǎn yáng yáng de — sounds like 'lahn yahng yahng duh'), doing nothing in the warm sun.\nThe sun is warm.\nThe stone is warm.\nThe orange cat lies on the stone.\nAsleep.\nOne ear twitches.\nThe tail flicks.\nThe little boy creeps closer.\nHe does not shout.\nHe rolls the small red ball.\nThe ball rolls, rolls.\nOne lazy paw reaches out.\nThe ball stops.\nThe cat does not stand up.\nIt bats the ball back.\nRoll again.\nBat again.\nEven a lazy cat can play.\nPlaying, lying down.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5637,7 +5641,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "leap",
     "letter": "L",
-    "meaning": "李普",
+    "meaning": "跳跃",
     "story": "to jump over something, feet leaving the ground.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5707,7 +5711,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lid",
     "letter": "L",
-    "meaning": null,
+    "meaning": "盖子",
     "story": "盖子 (gài zi — sounds like 'GUY-dzuh') is the lid that keeps a lunch box shut. On a sunny morning, a blue lunch box sits on the garden grass, but the sandwich inside is too tall — the lid wobbles on top, tipped to one side. The lid speaks first: \"Snap, snap!\" The boy presses it down with both hands: \"Lid, lid! Stay!\" — but the lid slides off onto the grass anyway. He does not force it, and he does not throw the sandwich away. He takes one big bite instead: \"Lid! One bite!\" The sandwich is shorter now. He carries the box under the leafy tree, presses the lid gently — \"Snap! Fits!\" — and holds the box up high, laughing: \"Ha! Lunch safe!\" When something will not fit, do not push harder — take one bite out of the problem, and the lid snaps shut by itself.",
     "youtubeId": "8vHnj6mv12c",
     "youtubeUrl": "https://youtube.com/shorts/8vHnj6mv12c",
@@ -5735,7 +5739,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lilac",
     "letter": "L",
-    "meaning": "莱乐克",
+    "meaning": "丁香花",
     "story": "lilac, a purple flower; here, a big purple lilac bush blooming in a sunny garden. Good morning, garden. The spring sun comes down through the branches like scattered gold, and falls on the lilac bush. The purple buds are still shut tight, like a crowd of shy little girls with their heads bowed, not yet ready to speak. The boy stands on tiptoe and leans in close — he wants to smell it, to know just how sweet this purple flower can be. The little bee comes buzzing round, circling the bush like a song going round, as if to say: come, come and smell. The boy breathes in, deep, deep, his little chest swelling — and in that one breath, the buds open! The purple petals open all at once, like a crowd of small butterflies, fluttering up, and the whole garden fills with purple rain. The boy laughs out loud and lifts a big spray of lilac high toward the spring sun. It turns out the sweetest scent is a song you can only hear when you breathe it in deep.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5763,11 +5767,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lion",
     "letter": "L",
-    "meaning": null,
+    "meaning": "狮子",
     "story": "The lion lost his roar — all that's left is a tiny squeak! The boy doesn't laugh. He shows him how: one big deep breath… and ROAR! Roar along with them: Lion! L for Lion!",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DhGY061PvWs/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/lion.mp4",
@@ -5777,7 +5781,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "lip",
     "letter": "L",
-    "meaning": null,
+    "meaning": "嘴唇",
     "story": "On a sunlit lawn, a lone white plate holds a pink-frosted cupcake crowned with a single stubborn flame. A two-year-old kneels before this miniature altar, puckers his lip — a word that sounds just like the start of \"lipstick\" — and blows. The flame bows low, yet refuses to yield; his lip falls into a fierce little pout. Then he gathers the biggest breath his small chest can hold, cheeks puffed full, and unleashes it: poof! The fire surrenders to a curling ribbon of smoke, and he lifts his prize with the biggest smile. Before we ever command the world with words, we learn its measure with the breath shaped by our lips. In Chinese, \"lip\" is 嘴唇 (zuǐchún — sounds like \"zway-chwen\").",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5805,7 +5809,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "log",
     "letter": "L",
-    "meaning": null,
+    "meaning": "木头",
     "story": "Here is an easy way to remember Log: lay the letter L flat like a long wooden bridge across a forest stream, and picture the round o in the middle rolling gently underfoot! Arms wide, one careful step at a time, our little explorer crosses from cool forest shade straight into warm golden sun for sweet red berries.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -5847,7 +5851,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "loom",
     "letter": "L",
-    "meaning": "鲁姆",
+    "meaning": "织布机",
     "story": "loom, a wooden frame for weaving cloth; here, a little wooden loom in a sunny room. The sun comes through the window and falls on a little wooden loom. Balls of colorful yarn lie on the floor — red, yellow, blue — like small friends waiting to set out. The boy sits at the loom. He wants to weave a rainbow. He takes the little shuttle and gives it a gentle push — it zips through. But the yarn tangles. Red winds round yellow, yellow winds round blue, and the threads knot into a big tangle. The boy does not yank at the knot, and he does not cry. He reaches out one finger and slowly, gently, draws out one thread. Then another. The threads loosen one by one, and the colors wake one by one — red, yellow, blue, green — and a rainbow grows on the loom. The boy laughs and lifts the rainbow cloth high above his head. One thread alone makes no cloth; many threads together make a rainbow.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6001,7 +6005,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "magenta",
     "letter": "M",
-    "meaning": null,
+    "meaning": "洋红色",
     "story": "Say Magenta (/məˈdʒɛntə/, pinyin ma zhen ta, sounds like *muh-JEN-tuh*)! With total deadpan master-painter dignity, two-year-old sui tackles an oversized brass pump beside a crystal vat of fizzy electric magenta pigment. Pump one dots his nose, pump two tilts his blue shark cap backward, and stomp three launches an impossible neon-magenta tsunami overhead—which he solemnly tries to blow away with one tiny puff. The wave crashes straight down into a glowing magenta room, somehow leaves his face spotless, and crowns his shark cap with a sculpted magenta foam tuft as he beams and declares, \"M for Magenta!\"",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6043,7 +6047,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mako",
     "letter": "M",
-    "meaning": null,
+    "meaning": "灰鲭鲨",
     "story": "Say it with sui: Mako (/ˈmeɪkoʊ/, MAY-koh)! A sleek silver mako shark flashes past a little wooden boat, splashes right onto sui's cap, pops back up behind the hull, and circles through sparkling morning waves beneath a small sea rainbow. Both arms up beside the bobbing boat: M for Mako!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6085,8 +6089,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mat",
     "letter": "M",
-    "meaning": "垫子. On the porch lies a rolled-up straw mat, tight as a rolled-up picture. The boy kneels beside it and pats it: roll out. The mat unrolls, inch by inch, and the sunlight unrolls with it, climbing the woven straw. Then it stops",
-    "story": "the last curl stays up in the shade and will not lie flat. The boy does not walk away. He gives it one more push. Just one. The mat lies flat in the sun, and the boy sits on it, full of sun. Sometimes the thing that is almost open only needs one more push.",
+    "meaning": "垫子",
+    "story": "Mat (mæt) — 垫子 (diànzi — sounds like 'dee-EN-dzuh'). On the porch lies a rolled-up straw mat, tight as a rolled-up picture. The boy kneels beside it and pats it: roll out. The mat unrolls, inch by inch, and the sunlight unrolls with it, climbing the woven straw. Then it stops — the last curl stays up in the shade and will not lie flat. The boy does not walk away. He gives it one more push. Just one. The mat lies flat in the sun, and the boy sits on it, full of sun. Sometimes the thing that is almost open only needs one more push.",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -6113,7 +6117,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "melon",
     "letter": "M",
-    "meaning": null,
+    "meaning": "甜瓜",
     "story": "Melon (meh-lun — sounds like 'mellow') — a big round fruit with sweet red flesh, a 瓜 (guā — sounds like 'gwah'). The sun shines on the grass and on the yellow-checkered picnic blanket. In the middle of the blanket sits a big watermelon, green and round. The little boy sits on the blanket and puts his hand on the melon. It is cool and hard. He presses his ear to it and listens. Inside there is a sound, soft and sweet. Crack! The melon splits open, and the crack is a smile. The red flesh shows, and the juice glistens. The boy laughs and lifts a big red slice high and takes a bite. Sweet, so sweet. The melon smiles, and so does he.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6155,7 +6159,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mix",
     "letter": "M",
-    "meaning": null,
+    "meaning": "混合",
     "story": "Mix (/mɪks/, sounding like \"micks\" with a soft /ɪ/, rhyming with \"sticks\") means 混合 (hùn hé)、搅拌 (jiāo bàn) — to mix and stir. Its closest Chinese sound-alike is 米克斯 (mǐ kè sī). In a bright sunny kitchen, a little boy grips a wooden spoon with both hands and stirs the flour in a big yellow bowl — but the thick batter grabs the spoon and will not let go. The spoon speaks, soft and patient: stir with me, slow and steady. He listens, stirs slow round the bowl, and a soft white puff of flour jumps up into the sunbeam. The batter turns smooth and gold, and he lifts the spoon high as golden batter drips down slow, smiling at what slow and steady can do. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：Franklin J. Schaffner 富兰克林·J·沙夫纳 — 奥斯卡最佳导演奖得主（Oscar Best Director winner），*Patton*（1970） - 编剧：Julian Fellowes 朱利安·费洛斯 — 奥斯卡最佳原创剧本奖得主（Oscar Best Original Screenplay winner），*Gosford Park*（2001） - 摄影：Peter Biziou 彼得·比齐乌 — 奥斯卡最佳摄影奖得主（Oscar Best Cinematography winner），*Mississippi Burning*（1988） - 剪辑：William Hornbeck 威廉·霍恩贝克 — 奥斯卡最佳剪辑奖得主（Oscar Best Film Editing winner），*A Place in the Sun*（1951） - 配乐：Ludwig Göransson 路德维希·戈兰松 — 奥斯卡最佳原创配乐奖得主（Oscar Best Original Score winner）×3，*Black Panther*（2018）、*Oppenheimer*（2023）、*Sinners*（2025） - 文案：Louise Glück 路易丝·格吕克 — 诺贝尔文学奖得主（Nobel Prize in Literature，2020） - 视觉效果总监：Ken Ralston 肯·罗尔斯顿 — 奥斯卡最佳视觉效果奖得主（Oscar Best Visual Effects winner）×5，*Return of the Jedi*（1983，特别成就奖）、*Cocoon*（1985）、*Who Framed Roger Rabbit*（1988）、*Death Becomes Her*（1992）、*Forrest Gump*（1994） - 动画总监：Lee Unkrich 李·昂克里奇 — 奥斯卡最佳动画长片奖得主（Oscar Best Animated Feature winner）×2，*Toy Story 3*（2010）、*Coco*（2017） - 美术指导：Dante Ferretti 丹特·费雷蒂 — 奥斯卡最佳艺术指导奖得主（Oscar Best Production Design winner）×3，*The Aviator*（2004）、*Sweeney Todd*（2007）、*Hugo*（2011） - 音效设计：Richard King 理查德·金 — 奥斯卡最佳音效剪辑奖得主（Oscar Best Sound Editing winner）×4，*Master and Commander*（2003）、*The Dark Knight*（2008）、*Inception*（2010）、*Dunkirk*（2017） - 服装设计：Ruth E. Carter 露丝·E·卡特 — 奥斯卡最佳服装设计奖得主（Oscar Best Costume Design winner）×2，*Black Panther*（2018）、*Black Panther: Wakanda Forever*（2022） - 调色师：Jill Bogdanowicz 吉尔·博格达诺维茨 — 高级调色师（Senior Colorist，Company 3），调色无奥斯卡奖项，以代表作致敬：*Joker*（2019）、*The Grand Budapest Hotel*（2014）、*Spider-Man: No Way Home*（2021）",
     "youtubeId": "-iqy_HZWIOc",
     "youtubeUrl": "https://youtube.com/shorts/-iqy_HZWIOc",
@@ -6225,7 +6229,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "moon",
     "letter": "M",
-    "meaning": null,
+    "meaning": "月亮",
     "story": "The moon is so high — how can anyone reach it? The boy stretches out his hands, and a little star comes down to him instead, bright in his palms. Say goodnight to the moon: Moon! M for Moon!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6253,7 +6257,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "moose",
     "letter": "M",
-    "meaning": "慕斯",
+    "meaning": "驼鹿",
     "story": "moose, a big forest animal with huge antlers; here, a big moose in a sunny forest clearing whose antlers are full of golden autumn leaves. 驼鹿 (tuó lù — sounds like 'TWOR-loo'). In the morning, I walked into the woods. The pines stood tall, and the sun came down through the needles and lay on the ground in pieces of gold. In the clearing stood a moose — big, quiet, like a tree that could walk. Its antlers were wide as bare branches, with a few autumn leaves still caught in them. The boy stood below, looked up on tiptoe, and asked it to shake. He stamped his feet and called again. The moose lowered its great head and shook, slowly — and the gold leaves flew out of the antlers like a small rain of gold, landing on the boy's shoulders, his cap, the tips of his shoes. The boy laughed out loud and threw both arms high. When the leaves had all fallen, the woods grew quiet again. The moose stood there as if nothing had happened — only its antlers were clean now, and on the boy's cap sat two golden leaves.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6267,7 +6271,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mop",
     "letter": "M",
-    "meaning": null,
+    "meaning": "拖把",
     "story": "拖把 (tuōbǎ — sounds like 'twar-bah') is the long-handled mop that wipes a floor clean. On a sunny morning, muddy footprints cross the wooden veranda floor. The boy looks down at them, then grabs the big mop with both hands and pushes: \"Mop, mop! Clean up!\" The mop swishes back: \"Wipe, wipe!\" He pushes again — \"Mop, go fast!\" — and the mop twirls. He spins with it, and the footprints vanish in a swirl of soapy shine. The floor turns into a mirror. He slides across it, laughing — \"Ha! Slide!\" — and holds the mop up high, his reflection smiling back. Push, and the floor shines back at you.",
     "youtubeId": "kDUsi8Etugg",
     "youtubeUrl": "https://youtube.com/shorts/kDUsi8Etugg",
@@ -6295,7 +6299,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mow",
     "letter": "M",
-    "meaning": null,
+    "meaning": "割草",
     "story": "Mow (maʊ — sounds like 'MOW') — 割草 (gē cǎo — sounds like 'guh TSOW'), to cut the grass short. The grass grows taller than his knees. The daisies hide inside it. The little boy pushes a small red toy mower. The mower is already buzzing. The grass falls, row by row. It reaches one tall tuft. The mower stops. The boy does not walk away. He pushes again with both hands. The mower bursts through. The grass falls in a wave. The daisies stand in the open. The lawn is short now, and neat. The boy raises both arms high. A morning's work, finished.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6309,7 +6313,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mud",
     "letter": "M",
-    "meaning": null,
+    "meaning": "泥",
     "story": "After the rain, one big brown muddy puddle waited in the garden lawn. He stepped in — and the mud grabbed both his white sneakers and held them fast! He wiggled, he pulled — SQUELCH! Both sneakers popped free at once! Then he jumped high and landed with the biggest splash, muddy and laughing.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6323,8 +6327,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "mug",
     "letter": "M",
-    "meaning": null,
-    "story": "Rule | Status | Check Chinese copy uses plain ASCII pinyin, zero IPA symbols | PASS | Uses ma ge only; 0 IPA characters anywhere in the file. English copy includes Chinese word + tone-marked pinyin + English respelling | PASS | 马克杯 (mǎkèbēi, \"mah-kuh-bay\"). Per-word memorable learning explanation only | PASS | Focuses purely on the Mug ↔ 马克杯 phonetic transliteration + thick handled hot-drink cup meaning. Zero sermons / zero moralizing | PASS | No parenting or life-lesson commentary. Zero X 不是 A，是 B constructions | PASS | Verified across all Chinese and English copy lines. Baijiahao line at most 50 characters total | PASS | Exact count = 43 characters (after my fix: tags included).",
+    "meaning": "马克杯",
+    "story": "",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -6393,7 +6397,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "myna",
     "letter": "M",
-    "meaning": "迈娜",
+    "meaning": "八哥",
     "story": "myna, a talking bird that copies what it hears; here, a little green myna on a high branch in a sunny garden. Good morning, garden. The sun falls on the lawn, on the fence, on one high branch. On the branch stands a little green myna, bright-eyed, its beak half open, like a small toy not yet wound up. The boy stands below, looking up, pointing at it. The bird does not fly away, and it does not call out. It only tilts its head, listening. The boy wants it to talk. First the bird whistles — whee, whee — and then a word slips out of its beak, almost too quiet to hear. The boy cups his hand to his ear and asks again. The bird opens its beak wide and says its own name twice, then adds one more word: talk. The boy laughs: \"You talk funny!\" And the bird laughs too — no, it says the boy's words back, only all in the wrong order: funny, funny, talk! The boy laughs even harder. At last the boy throws both arms up, the bird spreads its wings, and they say the word together. Words fly out, and they fly back. When they come back, they come back changed — funnier than they left. And funnier is truer.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6407,7 +6411,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nacho",
     "letter": "N",
-    "meaning": null,
+    "meaning": "玉米片",
     "story": "Nacho (NAH-choh — sounds like 'NAH-choh') — a nacho is 玉米片 (yùmǐpiàn — sounds like 'yoo-mee-pyen'). He told himself he would eat just one. He reached for the first chip, and CRUNCH — crumbs everywhere. A nacho is like that, too crunchy to hold. He lifted a second chip, and it snapped in half in his hand, right there on the table. He could have thrown the broken half away and taken a whole one. He did not. He dipped the broken half into the cheese and lifted it slowly — and the cheese stretched, long and golden, like a thread that did not want to break. He closed his eyes and took a bite, cheese on his cheek, and laughed. The broken chip turned out to be the best one, because it holds the most cheese. He raised both hands, one nacho in each. Just one, he told himself. Tomorrow, he said. Tomorrow.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6435,7 +6439,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nail",
     "letter": "N",
-    "meaning": null,
+    "meaning": "指甲",
     "story": "Nail (nayl — sounds like 'nail') — a small pin that holds a picture on the wall, a 钉子 (dīngzi — sounds like 'ding-DZUH'). The sun falls on the wall, and there is the nail — small, bright, waiting. The picture leans on the floor, a wooden frame with a little flower inside. The little boy picks up the picture, stands on tiptoe, and hangs it on the nail. The picture stays, straight and still. He steps back and looks at his picture on the wall. The nail is small, and the picture hangs steady.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6449,7 +6453,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nap",
     "letter": "N",
-    "meaning": null,
+    "meaning": "小睡",
     "story": "In a sunlit early-afternoon garden, a small yellow-and-white striped hammock hangs quietly between two leafy trees, cradling a soft pillow with a sleepy smiling face. A two-year-old boy plays in the grass with his little red ball, insisting he wants to keep playing and never stop. Yet one yawn follows another, each wider than the last, until his fingers slow and the red ball rolls away into the clover. Right when he tries to bargain for one more game, the swaying hammock speaks softly from between the trees. Nobody pulls him indoors or tucks him into a dark bedroom; instead, he chooses to climb in \"just for a minute,\" sinking gently into the warm amber afternoon until his eyes flutter shut. Moments later, he sits up in the golden light with arms stretched wide and a bright, rested smile.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6463,7 +6467,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nappy",
     "letter": "N",
-    "meaning": null,
+    "meaning": "尿布",
     "story": "One sunny yard, one breezy washing line, and one flapping white nappy. sui tiptoes up to reach it, giggles when it brushes his nose, and laughs when it lands on his shark cap like a little white hat. He chases it across the grass, catches a corner, spins once, and lifts it high toward the sun — N for Nappy! Say it with sui: Nappy, nappy, N for Nappy!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6491,7 +6495,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "navel",
     "letter": "N",
-    "meaning": "纳维尔",
+    "meaning": "肚脐",
     "story": "navel, a belly button; here, the boy's own little navel, hiding under his shirt on a sunny lawn. The midday sun is kind. The lawn is soft, and the boy lies on his back on the grass, like a letter not yet sent, waiting. His fingers touch his knee first — nothing. Then his elbow — still nothing. He lifts his floral shirt just a little and pokes his own navel. The laugh comes from the navel first, and only then does he follow. He pokes again, and the laugh grows bigger. The boy laughs out loud, both hands held high. It turns out the smallest place on a person laughs the loudest — you only have to touch it gently, and it laughs all by itself.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6505,7 +6509,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "navy",
     "letter": "N",
-    "meaning": null,
+    "meaning": "藏青色",
     "story": "Navy (/ˈneɪ.vi/, pinyin: *nei wei*, sounds like \"NAY-vee\") means the deep, midnight-sea blue color of a naval officer's coat. In this single-take absurdist comedy, two-year-old sui—in his blue shark cap, floral shirt, denim overalls, and white sneakers—decides his shark needs a real navy ocean, scoops a giant jar of glossy navy pigment three times until a tidal wave splashes over his head, freezes in deadpan silence with hands over his eyes, and pops back into a proud naval salute.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6533,7 +6537,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nectar",
     "letter": "N",
-    "meaning": "内克塔",
+    "meaning": "花蜜",
     "story": "nectar, the sweet golden juice inside a flower; here, a big tall golden flower in a sunny garden. In the garden there lives a very tall person. A big flower, taller than the boy, its golden petals open like a little parasol, its cup full of bright golden nectar. The boy stands on tiptoe and stretches his arms up, but he cannot reach it — the nectar shines above his head like a small star. Then along comes a little bee, in a striped waistcoat, very businesslike, humming as if to say, \"Leave this to me.\" He circles the boy twice, and the flower hears him. Slowly, slowly, it bends down and holds its golden cup out to the boy. One drop falls, right onto the boy's finger, sweet and bright. The boy tastes it, laughs, and holds his finger high toward the sun. That is the way of gardens: the thing you stand on tiptoe to reach will sometimes bend down and come to find you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6547,7 +6551,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nest",
     "letter": "N",
-    "meaning": null,
+    "meaning": "鸟巢",
     "story": "The nest fell down, and the baby birds lost their home. First the boy gathers twigs. Then he climbs the tree. Twig by twig, the nest is home again. Say it with him: Nest! N for Nest!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6589,7 +6593,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nine",
     "letter": "N",
-    "meaning": null,
+    "meaning": "九",
     "story": "Nine /naɪn/ (nǎi-ēn, sounds like \"奶嗯\" or \"难恩\"). In the rhythmic clatter-clack of passenger carriage 1110, sui determines that seat 1110 requires exactly nine toddler booster seats stacked high enough to reach the luggage rack. Step by step, cushion by colorful cushion, he scales his precarious tower of nine, only for physics to turn his throne into a tumbling soft-landing avalanche where cushion number nine crowns his shark cap like a triumphant royal hat.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6645,7 +6649,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nod",
     "letter": "N",
-    "meaning": null,
+    "meaning": "点头",
     "story": "In a sunlit classroom story corner, a small wooden puppet in a tiny red scarf sits wide awake and silent inside a red-and-cream striped theatre. Standing beside the low table, a two-year-old boy asks one gentle question and waits in the quiet morning light. Then the painted wooden head dips slowly down and lifts back up — a clear, joyful nod that says yes without a single word, before the little puppet bobs eagerly above the curtain and the boy giggles and nods right back. In Chinese, \"nod\" means 点头 (diǎn tóu — sounds like 'dee-en TOH'), and young learners can remember the English sound of Nod through the bright Chinese homophone '诺德' (nuo de).",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6659,7 +6663,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "nose",
     "letter": "N",
-    "meaning": null,
+    "meaning": "鼻子",
     "story": "鼻子 (bí zi — sounds like 'BEE-zuh') is the part of your face that smells. On a sunny morning, a warm sweet smell drifts across the garden lawn from a little wooden playhouse. The boy closes his eyes and sniffs — his nose knows first. He peeks through the round window: a wooden basket lined with a red-checked cloth, full of warm golden buns. He pushes the little door open gently, and golden light and scent burst out together. He lifts a warm bun up high, closes his eyes, and sniffs it, smiling. Your nose can find what your eyes cannot see.",
     "youtubeId": "WJx1EioEaFw",
     "youtubeUrl": "https://youtube.com/shorts/WJx1EioEaFw",
@@ -6673,7 +6677,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "note",
     "letter": "N",
-    "meaning": null,
+    "meaning": "纸条",
     "story": "Note (noht — sounds like 'noat') — a little mark that sings, a 音符 (yīn fú — sounds like 'een-foo'). There is a music stand in the garden. On the stand there is a sheet of paper. On the paper there is one note. The boy looks at the note. The note jumps off the paper. It dances in the air. The boy reaches out. The note hides behind a sunflower and sings. The boy does not chase it. He spins. The note comes back. They spin together. The paper is empty now. The garden has one dancing note.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6729,7 +6733,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "oat",
     "letter": "O",
-    "meaning": null,
+    "meaning": "燕麦",
     "story": "Oat (oht — sounds like 'oat', and it rhymes with 'boat') — a warm bowl of oatmeal, 燕麦 (yànmài — sounds like 'yen-MY'). The morning is cold. On the wooden table sits a wooden bowl. The oatmeal inside is cold, no steam at all. The little boy holds the bowl with both hands. His hands are cold too. He says, softly, Oat, warm me. Something stirs in the bowl. A thin curl of steam rises, warm and slow. The bowl warms in his hands. He lifts a spoonful, tastes it, and smiles. The bowl is warm now, and so are his hands.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6743,7 +6747,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "octopus",
     "letter": "O",
-    "meaning": null,
+    "meaning": "章鱼",
     "story": "One arm, two arms… the octopus has EIGHT arms! Two balls, four balls, eight balls — all in the air at once! Can you count them all? Octopus! O for Octopus!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6785,7 +6789,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "oil",
     "letter": "O",
-    "meaning": null,
+    "meaning": "油",
     "story": "油 (yóu — sounds like 'YOH') is the golden liquid that feeds a little lamp. At dusk the room is dark, and a little brass oil lamp sits unlit on the wooden table. The boy lifts a small glass bottle and tips in just one drop — one golden drop of oil. The wick flickers, small and shy, almost going out. He whispers, \"Oil, shine bright!\" — and the flame blooms, warm and gold, spilling light across the table and across his face. He lifts the little lamp up, beaming. One drop of oil can light a whole room.",
     "youtubeId": "vxO1OZYFxes",
     "youtubeUrl": "https://youtube.com/shorts/vxO1OZYFxes",
@@ -6799,7 +6803,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "okra",
     "letter": "O",
-    "meaning": "欧克拉",
+    "meaning": "秋葵",
     "story": "okra, a little green vegetable; here, one little green okra in a sunny vegetable garden, cut open to show a star. In the vegetable garden, a row of okra, green and perfectly ordinary. The boy picks one, holds it up, shakes it — something rattles inside. A seed, like a small secret. He leans in to look. He cannot see. He lays it on the little wooden board and slices it open. Inside the green, a star lies waiting, pale gold, one on each half. The boy laughs and holds both halves high. It turns out the plainest green hides the brightest star — and you have to open it yourself to see.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6813,7 +6817,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "olla",
     "letter": "O",
-    "meaning": null,
+    "meaning": "陶罐",
     "story": "Olla (/ˈɔɪ.ə/, OY-uh) means a round clay pot used to hold cool water. Watch sui tap the clay olla on a sunny yard stone, pour a bright ribbon of cool water into a tin cup, catch the wobbling pot, and lift it high into the afternoon sun.\n\nSay it with sui: O for Olla!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6827,7 +6831,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "onion",
     "letter": "O",
-    "meaning": "安云",
+    "meaning": "洋葱",
     "story": "onion, a round golden-brown vegetable that makes your eyes water when you peel it; here, a big onion on a sunny kitchen counter. Good morning, kitchen. The sun comes in through the slats of the blind in thin golden strips, and lays them across the wooden counter like threads. On the counter lies an onion, round and golden-brown, like a little moon that rolled in from the garden. The boy stands on tiptoe and picks it up — he is going to peel the onion, to help with the soup. He peels off one skin, thin as paper; it floats up and settles down again. Another skin. And then his eyes blink, his nose wrinkles, and a tear falls onto the counter, bright as glass. He does not run, and he does not throw the onion away. He sniffs, peels another skin — and then he laughs. The tears are still on his cheeks, and the laughter is already out. The onion laughs too — ha, ha, ha. The boy holds the peeled onion high, white and round, toward the sun in the window. The tears sparkle, and the laughter sparkles too. It turns out the onion is a joker: first it makes you cry, then it makes you laugh — you only have to stay, and peel to the end.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6855,7 +6859,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ooze",
     "letter": "O",
-    "meaning": null,
+    "meaning": "渗出",
     "story": "Morning sunlight slants through the leaves into the garden, and the grass is soft and green. From a low branch hangs one golden honeycomb, and the honey stretches down from it, inch by inch, slow and golden. A two-year-old boy stands under the comb, pointing up at the drop, eyes wide. He holds out one small finger and waits, and waits — but the drop does not land on his finger. It stretches too long, snaps, and plops right onto the tip of his nose! He goes cross-eyed at the golden drop on his own nose and giggles. He licks the honey off his fingertip, sweet, eyes closed in delight. The honeycomb says, slow and golden: sweet, lick me. The smallest drop of 蜂蜜 (fēngmì — sounds like 'fung-MEE') waited the longest — and that is why it tastes the sweetest. To ooze is to flow slow, 缓缓流出 (huǎnhuǎn liúchū — sounds like 'hwahn-hwahn lyo-CHOO'), one golden drop at a time.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6869,7 +6873,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "orange",
     "letter": "O",
-    "meaning": null,
+    "meaning": "橙色",
     "story": "Watch two-year-old sui take on the gravest artistic duty of his life: repainting a blazing orange traffic cone so it becomes even more Orange (IPA: /ˈɔːrɪndʒ/ US, /ˈɒrɪndʒ/ UK; pinyin: ao-ren-ji; sound-alike: OR-inj). With deadpan solemnity, sui wrestles an oversized roller through a tray of glossy orange paint until his third heroic heave flings a glowing ribbon of pigment and the cone itself skyward—crowning him in a glorious orange splashdown that leaves him grinning in pure triumph, roller planted like a scepter and cone hoisted high.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -6967,7 +6971,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ox",
     "letter": "O",
-    "meaning": null,
+    "meaning": "公牛",
     "story": "Dusk settles over tall golden hay, where a dirt road cuts through the fading light. A large brown ox in a wooden yoke pulls a small red wooden cart piled high with golden hay. A boy runs to the cart and climbs onto the dry stalks, just as the front wheel sinks into a patch of mud and holds fast. The ox leans forward into the yoke; the boy steps down behind the cart to push—together, slowly, steadily. The wheel pops free in a spray of dark water. The cart rolls down the road a little faster now; the boy sits laughing in the hay, the ox trots beside him, and together they ride into the sunset, home. What holds us in the mud is not there to end the road; it waits for two quiet weights to lean the same way, until the dusk opens back into a path home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7025,11 +7029,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "P",
     "meaning": "平底锅",
     "story": "a pan, a flat pan for frying. The pancake flipped in the air without losing a single blueberry. Sui held the pan with both hands and backed up, all the way to the stairs, before catching it steadily. A parrot landed on the rim of the pan and tilted its head at him, while Dad, Mom, and Grandma clapped behind him, louder than the pan. He raised the pan over his head, the pancake steaming like a little flag.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "XhiLgExvyOg",
+    "youtubeUrl": "https://youtube.com/shorts/XhiLgExvyOg",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/XhiLgExvyOg/hqdefault.jpg",
     "b2File": "videos/pan.mp4",
     "b2File720": "videos/pan.mp4",
     "b2Poster": "posters/pan.jpg"
@@ -7107,7 +7111,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pea",
     "letter": "P",
-    "meaning": null,
+    "meaning": "豌豆",
     "story": "Pea (PEE — sounds like 'pee') — a small green pea, a 豌豆 (wān dòu — sounds like 'wahn-DOH'). The sun is warm in the garden. The boy kneels on the grass. He holds a green pea pod. What is inside? Pop! A small round green pea pops out. It lands on the soft brown soil. The boy covers it with soil, with both hands, soft and slow. The pea is gone. It hid itself. Where did it go? Look! A tiny green sprout pops up, two small leaves. The pea planted itself.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7121,7 +7125,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "peach",
     "letter": "P",
-    "meaning": null,
+    "meaning": "桃子",
     "story": "Peach /piːtʃ/ (pinyin: *pi qi*, sounds like English *\"peech\"*—like *\"beach\"* with a P): in our sun-drenched courtyard, two-year-old sui stacks three giant peach-colored peaches with deadpan authority, tries to blow them into orbit, and karate-chops the base—triggering a slow-motion tidal wave of glowing peach nectar that crowns his blue shark cap in sticky, triumphant glory.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7219,7 +7223,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pet",
     "letter": "P",
-    "meaning": "佩特",
+    "meaning": "宠物",
     "story": "a pet; a small animal friend who comes out to play with you. In a sunny corner of the living room, a little woven rug lies on the floor, and on it stands a small wooden house with a round door, a running wheel beside it, and a small bowl of sunflower seeds. The small boy kneels by the house, one finger to his lips, listening. He does not shake the house or open the round door himself — he only cups his hands and calls, softly: come out. The door pops gently open, and a tiny golden hamster peeks out, pink nose, fine whiskers. The hamster does not run to the boy — it hops onto the wheel and runs, and the wheel whirls so fast its spokes blur into a golden ring. The boy laughs and holds out a sunflower seed in his palm; the hamster sits up, holds the seed in its paws, and munches, its cheeks bulging full. At last the boy throws both arms up high, laughing, the wheel still turning beside him. The smallest life in the house came out to play, and the whole afternoon had a heartbeat.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7233,7 +7237,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "piano",
     "letter": "P",
-    "meaning": null,
+    "meaning": "钢琴",
     "story": "Shh — the piano is covered in dust, and it makes no sound at all. The boy presses one key, very gently: plink! The piano wakes up, and the whole hall lights up. Piano! P for Piano!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7261,7 +7265,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pie",
     "letter": "P",
-    "meaning": null,
+    "meaning": "馅饼",
     "story": "**Pie** — sweet baked pie, **馅饼 (xiànbǐng)** in Chinese, sounds just like **\"pi\"**! A warm golden lattice pie sits steaming on a sunny garden table. Our little boy leans in for a sniff, hears *\"Not yet! This pie is too hot!\"*, and picks up a big green leaf to fan it cool. The curling steam tickles his nose — *\"Achoo!\"* — one playful sneeze blows every wisp of steam away! With the green leaf resting on top like a little hat, he takes his sweet first bite and lifts his slice high into the sunshine: **P for Pie!** Hear **Pie** spoken clearly 5 times across a joyful 10-second story designed for toddlers learning early English phonics.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7275,7 +7279,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pig",
     "letter": "P",
-    "meaning": null,
+    "meaning": "猪",
     "story": "Today we learn a Chinese word: 小猪 (xiǎozhū — sounds like 'shyao-joo') — that means pig! Splash! A little pink pig jumps in the mud puddle — mud everywhere! Then the hose, swish swish, and the pig is pink and clean again. Mud on, mud off — still a pink pig.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7331,7 +7335,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pita",
     "letter": "P",
-    "meaning": null,
+    "meaning": "皮塔饼",
     "story": "Pita is a round flatbread that can puff up in the oven and form a pocket. Watch it rise, then see sui lift it high while warm steam curls above.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7513,7 +7517,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "pug",
     "letter": "P",
-    "meaning": null,
+    "meaning": "哈巴狗",
     "story": "Pug (puh-g — sounds like 'pug') — a small dog with a flat face and a curled tail, a 哈巴狗 (hābāgǒu — sounds like 'haa-baa-GOH'). The sun comes through the window and falls on the small sofa. A little pug lies there under a soft blanket, fast asleep. Its snore is soft, rising and falling. The little boy kneels beside the sofa and listens. Slowly the snore turns into a song, soft and gentle. The boy smiles and hums along, quiet and happy. The pug is still asleep, the blanket still rising and falling. The boy stands beside the sofa, and the song is still in the air.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7527,7 +7531,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "puma",
     "letter": "P",
-    "meaning": "普玛",
+    "meaning": "美洲狮",
     "story": "puma, a big tawny wild cat; here, a tawny puma on sunny savanna rocks. Good morning, savanna. The golden grass lies like sun-warmed silk between the warm rocks. A tawny puma crouches on the highest rock, like a golden arrow not yet loosed, so quiet the wind walks around it. The boy stands below on tiptoe, face up, wanting to follow. The puma leaps, soft — no sound at all, like a leaf dropping into water, like a word not yet spoken — and is gone behind the rocks. The boy stops shouting. He tiptoes too, cups both hands to his ears, and listens. From behind the rocks comes a low purr, like distant thunder rubbed soft. Then the puma sails over his head, with no sound at all, like a golden star falling, and lands soft behind him. The boy laughs and opens his arms wide. The quietest animal holds the gentlest greeting — one low purr, one soundless leap, and that is enough.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7569,7 +7573,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "qin",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "古琴",
     "story": "Qin (chín — sounds like 'cheen') — 古琴 (gǔqín — sounds like 'goo-cheen'), the long zither that sings when you pluck it. The sun falls on the plum tree. The petals come down, one by one. A long qin lies on the wooden table. Seven strings. Quiet. The little boy walks over. He does not strum. He listens first. He holds out one small finger. He plucks, gently. One string hums, low. And then — A petal comes down. It lands on the strings. The qin sings by itself. It sings louder and louder. The little boy laughs. He plucks along. The petals fall. The song goes on. One gentle touch. That was enough.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7583,7 +7587,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quack",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "嘎嘎叫",
     "story": "In the gray-blue mist of an early morning pond, a small yellow duckling stood on a smooth stone, its beak kept tightly shut. It had never made a sound. A boy knelt beside the water and did not rush it; he simply offered a quiet quack first, giving the duckling something gentle to follow. After one faint squeak, the duckling drew a deep breath, lifted its chest, and let out a full, clear quack. Ripples crossed the entire pond—a frog leapt, fish broke the surface, and the morning answered back. Often, finding our own voice begins with someone patient enough to lend us theirs for a moment. In Chinese, \"quack\" is 呱呱叫 (guā guā jiào, pronounced \"gwah-gwah-jow\").",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7625,7 +7629,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quake",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "地震",
     "story": "Quake (KWAYK — sounds like 'quake') — a little shake, a 震动 (zhèndòng — sounds like 'jun-DONG'). The sun shines into the courtyard and falls on the stone path. The flower pots sit in a row beside the path, red flowers and yellow flowers all open. The little boy kneels on the path and puts his hand on the ground. The ground gives a tiny shake. The pots wobble. The flowers wobble too, like dancing. The little boy laughs. He puts out both hands and holds one pot steady. The shaking stops, but the flowers are still swaying, just a little. The boy stands up and waves.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7639,7 +7643,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quarry",
     "letter": "Q",
-    "meaning": "夸里",
+    "meaning": "采石场",
     "story": "quarry, a place where big stone is cut from the earth; here, a sunny open quarry with terraced rock walls and one big grey rock. Good morning, quarry. The sun has just climbed over the stone wall, and a big grey rock stands in the open ground, perfectly still, like a man in the middle of a dream, waiting. The boy stands before it, raises his little fist, and gives a gentle knock. Knock. The stone does not move. The boy does not walk away, and he does not shout. He simply knocks once more, a little harder. Knock, knock. And on the second knock — the stone wakes. It does not open its eyes, for a stone has no eyes; it only answers low, like a rumble coming out of a dream. The boy starts back, one step. But the stone does not frighten him; it only gives his knock back to him — one knock in return. Knock. The boy laughs. It turns out the quietest wall in the world has been listening all along; knock on it once, and it knocks once on you. You ask, and it answers. What is life? Perhaps a door, a stone, and an answer.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7653,7 +7657,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quartz",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "石英",
     "story": "Morning sunlight slants low through the garden leaves and falls beside the flower bed. Half-buried in the dark soil lies a purple crystal, dull, like an ordinary purple stone, giving back no light. A two-year-old boy kneels beside the flower bed, pointing at it, eyes wide. With both small hands he digs it out of the soil and holds it at his chest, and turns it slowly, slowly toward the sun. One face lights up, then another, face after face, like the sun waking up inside the stone, one face at a time. A small star of light jumps onto his cheek, and he squints and laughs. The purple crystal, 紫水晶 (zǐshuǐjīng — sounds like 'dzuh-SHWAY-jing'), says nothing — it only gives him its light. The light was living in the stone all along, waiting for two small hands to turn it toward the sun.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7667,7 +7671,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quaver",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "八分音符",
     "story": "A little black quaver hops across the music lines. sui follows, laughs, and makes one big jump in the sunny garden.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7681,7 +7685,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quay",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "码头",
     "story": "Quay (kee — sounds like 'key') — a stone platform by the sea where boats tie up, a 码头 (mǎtóu — sounds like 'ma-TOE'). The sun warms the stone quay. A little boy stands at the edge, holding a white rope, and at the other end of the rope, a little red boat bobs on the water. The waves lap the stone, one by one, and the boat rocks with them. A bigger wave comes and lifts the boat high — the boy's eyes go wide — but he does not let go. The wave falls back, and the boat settles gently beside the quay, right where it belongs. The quay holds the sea, the boy holds the rope, and the little red boat stays.",
     "youtubeId": "ScEkqjafGAc",
     "youtubeUrl": "https://youtube.com/shorts/ScEkqjafGAc",
@@ -7709,7 +7713,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "queen",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "女王",
     "story": "Today we learn a Chinese word: 女王 (nǚwáng — sounds like 'new-wahng') — that means queen! A golden crown lies in the grass, shining gold. The queen comes in her long purple dress, smiling — and kneels right down, down to a little boy's height, to take his pink flower. A crown in the grass, a flower in her hand.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7723,7 +7727,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quench",
     "letter": "Q",
-    "meaning": "昆奇",
+    "meaning": "解渴",
     "story": "quench, to drink big and cool a thirst; here, a thirsty boy in a sunny garden who runs to a cup of cold water and takes a big gulp. Good morning, garden. The sun stands high, like a hot iron plate laid over the garden. The boy has run round and round, sweat running down his forehead, his throat dry as three days in a desert. He wants water. Badly. A cup of cold water stands on the garden table, far away, like an island on the horizon. He runs to it, fast, his small feet slapping the stone path, pat-pat, pat-pat. He lifts the cup with both hands. The cup is cold, drops of water on its sides like it was just pulled from the sea. He tips his head back — glug, glug — big gulps, one after another. Too fast — splash! Cold water all over his face, running down from his hair, cool as anything. He stops. Then he laughs. So that is what quenching is: run over, lift it up, drink it down in one breath, splash your own face, and feel the cool go all through you. He holds the cup high toward the sun, like a flag just raised out of the sea.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7737,7 +7741,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "queue",
     "letter": "Q",
-    "meaning": "奇优",
+    "meaning": "排队",
     "story": "a line of people waiting for their turn, sounding exactly like 'cue'. In the sunny park at golden afternoon, a red swing hangs empty under the big oak tree, swaying gently. On the grass path waits a small line — a green frog, a grey mouse, a brown squirrel, one after another, patient. Last of all comes the small boy, bouncing on his toes, his heart hopping like the little frog. Then, from the line, a soft hum rises — la, la, la — like wind through the oak leaves, like water lapping at a shore. The boy hears it. He cups his hands and calls to the whole queue: sing! And the whole line sings — the frog sings, the squirrel sings, even the swing's chains hum along. The frog hops off the swing and waves him forward: your turn! The boy climbs on, swings high, and his laughter spills across the park. The wait had a song in it all along — and the song made the turn sweeter.",
     "youtubeId": "hxwbE4l_n88",
     "youtubeUrl": "https://youtube.com/shorts/hxwbE4l_n88",
@@ -7751,7 +7755,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quiche",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "法式蛋派",
     "story": "Quiche (kiːʃ — 奎什 kuí shí, sounds like 'keesh', rhymes with 'leash') — a savoury French baked tart with an egg-and-cream filling in a pastry crust; here, one golden quiche cooling on a sunny kitchen windowsill while a little boy waits for it. In the morning, sunlight comes through the kitchen window and falls on the sill. On a white plate sits a golden quiche, still steaming. The little boy stands at the sill, on tiptoe, and leans in for a deep sniff — it smells wonderful. He does not grab it. He knows it is still hot. So he stamps his feet and dances a little impatient dance in the kitchen, his hands wiggling in the air. As he dances, the sill gives a little shake, and the plate tips — he catches it with both hands, laughing. The steam thins, the quiche cools, and he lifts the whole plate high above his head with both hands, laughing, his eyes crinkled shut. The dance he danced while waiting is still turning in the kitchen.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7765,8 +7769,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quick",
     "letter": "Q",
-    "meaning": "fast, in a hurry, quick as a wink. On a sunny morning the boy stands at the bottom of a little yellow slide and looks up at the tall steps. He climbs, slow, slow",
-    "story": "and at the top the Slide itself speaks and urges him down. He lets go and slides down quick, arms up, laughing, and lands on the soft grass. He jumps up and runs back to the steps. He wants to go again. Slow up, quick down, joy doubled.",
+    "meaning": "快的",
+    "story": "Quick (kwɪk) — fast, in a hurry, quick as a wink. On a sunny morning the boy stands at the bottom of a little yellow slide and looks up at the tall steps. He climbs, slow, slow — and at the top the Slide itself speaks and urges him down. He lets go and slides down quick, arms up, laughing, and lands on the soft grass. He jumps up and runs back to the steps. He wants to go again. Slow up, quick down, joy doubled.",
     "youtubeId": "nRfLIjJ5fio",
     "youtubeUrl": "https://youtube.com/shorts/nRfLIjJ5fio",
     "instagramUrl": "https://www.instagram.com/reel/DggwPEdvaFa/",
@@ -7779,7 +7783,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quiet",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "安静的",
     "story": "② English Description Q is for Quiet. 安静 (ānjìng — sounds like \"ahn-jeeng\", quiet) 小老鼠 (xiǎo lǎoshǔ — sounds like \"shyao laow-shoo\", little mouse) 图画书 (túhuàshū — sounds like \"too-hwah-shoo\", picture book) 木长椅 (mù chángyǐ — sounds like \"moo chahng-yee\", wooden bench) 踮脚 (diǎnjiǎo — sounds like \"dyen-jyaow\", tiptoe) Late morning sunlight filters into a sheltered garden corner, dappling the worn slats of a low wooden bench. An open picture book rests across the seat, its pages bright in the warmth, while a tiny grey mouse sleeps curled in the middle, her tail folded neatly like a comma. The small boy stands beside the bench, one finger pressed to his lips, and the whole garden seems to hold its breath with him. The quiet game unfolds in measured inches. One white sneaker rises onto its toe, then the other, crossing the grass in slow, careful steps toward the bench. Each step grows softer, and the world grows closer — close enough to hear the faint, thread-thin breathing of a dream asleep on the open pages. At the softest step of all, the little mouse twitches her ears and opens her eyes, drawn awake by a gentleness that reaches her before any call could. She climbs from the bench into the boy's open palm and curls up again, small and warm, while the picture book stays open beside them and the garden corner glows in the late-morning light.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7793,11 +7797,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quilt",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "被子",
     "story": "Tuck in, close your eyes — the quilt is flying! Over the rooftops, over the whole sleeping town, and then gently back home again. Dream a flying dream: Quilt! Q for Quilt!",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/suitsui72/reel/DhGKzo4vKpy/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/quilt.mp4",
@@ -7807,7 +7811,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quince",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "榅桲",
     "story": "Quince (KWINSS — sounds like 'kwinss') — a quince is 榅桲 (wēnpō — sounds like 'when-pwoh'). There is a quince tree in the garden. One low branch reaches over the path, and on it hangs a single quince, still green, still hard, out of reach. The boy stands under the branch and asks it when it will turn gold. The quince says, soon. The boy waits a little, and looks up. Still green. Too green. He does not climb the tree, and he does not shake the branch. He stands in the sun, both hands cupped, and waits for it to come down. The sun warms the fruit. Green, little by little, turns gold. The branch grows heavy, and dips low, low into his hands. The boy holds the golden quince high. Wait a little, and the sun finishes the work.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7821,7 +7825,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quinoa",
     "letter": "Q",
-    "meaning": "基诺瓦",
+    "meaning": "藜麦",
     "story": "quinoa, tiny golden grains; here, a little pot of golden quinoa grains boiling in a sunny kitchen. Good morning, kitchen. The sun comes in through the window like an uninvited guest and takes a seat by the stove. The little pot sits there, perfectly still, the tiny golden grains lying at the bottom like a party of small gentlemen not yet awake. The boy stands at the stove on tiptoe, picks up the little ladle, and decides — today, this water WILL boil. He stirs and stirs, fast as he can, his arm going round like a chap stirring his tea at the club. Still nothing. Just as he is about to sigh — pop! The pot boils! The golden grains leap out one by one and dance in the air, like guests arriving all at once at a ball, and the whole kitchen fills with laughter. The boy laughs out loud and lifts the ladle high, a spoonful of golden grains sparkling toward the sun. It turns out the quietest pot holds the liveliest dance — you only have to stir it, and it dances by itself.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7835,7 +7839,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quit",
     "letter": "Q",
-    "meaning": "奎特",
+    "meaning": "停止",
     "story": "to stop doing something; here, to stop raining. On a hilltop meadow in the golden morning, white daisies bow under the rain, and one little grey cloud hangs low in the sky, raining softly. The small boy stands in the rain, wet through, looking up at the cloud. He does not run for shelter — he cups his hands and asks the little cloud, gently: will you stop? The cloud hears him. One last raindrop falls and lands right on the boy's nose — cool, ticklish — and the boy giggles. So the cloud quits. It stops raining, turns white and soft like cotton, and floats up into the blue. The sun floods the whole meadow, and every little flower lifts its face. The smallest cloud in the sky gave the whole morning back to the sun.",
     "youtubeId": "7AgiMoKdmo8",
     "youtubeUrl": "https://youtube.com/shorts/7AgiMoKdmo8",
@@ -7849,7 +7853,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quiver",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "颤抖",
     "story": "Quiver (KWIV-er — sounds like 'KWIV-er') — a quiver is 箭筒 (jiàntǒng — sounds like 'jyen-tohng'). There is a small leather quiver in the garden, leaning on a wooden stump. Three soft toy arrows stand in it, their red and yellow fletching trembling in the morning breeze, one feather fluttering. A small wooden bow lies on the grass beside it. The boy kneels before the quiver and asks it for one arrow. The quiver says yes. He draws one arrow out and sets it on the string, but the arrow wobbles and will not stand straight. Too wobbly. The boy does not throw it away. He stands steady, holds the little bow level with both hands, and lets go, gently. The arrow does not fall. It flies up, up, up toward the sun, trailing gold behind it. The boy shades his eyes and watches it go, and laughs. He holds the bow high, high up. Ask, and the quiver gives you one. Hold it steady, and the arrow can fly all the way to the sun.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7863,7 +7867,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quiz",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "测验",
     "story": "Quiz (pronounced \"kwiz\" — Chinese: 猜谜游戏, cāi mí yóu xì) is a fun guessing game with three little boxes and one hidden star. Under a bright morning sun on a soft green park lawn, red, yellow, and blue boxes line up in a row while a giggling little white question card hops right beside them. Eager to find the hidden prize, our little boy guesses the red box first and bursts into a surprised laugh when he lifts the lid to find it completely empty. With two boxes left, he pauses, turns to the question card with open hands, and asks which box hides the star. One playful point toward the blue box brings a warm honey-gold glow, and the smiling little golden star leaps straight into his hands as he lifts it high to the sky. Across this bright 10-second story, the word \"Quiz\" plays naturally 5 times right alongside the rhythm of guessing, asking, and celebrating, helping young listeners soak up the sound effortlessly.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7877,7 +7881,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quoit",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "套环",
     "story": "Quoit (kwɔɪt) — a quoit, a ring thrown at a peg. In the garden there is a wooden peg standing in the grass. At the boy's feet lies a small pile of red rings. The ring says: toss me! The boy lifts a red ring and throws it hard. The ring spins through the air, bumps the peg, and rolls onto the grass. The boy does not walk away. He picks up another red ring, steps closer, aims with both hands, and throws again. This time the ring drops right onto the peg. Ding! The peg rings. The boy laughs, arms open: ha! It rang! A little wooden peg, a little red ring. One throw misses, the next one rings. The boy kneels beside the peg, one hand on it. The ring sits on top, bright as a small medal. Little things can ring very clearly.",
     "youtubeId": "darfmmKIBHg",
     "youtubeUrl": "https://www.youtube.com/shorts/darfmmKIBHg",
@@ -7891,7 +7895,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "quokka",
     "letter": "Q",
-    "meaning": null,
+    "meaning": "短尾矮袋鼠",
     "story": "Quokka (KWOK-ah — sounds like 'KWOK-uh') — a little animal that always looks like it is smiling, a 短尾矮袋鼠 (duǎn wěi ǎi dài shǔ — sounds like 'dwahn-way-eye-dye-shoo'). In the sunny meadow there is a little gum tree, and the gum leaves are green and soft and smell sweet. Behind the gum leaves hides a little quokka — round and brown, with bright eyes, and it will not smile! The little boy crouches down and holds out a green leaf: here you are! The quokka takes the leaf, crunch, crunch, eats it all up, and hops away — whoosh! The boy stands still: gone? The gum leaves rustle, and the quokka hops back — it lifts its head to the sun, opens its mouth wide, and grins! A big grin, a bright grin, and the sun grins right back. The boy laughs too: you came back! And your big grin came back with you!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -7947,7 +7951,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "raft",
     "letter": "R",
-    "meaning": "拉夫特",
+    "meaning": "木筏",
     "story": "a small flat boat made of logs tied together, the humblest vessel on the river. The river is wide, and across the water a small house glows with one warm yellow window, its light drawing a long road across the water. The small boy stands on the grassy bank, a little log raft at his feet, round logs bound tight with rope. He does not wait for a boat to come — he pushes the little raft in himself and hops on. The river catches him, humming softly, and carries him downstream. Halfway home a swirl opens its quiet mouth, and the raft turns, and turns again, and the boy's eyes go wide. But the river is in no hurry; slowly, slowly, it gathers the swirl back in, and sets the raft down gently at the little home dock. The lamp is still burning. Home is right there. The smallest push in the world floated him all the way home. Remember it: one push, and the river does the carrying. Raft sounds like \"craft\" — drop the c, and you have raft.",
     "youtubeId": "cOrlwlO2oTM",
     "youtubeUrl": "https://youtube.com/shorts/cOrlwlO2oTM",
@@ -7961,7 +7965,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rag",
     "letter": "R",
-    "meaning": "莱格",
+    "meaning": "抹布",
     "story": "a small cloth for wiping, the humblest tool in the house. After the rain, the garden is still wet, puddles shining like little mirrors. Up in the sky hangs a rainbow, but its colors are washed pale, red asleep, orange asleep. The small boy takes his little grey rag, stands on tiptoe, and wipes the sky — and red wakes up first! He wipes again, and the colors wake so hard they jump right off the rainbow and onto his rag, and the rag turns rainbow-striped while the sky goes pale again. The boy shakes the rag, and the colors fly home like birds, and the rainbow shines brighter than before. The smallest cloth in the world wiped the whole sky bright. Remember it: one wipe wakes the rainbow. Rag sounds like \"bag\" — change the b to an r, and you have rag.",
     "youtubeId": "k--jSqX2_Vc",
     "youtubeUrl": "https://youtube.com/shorts/k--jSqX2_Vc",
@@ -7975,7 +7979,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ragu",
     "letter": "R",
-    "meaning": "拉古",
+    "meaning": "肉酱",
     "story": "a slow-cooked meat sauce, an Italian pasta sauce; here, a pot of red meat sauce simmering on the stove while the boy stirs it. In the morning, the sun comes through the kitchen window and falls on the stove. A big pot sits on the fire, and the red meat sauce bubbles inside it, blub, blub, the steam rising in thin curls, like a small red sea. The small boy stands on tiptoe beside the stove, a wooden spoon in his hand. He does not walk away — he dips the spoon into the pot and stirs, round, round, slowly. The pot is in no hurry; it only bubbles, blub, blub. The boy cannot wait — he taps the rim of the pot with his spoon: ragu, ragu, hurry up! — and suddenly, pop! A big bubble bursts in the sauce, and a drop of red sauce flies up and lands right on the tip of his nose. The boy blinks, and laughs, and licks the tip of his nose. Good. He lifts his wooden spoon high and turns a small circle in front of the stove. The meat sauce is ready — a thing cooked on a slow fire is worth waiting for.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8003,7 +8007,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rainbow",
     "letter": "R",
-    "meaning": null,
+    "meaning": "彩虹",
     "story": "The rain stopped, and the garden turned grey. But look — the rainbow is bending down, sharing its colors! Red, orange, yellow, green, blue… catch them all before they fade! Rainbow! R for Rainbow!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8045,7 +8049,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ramp",
     "letter": "R",
-    "meaning": null,
+    "meaning": "坡道",
     "story": "Ramp means 斜坡 (xiépō — sounds like \"shyeh-paw\"). In a sunny garden corner, a little wooden ramp leans against a stone wall, a soft red ball stuck at its top, a little wicker basket waiting at its foot. The boy gives the ball one gentle tap with one finger — one tap, not a shove. The ball rolls, hits a little bump, bounces high, lands back on the ramp, and drops into the basket, safe at home. One tap is all it takes; the ramp does the rest.",
     "youtubeId": "hBT_F0BIgiA",
     "youtubeUrl": "https://www.youtube.com/shorts/hBT_F0BIgiA",
@@ -8059,7 +8063,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ranch",
     "letter": "R",
-    "meaning": "兰奇",
+    "meaning": "牧场",
     "story": "a ranch, a big farm with open grass and a fence; here, a sunny ranch with a little red gate that wakes up with the sun. The morning has just begun, and the ranch is still asleep. The little red gate stands latched, and the sun waits outside the fence, slipping through the wooden slats one thin line at a time, like a song not yet sung. The small boy puts out both hands and pushes — creak, the gate sings. The gate swings open, and the sunlight rushes in like a tide over the grass, up to his shoes, up to his eyes. The lasso hanging on the gate post slips down and loops gently around the gate — hey, it is laughing too. The boy stands in the light, holding the gate wide, laughing out loud, and the whole ranch wakes up. Push the gate open, and the morning comes running in. To remember one word is to carry a morning in your pocket.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8087,7 +8091,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rat",
     "letter": "R",
-    "meaning": null,
+    "meaning": "老鼠",
     "story": "Today we learn a Chinese word: 老鼠 (lǎoshǔ — sounds like 'lao-shoo') — that means rat! A little grey rat with a long pink tail, sniffing through a maze of wooden blocks — swoosh! And look: the letter t in Rat is his long tail, flicking as he runs. Follow your nose — the cheese is that way.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8115,7 +8119,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ray",
     "letter": "R",
-    "meaning": null,
+    "meaning": "光线",
     "story": "Ray (RAY — sounds like a 'ray' of morning sun) — a flat fish that flies under the sea, a 鳐鱼 (yáoyú — sounds like 'yow-YOO'). The sun falls on the beach. The water is shallow and clear. You can see the sand through it. A flat fish glides close to the sand. It is dark and flat, almost invisible. The little boy stands at the water's edge, looking down for it. He calls it back. The fish comes back, wings spread, flying under the sea. The little boy spreads his arms too, and laughs. The water is shallow. The fish flies very close.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8129,7 +8133,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "red",
     "letter": "R",
-    "meaning": null,
+    "meaning": "红色",
     "story": "In Chinese, red is 红色 (hóng sè, pronounced \"hoong-suh\"). A sunlit morning garden, a tightly closed rosebud that answers neither water nor song, and the quiet moment a butterfly's wings finally coax it open.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8143,7 +8147,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "reef",
     "letter": "R",
-    "meaning": "里夫",
+    "meaning": "珊瑚礁",
     "story": "reef, a ridge of rock at the sea's edge; here, a grey rocky reef on a sunny beach, holding one little tide pool. Curtain up. The beach. The sun comes up like the first lamp on a stage. A grey reef lies by the water like a great beast asleep. In the middle of the stone there is a little tide pool, so clear it mirrors the sky — the sky in the water, the water in the stone. The boy kneels, a small pebble in his hand. He looks into the pool. Nothing there. He does not walk away. He taps. Tap. The stone answers. Snip, snip. Who is speaking? Not the sea, not the stone. A little servant from the crack in the rock: a little red crab, climbing out with its claw raised — not from the pool, from the stone! It lifts one claw like a little flag: follow me! The boy laughs and points one hand at the sky. The emptiest pool holds the liveliest guest — you only have to knock once, and the stone answers you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8213,13 +8217,13 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rhea",
     "letter": "R",
-    "meaning": null,
+    "meaning": "美洲鸵",
     "story": "Rhea (ˈriːə — sounds like 'REE-uh') — 美洲鸵 (měizhōu tuó — sounds like 'may-joe TWOH'), the big South American bird that runs faster than a boy. The sun comes up. The grassland turns green. The grass stands tall. The wind blows. The grass bends low. A big bird runs past. She runs fast. The little boy chases her. He cannot catch her. He stops. He picks one long blade of grass. He holds it high. He waves it. The big bird sees it. She turns around. She runs back. And then they run together. Side by side. The grass parts around them. It parts like water. The little boy laughs. He could not catch her. It does not matter. She came back on her own.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "H8nGM8i4pK4",
+    "youtubeUrl": "https://youtube.com/shorts/H8nGM8i4pK4",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/H8nGM8i4pK4/hqdefault.jpg",
     "b2File": "videos/rhea.mp4",
     "b2File720": "videos/rhea.mp4",
     "b2Poster": "posters/rhea.jpg"
@@ -8255,7 +8259,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rink",
     "letter": "R",
-    "meaning": null,
+    "meaning": "溜冰场",
     "story": "Rink (rɪŋk — sounds like 'rink') — a smooth sheet of ice for skating, a 溜冰场 (liùbīngchǎng — sounds like 'lee-oh-bing-chahng').\nA winter morning.\nA sheet of ice.\nBright as glass.\nThe little boy looks down.\nA face in the ice.\nSmiling.\nIt is his own.\nOne cut of the blade.\nAnd he is gliding.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8283,7 +8287,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "roast",
     "letter": "R",
-    "meaning": null,
+    "meaning": "烤",
     "story": "The same potato, the same campfire, told three times, different every time. First telling: the potato is pale, lying on its stick, the flames licking it, not yet knowing it will turn gold. Second telling: the little boy takes the stick in both hands and turns it, slowly, slowly — turn it one way, pale; turn it back, and the golden side flips out, crackle, pop! Third telling: the potato speaks for itself, proud as anything: \"Pop! I'm gold!\" And the boy lifts it high, like a little sun he roasted himself. To roast (烤, kǎo — sounds like 'cow') is exactly this: the fire never hurries, the boy never grabs, turn it once, wait a little, and the gold flips out. Saying \"Roast\" feels like putting a potato over a fire, turning it slowly, waiting for the gold.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8311,12 +8315,12 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rocket",
     "letter": "R",
-    "meaning": "洛克特",
+    "meaning": "火箭",
     "story": "rocket, a little machine that flies up into the sky; here, a little red-and-white toy rocket on a launch pad in a sunny garden. In the garden there is a little rocket. It is not big, red and white, standing on a small launch pad. It cannot walk, and it cannot run. It can do only one thing: wait. Wait for what? Wait for a sound. The boy stands beside it, raises one hand, and calls its name: \"Rocket, rocket, go!\" The rocket hears him. It shakes, lets out a puff of white smoke, and wobbles, like a person just woken up, not quite steady on his feet. Then it steadies itself. It flies up, higher and higher, smaller and smaller, until it is a tiny dot in the sky. The boy points at the sky and laughs. The rocket does not fall down. It has gone where it belongs. That is what a rocket is: a rock that learned to fly. It needs no wings. It needs only a button, and a boy willing to call its name. The sky is not far away. It begins in a garden, with a button, and with a boy willing to call its name.",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
-    "tiktokUrl": null,
+    "instagramUrl": "https://www.instagram.com/p/DhHdMvaPrYI/",
+    "tiktokUrl": "https://www.tiktok.com/@bitcoinlion/video/7585257887609134349",
     "thumbnailUrl": null,
     "b2File": "videos/rocket.mp4",
     "b2File720": "videos/rocket.mp4",
@@ -8325,7 +8329,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rod",
     "letter": "R",
-    "meaning": "罗德",
+    "meaning": "钓竿",
     "story": "a fishing rod, a long thin pole that invites a little fish up out of the water.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8353,7 +8357,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "rook",
     "letter": "R",
-    "meaning": null,
+    "meaning": "白嘴鸦",
     "story": "Rook (rook — rhymes with 'book' and 'look') — a castle piece from the game of chess, a 城堡 (chéngbǎo — sounds like 'chung-BOW'). In a sunny garden, a checkered stone path leads to a flower bed. The little boy carries a white castle piece in both hands. It is heavy. He sets it down gently by the flowers. The rook wakes up. It says: I will guard. But the rook wobbles — it almost falls! The little boy laughs and steadies it with both hands. The rook stands straight, like a little tower. Its shadow stretches long across the stones. It tipped once, so now it stands steadier.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8399,7 +8403,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "story": "to row a boat with oars. Dad rowed the wooden boat, oars dipping in and out, the lake surface breaking into light. A line of ducklings followed beside them and a wind-up tugboat puttered along. Sui leaned out; he wanted to row too. He grabbed the inner end of the left oar and pushed with all his two-year-old strength. The blade sank deep and hooked a big lotus leaf. The boat began to turn, a whole circle, splashes drawing a rainbow arc onto Dad's face. Mom raised her camera, Grandma cheered, a frog jumped onto the gunwale, and the ducklings turned along. The boat slid into the water lilies and stopped. Sui stood at the bow, raised his little wooden oar like a captain, and shouted, Row!",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/suitsui72/reel/DhG0ZYRvRK5/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/row.mp4",
@@ -8423,7 +8427,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ruby",
     "letter": "R",
-    "meaning": null,
+    "meaning": "红宝石",
     "story": "Ruby is a red gemstone. In the sunny garden, sui finds one tucked in the soil. When sui lifts it into the sunlight, tiny red sparkles touch sui's hands and face. Through the ruby, the garden turns red, then green again. A little rainbow appears, and sui raises the ruby toward it.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8451,7 +8455,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "run",
     "letter": "R",
-    "meaning": null,
+    "meaning": "跑",
     "story": "Run (pronounced just like \"run\" — Chinese: 奔跑, bēn pǎo) is moving fast on your own two legs, down a sunny park path. Under bright morning gold, a soft dirt path winds through green grass and tiny white clover toward a red-and-white checkered finish ribbon stretched between two wooden posts. Eager to show his little snail friend how fast his legs can go, the boy sprints off the start line—only to stop at the bend, shade his eyes, and spot the tiny brown shell still crawling slowly way back at the beginning. He turns back, crouches beside his smiling partner, and listens as the little snail softly invites him to run slow and steady together. Matching his pace to his friend, the boy trots beside the snail down the sunlit trail until his white sneakers and the snail's brown shell break through the checkered finish ribbon at the exact same moment. Across ten golden seconds, the word \"Run\" is spoken cleanly 5 times—by the boy, the narrator, and the little snail, finishing with a proud \"R for Run!\"—giving young listeners five natural, clear repetitions woven straight into the story.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8535,7 +8539,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "saw",
     "letter": "S",
-    "meaning": null,
+    "meaning": "锯子",
     "story": "Saw (SAW — sounds like 'sore') — a 锯子 (jù zi — sounds like 'joo-dzuh'). In the garden corner stands a little workbench. On the workbench lies a plank, fast asleep. The boy wants a little boat. He picks up the saw. The saw is in no hurry. First it hums, hmm, hmm. The plank yawns. Wide awake! Saw, saw, the sawdust falls like golden snow. Oh no! The saw sticks! The boy does not force it. He lifts the saw out, hums along, and saws once more, gentle. The boat is done! He sets it in the puddle, and the boat floats, floats away.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8549,7 +8553,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sax",
     "letter": "S",
-    "meaning": null,
+    "meaning": "萨克斯",
     "story": "Sax (sæks — sounds like 'SACKS') — 萨克斯 (sà kè sī — sounds like 'sah kuh suh'), the little brass horn that sings at sunrise. Saxophone: a brass horn that sings. In the morning, it wakes up a little later than the sun. The sun comes up. The garden lights up. A small saxophone stands among the flowers. Golden. Its bell turned toward the sun. The little boy walks over. He listens. No sound. He blows hard. Still no sound. He does not blow again. He holds out one small finger. He taps the keys, gently. Click. One golden note pops out. It floats up. It floats up into the sunrise. The saxophone wakes up. It sings. Golden notes float up, one by one. The little boy lifts both hands. Like a conductor. The sun climbs higher. And the song climbs higher too.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8577,7 +8581,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "scoot",
     "letter": "S",
-    "meaning": null,
+    "meaning": "滑行",
     "story": "Scoot (skuːt — sounds like 'skoot') — to glide fast on a scooter, 滑行 (huáxíng — sounds like 'hwah-sheeng').\nA park path.\nA little red scooter.\nThe wind runs ahead.\nThe boy chases it.\nThe bell dings.\nThe wheels spin.\nA bump in the path.\nHe wobbles, but he holds on.\nThe wind laughs and gives him a push.\nHe is faster than the wind.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8605,7 +8609,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sea",
     "letter": "S",
-    "meaning": null,
+    "meaning": "海",
     "story": "Today we learn a Chinese word: 大海 (dàhǎi — sounds like 'dah-high') — that means sea! Shhh — the waves roll in, one after another, blue and bright. A little red crab snaps its claws on the sand. The waves wash the sandcastle away, so the boy builds it again, taller. The sea never stops coming back. Neither does the sandcastle.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8633,7 +8637,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "seek",
     "letter": "S",
-    "meaning": "思克",
+    "meaning": "寻找",
     "story": "to look for someone, the way you look for friends in hide-and-seek. In the sunny garden, morning light falls through the big oak tree onto the grass. The small boy stands in the middle of the garden with both hands over his eyes — he is counting. His friends are hiding: a bunny, a squirrel, a little bird, all squeezed together in the round green bush. He opens his eyes and runs to the big oak tree — nobody there! But then, from the bush, a tiny giggle. Two long ears poke out of the leaves. The boy lifts the leaves — and there they all are, the bunny, the squirrel, the little bird, laughing together. What you look for is never where you first think. It is where you hear the laughter. Remember it: count, cover your eyes, and go and look. Seek sounds like \"week\" without the w — seek, and every friend is found.",
     "youtubeId": "_74a1eGj3Xg",
     "youtubeUrl": "https://youtube.com/shorts/_74a1eGj3Xg",
@@ -8647,7 +8651,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "seven",
     "letter": "S",
-    "meaning": null,
+    "meaning": "七",
     "story": "Seven (/ˈsɛv.ən/, Chinese homophone pinyin: sai wen, sound-alike: *\"SEH-vuhn\"*—like *\"say-when\"* spoken quickly) means the number 7, and in this toddler-logic standoff a six-slot birch tray is no match for sui's deadpan determination. Treating six slots versus seven bright yellow rubber ducks as an urgent engineering problem, sui tries three escalating fixes until the whole tray catapults all seven ducks skyward—only for six to bounce neatly into the wooden wells and the seventh to land straight atop sui's cap. After one frozen beat of pure solemn balance, sui twists the shark cap back brim-forward and claims the seventh duck like a hard-won trophy.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8731,7 +8735,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "silver",
     "letter": "S",
-    "meaning": null,
+    "meaning": "银色",
     "story": "Say Silver (/ˈsɪl.vər/, sound-alike: \"SILL-vur\", Mandarin 银色 *yin se*)—the bright, mirror-shiny metallic color of soup ladles, foil crowns, and gleaming kitchen bowls. When two-year-old sui taps his giant Silver mixing bowl three times in deadpan seriousness, a shimmering wave of liquid Silver launches skyward and lands right back on his shoulders as a crinkly foil cape, turning an ordinary morning kitchen into his own gleaming Silver kingdom.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8745,8 +8749,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sip",
     "letter": "S",
-    "meaning": "a small, slow drink, one careful sip at a time. On a sunny morning the boy lifts a glass of warm milk with both hands and sips it slow. The glass answers with a happy slurp. He sips again",
-    "story": "and that sip is the last one. The glass is empty. He peers inside, laughs, and asks for more. Slow sips, warm morning, a full heart.",
+    "meaning": "小口喝",
+    "story": "Sip (sɪp) — a small, slow drink, one careful sip at a time. On a sunny morning the boy lifts a glass of warm milk with both hands and sips it slow. The glass answers with a happy slurp. He sips again — and that sip is the last one. The glass is empty. He peers inside, laughs, and asks for more. Slow sips, warm morning, a full heart.",
     "youtubeId": "AlFnijXO7lA",
     "youtubeUrl": "https://youtube.com/shorts/AlFnijXO7lA",
     "instagramUrl": "https://www.instagram.com/reel/DggyVgqv_Qs/",
@@ -8787,8 +8791,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "six",
     "letter": "S",
-    "meaning": null,
-    "story": "- Source: Gemini b384001, new conversation https://gemini.google.com/app/b0178ee6f7e1e427 \"Six Copy\", temporary chat OFF, Neon + Thinking High. - Verified by me (read-only check 2026-11-25 19:30): Neon + Thinking High at after-reply AND at reopen (two readings, identical); conversation saved and reopenable from the sidebar; temporary chat off. - 7 dialogue lines verbatim vs six-treatment.md (L1–L7) and six-prompt-v6-strong.md; Six exactly 5x (L1/L2/L3/L4/L7, L5/L6 0); speaker order Boy, Block, Narrator, Boy, Narrator, Block, Narrator. - SAVED FROM THE LIVE-PAGE TRANSCRIPTION (Joy precedent): the generating task's transcription differed from the live page in the description paragraphs — its Chinese §2 was shorter, its English §1 was longer (with \"though it means the number six, one more than five and one less than seven\"), its English §2/§3 were shorter and worded differently. The live-page text below is authoritative. - Title lengths hand-counted by me: Douyin 20/30, Xiaohongshu 18/20, Shipinhao 14/16, Baijiahao 46/50 incl. tags; English title 43 chars (no cap). CN first sentence \"Six 的意思是六。\" + homophone \"西克斯\" (xi ke si, plain ASCII pinyin); EN gives 六 (liù, tone-marked pinyin) + real English respelling \"Leo\" (lee-oh). Kuaishou 4 hashtags, 多多视频 5 Chinese-only hashtags. No AI mention in either description. - Video: six-video-1080x1920.mp4 DONE + accepted by the user 2026-11-25 18:46 (Six 3x by medium). Copy file saved 2026-11-25 19:30. - 风格致敬：见下文\"风格致敬\"一节（用户令 2026-11-25 19:37：以后文案文件须写明好莱坞制作团队；19:39 补：须注明是致敬、非本人参与，否则没人信）。",
+    "meaning": "六",
+    "story": "",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -8801,7 +8805,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "skate",
     "letter": "S",
-    "meaning": null,
+    "meaning": "溜冰",
     "story": "On a sunny winter morning, a small outdoor ice rink lies smooth as glass. Low golden sun, snow-dusted pine trees standing around it, a wooden bench at the edge. A two-year-old boy stands at the rink's edge, one white ice skate on the ice, arms out for balance. He pushes off and glides — the blade draws the first bright line; he glides again, the second line. Five lines, one star. After the fourth line, he spins around on one skate — and the spin draws the fifth line by itself. The star is complete. He stands in the middle of it, arms wide open, laughing, the star shining beneath his skates. One line, two lines, three lines, four lines, five lines. One star, one morning, one little boy learning to 滑冰 (huá bīng — sounds like 'hwah-BEENG'). Saying \"Skate\" feels like drawing another bright line on the ice.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8815,11 +8819,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "skunk",
     "letter": "S",
-    "meaning": null,
+    "meaning": "臭鼬",
     "story": "Meet sui in a sunny morning garden as he spots a fluffy black-and-white skunk! One tail lift brings a breathy \"Phew!\", a nose-pinched giggle, a wobbly chase along the path, and a big skyward lift: \"S for Skunk!\"",
     "youtubeId": null,
     "youtubeUrl": null,
-    "instagramUrl": null,
+    "instagramUrl": "https://www.instagram.com/suitsui72/reel/DhHB5TZv8bR/",
     "tiktokUrl": null,
     "thumbnailUrl": null,
     "b2File": "videos/skunk.mp4",
@@ -8829,7 +8833,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sky",
     "letter": "S",
-    "meaning": null,
+    "meaning": "天空",
     "story": "Sky (pronounced just like \"Skye,\" as in the Isle of Skye; Chinese: 天空, tiān kōng) is the wide open blue sky above a sunny green hilltop. A little boy reaches and calls up to a tiny white cloud floating far out of reach. When jumping only leaves the cloud drifting higher, he stops chasing, lies flat on his back in the soft grass with his hands behind his head, and waits quietly. That's when the sky answers: the little white cloud drifts down all by itself, puffs into a fluffy white sheep right beside the dandelions, and stays low enough for a gentle pat. One unbroken 10-second hilltop moment with five clear repetitions of \"Sky\"—from calling way up high to patting a sheep-shaped cloud on the grass. S for Sky!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8857,8 +8861,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sled",
     "letter": "S",
-    "meaning": "the little wooden sled you ride down a snowy hill. At night the hill is covered in snow, white and soft. The moon is big and round, hanging low in the sky like a lamp. The little boy stands at the top of the hill, holding a rope, and at the end of the rope is a little red wooden sled. He climbs on and pushes with his feet. The sled does not move. It is stuck in the soft snow. He holds on tight and pushes again. Just then a moonbeam comes down and lands on the snow, and freezes into a silver shining path. And all at once the sled slides. Down it goes, and the snow flies up, and the little boy laughs. At the bottom of the hill he stands up and holds the rope high, and smiles at the moon. The sled has slid down",
-    "story": "it has slid down a moonbeam.",
+    "meaning": "雪橇",
+    "story": "Sled (slɛd) — the little wooden sled you ride down a snowy hill. At night the hill is covered in snow, white and soft. The moon is big and round, hanging low in the sky like a lamp. The little boy stands at the top of the hill, holding a rope, and at the end of the rope is a little red wooden sled. He climbs on and pushes with his feet. The sled does not move. It is stuck in the soft snow. He holds on tight and pushes again. Just then a moonbeam comes down and lands on the snow, and freezes into a silver shining path. And all at once the sled slides. Down it goes, and the snow flies up, and the little boy laughs. At the bottom of the hill he stands up and holds the rope high, and smiles at the moon. The sled has slid down — it has slid down a moonbeam.",
     "youtubeId": "npJJIu39oI0",
     "youtubeUrl": "https://youtube.com/shorts/npJJIu39oI0",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dg62fN8v7oZ/",
@@ -8871,7 +8875,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sleet",
     "letter": "S",
-    "meaning": "斯利特",
+    "meaning": "雨夹雪",
     "story": "sleet, little pellets of ice that fall from the sky in winter, half rain and half snow; here, the first cold taps on a little yellow umbrella in a snowy yard. Snow has tidied the yard. The fence wears a white cap, the bare branches reach into the grey-white sky, and the whole yard stands quiet, like a house with its lamp not yet lit. In the middle of the house stands a boy, a little yellow umbrella over his head — the only yellow in all that white, like a small lamp. Then something falls from the sky. Tap. One little ice pellet knocks on the umbrella and slides off, shattering in the snow. The boy shivers, but he does not run inside. Tap, tap. The knocking thickens, the umbrella trembles over his head, the sleet piling on its cloth like a handful of scattered silver. The boy grips the handle tight and lifts his face to listen. And then the umbrella speaks — not with a human voice, but with its own: first it greets the guest from the sky, and then it gathers every knock, one by one, and lines them up, tink, tink, tink, into a song. The song flows down from the umbrella, past the boy's ears, into the snow, and the snow trembles a little too. The boy laughs out loud and lifts the little yellow umbrella high, high into the falling sky, letting every pellet come and knock on his umbrella. The pellets bounce off, tinkling, every one a tiny bell. What falls from the sky is not cold at all — it is a guest. And a guest must be welcomed — welcomed into a song.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8899,7 +8903,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "snack",
     "letter": "S",
-    "meaning": "斯奈克",
+    "meaning": "零食",
     "story": "a small snack, a little bite to eat; here, a little bowl of crunchy snacks on a sunny garden table that the boy eats until it is empty. 零食 (língshí) is the Chinese word for a little snack. The sun shines on the garden, a small wooden table wears a yellow-checked cloth, and a little red bowl sits full of crunchy snacks. The small boy stands at the table, reaches in, takes one — crunch — and another — crunch. The snacks in the bowl go down one by one. Only one is left. Then a gust of wind lifts the last snack off the table and carries it away. The boy calls out: snack, come back! He runs after it, leaps, and catches it in his hand, pops it in his mouth — crunch. The bowl is empty. He holds the empty bowl high in one hand, pats his belly with the other, and laughs out loud. An empty bowl means the eating is done; the eating done means the belly is full. Even the piece the wind stole, he chased down and brought back.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8913,7 +8917,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "snowman",
     "letter": "S",
-    "meaning": "斯诺曼",
+    "meaning": "雪人",
     "story": "snowman, a friend built out of snow; here, a boy rolls a snowball, stacks it up, and it smiles back at him. The snow falls softly. The garden is quiet, and the only sound is the boy's boots in the snow — crunch, crunch. The boy pushes a little snowball, push and push, and the ball grows bigger and bigger, big as a moon lying in the middle of the garden. He rolls a smaller one and sets it gently on top. Then, on tiptoe, he places two black coals for eyes and tucks in a little twig for a mouth. The snowman has eyes now. It has a smile. But the carrot nose — pop — it falls off and vanishes into the snow. The boy does not hurry. He takes a red scarf and wraps it softly, round and round, around the snowman's neck, and puts the carrot nose back. The snowman smiles. The boy lifts his hand and waves, big and wide. It turns out the snow you roll with your own hands smiles back at you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8941,7 +8945,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sock",
     "letter": "S",
-    "meaning": null,
+    "meaning": "袜子",
     "story": "Sock means 袜子 (wàzi, pronounced \"WAH-zuh\"). In the morning, the laundry room is almost entirely white—pale tile, a round glass door, cool light falling from a high window. A small boy holds up one red sock while one foot rests bare against the floor. The matching warmth is already on his other foot, unnoticed, as ordinary blessings often are. Rather than cry, he searches. He opens the washing machine and finds only a white towel. He plunges both hands into the wicker basket, sending colors tumbling slowly through the sunbeam. Only when a small grey dust bunny laughs and points toward the floor does he finally lower his eyes—and there it is, bright red against the tile, resting where he stands. At that moment, gold pours through the high window. He pulls the second sock over his bare foot, and the room warms around his dancing. We spend so much of our lives rummaging through distant corners for what feels missing, forgetting that the bravest search is simply to look down and recognize what was already keeping us warm.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -8983,7 +8987,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "soy",
     "letter": "S",
-    "meaning": "索伊",
+    "meaning": "大豆",
     "story": "the soybean, the little bean that grows into food. In the sunny garden, morning light falls through the wooden trellis onto one soft brown soil bed. The small boy squats at the bed and opens his palm — one small bean, round and pale. He presses it down into the soil, pats it, and pours water over it with the green can. Nothing in the soil. Then, after a while, a tiny green sprout pushes gently out of the earth. The boy points one finger at it, his eyes wide. But that is not the end — the vine climbs the trellis, and suddenly the trellis is full of pods, green and fat, like little lanterns. The boy picks one pod and holds it high against the blue sky. One bean says nothing. It only grows. Remember it: one bean grows a whole garden. Soy sounds like \"saw-EE\" — the beans inside the pod are soy.",
     "youtubeId": "xRQNqC8mWkU",
     "youtubeUrl": "https://youtube.com/shorts/xRQNqC8mWkU",
@@ -9179,7 +9183,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "sun",
     "letter": "S",
-    "meaning": null,
+    "meaning": "太阳",
     "story": "The sun is still dozing behind a cloud, and the sunflowers are drooping. The boy cups his hands and calls: Sun, wake up! Peek-a-boo — here comes the sun, and every sunflower turns to say good morning! Sun! S for Sun!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9221,7 +9225,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "surf",
     "letter": "S",
-    "meaning": "赛夫",
+    "meaning": "冲浪",
     "story": "the surf, the waves breaking on the shore; here, the surf that rolls in and carries a little surfboard. The sun lies flat on the sand, and the little surfboard lies on the wet sand, blue and bright. The wave comes in, rolls once, and takes the board — did it steal it? Or was it inviting him to play? The small boy runs two steps, grabs the board with both hands, and stands on it. The wave lifts him up. Hey — it came to invite him aboard — a boat with no oars, gliding all the way to the shore. The boy throws both arms high and laughs out loud, the sea sparkling under his feet. The wave asked him a question, and he answered it by standing up. To remember one word is to remember once being lifted up by a wave.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9235,7 +9239,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "swan",
     "letter": "S",
-    "meaning": null,
+    "meaning": "天鹅",
     "story": "Swan (swahn — sounds like 'swan') — a big white bird that glides on the lake, a 天鹅 (tiān'é — sounds like 'tyen-uh'). The sun shines on the lake. The water is blue and bright. A white swan stands at the edge, her feet in the shallow water. She wants to glide out to the middle. Her feet slip, she wobbles, and a little splash rises. The little boy watches from the shore and says, slow, slow. She slows down. The water lifts her, and she glides — smooth and steady, soft rings trailing behind her. The little boy stands at the shore, watching her glide away.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9263,8 +9267,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "taco",
     "letter": "T",
-    "meaning": "a crispy shell folded around a tasty filling. On the grass sits a big round blue plate, and on the plate stands a big crispy golden taco shell, opened wide like a little golden boat waiting to be filled with treasure. Inside it: red tomato, green lettuce, yellow cheese",
-    "story": "a whole feast, wobbling, ready to tumble out at any moment. The little boy kneels on the grass and reaches in with both hands. He does not squash the shell — squash it, and all the good things would run away. He folds it gently, slowly. Snap! The shell shuts by itself! Like a little golden clam closing its mouth tight, hugging all the good things safe inside. The boy laughs and lifts the taco up high, ever so high. The open shell dropped its feast, but the folded shell holds a whole dinner in its arms.",
+    "meaning": "墨西哥卷饼",
+    "story": "Taco (ˈtɑːkoʊ) — a crispy shell folded around a tasty filling. On the grass sits a big round blue plate, and on the plate stands a big crispy golden taco shell, opened wide like a little golden boat waiting to be filled with treasure. Inside it: red tomato, green lettuce, yellow cheese — a whole feast, wobbling, ready to tumble out at any moment. The little boy kneels on the grass and reaches in with both hands. He does not squash the shell — squash it, and all the good things would run away. He folds it gently, slowly. Snap! The shell shuts by itself! Like a little golden clam closing its mouth tight, hugging all the good things safe inside. The boy laughs and lifts the taco up high, ever so high. The open shell dropped its feast, but the folded shell holds a whole dinner in its arms.",
     "youtubeId": "16hzF7KNxxQ",
     "youtubeUrl": "https://youtube.com/shorts/16hzF7KNxxQ",
     "instagramUrl": "https://www.instagram.com/suitsui72/reel/Dg6XszMP48a/",
@@ -9361,7 +9365,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tap",
     "letter": "T",
-    "meaning": null,
+    "meaning": "水龙头",
     "story": "Tap (/tæp/, sounding like \"ta\" + \"p\") means 轻敲 (qīng qiāo) — to tap lightly with one finger. Its closest Chinese sound-alike is 塔普 (ta pu). In a sunny living room in the morning, a round woven rug lies on the wooden floor, and a big brown coconut sits on the rug. A little boy kneels on the rug and taps it once with one finger — a hollow slosh answers from inside. He tilts his head and listens, one ear toward the shell, and the coconut sloshes back: slosh, slosh. He taps it again, and it answers again. He carries the coconut outside into the sunny garden, taps it louder, and it answers louder, and he holds it up with both hands, laughing, the slosh and the sunlight rising together. A gentle tap is a question; a gentle answer is a whole world. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：弗兰克·鲍沙其 Frank Borzage，奥斯卡最佳导演奖 ×2，《七重天》7th Heaven（1927）、《坏女孩》Bad Girl（1931） - 编剧：昆汀·塔伦蒂诺 Quentin Tarantino，奥斯卡最佳原创剧本奖 ×2，《低俗小说》Pulp Fiction（1994）、《被解救的姜戈》Django Unchained（2012） - 摄影：厄内斯特·霍尔 Ernest Haller，奥斯卡最佳摄影奖，《乱世佳人》Gone with the Wind（1939，与 Ray Rennahan 合得） - 剪辑：阿德里安·法赞 Adrienne Fazan，奥斯卡最佳剪辑奖，《金粉世界》Gigi（1958） - 配乐：阿隆·科普兰 Aaron Copland，奥斯卡最佳原创配乐奖，《女继承人》The Heiress（1949） - 文案：鲍勃·迪伦 Bob Dylan，诺贝尔文学奖（2016） - 视觉效果总监：菲尔·蒂皮特 Phil Tippett，奥斯卡最佳视觉效果奖 ×2，《星球大战：绝地归来》Return of the Jedi（1983）、《侏罗纪公园》Jurassic Park（1993） - 动画总监：托里尔·科夫 Torill Kove，奥斯卡最佳动画短片奖，《丹麦诗人》The Danish Poet（2006） - 美术指导：丹尼斯·加斯纳 Dennis Gassner，奥斯卡最佳艺术指导奖，《巴格西》Bugsy（1991） - 音效设计：安迪·尼尔森 Andy Nelson，奥斯卡最佳音响效果奖 ×2，《拯救大兵瑞恩》Saving Private Ryan（1998）、《悲惨世界》Les Misérables（2012） - 服装设计：珍妮·碧万 Jenny Beavan，奥斯卡最佳服装设计奖 ×3，《看得见风景的房间》A Room with a View（1986）、《疯狂的麦克斯：狂暴之路》Mad Max: Fury Road（2015）、《库伊拉》Cruella（2021） - 调色师：西吉·费斯特尔 Siggy Ferstl，Company 3 资深调色师（调色无奥斯卡奖项，以代表作致敬），《星期三》Wednesday（2022）、《黑袍纠察队》The Boys、《毒枭》Narcos",
     "youtubeId": "p4-1uUS9098",
     "youtubeUrl": "https://youtube.com/shorts/p4-1uUS9098",
@@ -9431,7 +9435,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tea",
     "letter": "T",
-    "meaning": null,
+    "meaning": "茶",
     "story": "Tea — in Chinese, 茶 (chá) — and it sounds just like \"tee\" (or the letter \"T\")! The warm golden drink poured into a tiny cup and shared. [我改 2026-11-25 01:5x：英文首句谐音由 \"chah\" 改成 \"tee\"——按存疑稿父级核验结论，chah 只是拼读提示、不是英文单词；tee 是真实英文单词，也是字母 T 的读法，满足手册第 8 节英文谐音要求。] Under a big willow tree in a sunny meadow, a flat tree stump holds a wooden tray, two tiny cups, and a shy pale-yellow teapot with its lid shut tight. A little boy kneels in the soft grass and asks gently with a \"please,\" waiting patiently until the teapot giggles open. A curl of steam rises into a little heart, and golden tea pours out into his teddy bear's sky-blue cup first, before filling his own soft-pink cup. Two tiny cups meet in a cheerful clink over the stump as they sip together in the warm sunshine. A gentle ask and a first cup poured for a friend turn the smallest cup of tea into a moment big enough for two.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9487,7 +9491,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ten",
     "letter": "T",
-    "meaning": null,
+    "meaning": "十",
     "story": "Ten (/ten/, pure ASCII pinyin: ten or fast te-en; sounds just like \"pen\" or \"hen\" starting with a crisp \"t\") means the number 10, and two-year-old sui treats all ten red-striped wooden bowling pins with absolute deadpan authority. First he flashes all ten fingers and tries to blow the ten heavy pins over like birthday candles. When zero pins budge, he clacks two overhead, tilts his own shark cap, and launches into a full toddler windmill spin that blasts all ten pins into the sunlit air—only for the tenth pin to land squarely upright on top of his backwards cap. One frozen deadpan stare later, he snaps his cap brim-forward, tumbles the tenth pin into a full ten-pin strike, and holds all ten fingers sky-high in unmistakable victory.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9529,7 +9533,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "thaw",
     "letter": "T",
-    "meaning": null,
+    "meaning": "融化",
     "story": "Thaw (θɔː — sounds like 'SAW') — 融化 (róng huà — sounds like 'rong hwa'), the ice turning back to water. The morning is cold. The pond is frozen. The ice is blue. The ice is hard. A little frog is under the ice. It pokes out one nose. The little boy walks over. He does not smash the ice. He puts both hands on the ice. His hands are warm. The ice melts, slowly. A crack runs across it. Like a star. The frog pokes its head out. It jumps up. The water splashes up. The pond is awake.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9543,7 +9547,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "thorn",
     "letter": "T",
-    "meaning": null,
+    "meaning": "刺",
     "story": "Thorn (/θɔːrn/, sounds like th-ORN) means the sharp little point guarding a rose stem! In a sunny rose garden, sui crouches down to touch a big red rose, meets a tiny sharp thorn, wiggles his finger, giggles through a wobbly game of peek-a-boo around the bush, and finally lifts the rose carefully by the smooth stem right up toward the morning sky. Say it with sui: T for Thorn!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9557,7 +9561,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "three",
     "letter": "T",
-    "meaning": null,
+    "meaning": "三",
     "story": "Three (IPA: /θriː/ | ASCII pinyin: si rui | sound-alike: \"th-ree\", like \"tree\" with a soft tongue-between-teeth \"th\" breath) is the quiet arithmetic problem sui refuses to surrender to. A two-year-old has two hands, yet the bakery veranda holds three enormous golden caramel puddings, and sui intends to leave none behind. When the third pudding tips his solemn tower, he blows upward with grave certainty, launching all three into the afternoon sunbeams until one lands on each palm and the third settles squarely onto his tilted blue shark cap. The music halts; sui blinks twice in complete stillness, then gives one crisp nod that sends the third pudding flipping cleanly onto the brass tray between his white sneakers and snaps his shark cap straight again. Arms flung wide, sui stands framed by three trembling domes of amber caramel catching the late sunlight.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9585,7 +9589,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tie",
     "letter": "T",
-    "meaning": "太",
+    "meaning": "领带",
     "story": "a necktie, long and red, like the one Daddy wears. In the sunny morning, I sing the morning — I sing the light on the curtains, the mirror on the wall, the wooden hook, and the long red tie. The tie hangs there, red and long, like a little river in the morning. The boy stands beneath it, on tiptoe, both hands reaching up: Tie, tie! The tie twirls, and twirls again — it loops around itself and ties a knot, a small neat bow. The boy stands before the mirror, chest out, the red tie tied just right. The little boy in the mirror — how proud, how happy! The smallest knot in the world holds the whole morning.",
     "youtubeId": "B3OC1Lq3lSA",
     "youtubeUrl": "https://youtube.com/shorts/B3OC1Lq3lSA",
@@ -9613,7 +9617,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tin",
     "letter": "T",
-    "meaning": null,
+    "meaning": "罐头",
     "story": "Tin (tɪn — sounds like 'tin') — a small metal can, a 铁罐 (tiě guàn — sounds like 'tyeh-gwahn'). In the backyard, on the grass, there is a small tin can. Silver. Round. Quiet. The boy kneels down with a wooden spoon in his hand. He taps it once. Clink. The tin answers, soft. He taps it again. Clink, clink. The tin sings. The spoon slips. Quiet. The boy does not put the spoon down. He holds it tighter, and taps again. Clink! The tin is a drum now. The boy stands up and lifts the spoon high. The tin is still on the grass. Now it is a drum.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9641,7 +9645,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tire",
     "letter": "T",
-    "meaning": null,
+    "meaning": "轮胎",
     "story": "The hill is slanted. The tire is round. So the tire rolls down. That is logic. A two-year-old boy stands at the top of the hill, gives the little tire one small push with both hands — and it rolls, bump-bump-bump, faster and faster. The boy runs after it. The tire bounces up, higher than the boy is tall, lands on the grass, wobbles, spins once, and says: Roll! Round I go! The boy catches it and lifts it high above his head. The tire is round, so it rolls; it rolls, so it is a tire. Saying \"Tire\" feels like giving something round one small push at the top of a hill and watching it go down all by itself. 轮胎 (lúntāi — sounds like 'loon-TIE').",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9655,7 +9659,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "toad",
     "letter": "T",
-    "meaning": "偷",
+    "meaning": "蟾蜍",
     "story": "a toad, a little brown toad who sings in the rain. At dusk the rain falls softly on the garden, on the leaves, on the little path, on the round puddle, pattering like someone playing a small harp far away. A little brown toad hides quietly under a big green leaf, not a sound out of him. The boy comes, and he does not lift the leaf or shout — he kneels down and calls the toad softly by name: Toad, toad! The toad peeks out, and he does not sing from under the leaf — he hops into the puddle with a bright splash, silver rings spreading, and sings from the water. The boy laughs, kneels closer, and sings along. The rain keeps falling, silver and soft, and the path, the flowers and the big leaf all listen to their song. The smallest voice in the garden is the bravest singer in the rain.",
     "youtubeId": "FBpP8hjCFfc",
     "youtubeUrl": "https://youtube.com/shorts/FBpP8hjCFfc",
@@ -9739,7 +9743,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "top",
     "letter": "T",
-    "meaning": null,
+    "meaning": "陀螺",
     "story": "In Chinese, a spinning top is 陀螺 (tuóluó, pronounced twaw-lwaw). In the quiet white light of morning, a little boy holds a striped wooden top above a broad dining table, watched by sunflowers and a shiny red apple in the fruit bowl. His first spin wobbles and falls flat on its side, yet he neither hurries nor forces it. Picking it up, he offers one slow, gentle flick of his fingers, and the top finds its balance—its red, yellow, and blue stripes blurring into a bright rainbow swirl that washes warm gold across the whole table. When the spin finally softens to a halt, the toy rests upright on its tip, its small gold star lifted toward his laughter. The finest grace in any motion is born of a gentle hand, and the loveliest ending to a spin is standing tall.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9767,7 +9771,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tornado",
     "letter": "T",
-    "meaning": "托内多",
+    "meaning": "龙卷风",
     "story": "tornado, a little whirlwind; here, a little whirlwind in a sunny garden that spins the autumn leaves into the sky. Last night I dreamt I went back to the garden again. The autumn leaves lay thick on the grass, and the biggest red leaf lay there like a letter never sent. The boy ran to pick it up — but the wind got there first. The wind took the leaf up, higher and higher, up into the sky, and then rained it all back down, a shower of red and gold. The boy stood in the rain with his arms wide open, laughing, holding the biggest red leaf high in both hands. It turns out the wind never really took anything away; it only borrowed the leaves for one turn in the sky, and gave them back — the whole autumn with them.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9795,7 +9799,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "toy",
     "letter": "T",
-    "meaning": null,
+    "meaning": "玩具",
     "story": "Today we learn a Chinese word: 玩具 (wánjù — sounds like 'wahn-jew') — that means toy! A little red robot with a key on its back. Wind it up — click, click — and off it walks, dancing across the floor! It stops? Wind it once more. Click, click — it dances again.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9837,7 +9841,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tub",
     "letter": "T",
-    "meaning": null,
+    "meaning": "浴缸",
     "story": "**Tub** (/tʌb/, rhyming with *cub* and *rub*) means 澡盆 (zǎo pén — sounds like 'dzow-PUN'), with the Chinese homophone 塔布 (tǎ bù). In a sunny garden corner, a little boy kneels beside a round wooden washtub on the grass; splashing hard sends his little yellow boat with a red sail upside down, until he holds still, blows a soft breath across the water, and laughs as the boat floats and sails across the tub.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9851,7 +9855,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tuba",
     "letter": "T",
-    "meaning": "图巴",
+    "meaning": "大号",
     "story": "a tuba, a big low brass instrument; here, a big brass tuba standing on a sunny lawn, and the boy who blows it. On the lawn. Sun. A big tuba stands in the grass. Taller than the boy's knees. Brass. Bright. The boy walks over. One hand, on the tuba. The tuba speaks first: Oom-pah! Here now! The boy puffs his cheeks. Blows. Tuba, tuba, blow! Deep brass. Deep sound. Too hard — the tuba tips forward. It tips over! Two hands. He catches it. Lifts it. High, above his head. Big sound! One big sound rolls across the lawn. A very small boy. A very big tuba. The sound is low. The heart beats high.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9865,7 +9869,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tug",
     "letter": "T",
-    "meaning": "塔格",
+    "meaning": "拖船",
     "story": "a small strong boat that pulls and pushes big ships; here, a little red tugboat that wakes up and sails fast. In a sunny harbor, blue water laps a wooden pier, and one little red tugboat sits moored and sleepy, its funnel cold, no smoke at all, like a small house asleep. The small boy stands on the pier, on tiptoe, shading his eyes, looking at it. He does not walk away — he cups his hands and calls it, softly: tug, tug, hoot! The tug hears him. A first white puff rises from the funnel, and the horn answers low: hoot, hoot. The boy steps aboard in one step, and the tug surges forward all at once, and the white wake splashes up into his hands, cool. He holds the rail tight, laughing, and then he stands at the bow, arms open — and the little red tug plows fast across the blue water, a long white tail streaming behind it, like a road that will not vanish. The smallest boat in the harbor set the whole morning moving.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9879,7 +9883,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tuna",
     "letter": "T",
-    "meaning": null,
+    "meaning": "金枪鱼",
     "story": "Tuna (TOO-nuh — sounds like 'tuna') — a big blue fish that swims in circles, a 金枪鱼 (jīnqiāngyú — sounds like 'jeen-chahng-yoo'). The sun shines on the shallow water. The water is blue and clear. The coral is red and pink. A blue tuna swims by, round and round in a circle, again and again. The little boy stands in the water and watches it. The fish swims closer, and the circle grows smaller. Then the circle closes around the boy. The boy laughs. The fish keeps swimming, and the circle keeps turning. The circle is small, just big enough for one little boy and one blue fish.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9893,7 +9897,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "turquoise",
     "letter": "T",
-    "meaning": null,
+    "meaning": "绿松石色",
     "story": "Say Turquoise (/ˈtɜːr.kwɔɪz/, pinyin: te-kuai-zi, sounds like TUR-kwoyz). Deadpan serious, Sui decides the blue shark on his cap needs a bite of luminous blue-green turquoise glaze—starting with a comically tiny spoon, escalating to a giant wooden plunger, and detonating an impossible tidal wave of pure turquoise across the sunlit studio. One frozen breath beneath a wobbling turquoise crown, one crisp cap-snap back to center, and a proud stomp into a glowing turquoise halo: *T for Turquoise!*",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9907,7 +9911,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tusk",
     "letter": "T",
-    "meaning": "塔斯克",
+    "meaning": "獠牙",
     "story": "tusk, the long white tooth of an elephant; here, one big white tusk on a gentle grey elephant in a sunny savanna. I must confess one thing first: I am not entirely sure the tusk really sounded. Here is what happened — a white tusk stood in the grass, and the elephant dozed beside it. Nobody looked at it twice. A tusk, white and still, like a piece of forgotten furniture. You would walk past it too, and think quiet was simply its job. The boy thought otherwise. He looked up at it — one look — and tapped it with a single finger, softly. (Reader, if you doubt me, go and try it yourself. Gently. Do not startle it.) The tusk sounded. A trumpet, warm and bright, rolling across the grass. The elephant lifted its trunk and joined in, as if the idea had always been his. You see how it goes: the loudest thing in the morning is rarely the one with the biggest voice. It is the quietest one — only waiting for someone small enough to knock politely. The boy laughed and raised both arms high, like a little trunk. And the tusk? It said nothing more. It had said everything it wanted to say, all at once.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9921,7 +9925,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "tux",
     "letter": "T",
-    "meaning": null,
+    "meaning": "燕尾服",
     "story": "Tux (tʌks — sounds like 'TUCKS') — 小礼服 (xiǎo lǐfú — sounds like 'shyow lee-foo'), the little suit you twirl in at a party.\nThe sun is up.\nThe garden is full of flags.\nThe balloons float up, one by one.\nThe little boy puts on his tux.\nA small black jacket.\nA floral shirt.\nHe opens his arms wide.\nHe turns a circle.\nHe turns another circle.\nThe jacket flies out.\nLike a small black bird about to fly.\nAnd then —\nThe penguin friend waddles in.\nA red bow tie.\nLittle feet.\nHe wants a circle too.\nHis foot slips.\nOn a pink petal.\nOh no.\nThe little boy catches him.\nThey laugh together.\nThey turn together.\nOne circle.\nTwo circles.\nThe music is still playing.\nThe two of them are still turning.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9935,7 +9939,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "two",
     "letter": "T",
-    "meaning": null,
+    "meaning": "二",
     "story": "Two (/tuː/, pure ASCII pinyin tu, sounds just like English \"too\" / \"to\" and Chinese \"兔\" tu) is sui's dead-serious geometry lesson gone catastrophically symmetrical. Convinced that two towering white-frosted cakes belong in perfect balance—one on the left palm, one on the right—sui tilts, wobbles, and claps them head-on into a mid-air whipped-cream detonation. When the dust settles, two stray red cherries drop cleanly onto the two identical cream peaks perched on his overalls, leaving sui with a spotless face, a straightened shark cap, and two fingers raised in solemn triumph: 2 for Two.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9949,7 +9953,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ube",
     "letter": "U",
-    "meaning": "乌贝",
+    "meaning": "紫薯",
     "story": "ube, a purple yam; here, one purple yam on a wooden board in a sunny morning kitchen. Good morning, kitchen. On the wooden table sits an ube — brown, plain, exactly like any other yam at the market. The boy picks up the little knife. He thinks he knows what is inside. The knife goes down — crack — and the ube falls in two. Inside it is purple, all purple, deep purple, and the purple juice splashes onto his hands. The boy stares at his hands and laughs. He lifts both halves high over his head. The plainest thing in the kitchen was keeping a secret all along — and secrets like that only show themselves when you cut them open.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -9963,7 +9967,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "udon",
     "letter": "U",
-    "meaning": null,
+    "meaning": "乌冬面",
     "story": "Udon means thick Japanese wheat noodles, served hot in broth — 乌冬面 (wūdōngmiàn — sounds like 'woo-dong-mee-EN'). Morning sun falls on the wooden counter. A bowl of steaming udon arrives, and the long noodle wiggles in the steam, like a little snake that wants to run away. The boy picks up his chopsticks and pinches it — but the noodle slips and splashes back into the broth. He does not hurry. He does not scold. He only smiles and calls it back. When the noodle peeks out again, he sets down the chopsticks, lifts it gently with both hands, and slurps it all up. Then he holds the empty bowl high, beaming like the morning sun. One noodle, one chase, one breakfast. What a child learns is to wait a little, and then to reach out and catch.",
     "youtubeId": "836EgUXIXdw",
     "youtubeUrl": "https://youtube.com/shorts/836EgUXIXdw",
@@ -9977,7 +9981,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ufo",
     "letter": "U",
-    "meaning": null,
+    "meaning": "飞碟",
     "story": "Today we learn a Chinese word: 飞碟 (fēidié — sounds like 'fay-dyeh') — that means UFO! At night a round glowing disc slides down from the stars, lights blinking. A little green alien steps out, smiling, waving hello. Three lights, blinking: U… F… O…",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10005,7 +10009,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "uke",
     "letter": "U",
-    "meaning": null,
+    "meaning": "尤克里里",
     "story": "Uke (/juːk/, sounding like \"you\" + \"k\") means 尤克里里 (yóu kè lǐ lǐ) — a tiny four-string guitar, short for ukulele. Its closest Chinese sound-alike is 尤克 (you ke). In a bright sunny park, a little white bandstand stands on the lawn, and a tiny wooden ukulele leans on its white railing. A little boy kneels on the boards and strums hard — one loud twang, the strings buzzing, and the ukulele stays silent. He presses his ear to the wood and hears a tiny hum sleeping inside. The ukulele whispers: strum soft. He strums soft and slow with one finger, the ukulele sings, golden notes float up, and he holds it up with both hands, laughing, the song and the sunlight rising together. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：维克托·弗莱明 Victor Fleming，奥斯卡最佳导演，《乱世佳人》Gone with the Wind（1939） - 编剧：佩德罗·阿莫多瓦 Pedro Almodóvar，奥斯卡最佳原创剧本奖，《对她说》Talk to Her（2002） - 摄影：亚瑟·米勒 Arthur Miller，奥斯卡最佳摄影奖 ×3，《青山翠谷》How Green Was My Valley（1941）、《圣女之歌》The Song of Bernadette（1943）、《安娜与国王》Anna and the King of Siam（1946） - 剪辑：威廉·A·里昂 William A. Lyon，奥斯卡最佳剪辑奖 ×2，《乱世忠魂》From Here to Eternity（1953）、《野餐》Picnic（1955） - 配乐：埃里希·沃尔夫冈·科恩戈尔德 Erich Wolfgang Korngold，奥斯卡最佳原创配乐奖 ×2，《风流世家》Anthony Adverse（1936）、《侠盗罗宾汉》The Adventures of Robin Hood（1938） - 文案：拉宾德拉纳特·泰戈尔 Rabindranath Tagore，诺贝尔文学奖（1913） - 视觉效果总监：吉姆·里吉尔 Jim Rygiel，奥斯卡最佳视觉效果奖 ×3，《指环王》三部曲 The Lord of the Rings（2001、2002、2003） - 动画总监：克里斯·巴克 Chris Buck，奥斯卡最佳动画长片奖，《冰雪奇缘》Frozen（2013） - 美术指导：格兰特·梅杰 Grant Major，奥斯卡最佳艺术指导奖，《指环王：王者归来》The Lord of the Rings: The Return of the King（2003） - 音效设计：斯基普·利夫赛 Skip Lievsay，奥斯卡最佳音响效果奖，《地心引力》Gravity（2013） - 服装设计：伊迪丝·海德 Edith Head，奥斯卡最佳服装设计奖 ×8，《女继承人》The Heiress（1949）、《彗星美人》All About Eve（1950）、《罗马假日》Roman Holiday（1953）、《龙凤配》Sabrina（1954）、《骗中骗》The Sting（1973） - 调色师：戴夫·赫西 Dave Hussey，Company 3 资深调色师（调色无奥斯卡奖项，以代表作致敬），《饥饿游戏：日出之时》The Hunger Games: Sunrise on the Reaping（2026）、Dust Bunny（2025）、Lady Gaga《911》音乐录影带",
     "youtubeId": "Gmd0KTmBvco",
     "youtubeUrl": "https://youtube.com/shorts/Gmd0KTmBvco",
@@ -10033,7 +10037,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "uncle",
     "letter": "U",
-    "meaning": "昂可",
+    "meaning": "叔叔",
     "story": "the grown-up who loves you, even when you cannot see him. In the backyard at dusk, the sky turns a deep blue-violet, and a big round moon hangs above. The little boy stands on the grass and reaches up with both hands — reach, reach — the moon is too high to touch. He calls out: uncle, look, the moon! Nobody answers. Only a warm low voice comes from somewhere unseen. Where is uncle? And just as the boy looks around, something comes floating down from the sky on a thin string — slowly, slowly — a round paper moon lantern, glowing warm. The boy opens both hands and catches it. It lights up in his palms like a small sunrise. He holds his little moon high, laughing, eyes curving like crescents. And the great moon above says nothing at all — it does not need to. It has already lent him its light. Remember it: when the moon is too high to reach, it may come down to find you. Uncle sounds almost like \"ankle\" — one vowel apart — and like 昂可 (áng kě): high, and lovable.",
     "youtubeId": "N9lVyEgsnB0",
     "youtubeUrl": "https://youtube.com/shorts/N9lVyEgsnB0",
@@ -10061,7 +10065,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "uniform",
     "letter": "U",
-    "meaning": null,
+    "meaning": "制服",
     "story": "Uniform (ˈjuːnɪfɔːrm — sounds like 'YOO-nih-form') — 制服 (zhìfú — sounds like 'jrr-FOO'), the little shirt you wear when the game begins. The morning sun lies on the grass. White lines are drawn on the green. A small goal stands ahead. The little boy wears his little sports uniform. A red-and-white shirt. A floral shirt underneath. Overalls. White sneakers. A blue shark cap. A small soccer ball at his feet. He raises both hands. The game begins. He runs. He kicks. The ball hits the post. The ball rolls away. He does not stop. He chases it. He kicks again. The ball goes in. The ball rests in the net. The little boy opens his arms wide. He laughs. One little shirt. One little game. Run after it. Kick it in.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10075,7 +10079,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "untie",
     "letter": "U",
-    "meaning": "安泰",
+    "meaning": "解开",
     "story": "to loosen a knot, to let go of what was tied tight. On the front porch in the morning, sunlight slips through the wooden railing, one bar at a time, and lands on the lowest step. The little boy sits there, one white sneaker stretched out in front of him, its lace tied in a big tight knot with a small grumpy face. He pulls. It will not move. He pulls again — the knot only pulls tighter, and grumbles back: no untie! So the boy stops. One soft fingertip touches the knot. One little wiggle loosens one loop. The knot blinks — and lets go. The lace springs loose like a ribbon, the shoe slips off to one side, and bare toes wiggle in the warm sun. Remember it: a knot does not open when you pull harder — it opens when you touch it gently. Untie sounds like \"a tie\".",
     "youtubeId": "6rJ5NpX_BQ0",
     "youtubeUrl": "https://youtube.com/shorts/6rJ5NpX_BQ0",
@@ -10103,7 +10107,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "up",
     "letter": "U",
-    "meaning": null,
+    "meaning": "向上",
     "story": "In a sunny garden corner, a smiling wooden swing hangs still from a low tree branch while a little boy walks over across the grass, shorter than the low wooden fence. Climbing onto the wooden seat by himself, he grips the ropes and pumps his short legs higher and higher until the swing rises right over the fence—bringing him face to face with a little blue bird gliding past at the very top of the arc, waving hello with the whole flower-lined garden spread out below. In Chinese, \"up\" is **向上** (*xiàng shàng*, pronounced *\"shyahng-shahng\"*).",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10117,7 +10121,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "updo",
     "letter": "U",
-    "meaning": null,
+    "meaning": "盘发",
     "story": "Morning sunlight slants into the living room, warming the wooden floor. Mom dances in the middle of the rug, arms swaying, a big round bun bouncing on top of her head with every step. Boing! A two-year-old boy stands beside her, stretching both little hands high — the bun bounces higher and higher, higher than Mom's head. Then pop! It flies off like a little ball, sailing through the air in one smooth arc. He catches it, holds it high, giggling. Mom takes it back and pats it onto her head, and the music plays on — the two of them dance together, his arms raised high. Hair can play catch, too. A dancing bun, one catch, one memory. Saying \"Updo\" feels like catching something soft out of the air. 盘发 (pánfà — sounds like 'pahn-FAH').",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10131,7 +10135,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "urchin",
     "letter": "U",
-    "meaning": null,
+    "meaning": "海胆",
     "story": "**Urchin** /ˈɜːrtʃɪn/ means **海胆 (hǎidǎn — sounds like 'hi-DAHN')** in Chinese — the spiky little sea creature hiding in the tide pool. For English learners, it sounds like **\"ER-chin\"** — \"er\" as in \"her\" plus \"chin\" — and in Chinese it pairs with the bright near-sound **厄金 (è jīn)**.\n\nOn a sunny seaside tide pool, a two-year-old boy kneels on warm golden sand and spots a spiky purple sea urchin hiding in the clear shallow water. He does not poke it or grab it — he just waves gently and waits. A wave rushes in, the urchin's spines tremble, and a string of tiny bubbles rises. Then the wave brings a tiny white shell that lands right on the urchin's spines, like a little hat. The urchin is delighted, the boy throws both hands up and waves, and the urchin blows one big shiny bubble up to him as the golden sun sparkles on the water.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10159,8 +10163,8 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "urn",
     "letter": "U",
-    "meaning": null,
-    "story": "- **中文标签：** #幼儿英语启蒙 #2岁英语 #英文绘本动画 #Urn #陶瓮 #字母U #自然拼读 #3D动画短片 #宝宝学单词 #英语启蒙动画 - **English Hashtags:** #UforUrn #ToddlerEnglish #ABCVocabulary #EarlyEnglish #LearnEnglishWords #KidsShorts #GardenStory #PreschoolLearning #3DAnimationShort #BilingualKids",
+    "meaning": "瓮",
+    "story": "",
     "youtubeId": null,
     "youtubeUrl": null,
     "instagramUrl": null,
@@ -10173,7 +10177,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "utensil",
     "letter": "U",
-    "meaning": "尤滕索",
+    "meaning": "餐具",
     "story": "a utensil, a tool for eating and cooking; here, a little wooden ladle that scoops the soup. The sun climbs in through the kitchen window and lands on the wooden table, lands on the white pot. The soup turns slowly, golden bubbles rising, and a little wooden ladle rests on the pot's rim, waiting for a small hand. The boy stands on tiptoe and reaches — the ladle slides into the soup, scoops up a spoonful, the surface trembles, and a star-shaped carrot floats up, like a little star fallen into the ladle. The boy lifts the ladle high, lifts it toward the sun, and the steam curls around it. Palaces fall and empires grow old, but a wooden ladle still scoops soup, a thousand years on, the same way: lifting hot things steadily, carrying small stars into the bowl.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10187,7 +10191,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "uva",
     "letter": "U",
-    "meaning": null,
+    "meaning": "葡萄",
     "story": "One sunny morning under the grape arbor, a single purple grape slips loose and rolls down the stone path. Watch sui chase the rolling Uva past the flowerbeds, tiptoe in a wobbly circle, peek through the vine leaves, and lift the grape gently into the morning light.",
     "youtubeId": "iSmSUzp---Q",
     "youtubeUrl": "https://youtube.com/shorts/iSmSUzp---Q",
@@ -10215,7 +10219,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vale",
     "letter": "V",
-    "meaning": "味儿",
+    "meaning": "山谷",
     "story": "a green valley, rhyming with 'veil'. In the quiet morning valley, the mist has not yet lifted and dew clings to the grass. The small boy stands on the knoll, cups his hands, and calls out softly — Vale, vale, hello! His voice flies away, over the grass, over the stream, into the green corridor between the two hills. And then the valley gives it back: Hello — hello — once, and once again, as if someone were hiding behind the hills, learning his words. The boy laughs: the valley remembers his voice, and returns it gently. He sings, and the valley sings with him, one voice folding into the next, farther and farther, brighter and brighter. One voice returns another, one voice folds into another — the valley keeps his voice and gives it back, like a poem that never ends.",
     "youtubeId": "w0awrEG4heg",
     "youtubeUrl": "https://youtube.com/shorts/w0awrEG4heg",
@@ -10243,7 +10247,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "van",
     "letter": "V",
-    "meaning": null,
+    "meaning": "货车",
     "story": "Today we learn a Chinese word: 货车 (huòchē — sounds like 'hwoh-chuh') — that means van! Beep beep — a little red van rolls down the street, a big box in the back, on its way to a friend's house. Round headlights, red paint, around one bend and then another. Beep beep — the box is on its way.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10271,7 +10275,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vanilla",
     "letter": "V",
-    "meaning": "瓦尼拉",
+    "meaning": "香草",
     "story": "vanilla, the flower that becomes a spice; here, a vanilla vine climbing a sunny garden trellis. The sun climbs the trellis and the vine is green, one white flower still closed, like a sentence not yet finished. The small boy stands on tiptoe and reaches up — and the flower opens! The white petals open all at once, and a long vanilla pod swings down, right to the tip of his nose. He closes his eyes and sniffs — sweet! He sniffs again — still sweet! He laughs out loud, lifts the long pod high, lifts it toward the sun, the white flower open behind him, and the whole garden smells sweet. One small flower opens, and the whole summer has a scent — to remember one word is to carry a garden in your pocket.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10313,7 +10317,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "veal",
     "letter": "V",
-    "meaning": "薇儿",
+    "meaning": "小牛肉",
     "story": "veal, a little cutlet of young beef; here, a little veal cutlet on a little white plate in a sunny kitchen. One finger, hovering at the edge of the plate. The boy stares at the little veal cutlet. It does not move. He wonders if it is real. Do real things move? It lives on the plate. The plate is its little white room. The door is shut. He taps once. Tap. The plate trembles. The cutlet trembles too. Like jelly. Like something waking up inside it. He taps again. It wobbles bigger. It shifts a little on the plate. Like looking for a way out. A third tap. It slides. Sliding toward the edge of the plate, faster and faster. It wants to escape. The boy reaches out and catches it. Caught. He lifts the plate high. The cutlet is still on it. Safe. He tapped three times. On the third tap, it ran. He caught it. It had been waiting all along for someone to knock.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10341,7 +10345,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "veg",
     "letter": "V",
-    "meaning": null,
+    "meaning": "蔬菜",
     "story": "Veg means 蔬菜 (shūcài, pronounced shoo-tsai).\n\nIn the low gold of a sunlit morning patch, a two-year-old boy in a blue shark-mouth cap steps between neat soil rows to answer a cheerful call from the earth. First comes a tiny red radish fit for a small palm, then a long green cucumber, and then the grandest surprise of all: one giant round green cabbage nearly as tall as the boy himself. It is far too heavy to lift—so he doesn't lift it; with the radish and cucumber perched proudly on top, he leans in laughing and rolls the whole green world down the dirt path until it settles right at the little house door, where he climbs aboard like a tiny king of the harvest.\n\nWhen what you are given is too big for your arms to carry, you do not walk away—you learn the rhythm of the ground and roll it home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10355,7 +10359,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "velcro",
     "letter": "V",
-    "meaning": "维可牢",
+    "meaning": "魔术贴",
     "story": "velcro, a hook-and-loop fastener strap; here, the velcro strap on the boy's white sneaker in a sunny garden. The sun is just right in the garden. The boy sits on the grass in his white sneakers. On each shoe there is a little strap, grey and fuzzy, looking perfectly well-behaved. But do not be fooled — it is a little rascal. The boy gives it a pull, and — RIIIP! — louder than he expected. The strap is open. He presses it back, wanting it to stick nicely to the shoe. But the strap has a mind of its own: it sticks to his sock instead! The sock comes up with it, and the boy looks down and cannot help laughing. No matter — with both hands he peels the strap gently off the sock and presses it back onto the shoe. Pop — stuck, and this time in the right place. The boy holds the shoe up high. It turns out the little strap was never naughty at all; it only wanted to say hello to the sock first, and then come home.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10369,7 +10373,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "veld",
     "letter": "V",
-    "meaning": null,
+    "meaning": "南非草原",
     "story": "Veld (vɛlt — sounds like 'VELT') — 非洲大草原 (fēi zhōu dà cǎo yuán — sounds like 'fay-joe dah-tsow-ywen'), the wide grassland where the wind waves the grass. The grassland is wide. The sky is blue. The golden grass stands tall. It does not move. The wind has not come yet. Two small ears hide in the grass. Two bright eyes. The little boy stands in the grass. He lifts both arms. He lifts them high. He does not chase. He does not call. He waits. The wind comes. The grass bends low. One wave. Then one more. The little antelope lifts its head. It lifts one small hoof too. It waves. It waves again. The grassland waves back. The little boy laughs. Wait a little. The wind brings a friend out.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10383,7 +10387,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "velvet",
     "letter": "V",
-    "meaning": null,
+    "meaning": "天鹅绒",
     "story": "Velvet (/ˈvɛlvɪt/ | ASCII pinyin: wei ou wei te | sound-alike: VEL-vit, like \"well\" starting with a V + \"vit\") refers to a thick, plush woven fabric with a dense, soft pile that shifts shade in the light. Inside a quiet sunlit parlor, two-year-old sui strokes the deep-red velvet cloth on the walnut table, attempts a deadpan magician's tablecloth pull, and disappears under a wobbling crimson dome—only to pop straight out wearing the heavy cloth as a royal velvet cape, straighten his blue shark cap brim-forward, and stand proudly in the afternoon sun.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10425,7 +10429,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vest",
     "letter": "V",
-    "meaning": null,
+    "meaning": "背心",
     "story": "Morning sunlight warms the sunny garden as the boy spots a tiny green caterpillar shivering on his little red vest, 背心 (bèixīn — sounds like 'bay-SHEEN'). Still shivering in the cool morning air on the outside of the vest, 背心 (bèixīn — sounds like 'bay-SHEEN'), the tiny green caterpillar feels too cold. Holding open the soft pocket of his little red vest, 背心 (bèixīn — sounds like 'bay-SHEEN'), the boy invites the caterpillar inside and tucks it in gently. Warm inside the pocket of the little red vest, 背心 (bèixīn — sounds like 'bay-SHEEN'), the fabric wiggles as something grows inside. A little butterfly flutters out onto the pocket edge of the red vest, 背心 (bèixīn — sounds like 'bay-SHEEN'), opening its wings in the sun while the boy smiles.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10439,7 +10443,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vet",
     "letter": "V",
-    "meaning": null,
+    "meaning": "兽医",
     "story": "**Vet** (/vɛt/) means veterinarian — **兽医 (shòuyī)** — and shares its crisp /vɛt/ sound with the English homophone **\"Vette\"** (short for Corvette), echoed gently in Chinese as **维特 (wéi tè)**. Beneath a shady garden tree, a two-year-old finds his soft brown plush puppy limp on a little white round table, one ear folded down. Out comes the small red medical kit, on goes the toy stethoscope, and around the tender paw winds a single soft bandage. Then comes the quiet turn: *thump-thump* — a heartbeat returns, warm gold spills through the leaves, and a wagging plush tail leaps upright on the table.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10453,7 +10457,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vetch",
     "letter": "V",
-    "meaning": null,
+    "meaning": "野豌豆",
     "story": "Vetch (vech — sounds like 'fetch' without the f) — a vetch is 野豌豆 (yě wāndòu — sounds like 'yeh-wahn-doh'). There is a wooden fence in the garden. At the foot of the fence grows one small green vine, its buds all shut — not one flower open. The boy kneels beside the fence and points up with one finger. Right where he points, a new sprout shoots out with a pop. The tendril reaches over slowly and curls around his finger, like a small hand holding his hand. The boy does not pull his hand away. He lifts his hand and guides the vine up the fence, slat by slat, climbing up. The vine climbs faster than he can follow, over the top of the fence — and then, right in front of his nose, one purple flower pops open. The boy laughs. Behind him, the whole fence has bloomed purple, flower after flower, all the way to the top. The fence is still there. As long as someone is looking at it, the flowers keep climbing.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10467,7 +10471,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "villa",
     "letter": "V",
-    "meaning": "薇拉",
+    "meaning": "别墅",
     "story": "a big house with a hidden garden, rhyming with the last two syllables of 'gorilla'. From the diary of a small boy, one afternoon: Three o'clock. The sun lies on the red-tiled roof. The gate is shut, the wall is high. I stand before the white house, cup my hands around my mouth, and call: Villa, villa, where? 3:01. A voice comes back from behind the wall: Here, here! Soft, far away, like flowers talking. 3:02. I ask again: Villa, open up! The gate opens. Golden light spills out, and the flowers open one by one, as if the light were lighting them. Then I run in and dance among the flowers. All this time the house was hiding a garden, waiting for someone to knock.",
     "youtubeId": "4qU1dIFiZpM",
     "youtubeUrl": "https://youtube.com/shorts/4qU1dIFiZpM",
@@ -10483,11 +10487,11 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
     "letter": "V",
     "meaning": "反派",
     "story": "a villain, the bad guy in a story. Mist walked along the floor of the black marble hall, golden light coming from behind the pillars. A high-back swivel chair slowly turned around: Sui sat cross-legged in it, hugging a robot kitten with glowing blue eyes, smiling like a little villain who had just stolen the whole world. Dad was trapped in a blue honeycomb light ball, both hands on the light wall, eyes huge; Sui turned his face aside, lips pressed: Dad, you just stay in there a while. In the glass cabin Grandma held a plate of chocolate cookies, smiling down at them, and Sui looked up, eyes lighting at once. At last he stood before the glowing golden gem and pressed it gently with one finger: cookies flew up all over the room, circling him, while Mom’s mouth opened wide beside him. The villain’s plan was simple all along: cookies, the more the better.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "0IG3ghe_ftM",
+    "youtubeUrl": "https://youtube.com/shorts/0IG3ghe_ftM",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/0IG3ghe_ftM/hqdefault.jpg",
     "b2File": "videos/villain.mp4",
     "b2File720": "videos/villain.mp4",
     "b2Poster": "posters/villain.jpg"
@@ -10495,7 +10499,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "vine",
     "letter": "V",
-    "meaning": null,
+    "meaning": "藤蔓",
     "story": "Vine，谐音'万'，读作 vine。 Vine 的意思是藤蔓。晴天早晨的花园里，大树下垂着一条粗粗的绿藤蔓，末端绕成一个小小的秋千。小男孩坐在藤蔓的圈里，用脚轻轻一蹬，秋千只晃了一点点，太慢了。藤蔓低低地、慢慢地说：荡高一点。它自己一推，秋千一下子荡得好高，男孩的脚离开了草地，飞进了阳光里。他抓着藤蔓，笑着荡来荡去，脚尖轻轻擦过草地。秋千荡到最高的那一刻，阳光正好落在他笑起来的脸上。 Vine (/vaɪn/, sounding like \"vine\" with a long /aɪ/, rhyming with \"fine\") means 藤蔓 (téng wàn) — a vine. Its closest Chinese sound-alike is 万 (wàn). In a bright sunny garden, a thick green vine hangs from a big tree, looped at the bottom like a little swing. A little boy sits on the loop and pushes with his feet — but the swing barely moves. The vine speaks, deep and gentle: swing high. It pushes, and the swing arcs up into the sunbeam, the boy laughing with his feet brushing the grass. The vine pushes, it plays, it lifts a little boy into the sun. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：迈克尔·西米诺 Michael Cimino，奥斯卡最佳导演，《猎鹿人》The Deer Hunter（1978） - 编剧：罗伯特·本顿 Robert Benton，奥斯卡最佳改编剧本奖，《克莱默夫妇》Kramer vs. Kramer（1979） - 摄影：特德·摩尔 Ted Moore，奥斯卡最佳摄影奖，《日月精忠》A Man for All Seasons（1966） - 剪辑：安妮·鲍肯斯 Anne Bauchens，奥斯卡最佳剪辑奖，《西北骑警》North West Mounted Police（1940） - 配乐：史蒂芬·沃贝克 Stephen Warbeck，奥斯卡最佳原创音乐或喜剧片配乐奖，《莎翁情史》Shakespeare in Love（1998） - 文案：川端康成 Yasunari Kawabata，诺贝尔文学奖（1968） - 视觉效果总监：理查德·埃德伦德 Richard Edlund，奥斯卡最佳视觉效果奖 ×2，《星球大战》Star Wars（1977）、《夺宝奇兵》Raiders of the Lost Ark（1981） - 动画总监：约翰·拉塞特 John Lasseter，奥斯卡最佳动画短片奖，《锡铁小兵》Tin Toy（1988） - 美术指导：埃乌亨尼奥·卡瓦莱罗 Eugenio Caballero，奥斯卡最佳艺术指导奖，《潘神的迷宫》Pan's Labyrinth（2006） - 音效设计：马克·伯杰 Mark Berger，奥斯卡最佳音响奖 ×4，《现代启示录》Apocalypse Now（1979）、《太空先锋》The Right Stuff（1983）、《莫扎特传》Amadeus（1984）、《英国病人》The English Patient（1996） - 服装设计：米莱娜·卡诺内罗 Milena Canonero，奥斯卡最佳服装设计奖 ×4，《巴里·林登》Barry Lyndon（1975）、《烈火战车》Chariots of Fire（1981）、《绝代艳后》Marie Antoinette（2006）、《布达佩斯大饭店》The Grand Budapest Hotel（2014） - 调色师：汤姆·普尔 Tom Poole，Company 3 资深调色师（调色无奥斯卡奖项，以代表作致敬），《亡命驾驶》Drive（2011）、《为奴十二年》12 Years a Slave（2013）、《我，花样女王》I, Tonya（2017）",
     "youtubeId": "DnSLJw08gq0",
     "youtubeUrl": "https://youtube.com/shorts/DnSLJw08gq0",
@@ -10537,7 +10541,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "viper",
     "letter": "V",
-    "meaning": null,
+    "meaning": "蝰蛇",
     "story": "Listen! The grass parts! A friendly green viper slides out, bright green, smiling. A two-year-old boy crouches at the edge of the grass, pointing, eyes wide. The viper slides away! The grass closes! The boy parts the grass with both hands and calls it back — Ssss! The viper pops up right in front of him: \"Let's slide!\" The green viper slides a big loop around the boy, and the boy stands inside the loop, laughing. Saying \"Viper\" feels like grass parting under your hands — and a green friend sliding out to say hello. 蝰蛇 (kuíshé — sounds like 'kway-SHUH').",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10607,7 +10611,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "walk",
     "letter": "W",
-    "meaning": "沃克",
+    "meaning": "走路",
     "story": "to move along on foot, rhyming with 'talk'. A wooden boardwalk runs toward the sea, and a little orange butterfly flies ahead. The boy follows it, one step, one step, one more step. The boardwalk bends behind a tall dune, and the butterfly is gone. The path is empty, the sky is empty. The boy does not turn back — he walks around the dune and keeps going. At the end of the boards is the beach, and over the sea arches a whole rainbow, the butterfly dancing on top of it. The one who walks does not chase the rainbow; the rainbow waits at the end of the road.",
     "youtubeId": "Xy4t2-vjA7s",
     "youtubeUrl": "https://youtube.com/shorts/Xy4t2-vjA7s",
@@ -10635,7 +10639,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wash",
     "letter": "W",
-    "meaning": "沃什",
+    "meaning": "洗",
     "story": "to wash, to clean with water; here, a little boy washing his dirty hands in a blue basin in a sunny yard. In the morning, the sun has just climbed over the fence, and the grass in the yard still carries bright drops of water. A blue basin sits on the grass, the water clear inside, a bar of soap beside it. The small boy squats by the basin and holds up both hands — they are covered in mud, dark and dirty. He does not wipe them on his overalls — he plunges both hands into the water at once, and with a splash, water flies onto the grass. He scrubs and scrubs, and the soap bubbles grow and grow, climbing up his chin — white foam growing into a little beard on his chin! The small boy looks cross-eyed at his own little beard and giggles. The water in the basin laughs too, splosh, splosh. He lifts both hands high and shakes them hard — droplets fly up and sparkle in the sun, like a handful of little stars thrown into the air. His hands are clean, and the droplets still sparkle in the sunlight — clean hands are ready to touch more wonderful things.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10649,7 +10653,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wasp",
     "letter": "W",
-    "meaning": null,
+    "meaning": "黄蜂",
     "story": "Wasp (/wɒsp/, rhyming with \"gasp\") means 黄蜂 (huángfēng) — a small striped flying insect with a sting. Its closest Chinese sound-alike is 沃斯普 (wòsīpǔ). On a sunny garden picnic blanket, a little wasp buzzes in fast circles and dives sharply at an open jam jar. The boy guards the jar at first, then notices the wasp is only hungry — so he offers one glistening drop of jam on a tiny wooden spoon. The wasp lands, sips, and hums with delight, and the boy laughs and lifts the jar high, the wasp riding proudly on its lid. A small scare turns into a small sharing, and sharing turns two strangers into friends.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10705,7 +10709,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "web",
     "letter": "W",
-    "meaning": null,
+    "meaning": "蜘蛛网",
     "story": "Today we learn a Chinese word: 蜘蛛网 (zhī zhū wǎng — sounds like 'jee joo wahng') — that means web! Early morning, between two sunflowers, a silver web lights up. The spider weaves one thread at a time, and every dewdrop on the web shines like a tiny lamp. One thread is just a thread. A hundred threads, and morning light has somewhere to land.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10719,7 +10723,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wheat",
     "letter": "W",
-    "meaning": "威特",
+    "meaning": "小麦",
     "story": "wheat, the golden grain that grows in fields; here, a sunny wheat field waving in the wind. The sun comes up and the wheat field wakes. The golden waves run one after another, and the wind walks over them, rustling. The small boy stands at the field's edge and reaches out — a stalk of wheat bends down and touches his palm, like saying hello. He hugs a big armful of wheat, the ears brushing his cheek, and he giggles. One stalk bends down and tickles his nose. He lifts his hand and waves with the field — and the whole field waves back, like a golden sea waving hello. At the end he holds the wheat high toward the sun, laughing with his eyes squeezed shut. Wheat bows down so it can rise again; the wind blows, and it stands straighter. To remember one word is to remember how a field grows into bread.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10733,7 +10737,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "whiff",
     "letter": "W",
-    "meaning": "威夫",
+    "meaning": "气味",
     "story": "whiff, a puff of scent; here, a whiff of sweet pink carnation drifting through a sunny garden. There are four suspects in the garden: the fence, the flower bed, the lawn, the bees. The boy questions them one by one. The fence says the smell did not come from me. The flower bed says the smell did not come from me. The lawn says the smell did not come from me. The bees buzz away and say nothing, or they say something the boy cannot understand. And the smell, the smell is like a note left by a poet who left no address, or a poem that was never finished: it drifts in from somewhere, bends around a corner, walks past the boy, and walks away again. The boy follows, nose first, footsteps behind, the smell walking ahead, him walking behind, farther and farther, and the more clues he gathers, the farther the answer walks. He stops, takes one deep breath, and it all fits, it all fits. He is about to chase forward again when a small voice comes from behind: Look behind. The boy turns. There it is. One pink carnation, standing right behind him, and the smell was coming from it all along, waiting there like a poet who never meant to hide. It turns out the poet he was looking for never walked away at all; he was standing behind the detective the whole time, waiting for him to turn around, waiting for one look back. People who look for things always look forward. Detectives learn, in the end, to look back.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10747,7 +10751,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "whirl",
     "letter": "W",
-    "meaning": null,
+    "meaning": "旋转",
     "story": "Morning sun spills over the play corner on the lawn, where a little music box sits on a low round wooden table. On top stands a tiny dancer, her skirt folded like a flower not yet open, waiting. A two-year-old boy crouches beside the table and turns the little brass key with both hands — ting, ting, ting. The box begins to sing, and the dancer begins to spin, her skirt opening like a flower, round and round, so fast she wobbles and steadies herself and spins faster still. The boy throws his arms wide and spins with her, and the lawn, the sun, the flowers spin with him. Saying \"whirl\" feels like turning until the whole world turns light, like a leaf, like a song. 旋转 (xuànzhuǎn — sounds like 'shwen-jwan') is the turn itself: one small key, one small dancer, and everything spinning together.",
     "youtubeId": "3PkHCUuel7E",
     "youtubeUrl": "https://youtube.com/shorts/3PkHCUuel7E",
@@ -10761,7 +10765,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "whisk",
     "letter": "W",
-    "meaning": null,
+    "meaning": "打蛋器",
     "story": "Whisk (wɪsk — sounds like 'wisk') — 打蛋器 (dǎ dàn qì — sounds like 'dah dahn chee'), the little whisk that whips cream into clouds.\nMorning.\nThe sun comes in through the window.\nA big bowl sits on the table.\nThe cream in the bowl lies flat.\nIt does not puff at all.\nThe little boy picks up the whisk.\nOne stir.\nOne more stir.\nSlowly, slowly round.\nThe cream begins to turn.\nRound and round it goes.\nAnd then —\nThe cream puffs up.\nLike a cloud.\nA white cloud.\nA soft cloud.\nGrowing right out of the bowl.\nThe little boy laughs.\nHe laughs out loud.\nOne cloud.\nThen another cloud.\nFlying out of the bowl.\nOne gentle stir.\nAnd the clouds come.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10775,7 +10779,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "white",
     "letter": "W",
-    "meaning": null,
+    "meaning": "白色",
     "story": "White — IPA /waɪt/, pure ASCII pinyin wai te, sound-alike *\"why + t\"* (rhymes with *\"kite\"* and *\"light\"*). In a sun-drenched rustic studio, deadpan two-year-old sui takes on an oversized paint roller determined to turn the whole world pure white. Three escalating swings unleash an absurd indoor blizzard of glossy white paint, billowing snowy flour, and swirling goose-down feathers that crests into a glowing white crown and crashes straight back onto his own head. After one hushed freeze-beat—blowing a stubborn white feather off his brow and snapping his blue shark cap neatly brim-forward—sui raises his dripping white roller in full triumph across a gleaming snow-white room, shouting \"W for White!\"",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10789,7 +10793,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wig",
     "letter": "W",
-    "meaning": "维格",
+    "meaning": "假发",
     "story": "a hairpiece you wear, rhyming with 'big'. In the golden afternoon playroom, a fluffy pink curly wig floats in through the window, looking for a head. It tried the teddy bear — too small. It tried the lamp — too round. A wig without a head knows what it wants better than a head without a wig. The little boy kneels on the rug and calls it over. The wig drifts down to his blue shark cap, lands — and slides straight off, too slippy, giggling as it goes. The boy holds it gently with both hands: hold still. And the wig settles on top of the cap like a pink cloud that found its sky. The slipperiest cap kept the lightest wig.",
     "youtubeId": "eeFHBr4D3Xs",
     "youtubeUrl": "https://youtube.com/shorts/eeFHBr4D3Xs",
@@ -10803,7 +10807,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "win",
     "letter": "W",
-    "meaning": null,
+    "meaning": "赢",
     "story": "Win (/wɪn/, sounding like \"win\" with a short /ɪ/, rhyming with \"in\") means 赢 (yíng)、获胜 (huò shèng) — to win. Its closest Chinese sound-alike is 温 (wēn). In a bright sunny garden, a little boy kneels on the grass with a soft red ball and rolls it at a round red hoop — but the fast roll speeds past the hoop and misses. The little red flag speaks, bright and patient: roll slow. He listens, rolls slow and steady, and the ball rolls through the arch and rests inside the hoop as the flag pops up tall and waves in the sun. He raises both arms high, smiling at what slow and steady can do. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：文森特·明奈利 Vincente Minnelli，奥斯卡最佳导演，《琪琪》Gigi（1958） - 编剧：道尔顿·特朗勃 Dalton Trumbo，奥斯卡最佳故事奖 ×2，《罗马假日》Roman Holiday（1953）、《勇敢的人》The Brave One（1956） - 摄影：哈利·斯特拉德林 Harry Stradling，奥斯卡最佳摄影奖 ×2，《道林·格雷的画像》The Picture of Dorian Gray（1945）、《窈窕淑女》My Fair Lady（1964） - 剪辑：托马斯·斯坦福 Thomas Stanford，奥斯卡最佳剪辑奖，《西城故事》West Side Story（1961） - 配乐：雨果·弗里德霍弗 Hugo Friedhofer，奥斯卡最佳剧情片或喜剧片配乐奖，《黄金时代》The Best Years of Our Lives（1946） - 文案：卡米洛·何塞·塞拉 Camilo José Cela，诺贝尔文学奖（1989） - 视觉效果总监：约翰·戴克斯特拉 John Dykstra，奥斯卡最佳视觉效果奖 ×2，《星球大战》Star Wars（1977）、《蜘蛛侠 2》Spider-Man 2（2004） - 动画总监：格伦·基恩 Glen Keane，奥斯卡最佳动画短片奖，《亲爱的篮球》Dear Basketball（2017） - 美术指导：亚当·斯托克豪森 Adam Stockhausen，奥斯卡最佳艺术指导奖，《布达佩斯大饭店》The Grand Budapest Hotel（2014） - 音效设计：兰迪·汤姆 Randy Thom，奥斯卡最佳音响奖，《太空先锋》The Right Stuff（1983）；奥斯卡最佳音效剪辑奖，《超人总动员》The Incredibles（2004） - 服装设计：詹姆斯·阿切森 James Acheson，奥斯卡最佳服装设计奖 ×3，《末代皇帝》The Last Emperor（1987）、《危险关系》Dangerous Liaisons（1988）、《疯狂的乔治王》Restoration（1995） - 调色师：伊万·卢卡斯 Yvan Lucas，Company 3 资深调色师（调色无奥斯卡奖项，以代表作致敬），《天使爱美丽》Amélie（2001）、《爱尔兰人》The Irishman（2019）、《花月杀手》Killers of the Flower Moon（2023）",
     "youtubeId": "R9a02U8Eepc",
     "youtubeUrl": "https://youtube.com/shorts/R9a02U8Eepc",
@@ -10859,7 +10863,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "worm",
     "letter": "W",
-    "meaning": null,
+    "meaning": "蠕虫",
     "story": "Description: After the morning rain, a little pink worm is busy digging a tunnel home through the soft brown soil. Down the round hole it goes—gone! Instead of digging it up, a curious little boy bends down and patiently traces the moving wiggle line with one finger. POP! Out comes the little worm right beside his white sneaker, wiggling a happy dance on the glowing golden grass next to a fresh green sprout!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10887,7 +10891,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wren",
     "letter": "W",
-    "meaning": null,
+    "meaning": "鹪鹩",
     "story": "Wren (rɛn) — a tiny brown bird that sings before the sun comes up. Before sunrise the garden is blue. A little boy sits on a low wooden fence, and on the leafy branch above him sleeps a tiny brown wren, its beak tucked into its feathers. The boy does not shout. He does not clap. He puts one finger to his lips and whispers: shh. The bird opens one eye, tilts its head, and sings. As the song rises, the first golden light breaks through the leaves and falls on the boy's face. The song pulls the sun up, little by little, into the sky. The boy laughs and sings along. The wren is still as small as ever, but its song is now big enough to fill a whole morning.",
     "youtubeId": "pF_ngMr-CwY",
     "youtubeUrl": "https://youtube.com/shorts/pF_ngMr-CwY",
@@ -10901,7 +10905,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "wrist",
     "letter": "W",
-    "meaning": "瑞斯特",
+    "meaning": "手腕",
     "story": "wrist, the joint between the hand and the arm; here, the boy's wrist, wearing a little bell bracelet that rings when he shakes it. In the morning the garden is quiet. Dew still clings to the grass, and a little bee sits at the edge of a petal, slowly drinking its morning tea. The boy stands on the grass and lifts one wrist — on his wrist sits a little bell bracelet, a tiny golden bell, like a small sun. He shakes his wrist gently. Jingle, jingle. The little bell starts to sing. He is glad, and shakes again, a little harder. Harder still — oh! The little bell slips off his wrist and flies up into the air, still singing as it goes: jingle, jingle. The boy does not chase it, and he does not shout. He simply holds out both hands and waits in the air. The little bell floats gently down and lands right in his hands, safe and steady. He laughs and lifts the little bell high, shaking it with both hands. Jingle, jingle, louder than before. It turns out a wrist only has to shake gently and the bell will sing; and a bell that flies away will come back on its own, as long as you hold out your hands and wait.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10929,7 +10933,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xebec",
     "letter": "X",
-    "meaning": null,
+    "meaning": "三桅帆船",
     "story": "Xebec — pronounced ZEE-bek, xī bèi kè in pinyin — means a small three-masted sailing ship, an old kind of little boat with three masts and triangular white sails that fill with the wind. In the golden morning the harbor lies still, the sea flat as glass, and the little xebec waits at anchor by the wooden pier, its sails hanging limp, not moving at all. The boy stands on the pier and calls it home, softly, but the wind is still asleep. The wind wakes and gives one small puff — the little red pennant flutters once, the sail barely ripples. The boy does not scold it; he asks once more, and the wind takes a deep breath and blows, the white sails filling with sunlight, the little ship lifting and sailing home. Remember it this way: think of \"sea-beck\" — sea plus a small stream — a ship setting out from a little bay where the sea meets a stream. And look at its three masts, standing on the water like the four legs of the letter X. X for Xebec — the sea wind remembers every small call.",
     "youtubeId": "AqieDVx4FWU",
     "youtubeUrl": "https://youtube.com/shorts/AqieDVx4FWU",
@@ -10943,13 +10947,13 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xenon",
     "letter": "X",
-    "meaning": "泽农",
+    "meaning": "氙气",
     "story": "xenon, a gas that glows bright white; here, a little lamp with xenon hiding inside. A Greek word crossed the sea and two thousand years to land inside this old table lamp — xenon, stranger. It does not live in a palace or a temple; it lives in a lamp with a yellowed shade and a base polished bright by hands, a tenant who pays no rent but one thing: light. Morning. The boy walks to the table and flips the switch — his first question. The lamp does not answer. The room stays quiet, and even the birds outside stay quiet. He does not walk away. He asks a second time, differently, tapping the shade once with one finger. And the lamp speaks. The white light does not switch on; it pours in like a rising tide, over the table, over the floor, over the tips of his shoes, all the way to the wall, where it signs his shadow — a shadow bigger than him, raising its hands a beat before he does. The boy laughs, both arms held high. The stranger has lived here all along, waiting only for someone to ask it twice.",
-    "youtubeId": null,
-    "youtubeUrl": null,
+    "youtubeId": "QqjxA9a2XzA",
+    "youtubeUrl": "https://youtube.com/shorts/QqjxA9a2XzA",
     "instagramUrl": null,
     "tiktokUrl": null,
-    "thumbnailUrl": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/QqjxA9a2XzA/hqdefault.jpg",
     "b2File": "videos/xenon.mp4",
     "b2File720": "videos/xenon.mp4",
     "b2Poster": "posters/xenon.jpg"
@@ -10957,7 +10961,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xenops",
     "letter": "X",
-    "meaning": "兹诺普斯",
+    "meaning": "异钩嘴雀",
     "story": "a xenops, a small brown bird that taps on tree trunks; here, a little brown xenops tapping on one big tree in a sunny garden. Morning in the garden, one big tree standing in the sun, the sky above the leaves and the quiet inside the trunk. Rap, rap, rap — three light taps, from nowhere, as if the tree were counting in its heart. The small boy stands at the base and looks up, high into the branches — the sound is not there. The sound is low, beside his ear, in the wrinkles of the bark, where a little brown bird is tapping the trunk with its small beak, one tap, one pause, as if asking him, do you hear me? The boy laughs, and he knocks on the trunk with his own small fist, rap, rap, rap. The bird answers him, tap, tap, tap. The sound you hear was closer than you thought, close enough to touch, close enough that one knock of yours brings one knock back. One little bird, one big tree, one soft tapping after another — the infinite is not far away, it is in one answer after another.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -10999,7 +11003,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xmas",
     "letter": "X",
-    "meaning": null,
+    "meaning": "圣诞节",
     "story": "Meet the letter **X** and the word **Xmas** — and learn how to say it in Chinese: **圣诞节** (*Shèngdànjié*, pronounced *shung-dahn-jyeh*)! In a quiet, snow-dusted evening garden, one little tree stands under a blue-dusk sky, its treetop Xmas star completely dark. Too small to reach the top, a little boy catches a single falling snowflake on his open palm and lifts it up as a gentle offering. As the snowflake floats skyward, Santa Claus glides low across the starry sky in his reindeer sleigh, spots the boy's gift, and leans out with his golden lantern to touch the dark star. In one dazzling flash, warm golden light ripples down the tree, bauble by bauble, turning the whole snowy garden bright and warm as Santa waves from above. Say it together: **X for Xmas — 圣诞节 (Shèngdànjié, shung-dahn-jyeh)!**",
     "youtubeId": "f2uIW3gIrks",
     "youtubeUrl": "https://youtube.com/shorts/f2uIW3gIrks",
@@ -11013,7 +11017,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xolo",
     "letter": "X",
-    "meaning": null,
+    "meaning": "墨西哥无毛犬",
     "story": "墨西哥无毛犬 (Mòxīgē wúmáo quǎn — sounds like 'moh-shee-guh woo-mow chwahn') is a dog with no fur at all. On a cool morning, a little Xolo shivers in the shade of a sunny Mexican courtyard. The boy kneels beside it, worried — the warm sun patch is all the way across the courtyard. So he fetches the striped serape off the washing line; it billows down over him like a little tent, and he pops out laughing. He wraps the Xolo in the blanket and carries it into the sun patch, and sits down with the warm bundle in his lap. The Xolo stops shivering, and its tail starts to wag — slow at first, then fast. The sun patch was all the way across the courtyard, so the boy carried the warmth to the dog — and the tail wagged. #Xolo #LearnEnglish #ABC #KidsEnglish #Toddlers",
     "youtubeId": "aQ0dx--YNYE",
     "youtubeUrl": "https://youtube.com/shorts/aQ0dx--YNYE",
@@ -11027,7 +11031,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xray",
     "letter": "X",
-    "meaning": null,
+    "meaning": "X光",
     "story": "Today we learn a Chinese word: X 光 (X guāng — sounds like 'eks gwahng') — that means X-ray! A big machine with a glowing blue screen — beep! — and suddenly you can see inside a closed box. The toy car is hiding in there... and the X-ray finds it! And the letter X? Two lines crossing — just like a secret seen through.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11041,7 +11045,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "xyst",
     "letter": "X",
-    "meaning": "兹斯特",
+    "meaning": "柱廊",
     "story": "a covered walkway, a garden path lined with columns; here, a sunny colonnade walkway in a garden, white columns on both sides, leading to the sunny garden. At noon, the sun shines over from the garden, and a stone path runs between two rows of white columns all the way to the end of the garden. The small boy stands at the mouth of the colonnade and looks down that long road — the far end is bright white, as if the sun left the garden door open. He does not walk slowly; he runs, his footsteps pattering on the stone path, and the columns bounce his footsteps back at him, one after another, like an invisible friend running right behind him. He claps twice and calls down the colonnade: xyst, hear me? — and the echo bounces back between the columns, cheeky as anything: follow me! He laughs and runs faster: xyst, catch me! — and just then, right in the middle of the stone path, a few flowers pop up with a soft pop, standing in his way. He does not stop; he jumps, laughing, high over the flowers, and lands lightly, like a leaf. Then he runs out of the colonnade, arms wide open, into the sunny garden, the sun right on his face. A road is only yours once you have run it — the columns, the echo and the flowers are just the road's way of playing along with you.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11055,7 +11059,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yacht",
     "letter": "Y",
-    "meaning": "雅特",
+    "meaning": "游艇",
     "story": "a small sailing boat, a little white yacht that sails on the wind; here, one little white yacht on bright blue water, its sail full, a white wake behind it. The blue water is bright, stretching farther than the eye can see. A small wooden dock reaches into the water, and beside it waits a little white boat, its sail standing tall, its rope still tied, like a small child waiting to go out. The small boy stands on the dock, looking at the little boat. He does not stand on the shore and watch — he climbs aboard, grabs the rope, and calls it, softly: yacht, yacht, go! The little boat hears him. It has no engine sound, only a soft wooden creak and the sound of canvas filling with wind. The wind fills the sail until it is full, and the little boat runs, a white wake trailing behind it. A white gull swoops down from the sky and lands on the top of the mast, like a passenger who already knows the way. The boy stands at the bow, laughing, both arms open, the wind passing between his fingers. A little white sailing boat, a stretch of blue water, a wind — and that is enough.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11069,7 +11073,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yak",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "牦牛",
     "story": "Today we learn a Chinese word: 牦牛 (máoniú) — that means yak! A big shaggy yak lives high in the snowy mountains, with long fur, curved horns, and a brass bell that goes ding-dong, ding-dong! It looks big and scary, but it is so gentle. See a big shaggy yak, think máoniú! Máoniú isn't just big — it's gentle. It looks scary from far away; up close, it's a friend. Fear is standing far away; courage is offering a flower. One feeling, remembered for a lifetime: you say \"it's scary\" — that's fear. You say \"here's a flower\" — that's the start.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11083,7 +11087,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yam",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "山药",
     "story": "Yam /jæm/ means 山药 (shānyào) in Chinese — a knobby, earthy brown root dug straight from autumn garden soil. For English learners, it sounds just like \"jam\" /dʒæm/ with a \"y\" at the front, and in Chinese it pairs with the soft near-sound 呀姆 (yā mǔ). In a sunny autumn vegetable garden, a two-year-old boy kneels beside a raised wooden soil bed with his little red shovel and spots a small brown tip peeking through the dark earth. He grabs it with both hands and pulls, yet the deep-buried yam will not budge. Instead of giving up, he digs wide and deep all around the root, grips tight once more, and heaves — POP! Out bursts a giant yam bigger than his own head, sending loose garden soil flying into golden sunlight. Laughing with his eyes squeezed shut, he wraps both arms around the giant yam in a big, proud hug, ready to carry his harvest home in his little wicker basket.",
     "youtubeId": "W2PrLeHrErE",
     "youtubeUrl": "https://youtube.com/shorts/W2PrLeHrErE",
@@ -11111,7 +11115,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yay",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "万岁",
     "story": "At a sunlit morning fountain, a little boy in a blue shark cap holds his bright red paper plane, waiting to send a loud 欢呼 (huānhū — sounds like 'hwan-HOO') up into the clouds. The red paper plane with one crisp white stripe asks for a brave toss, promising to ride the breeze on the wings of his 欢呼 (huānhū — sounds like 'hwan-HOO'). He lifts both arms and shouts \"Yay!\", launching the plane skyward as his joyful 欢呼 (huānhū — sounds like 'hwan-HOO') rings across the plaza. High above the sparkling fountain spray, the plane loops in a wide circle and turns back, carried home by that bright 欢呼 (huānhū — sounds like 'hwan-HOO'). Landing softly in his open hands, the returned plane turns a simple morning game into an unforgettable 欢呼 (huānhū — sounds like 'hwan-HOO') — Y for Yay!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11125,7 +11129,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yeast",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "酵母",
     "story": "Morning sunlight slants into the kitchen and falls on the wooden table, into the wide wooden bowl. Inside it lies a small ball of dough, pale and soft, sleeping, perfectly still. A two-year-old boy leans in and pats the bowl with both small hands, pat, pat — and listen, something wakes inside. That is the yeast, too small to see, working quietly in the heart of the dough, like the first light climbing a hillside, like spring water moving under the ice. The dough swells, higher and higher, past the rim of the bowl; the red-checkered cloth slips off and slides onto the table. The dough wobbles, like a balloon just woken, soft and round in the sunlight. The boy laughs and lifts it with both hands, so soft, so light, like holding a cloud that rose out of a bowl. To say \"Yeast\" (酵母, jiàomǔ — sounds like 'jow-moo') is to wake something small and sleeping, and watch it grow in the palm of your hand.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11139,7 +11143,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yell",
     "letter": "Y",
-    "meaning": "耶尔",
+    "meaning": "大喊",
     "story": "to shout loudly, one big call that can wake a whole tree. On a sunny morning, a wooden beehive hangs from a big old tree in the garden, quiet as a closed door. Wildflowers nod in the grass, and the bees are still asleep inside. The small boy tiptoes up and presses one finger to his lips — shh. Soft words will not wake them; a gentle tap will not wake them. So the boy cups both hands around his mouth, takes a deep breath, and shouts — one big, bright yell! The whole hive wakes at once, pouring out like a golden cloud, swirling around him while petals and leaves flutter through the air. Then one bee settles on a wildflower and offers a glistening golden drop of honey. The boy dips one fingertip, tastes it — sweet! — and holds the flower up high, laughing, while the bees circle happily around him. Remember it: one yell woke a whole tree of bees, and one drop of honey sweetened the whole morning. Yell sounds almost like \"Yale\".",
     "youtubeId": "O8aLnB5tQu4",
     "youtubeUrl": "https://youtube.com/shorts/O8aLnB5tQu4",
@@ -11153,7 +11157,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yellow",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "黄色",
     "story": "Yellow (/ˈjɛloʊ/, pinyin: ye-lou, sounds like \"YELL-oh\") is the brightest color in the room—and two-year-old sui is dead serious about proving it. Surrounded by five yellow lemons, sunflowers, bananas, a squeaky yellow rubber duck, and a massive tub of canary-yellow chalk powder, sui tries to color a sunbeam even yellower, escalates three times, and ends up dumping the whole yellow avalanche straight onto himself. After freezing in golden silence and peeking through yellow-dusted fingers, he shakes out a glittering halo, snaps his blue shark cap back straight, and proudly hoists his duck and banana: \"Y for Yellow!\"",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11209,7 +11213,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yip",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "尖吠",
     "story": "In a sunny morning garden corner, a tiny Yip rings out from inside a little red wheelbarrow. A 2-year-old boy cups his ear to listen as one ear and one nose peek shyly over the rim. Instead of rushing over, he sits down low on the soft green grass and answers back in the puppy's own voice. Right away, the little black-and-white puppy hops out and jumps straight into his lap, turning a shy hiding game into a joyful new friendship. Meaning: Yip means a puppy's small, bright bark (小狗的汪汪叫). Chinese Pinyin: 伊普（yī pǔ） English Sound-alike: Sounds like \"hip\" with a \"y\" at the start — a quick, crisp \"yihp\".",
     "youtubeId": "fAiFnwYickE",
     "youtubeUrl": "https://youtube.com/shorts/fAiFnwYickE",
@@ -11223,7 +11227,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yodel",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "约德尔唱法",
     "story": "约德尔唱法 (yuē dé ěr chǎngfǎ — sounds like 'yoh-dair chahng-fah') is the high-low singing call of the Alps. On a sunny morning, a boy stands in a green alpine meadow full of white wildflowers, a flat grey rock at his feet and a low wooden fence behind him, and above it all one big snow-capped mountain standing quiet against a blue sky. He looks up and calls out, soft and small — Yodel? Hello? The mountain does not answer; the meadow is quiet. He does not walk away. He climbs onto the flat rock, stands tall, cups both hands to his mouth, and calls again, louder — Yodel! Again! This time the mountain answers: his own yodel comes back to him, note for note, soft and far. He laughs, arms wide — the song he sent out came back to him, and now the mountain sings it with him. #Yodel #LearnEnglish #ABC #KidsEnglish #Toddlers",
     "youtubeId": "44ydBTd_zw8",
     "youtubeUrl": "https://youtube.com/shorts/44ydBTd_zw8",
@@ -11251,7 +11255,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yogurt",
     "letter": "Y",
-    "meaning": "哟格特",
+    "meaning": "酸奶",
     "story": "yogurt, a cup of thick yogurt; here, a white cup of yogurt on a sunny kitchen table, scooped up wobbling. Good morning, kitchen. A cup of yogurt sits on the table, white and thick. The boy picks up the little spoon and takes a scoop — the yogurt wobbles, and will not sit still on the spoon. He lifts the spoon a little, and a small blob of yogurt drops down, right onto the tip of his nose. He does not wipe it off, and he does not shout. He giggles, and lifts the spoon higher still. The yogurt does not fall. It stretches into a long ribbon, bright in the sun, like a little rope. It turns out thick things have their own way of doing it — you give them the smallest scoop, and they come up with you on their own.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11265,7 +11269,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yolk",
     "letter": "Y",
-    "meaning": "约克",
+    "meaning": "蛋黄",
     "story": "the golden yellow middle of an egg, like a little sun hiding in a white shell. In the sunny morning kitchen, light pours through the big window like a tide over the little breakfast table. On a white plate sits one brown egg, round as a small white sea. What hides inside? The small boy takes the little spoon and taps — crack! The shell splits, and something golden peeks out, like a small golden whale rising from the water, like a little sun climbing out of the sea. Round and bright and warm, it rolls across the plate, and the boy catches it in his little cup and holds it up. The sun was hiding in the egg all along, waiting for someone to tap it out. Remember it: a yolk is a little sun hiding in an egg — tap the shell, and the sun comes out. Yolk sounds like \"yoke\".",
     "youtubeId": "irknxEhXiPI",
     "youtubeUrl": "https://youtube.com/shorts/irknxEhXiPI",
@@ -11293,7 +11297,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yucky",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "恶心的",
     "story": "Yucky (ˈjʌki — sounds like 'YUH-kee') — 脏兮兮的 (zāng xī xī de — sounds like 'zahng shee shee duh'), the mud that sticks to little hands and makes them laugh.\nThe sun shines on the garden.\nA small muddy puddle lies in the grass.\nLike a little mirror.\nIt shows two muddy little hands.\nThe little boy holds his hands up.\nHe looks at this one.\nHe looks at that one.\nThe mud will not come off.\nThe more he wipes, the more it sticks.\nThe puddle giggles.\nSplash!\nThe mud flies up.\nIt lands on his cheek.\nThe little boy laughs too.\nHe laughs out loud.\nHe pats the puddle again.\nThe mud flies up again.\nYucky can be fun too.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11307,7 +11311,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yule",
     "letter": "Y",
-    "meaning": "尤尔",
+    "meaning": "圣诞节",
     "story": "a yule log, a log burned in the fireplace at Christmas; here, the log that crackles in the fire. On a winter evening, snow falling outside the window, ten storytellers sit around the fireplace, and one begins: once there was a log lying in the fireplace, half the evening refusing to burn, giving only a little flame. The small boy crouches down and pokes it gently with a little brass poker — pop, the log speaks, crackling and laughing like a string of secrets that cannot stay hidden. The flame leaps up high, and one spark jumps out of the hearth and dances in the air, bright as a little star that has fallen into the room. The boy laughs out loud and holds out both little hands to the warmth — the warmest thing in winter is a fire that talks. Fire talks, logs sing — to remember one word is to carry a winter's fire in your pocket.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11321,7 +11325,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "yum",
     "letter": "Y",
-    "meaning": null,
+    "meaning": "好吃",
     "story": "- Hear the Word: Say yum softly and close your lips on the warm hum of the m — the exact happy sound of a sweet bite melting in your mouth. - Remember the Moment: One sunny orchard, one low golden mango (mángguǒ — sounds like 'mahng-gwoh') that smells irresistibly sweet. One big brave bite — and suddenly a hilarious sour puckered face! Hold the mango up high into a warm beam of morning sun, watch sunshine turn it sweet and gold, and take the happiest sweet bite of all: Yum!",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11377,7 +11381,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zap",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "电击",
     "story": "In a sunlit garden beside a white fence, a two-year-old boy presses a single tiny brown seed into a quiet patch of soft brown soil and waits for a miracle that refuses to hurry. The earth stays still — no leaf, no sprout, only a silent little mound — yet instead of digging the seed up or shouting at the ground, the boy folds his hands, looks up to a small grey cloud drifting low overhead, and quietly asks the little yellow zap for one tiny, gentle glow. There is no storm and no thunder; the little spark simply sheds a soft golden warmth over the soil, and through the dark earth a green leaf pushes up, rises taller, and opens into a bright yellow daffodil beneath the warm morning sun. Kneeling in the grass, the boy laughs, cradling the bloom with the very same two hands that tucked the seed to sleep.\n\nTrue strength does not need to roar to move the world; sometimes a single gentle spark, offered with patience, is all it takes to wake what is waiting to grow.\n\nWord & Pronunciation Note: Zap (pronounced zap, rhyming with cap) means 闪电 (shǎndiàn, pronounced shahn-dyen) — a sudden flash of lightning or a quick, bright spark.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11405,7 +11409,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zed",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "字母Z",
     "story": "Zed (zɛd) — the letter Z (zì mǔ Z — sounds like 'dzuh-moo'), the British name for the letter Z. In the morning the garden is quiet. A big wooden letter Z leans against a low fence, fast asleep, slumped to one side, quite still. The little boy tiptoes over without a sound. He kneels beside the letter and tickles its zigzag gently. The Z stirs, stretches, taller and taller, and stands up straight. It says its own name. Zed. The boy laughs. The letter is the same letter as before, only now it is awake, and it knows its own name. It always knew its name. It was only waiting for someone to ask.",
     "youtubeId": "YVJ5LKiN5K8",
     "youtubeUrl": "https://youtube.com/shorts/YVJ5LKiN5K8",
@@ -11419,7 +11423,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zen",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "禅",
     "story": "Zen (/zɛn/, sounding like \"then\" with a gentle /z/, rhyming with \"ten\") means 禅 (chán) — calm and still. Its closest Chinese sound-alike is 怎 (zěn). In a sunlit morning garden corner, a single golden leaf drifts down just out of a little boy's reach. Instead of chasing it, he sits down slowly on a low smooth stone, folds his hands, closes his eyes, and breathes. A soft whispering breeze carries the golden leaf spiraling back down to rest right on the nose of his shark cap, turning stillness into quiet joy. 风格致敬 声明：本视频由 AI 生成，仅作艺术风格致敬，与以下各位大师本人及其作品无任何直接关联。 - 导演：Anthony Minghella 安东尼·明格拉 — 奥斯卡最佳导演奖得主（Oscar Best Director winner），*The English Patient*（1996） - 编剧：Neil Jordan 尼尔·乔丹 — 奥斯卡最佳原创剧本奖得主（Oscar Best Original Screenplay winner），*The Crying Game*（1992） - 摄影：David Watkin 大卫·沃特金 — 奥斯卡最佳摄影奖得主（Oscar Best Cinematography winner），*Out of Africa*（1985） - 剪辑：Paul Rogers 保罗·罗杰斯 — 奥斯卡最佳剪辑奖得主（Oscar Best Film Editing winner），*Everything Everywhere All at Once*（2022） - 配乐：Max Steiner 马克斯·施泰纳 — 奥斯卡最佳原创配乐奖得主（Oscar Best Original Score winner），*Now, Voyager*（1942） - 文案：Elias Canetti 埃利亚斯·卡内蒂 — 诺贝尔文学奖得主（Nobel Prize in Literature，1981）",
     "youtubeId": "b_jFK4bzM-8",
     "youtubeUrl": "https://youtube.com/shorts/b_jFK4bzM-8",
@@ -11433,7 +11437,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zeppelin",
     "letter": "Z",
-    "meaning": "泽佩林",
+    "meaning": "飞艇",
     "story": "zeppelin, a big airship; here, a big silver airship with a gondola floating slowly over a sunny garden. Early morning, and the garden is still. Dew on the grass, the flowers with their heads bowed, listening. A big silver airship comes quietly over from the edge of the sky. It makes no sound at all, like a great silver fish swimming slowly through the blue. The boy stands on the lawn, looks up, and waves — hello, big friend from the sky. The airship does not answer; it only drifts on. Then the garden goes dim. The airship's shadow, soft as a cloud, slides across the flower beds, across the grass, right up to the boy's feet. The boy ducks down — the shadow has hidden the sun. But he does not run; he giggles. The shadow slides on past, and the sunlight comes back, falling on the grass, falling on the boy's face. The airship drifts slowly on. The boy lifts both hands and points up at the sky. It turns out some of the biggest things arrive without a sound at all — you only have to look up, and wave, and they know you saw them.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11447,7 +11451,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zero",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "零",
     "story": "One empty basket. One giant open bag of flour. Total kitchen chaos—and still ZERO inside! Watch sui scare himself, drum the basket into a mid-air flip, trigger a massive flour cloud explosion, survive a slippery footprint split, and triumphantly shout \"0 for Zero!\"",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11475,7 +11479,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zig",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "之字形",
     "story": "In a sunlit meadow of tall pink zinnias and purple salvia, a tiny emerald hummingbird darts in a bright 之字形走 (zhī zì xíng zǒu — sounds like 'jee dzuh sheen dzoh') too quick for a toddler's outstretched hand to catch. Watching the flashes of green weave left and right, the two-year-old boy in his blue shark cap discovers the playful rhythm of 之字形走 (zhī zì xíng zǒu — sounds like 'jee dzuh sheen dzoh') hidden inside the word \"zig.\" Hopping on his white sneakers, he turns the sound into motion and leads his own joyful 之字形走 (zhī zì xíng zǒu — sounds like 'jee dzuh sheen dzoh') across the morning grass. Drawn by his laughter and bouncing steps, the little hummingbird loops back mid-air from its 之字形走 (zhī zì xíng zǒu — sounds like 'jee dzuh sheen dzoh') and lands softly on the fin of his shark cap. Standing still together in the golden light, boy and bird celebrate how one small word for 之字形走 (zhī zì xíng zǒu — sounds like 'jee dzuh sheen dzoh') brings curiosity and friendship side by side.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11489,7 +11493,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zinc",
     "letter": "Z",
-    "meaning": "辛克",
+    "meaning": "锌",
     "story": "a shiny silver-white metal. Grey rain falls on the garden path, on the wet stone step, on the leaves. On the step sits one small zinc ingot, silver-white, a little dull in the grey light. The small boy crouches beside the step and holds the ingot in his hands, a little worried: will the rain dull it? But the rain falls, drop by drop, like small cloths wiping it clean — and the ingot does not go dull. It stays bright, brighter than before. The boy asks the rain to wash more, then holds the ingot high above his head. In the grey rainy garden it gleams like a little sun. The plainest rain washed out the brightest light. Remember it: rain does not dull bright zinc — it washes it brighter. Zinc sounds like \"sink\".",
     "youtubeId": "yxGHH1rSZAM",
     "youtubeUrl": "https://www.youtube.com/shorts/yxGHH1rSZAM",
@@ -11517,7 +11521,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zip",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "拉链",
     "story": "Zip /zɪp/ means 拉链 (lāliàn) in Chinese — the little silver fastener on a child's backpack. For English learners, it rhymes cleanly with \"sip\" /sɪp/ and \"tip\" /tɪp/ with a crisp buzzing \"z\" at the front, and in Chinese it pairs with the bright near-sound 泽普 (zé pǔ). On a sunny morning backyard garden path, a two-year-old boy kneels beside his open little red backpack with his small blue rubber ball resting on the grass. He packs up and pulls the silver zip, only for the tiny metallic teeth to catch halfway and refuse to move. He pauses, wiggles the zipper pull gently back down, and gives one slow, steady pull — the zip glides smoothly all the way shut in a single breath as warm golden morning sunlight floods the lawn. With his zipped-shut red backpack on his back and the blue ball peeking out from the side pocket, he runs off laughing across the sunny grass.",
     "youtubeId": "vTUqBINZojg",
     "youtubeUrl": "https://youtube.com/shorts/vTUqBINZojg",
@@ -11545,7 +11549,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "ziti",
     "letter": "Z",
-    "meaning": "兹提",
+    "meaning": "意大利细面",
     "story": "short tube-shaped Italian pasta, a kind of macaroni; here, a bowl of ziti in red sauce on a small sunny garden table. The sun is just up and the garden still holds the dew, a little table stands on the grass, and on it a bowl of red-sauce ziti, steam curling up in thin threads. The small boy stands at the table, fork out, and he twirls one tube round and round — twirl, twirl, twirl, the ziti spinning on his fork like a little red top, and it calls to him: faster! So he twirls it faster — whoosh! The ziti flies right off the fork, loops through the air, and plop, it sticks to his cheek, one red sauce dot on his cheek. The boy goes cross-eyed looking at it and laughs out loud, and he lifts the bowl high, lifts the fork high, and spins himself around once in the sun — the ziti still stuck on his cheek. Spin, spin, the road is made by spinning, and ziti is eaten by spinning.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11559,7 +11563,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zone",
     "letter": "Z",
-    "meaning": "佐恩",
+    "meaning": "区域",
     "story": "a quiet place, a small area of its own. In the corner of the garden, the wind shakes the leaves and the bees buzz past, and the whole garden is loud. In the corner there is a soft round patch of pale grass, ringed by low flowers — a quiet zone. The small boy cups his ear and listens: somewhere in the garden a tiny cricket is singing, but the sound is too small, and the noise swallows it. He does not chase the noise. He does not shout over it. He steps into the pale circle, sits down, and stays still. Inside the zone the wind softens, the bees fade — and the cricket hums, small and clear. The boy leans in and hears the song. The quiet did not empty the garden; it kept the smallest song safe. Remember it: to hear the smallest sound, first sit still. Zone sounds like \"sewn\".",
     "youtubeId": "CIkDKS_OE_M",
     "youtubeUrl": "https://youtube.com/shorts/CIkDKS_OE_M",
@@ -11573,7 +11577,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zoo",
     "letter": "Z",
-    "meaning": null,
+    "meaning": "动物园",
     "story": "Today we learn a Chinese word: 动物园 (dòngwùyuán) — that means zoo! Elephants, giraffes, monkeys — marching in a line, boom, boom, boom, here they come! Flags flying, drums beating, the boy marches along right into the zoo! See animals marching in a line, think dòngwùyuán! Dòngwùyuán isn't just animals — it's joining in. Watching from outside, you're an audience; stepping in, you're part of the parade. One feeling, remembered for a lifetime: you say \"I can't get in\" — that's fear. You say \"let me march along\" — that's the start.",
     "youtubeId": null,
     "youtubeUrl": null,
@@ -11587,7 +11591,7 @@ export const WORD_VIDEO_ENTRIES: WordVideoEntry[] = [
   {
     "word": "zucchini",
     "letter": "Z",
-    "meaning": "祖基尼",
+    "meaning": "西葫芦",
     "story": "a zucchini, a long green squash; here, one zucchini too big to carry, so the boy rolls it home. The morning light climbs into the vegetable bed inch by inch, and the leaves still wear the dew. The zucchini lies in the soil, long and green, like a little river asleep. The small boy bends down and wraps both hands around it — it will not move. It is too big, big as a green dream, heavy in his arms. He heaves, and heaves again, and the zucchini does not stir; the leaves shake their heads, gently. But it can walk on its own: it says, roll home. So it rolls, down the little path, faster and faster, happier and happier, the soil rising softly behind it like small stars scattered along the way. It rolls into the basket by the gate and stops, steady. The boy hops on, sits on its back, lifts both hands, and his laughter flies up into the sky. What you cannot carry, let it roll home on its own, and ride it — and that is a small victory. Strength will grow, the road will shorten, and to remember one word is to remember one morning.",
     "youtubeId": null,
     "youtubeUrl": null,

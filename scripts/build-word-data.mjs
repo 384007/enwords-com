@@ -16,13 +16,95 @@ import path from 'node:path'
 
 const EM_DASH = ' — '
 
-const queuePath = process.argv[2] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/queue.json'
-const postedPath = process.argv[3] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/posted.json'
+const args = process.argv.slice(2).filter((a) => !a.startsWith('--'))
+const queuePath = args[0] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/queue.json'
+const postedPath = args[1] || '/home/hatch/workspace/goals/abc-learning-video-packages/hidden_files/publish/posted.json'
 const outPath = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'content', 'word-videos.ts')
 const manifestPath = path.join(path.dirname(fileURLToPath(import.meta.url)), 'b2-manifest.json')
+const homophonesPath = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'content', 'word-homophones.json')
+const letterWordsDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'lib', 'content', 'letter-words')
 
 const queue = JSON.parse(readFileSync(queuePath, 'utf8'))
 const posted = JSON.parse(readFileSync(postedPath, 'utf8'))
+
+const INTERNAL_LEAK_RE =
+  /gemini\.google\.com|Source:\s*Gemini|temporary chat|treatment\.md|Thinking High|b38400\d|Rule\s*\|\s*Status\s*\|\s*Check/i
+const HASHTAG_ONLY_STORY_RE = /^-\s*\*\*(?:中文标签|English Hashtags)[：:]\*\*/
+
+/** Explicit overrides for queue.json captions that contain internal notes, QA
+ *  tables, or hashtag-only dumps. Set to '' so the story block is hidden rather
+ *  than publishing non-story text (queue.json itself is not modified). */
+const STORY_OVERRIDES = {
+  joy: '',
+  six: '',
+  mug: '',
+  urn: '',
+}
+
+/** Words whose queue.json caption puts a Chinese sound-alike homophone in the
+ *  first em-dash slot (even when its spelling differs from word-homophones.json),
+ *  so the curated letter-words dictionary meaning must be used instead. */
+const HOMOPHONE_MEANING_WORDS = new Set([
+  'abode', 'album', 'alder', 'aloe', 'bog', 'bone', 'buy', 'chimp', 'clown',
+  'cob', 'cod', 'comet', 'deer', 'diary', 'dill', 'dino', 'dolphin', 'dye',
+  'eat', 'eddy', 'eft', 'eland', 'elbow', 'elver', 'fang', 'fir', 'fizz',
+  'floss', 'foil', 'globe', 'glue', 'gong', 'gorge', 'gown', 'harp', 'hawk',
+  'heel', 'hoof', 'itch', 'ivory', 'jab', 'jaguar', 'judo', 'juggle', 'kart',
+  'leap', 'lilac', 'loom', 'moose', 'myna', 'navel', 'nectar', 'okra', 'onion',
+  'pet', 'puma', 'quarry', 'quench', 'queue', 'quinoa', 'quit', 'raft', 'rag',
+  'ragu', 'ranch', 'reef', 'rocket', 'rod', 'seek', 'sleet', 'snack', 'snowman',
+  'soy', 'surf', 'tie', 'toad', 'tornado', 'tuba', 'tug', 'tusk', 'ube',
+  'uncle', 'untie', 'utensil', 'vale', 'vanilla', 'veal', 'velcro', 'villa',
+  'walk', 'wash', 'wheat', 'whiff', 'wig', 'wrist', 'xenon', 'xenops', 'xyst',
+  'yacht', 'yell', 'yogurt', 'yolk', 'yule', 'zeppelin', 'zinc', 'ziti', 'zone',
+  'zucchini',
+])
+
+function loadCuratedMeanings() {
+  const map = new Map()
+  for (const part of ['part1.ts', 'part2.ts', 'part3.ts', 'part4.ts']) {
+    const src = readFileSync(path.join(letterWordsDir, part), 'utf8')
+    for (const m of src.matchAll(/word:\s*'([^']+)'[^}]*zh:\s*'([^']+)'/g)) {
+      map.set(m[1].toLowerCase(), m[2].trim())
+    }
+    for (const m of src.matchAll(/"word":\s*"([^"]+)"[^}]*"zh":\s*"([^"]+)"/g)) {
+      map.set(m[1].toLowerCase(), m[2].trim())
+    }
+  }
+  return map
+}
+
+function loadHomophones() {
+  try {
+    return JSON.parse(readFileSync(homophonesPath, 'utf8'))
+  } catch {
+    return {}
+  }
+}
+
+function loadExistingThumbnails() {
+  const map = new Map()
+  try {
+    const prev = readFileSync(outPath, 'utf8')
+    const m = prev.match(/export const WORD_VIDEO_ENTRIES: WordVideoEntry\[\] = (\[[\s\S]*?\n\])\n\nexport const WORD_VIDEO_SLUGS/)
+    if (!m) return map
+    const entries = JSON.parse(m[1])
+    for (const e of entries) {
+      if (e.word && e.thumbnailUrl) map.set(e.word, e.thumbnailUrl)
+      for (const v of e.alternateVersions ?? []) {
+        if (v.slug && v.thumbnailUrl) map.set(v.slug, v.thumbnailUrl)
+      }
+    }
+  } catch {
+    // No existing file to reuse thumbnails from.
+  }
+  return map
+}
+
+const curatedMeanings = loadCuratedMeanings()
+const homophones = loadHomophones()
+const reuseThumbnails = process.argv.includes('--reuse-thumbnails')
+const existingThumbnails = reuseThumbnails ? loadExistingThumbnails() : new Map()
 
 let b2Manifest = { videos: {}, posters: {} }
 try {
@@ -60,10 +142,46 @@ function youtubeIdFromUrl(url) {
   }
 }
 
+function isValidParsedMeaning(candidate, word, curatedMeaning) {
+  if (!candidate || typeof candidate !== 'string') return false
+  const text = candidate.trim()
+  if (!text) return false
+  // Reject overlong meanings, English narratives, sentence punctuation, or non-CJK glosses.
+  if (text.length > 12) return false
+  if (!/[\u4e00-\u9fff]/.test(text)) return false
+  if (/[.!?;"']/.test(text)) return false
+  if (/sounds?\s+like/i.test(text)) return false
+  const latinWords = text.match(/[A-Za-z]+/g) ?? []
+  if (latinWords.length >= 2) return false
+  // Reject Chinese sound-alike homophones leaked into the meaning slot.
+  if (HOMOPHONE_MEANING_WORDS.has(word)) return false
+  const zhHomo = homophones[word]?.zhHomo
+  if (zhHomo && text === zhHomo && (!curatedMeaning || curatedMeaning !== zhHomo)) return false
+  return true
+}
+
+function sanitizeStory(story, word) {
+  if (Object.prototype.hasOwnProperty.call(STORY_OVERRIDES, word)) {
+    return STORY_OVERRIDES[word]
+  }
+  const trimmed = String(story || '').trim()
+  if (!trimmed) return ''
+  if (INTERNAL_LEAK_RE.test(trimmed)) {
+    console.warn(`stripped leaked internal text from story: ${word}`)
+    return ''
+  }
+  if (HASHTAG_ONLY_STORY_RE.test(trimmed)) {
+    console.warn(`stripped hashtag-only metadata from story: ${word}`)
+    return ''
+  }
+  return trimmed
+}
+
 /** Parse a queue caption into { meaning, story }. Returns nulls when the caption
  *  does not follow the "Word (phonetic) — 中文 (pinyin) — English gloss. Story…"
- *  shape; the raw body is then used as the story. */
-function parseCaption(caption) {
+ *  shape or when the parsed gloss fails validation; the raw body is then used as
+ *  the story so narrative text is never truncated or stuffed into meaning. */
+function parseCaption(caption, word, curatedMeaning) {
   const lines = caption.split('\n')
   const bodyParas = lines.slice(1).join('\n').trim().split(/\n\s*\n/).filter(Boolean)
   const body = bodyParas.filter((p) => !p.trim().startsWith('#')).join('\n\n').trim()
@@ -89,14 +207,29 @@ function parseCaption(caption) {
   if (secondDash === -1) return { meaning: null, story: body }
 
   const glossRaw = body.slice(firstDash + EM_DASH.length, secondDash).trim()
-  const meaning = glossRaw.replace(/\s*\([^)]*\)\s*/g, '').trim() || null
-  const story = body.slice(secondDash + EM_DASH.length).trim()
-  return { meaning, story }
+  const candidate = glossRaw.replace(/\s*\([^)]*\)\s*/g, '').trim() || null
+  const storyAfterSecondDash = body.slice(secondDash + EM_DASH.length).trim()
+
+  if (!isValidParsedMeaning(candidate, word, curatedMeaning)) {
+    // If the candidate itself looked like English narrative / overlong text,
+    // keep the FULL body as story so we don't chop off the first half of the story.
+    const isNarrativeDamage =
+      candidate &&
+      (candidate.length > 12 || !/[\u4e00-\u9fff]/.test(candidate) || /[.!?;"']/.test(candidate) || /sounds?\s+like/i.test(candidate))
+    return {
+      meaning: null,
+      story: isNarrativeDamage ? body : storyAfterSecondDash,
+    }
+  }
+
+  return { meaning: candidate, story: storyAfterSecondDash }
 }
 
 const entries = []
 const withoutVideo = []
 let meaningParsed = 0
+let meaningFallback = 0
+let meaningRejected = 0
 let thumbnailsVerified = 0
 let thumbnailsFailed = 0
 let b2Count = 0
@@ -123,13 +256,27 @@ for (const item of queue) {
   }
   if (b2File) b2Count += 1
   if (b2Poster) b2PosterCount += 1
-  const { meaning, story } = parseCaption(String(item.caption || ''))
-  if (meaning) meaningParsed += 1
+  const curatedMeaning = curatedMeanings.get(word) ?? null
+  const parsed = parseCaption(String(item.caption || ''), word, curatedMeaning)
+  let meaning = parsed.meaning
+  if (meaning) {
+    meaningParsed += 1
+  } else if (curatedMeaning) {
+    meaning = curatedMeaning
+    meaningFallback += 1
+    // Count only words that had a second em-dash candidate rejected by validation
+    const captionText = String(item.caption || '')
+    if (captionText.includes(EM_DASH)) meaningRejected += 1
+  }
+  const story = sanitizeStory(parsed.story, word)
   const youtubeId = youtubeIdFromUrl(youtubeUrl)
   let thumbnailUrl = null
   if (youtubeId) {
     const candidate = `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`
-    if (headOk(candidate)) {
+    if (reuseThumbnails && existingThumbnails.get(word) === candidate) {
+      thumbnailUrl = candidate
+      thumbnailsVerified += 1
+    } else if (headOk(candidate)) {
       thumbnailUrl = candidate
       thumbnailsVerified += 1
     } else {
@@ -202,7 +349,7 @@ const header = `// GENERATED by scripts/build-word-data.mjs from the ABC publish
 // posted.json (YouTube / Instagram / TikTok) and real B2 file keys from the
 // manifest are listed here; nothing is invented.
 // Words with no public video link and no B2 video yet: ${withoutVideo.length} (see WORDS_WITHOUT_VIDEO).
-// Generated entries: ${canonicalEntries.length} (${foldedVersions.length} alternate -vN versions folded into canonical entries). Meanings parsed from captions: ${meaningParsed}.
+// Generated entries: ${canonicalEntries.length} (${foldedVersions.length} alternate -vN versions folded into canonical entries). Meanings parsed from captions: ${meaningParsed}; curated fallbacks: ${meaningFallback} (rejected/narrative/homophone: ${meaningRejected}).
 // YouTube thumbnails verified (HEAD 200): ${thumbnailsVerified}; failed/omitted: ${thumbnailsFailed}.
 // B2 videos linked: ${b2Count}; B2 posters linked: ${b2PosterCount}.
 `
@@ -282,6 +429,6 @@ writeFileSync(outPath, body)
 console.log(`wrote ${outPath}`)
 console.log(`entries with a public video link or a B2 video: ${entries.length}`)
 console.log(`words without any public video link or B2 video: ${withoutVideo.length}`)
-console.log(`meanings parsed: ${meaningParsed}`)
+console.log(`meanings parsed: ${meaningParsed}, curated fallbacks: ${meaningFallback} (rejected/narrative/homophone: ${meaningRejected})`)
 console.log(`thumbnails verified: ${thumbnailsVerified}, failed: ${thumbnailsFailed}`)
 console.log(`B2 videos linked: ${b2Count}, B2 posters linked: ${b2PosterCount}`)

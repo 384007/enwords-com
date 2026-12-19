@@ -364,6 +364,29 @@ function scanRuleB(relPath, lines, allowEntries, hits) {
   }
 }
 
+const RULE_C_PATTERN =
+  /gemini\.google\.com|Source:\s*Gemini|temporary chat|treatment\.md|Thinking High|b38400\d|Rule\s*\|\s*Status\s*\|\s*Check/gi
+
+function scanRuleC(relPath, lines, hits) {
+  for (let idx = 0; idx < lines.length; idx += 1) {
+    const line = lines[idx]
+    RULE_C_PATTERN.lastIndex = 0
+    let match
+    const seen = new Set()
+    while ((match = RULE_C_PATTERN.exec(line)) !== null) {
+      const term = match[0]
+      const key = term.toLowerCase()
+      if (seen.has(key)) continue
+      seen.add(key)
+      hits.push({
+        location: `${relPath}:${idx + 1}`,
+        rule: '规则C(内部工作流泄露)',
+        term,
+      })
+    }
+  }
+}
+
 function csvCell(value) {
   const str = String(value)
   if (/[",\r\n]/.test(str)) {
@@ -400,6 +423,14 @@ function main() {
     const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
     scanRuleAOnLines(relPath, lines, allowEntries, hits)
     scanRuleB(relPath, lines, allowEntries, hits)
+  }
+
+  // 1b. ALL lib/content/ .ts/.json files including generated ones (Rule C: internal leak gate, no allowlist bypass)
+  const allContentFiles = walkFiles(path.join(ROOT, 'lib', 'content'), ['.ts', '.json'])
+  for (const file of allContentFiles) {
+    const relPath = toRel(file)
+    const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
+    scanRuleC(relPath, lines, hits)
   }
 
   // 2. app/llms.txt/route.ts and app/llms-full.txt/route.ts (Rule A + Rule B)
@@ -445,11 +476,12 @@ function main() {
 
   const ruleACount = hits.filter((h) => h.rule.startsWith('规则A')).length
   const ruleBCount = hits.filter((h) => h.rule.startsWith('规则B')).length
+  const ruleCCount = hits.filter((h) => h.rule.startsWith('规则C')).length
 
   console.log(`copy-lint complete (read-only):`)
-  console.log(`  Scanned: ${contentFiles.length} lib/content files, ${llmsFiles.length} llms sources, ${appFiles.length} app files`)
+  console.log(`  Scanned: ${contentFiles.length} lib/content files (Rules A/B), ${allContentFiles.length} lib/content .ts/.json files (Rule C), ${llmsFiles.length} llms sources, ${appFiles.length} app files`)
   console.log(`  Allowlist entries: ${allowEntries.length} (${toRel(opts.allowPath)})`)
-  console.log(`  Total hits: ${hits.length} (规则A 词量: ${ruleACount}, 规则B 繁體台灣用詞: ${ruleBCount})`)
+  console.log(`  Total hits: ${hits.length} (规则A 词量: ${ruleACount}, 规则B 繁體台灣用詞: ${ruleBCount}, 规则C 内部工作流泄露: ${ruleCCount})`)
   console.log(`  Report written: ${toRel(opts.outPath)}`)
 
   if (hits.length > 0) {
